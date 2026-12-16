@@ -9,7 +9,7 @@
   const R = { get: k => raw.get.call(LS, k), set: (k, v) => raw.set.call(LS, k, v), del: k => raw.del.call(LS, k) };
   const REG = "gdTrips", CUR = "gdTripCur";
   // keys of the phone itself, never of one trip
-  const DEVICE = new Set([REG, CUR, "gdTripAdopted", "react-router-scroll-positions"]);
+  const DEVICE = new Set([REG, CUR, "gdTripAdopted", "react-router-scroll-positions", "hmP", "hmD", "hmNoCount"]);
   const reg = () => { try { return JSON.parse(R.get(REG)) || {}; } catch (e) { return {}; } };
   const saveReg = o => R.set(REG, JSON.stringify(o));
   const nkey = s => String(s || "").normalize("NFKC").replace(/\s+/g, " ").trim().toLowerCase();
@@ -76,9 +76,9 @@
     const show = id => `<label class="show"><input type="checkbox" data-show="${id}"> להציג סיסמה</label>`;
     g.innerHTML = `<div class="box"><div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" width="56" height="56"><path d="M14 40q18-22 36 0" stroke="#fff4e4" stroke-width="5" fill="none"/></svg></div><h1>המזרח שלנו</h1><p id="gt-msg">המדריך והכלים לטיול שלכם</p>
 <div class="scr on" id="gt-pick"><button type="button" data-go="new">פתיחת טיול חדש</button><button type="button" class="ghost" data-go="in">כבר יש לנו טיול: כניסה</button>
-<button type="button" class="lnk" data-x="1">חזרה למדריך</button><small>כל טיול נפרד ופרטי: ההזמנות, היומן, ההוצאות והמועדפים שלו נפתחים רק עם השם והסיסמה. בגרסה הזאת הטיול נשמר בטלפון הזה בלבד.</small></div>
+<button type="button" class="lnk" data-x="1">חזרה למדריך</button><small>כל טיול נפרד ופרטי: ההזמנות, היומן, ההוצאות והמועדפים שלו נפתחים רק עם השם והסיסמה. ${window.__sync ? "הטיול נשמר מוצפן, ומסתנכרן בין כל מי שנכנס עם אותו שם וסיסמה." : "בגרסה הזאת הטיול נשמר בטלפון הזה בלבד."}</small></div>
 <form id="gt-new"><input id="gn" autocomplete="username" placeholder="שם לטיול (למשל: המזרח 2027)" aria-label="שם לטיול" maxlength="60">${pw("gn1", "סיסמה (8 תווים לפחות)", "new-password")}${pw("gn2", "שוב, לאימות", "new-password")}${show("gn1,gn2")}<button>פתיחת הטיול</button>
-<small>שם הטיול והסיסמה הם הכניסה. כדאי לשמור אותם: אין אפשרות לשחזר סיסמה.</small><button type="button" class="lnk" data-go="pick">חזרה</button></form>
+<small>שם הטיול והסיסמה הם הכניסה${window.__sync ? ", ומי שמקבל אותם מצטרף לטיול ורואה את אותו מידע" : ""}. כדאי לשמור אותם: אין אפשרות לשחזר סיסמה.</small><button type="button" class="lnk" data-go="pick">חזרה</button></form>
 <form id="gt-in"><input id="gi" autocomplete="username" placeholder="שם הטיול" aria-label="שם הטיול" maxlength="60">${pw("gi1", "סיסמה", "current-password")}${show("gi1")}<button>כניסה</button>
 <button type="button" class="lnk" data-go="pick">חזרה</button></form>
 <div class="err" id="gt-err" role="alert"></div></div>`;
@@ -101,14 +101,29 @@
       try { const id = rnd(8), salt = rnd(16);
         T[k] = { id, name, salt, pw: await hash(a, salt), t: Date.now() }; saveReg(T);
         if (!Object.values(T).some(t => t.id !== id)) adopt(id);
+        if (window.__sync) { try { await window.__sync.remember(id, name, a); } catch (x) {} }
         enter(id);
       } catch (x) { err("משהו השתבש. נסו שוב."); } finally { busy(f, false); }
     });
     $("#gt-in").addEventListener("submit", async e => {
-      e.preventDefault(); const f = e.target, t = reg()[nkey($("#gi").value)];
-      if (!t) return err("לא מצאנו בטלפון הזה טיול בשם הזה. בודקים את האיות. בגרסה הזאת כל טיול שמור רק בטלפון שבו נפתח.");
+      e.preventDefault(); const f = e.target, name = $("#gi").value.trim(), pw1 = $("#gi1").value, T = reg(), t = T[nkey(name)];
+      if (!t && !window.__sync) return err("לא מצאנו בטלפון הזה טיול בשם הזה. בודקים את האיות. בגרסה הזאת כל טיול שמור רק בטלפון שבו נפתח.");
       busy(f, true);
-      try { if ((await hash($("#gi1").value, t.salt)) !== t.pw) return err("הסיסמה לא נכונה. אפשר לנסות שוב."); enter(t.id); } finally { busy(f, false); }
+      try {
+        if (t) {
+          if ((await hash(pw1, t.salt)) !== t.pw) return err("הסיסמה לא נכונה. אפשר לנסות שוב.");
+          if (window.__sync && !window.__sync.has(t.id)) { try { await window.__sync.remember(t.id, t.name, pw1); } catch (x) {} }
+          return enter(t.id);
+        }
+        if (name.length < 2 || !pw1) return err("צריך שם טיול וסיסמה.");
+        let found = false;
+        try { found = await window.__sync.exists(name, pw1); } catch (x) { return err("אין חיבור לאינטרנט כרגע. מנסים שוב כשיש קליטה."); }
+        if (!found) return err("לא מצאנו טיול עם השם והסיסמה האלה. בודקים את האיות ואת הסיסמה (יש הבדל בין אותיות גדולות וקטנות).");
+        const id = rnd(8), salt = rnd(16);
+        T[nkey(name)] = { id, name, salt, pw: await hash(pw1, salt), t: Date.now() }; saveReg(T);
+        await window.__sync.remember(id, name, pw1);
+        enter(id);
+      } catch (x) { err("משהו השתבש. נסו שוב."); } finally { busy(f, false); }
     });
     // keep the page behind it out of reach of the keyboard and screen readers
     const root = document.getElementById("root"); if (root) root.setAttribute("aria-hidden", "true"), root.inert = true;
@@ -121,4 +136,17 @@
     let n = 0; const tick = () => { topChip(); if (++n < 600 && !document.querySelector(".gt-chip") && mine) setTimeout(tick, 100); }; tick();
     new MutationObserver(() => topChip()).observe(document.body, { childList: true, subtree: true });
   });
+})();
+
+// Map labels (Talia, 16.12.2026, iPhone screenshot: "האותיות הפוכות"): the map labels were drawn as left-to-right text, and Safari
+// then lays Hebrew out letter by letter in reverse. Make each label right-to-left and swap its anchor, so it stays in the same place.
+(function () {
+  const fix = () => document.querySelectorAll('svg text[direction="ltr"]').forEach(t => {
+    if (!/[֐-׿]/.test(t.textContent)) return;
+    const a = t.getAttribute("text-anchor");
+    t.setAttribute("direction", "rtl");
+    if (a === "start") t.setAttribute("text-anchor", "end"); else if (a === "end") t.setAttribute("text-anchor", "start");
+  });
+  const go = () => { fix(); new MutationObserver(fix).observe(document.body, { childList: true, subtree: true }); };
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", go) : go();
 })();
