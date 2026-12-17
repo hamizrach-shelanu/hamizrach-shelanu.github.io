@@ -573,7 +573,7 @@ ${E.length ? `<h2>מהיומן</h2>${E.map(e => `<article class="post"><h3>${esc
 
   // ---------- run ----------
   let q = 0, last = 0;
-  const run = () => { q = 0; last = Date.now(); try { journalRoute(); } catch (e) { console.warn("jy route", e); } try { statsCard(); } catch (e) { console.warn("jy stats", e); } try { ensureTpl(); } catch (e) { console.warn("jy tpl", e); } };
+  const run = () => { q = 0; last = Date.now(); try { statsCard(); } catch (e) { console.warn("jy stats", e); } try { ensureTpl(); } catch (e) { console.warn("jy tpl", e); } };
   const later = () => { if (q) return; q = setTimeout(run, Math.max(250, 700 - (Date.now() - last))); };
   const mine = n => n && n.closest && n.closest(".jy-box,.jy-stats,.jy-day,.tp-box,#jy-follow,.jy-tog");
   const start = () => {
