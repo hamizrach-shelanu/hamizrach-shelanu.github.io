@@ -4953,7 +4953,14 @@ function union(mine, theirs) {
   return theirs;
 }
 const parse = s => { try { return JSON.parse(s); } catch (e) { return undefined; } };
-const keys = () => Object.keys(localStorage).filter(k => !SKIP.test(k));
+// only this trip's data (17.12.2026): inside a trip the phone keeps every trip under "t.<id>:", and the trips list and
+// password checks are the phone's own, so a backup made in one trip never carries another trip's data or the trips list
+const NOPACK = /^(gdTrips|gdTripCur|gdTripAdopted|hmP|hmD|hmNoCount|react-router-scroll-positions)$/;
+const keys = () => {
+  const raw = Object.keys(localStorage), t = window.__tripInfo, pre = t ? "t." + t.id + ":" : null;
+  const ks = pre ? raw.filter(k => k.startsWith(pre)).map(k => k.slice(pre.length)) : raw.filter(k => !k.startsWith("t."));
+  return [...new Set(ks)].filter(k => !SKIP.test(k) && !NOPACK.test(k) && !k.startsWith("t."));
+};
 const countPhotos = () => new Promise(res => {
   let n = 0, left = 2; const done = () => { if (--left === 0) res(n); };
   for (const [db, st] of [["gdJournalPhotos", "photos"], ["gdDocs", "docs"]]) {
@@ -4970,7 +4977,7 @@ function restore(o) {
   try { localStorage.setItem("gdBkPrev", pack()); } catch (e) {}           // what was here before, in case it is needed
   let n = 0;
   for (const [k, v] of Object.entries(o.d)) {
-    if (SKIP.test(k) || typeof v !== "string") continue;
+    if (SKIP.test(k) || NOPACK.test(k) || k.startsWith("t.") || typeof v !== "string") continue;
     const cur = localStorage.getItem(k);
     if (cur === v) continue;
     let out = v;
@@ -5111,7 +5118,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf101";
+const TAG = "uf102";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5533,7 +5540,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf101", KEY = "gdMyLodges";
+const TAG = "uf102", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6396,7 +6403,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf101";
+const TAG = "uf102";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -7771,11 +7778,11 @@ const CM = 20, PX = 2362;                       // 20 cm at 300 dpi
 const PT = CM / 2.54 * 72;                       // page size in PDF points
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const css = () => {
-  if (document.getElementById("bk-css")) return;
-  const s = document.createElement("style"); s.id = "bk-css";
+  if (document.getElementById("book-css")) return;
+  const s = document.createElement("style"); s.id = "book-css";
   s.textContent = `
 .bk-btn{background:#a5431a!important;border-color:#a5431a!important;color:#fff!important}
-.bk-ov{position:fixed;inset:0;z-index:130;background:rgba(30,18,8,.6);display:flex;align-items:center;justify-content:center;padding:14px}
+.bk-ov{position:fixed;inset:0;z-index:99980;background:rgba(30,18,8,.6);display:flex;align-items:center;justify-content:center;padding:14px}
 .bk-card{background:#fffaf2;color:#3a2a1e;border-radius:18px;max-width:440px;width:100%;max-height:92vh;overflow:auto;padding:20px 20px 16px;box-shadow:0 10px 40px rgba(0,0,0,.3);direction:rtl}
 .bk-card h3{margin:0 0 6px;font-size:20px}
 .bk-card p{margin:6px 0;font-size:15px;line-height:1.5}
@@ -8306,7 +8313,8 @@ const A = {
   ai: () => { const f = $(".ai-fab"); if (f) f.click(); },
   near: () => window.__near && window.__near.nearMe(),
   docs: () => { const v = vw(); if (v && v.view !== "trip") v.setView("trip", true); if (v && v.setSub) v.setSub("route"); later(() => window.__docs && window.__docs.open()); },
-  pwa: () => { const b = $(".pwa-btn"); if (b) b.click(); }
+  pwa: () => { const b = $(".pwa-btn"); if (b) b.click(); },
+  rec: () => window.__rfOpen && window.__rfOpen()
 };
 const standalone = () => { try { return matchMedia("(display-mode: standalone)").matches || navigator.standalone === true; } catch (e) { return false; } };
 const PARTS = [["when", "עונה"], ["visa", "ויזה"], ["budget", "תקציב"], ["route", "מסלול"], ["lodge", "יעדים ולינות"], ["faq", "שאלות"]];
@@ -8316,7 +8324,7 @@ function panelHTML() {
   const ftHere = $$(".ft-nav button[data-go]").map(b => b.dataset.go);
   const parts = PARTS.filter(([k]) => !ftHere.length || ftHere.includes(k));
   return `<div class="nv-hd"><b>לאן הולכים?</b><button type="button" class="nv-x" data-a="close">סגירה ✕</button></div>
-<div class="nv-g"><h3>המדריך</h3><div class="nv-c">${chip("top", "", "⬆ לראש העמוד")}${chip("choose", "", "איך בוחרים יעד")}${chip("plan", "", "בונים מסלול")}${$(".rmx-h") ? chip("map", "", "המסלול על המפה") : ""}${$(".pwa-btn") && !standalone() ? chip("pwa", "", "📱 להוסיף למסך הבית") : ""}</div></div>
+<div class="nv-g"><h3>המדריך</h3><div class="nv-c">${chip("top", "", "⬆ לראש העמוד")}${chip("choose", "", "איך בוחרים יעד")}${chip("plan", "", "בונים מסלול")}${$(".rmx-h") ? chip("map", "", "המסלול על המפה") : ""}${$(".pwa-btn") && !standalone() ? chip("pwa", "", "📱 להוסיף למסך הבית") : ""}${window.__rfOpen ? chip("rec", "", "💌 להמליץ על מקום") : ""}</div></div>
 <div class="nv-g"><h3>מדינות ולינות</h3><div class="nv-c">${cs.map(n => chip("country", n, n, n === cur ? "on" : "")).join("")}</div>
 ${cur && parts.length ? `<div class="nv-sub"><p>ב${cur}:</p><div class="nv-c">${parts.map(([k, t]) => chip("part", k, t, "sub")).join("")}</div></div>` : ""}</div>
 <div class="nv-g"><h3>לפני הנסיעה</h3><div class="nv-c">${chip("bt", "visa", "ויזה וטיסה")}${chip("bt", "health", "בריאות וביטוח")}${chip("bt", "cost", "כמה זה עולה")}${chip("bt", "pack", "מה לארוז")}</div></div>
@@ -8335,7 +8343,7 @@ function open() {
     if (e.target === ov) return close(true);
     const b = e.target.closest("button[data-a]"); if (!b) return;
     const a = b.dataset.a, x = b.dataset.x; close(false);
-    if (a !== "close") (async () => { try { if (!/^(journal|book|ai|pwa)$/.test(a)) await home(); await (A[a] && A[a](x)); } catch (er) {} })();
+    if (a !== "close") (async () => { try { if (!/^(journal|book|ai|pwa|rec)$/.test(a)) await home(); await (A[a] && A[a](x)); } catch (er) {} })();
   });
   const f = $(".nv-c button.on", ov) || $(".nv-c button", ov); f && f.focus({ preventScroll: true });
 }
@@ -8698,13 +8706,15 @@ try{__log.push("recform.js"+': '+String(await (async()=>{
   const CATS = ["מסעדה", "בית קפה", "אטרקציה", "חוף", "ספא / עיסוי", "כושר / יוגה", "שוק", "לינה", "אחר"];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   let n = 0;
-  function build(rc) {
-    const dest = rc.dataset.k || "";
+  // rc: a destination's recommendations (the form under it). free: the form from the menu (17.12.2026), with a field for where it is
+  function build(rc, free) {
+    const dest0 = rc ? rc.dataset.k || "" : "";
     const id = "rf" + (++n);
     const w = document.createElement("div");
     w.className = "rf-wrap";
     w.innerHTML = `<button type="button" class="rf-open" aria-expanded="false" aria-controls="${id}">💌 הייתם כאן? ספרו מה שווה ומה פחות</button>
 <form class="rf-form" id="${id}" hidden novalidate>
+${free ? `<label>איפה זה? (עיר או אי) *<input name="d" required maxlength="80" autocomplete="off" list="${id}-dl" placeholder="למשל: קו טאו"><datalist id="${id}-dl">${dests().map(d => `<option value="${esc(d)}">`).join("")}</datalist></label>` : ""}
  <p class="rf-intro"><b>למה וואטסאפ?</b> כי ככה ההמלצה מגיעה ישר אלינו. ספרו מה אתם ממליצים, וגם מה פחות שווה. אנחנו בודקים, מכניסים לאתר, וזה עוזר לעוד מטיילים.</p>
  <label>שם המקום *<input name="n" required maxlength="120" autocomplete="off"></label>
  <label>ממליצים?<select name="r"><option>ממליצים בחום</option><option>סביר</option><option>פחות ממליצים</option></select></label>
@@ -8721,6 +8731,7 @@ try{__log.push("recform.js"+': '+String(await (async()=>{
     btn.addEventListener("click", () => { const o = f.hidden; f.hidden = !o; btn.setAttribute("aria-expanded", String(o)); if (o) f.querySelector("input").focus(); });
     const text = () => {
       const v = k => (f.elements[k].value || "").trim();
+      const dest = free ? v("d") : dest0;
       const lines = ["💌 המלצה לאתר \"המזרח שלנו\"", "יעד: " + dest, "מקום: " + v("n"), "סוג: " + v("c"), "המלצה: " + v("r"), "מה טוב ומה פחות: " + v("w")];
       if (v("t")) lines.push("טיפ: " + v("t"));
       if (v("u")) lines.push("מפה: " + v("u"));
@@ -8729,6 +8740,7 @@ try{__log.push("recform.js"+': '+String(await (async()=>{
     };
     const check = () => {
       const miss = [];
+      if (free && !f.elements.d.value.trim()) miss.push("איפה זה");
       if (!f.elements.n.value.trim()) miss.push("שם המקום");
       if (!f.elements.w.value.trim()) miss.push("מה טוב שם, ומה פחות");
       const u = f.elements.u.value.trim();
@@ -8766,8 +8778,29 @@ try{__log.push("recform.js"+': '+String(await (async()=>{
 .rf-copy{background:#fff;color:#a5431a;border:1px solid #a5431a}
 .rf-err{margin:0;color:#b3261e;font-size:14px}
 .rf-done{margin:0;font-size:14px;color:#5a3a26}
+.rf-ov{position:fixed;inset:0;z-index:99990;background:#2a1a0f99;display:flex;align-items:flex-end;justify-content:center;direction:rtl}
+.rf-p{width:100%;max-width:520px;max-height:92vh;overflow:auto;background:#fdf6ec;border-radius:20px 20px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px #0003}
+.rf-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:18px;color:#7a2a10}
+.rf-x{min-height:44px;padding:0 12px;border:1px solid #e2c6a8;border-radius:12px;background:#fff;color:#5a3a26;font:inherit;font-size:14px;cursor:pointer}
+.rf-sub{margin:6px 0 0;font-size:14px;color:#5a3a26;line-height:1.5}
+.rf-p .rf-wrap{margin-top:6px}
+@media (min-width:700px){.rf-ov{align-items:center}.rf-p{border-radius:20px}}
 .rf-fallback{display:block;width:100%;min-height:120px;margin-top:6px;font:inherit;font-size:14px}`;
   document.head.appendChild(css);
+  // every destination the guide knows, for the "where" field
+  const dests = () => { const s = new Set(); document.querySelectorAll("details.rc[data-k], .gd-dest-head h3").forEach(e => { const t = (e.dataset.k || e.textContent || "").trim(); if (t && t.length < 30) s.add(t); }); return [...s]; };
+  // the same form, opened from the menu ("💌 להמליץ על מקום"), over the page
+  window.__rfOpen = () => {
+    document.querySelector(".rf-ov")?.remove();
+    const ov = document.createElement("div"); ov.className = "rf-ov";
+    ov.innerHTML = `<div class="rf-p" role="dialog" aria-modal="true" aria-label="להמליץ על מקום"><div class="rf-hd"><b>💌 להמליץ על מקום</b><button type="button" class="rf-x">סגירה ✕</button></div><p class="rf-sub">היה לכם מקום מעולה, או משהו שעדיף לדלג עליו? ספרו לנו. אנחנו בודקים כל המלצה לפני שהיא עולה לאתר.</p></div>`;
+    const w = build(null, true); w.querySelector(".rf-open").remove(); const f = w.querySelector("form"); f.hidden = false;
+    ov.querySelector(".rf-p").appendChild(w); document.body.appendChild(ov);
+    const shut = () => ov.remove();
+    ov.addEventListener("click", e => { if (e.target === ov || e.target.closest(".rf-x")) shut(); });
+    ov.addEventListener("keydown", e => { if (e.key === "Escape") shut(); });
+    f.querySelector("input").focus({ preventScroll: true });
+  };
   const apply = () => document.querySelectorAll("details.rc[data-k]").forEach(rc => {
     if (rc.querySelector(":scope > .rf-wrap")) return;
     rc.appendChild(build(rc));
@@ -8804,18 +8837,18 @@ try{__log.push("japan.js"+': '+String(await (async()=>{
 const HTML = "<div class=\"gd-dest ja-x\" style=\"order:100\"><div class=\"gd-dest-head\"><h3>טוקיו</h3><span class=\"gd-nights\">4 עד 6 לילות</span></div><p class=\"gd-p\">עיר הכניסה עם הטיסה הישירה מת״א. כל רובע עולם אחר: מעבר החצייה בשיבויה, הברים בגולדן גאי, סנסו־ג׳י באסאקוסה, הרג׳וקו ו־teamLab. לפחות 4 ימים, רובע אחד ביום.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>שינג׳וקו או שיבויה – מרכז העניינים, חיי לילה ותחנות על קו Yamanote. זול ושקט יותר עם הרבה הוסטלים: אסאקוסה או אואנו, כ־25 דק׳ במטרו לשינג׳וקו</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>בית חב״ד טוקיו פתוח כל השנה, עם ארוחות שבת ומקום מפגש (לפי מזרחניק), בטקאנאווה. בטוקיו פועלים שני מרכזי חב״ד נפרדים – לתאם מראש. אחד היעדים הכי פופולריים אצל ישראלים, עם קבוצות ווטסאפ פעילות.</span></div><div class=\"gd-fact\"><b>עונה</b><span>סוף מרץ–תחילת אפריל ונובמבר הכי יפים. יוני גשום, יולי–אוגוסט חם ולח מאוד. בחורף קר אבל שמשי</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:101\"><div class=\"gd-dest-head\"><h3>הקונה</h3><span class=\"gd-nights\">1 עד 2 לילות</span></div><p class=\"gd-p\">עיירת אונסנים בהרים, כשעה וחצי מטוקיו. הלולאה הקלאסית: רכבת הרים, רכבל מעל עמק הגופרית אוואקודני ושייט באגם אשי מול שער הטורי. לילה בריוקן עם אונסן הוא החוויה הרומנטית.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>הקונה־יומוטו – ליד התחנה, החנויות והאוטובוסים, נוח עם תרמילים. שקט ובאמצע הלולאה: גורה</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>עצירה קבועה במסלול של ישראלים, לרוב לילה אחד. אין בית חב״ד.</span></div><div class=\"gd-fact\"><b>עונה</b><span>אביב ושלכת בנובמבר הכי יפים. יוני–יולי גשום ולעיתים ערפל מסתיר את פוג׳י. בחורף קר וצלול – מושלם לאונסן. בסופי שבוע עומס</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:102\"><div class=\"gd-dest-head\"><h3>פוג׳י – קוואגוצ׳יקו</h3><span class=\"gd-nights\">1 עד 2 לילות</span></div><p class=\"gd-p\">אגם מול הר פוג׳י: התצפית מפגודת צ׳ורייטו, הליכה סביב האגם, רכבל פנורמי ואונסן עם נוף להר. לבדוק תחזית ראות לפני – בלי ראות אין בשביל מה להגיע.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>ליד תחנת קוואגוצ׳יקו והחוף המזרחי של האגם – מסעדות, אוטובוס התיירים והתצפיות בהליכה או בנסיעה קצרה. אגמי סאיקו ושוג׳י שקטים יותר, אבל מרוחקים</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>יעד חובה במסלול של ישראלים, לילה אחד או טיול יום מטוקיו. אין בית חב״ד.</span></div><div class=\"gd-fact\"><b>עונה</b><span>נובמבר–פברואר הכי צלול: הסיכוי הכי טוב לראות את ההר, אבל קר מאוד. יוני–ספטמבר ההר לרוב בעננים. סוף אפריל: דובדבנים מול ההר</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:103\"><div class=\"gd-dest-head\"><h3>טקאיאמה</h3><span class=\"gd-nights\">2 עד 3 לילות</span></div><p class=\"gd-p\">עיר עתיקה מעץ בהרי האלפים: סמטאות סנמאצ׳י, שווקי בוקר, מבשלות סאקה ובקר הידה. טיול יום לשיראקאווה־גו, הכפר עם בתי הגג המשולש: אוטובוס Nohi, כ־50 דק׳, 2,900 ¥ לכיוון (בחלק מהנסיעות חובה הזמנה).</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>העיר העתיקה (סנמאצ׳י) ובין התחנה לנהר מיאגאווה – הכול בהליכה של כ־10 דק׳, ותחנת האוטובוסים לשיראקאווה־גו ליד הרכבת</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>בית חב״ד טקאיאמה מופיע ברשימות חב״ד, עם ארוחות כשרות ושבת – לא אומת שהוא פעיל כיום, להתקשר לפני. מעט ישראלים יחסית.</span></div><div class=\"gd-fact\"><b>עונה</b><span>אפריל (פסטיבל 14–15.4), מאי ואוקטובר–נובמבר הכי יפים. דצמבר–פברואר שלג: שיראקאווה־גו כמו בגלויה, אבל קר והדרכים לפעמים נחסמות</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:104\"><div class=\"gd-dest-head\"><h3>קיוטו</h3><span class=\"gd-nights\">3 עד 5 לילות</span></div><p class=\"gd-p\">הבירה העתיקה: אלפי שערי טורי בפושימי אינארי, קיומיזו־דרה, סמטאות גיון, מקדש הזהב ויער הבמבוק באראשיאמה. 3–4 ימים, ולצאת מוקדם לפני ההמונים.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>קוואראמאצ׳י/שיג׳ו עד גיון – לב העיר, מסעדות, חיי ערב והמקדשים של המזרח בהליכה. נוח לרכבות וזול קצת יותר: ליד תחנת קיוטו</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>בית חב״ד קיוטו פתוח כל השנה, עם ארוחות שבת ובית כנסת, ויש גם מרכז ישראלי עצמאי, Gojo Paradiso, ליד התחנה המרכזית (לפי מזרחניק). ב־2024–2025 היו מקרים בודדים של מקומות לינה שהפלו ישראלים.</span></div><div class=\"gd-fact\"><b>עונה</b><span>סוף מרץ–אפריל ואמצע–סוף נובמבר: שיא היופי והעומס, לסגור לינה מוקדם. יולי–אוגוסט חם ולח מאוד. בחורף קר ושקט יותר</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:105\"><div class=\"gd-dest-head\"><h3>נארה</h3><span class=\"gd-nights\">טיול יום, או לילה אחד</span></div><p class=\"gd-p\">טיול יום מקיוטו או מאוסקה: פארק עם מאות איילים שמשתחווים בשביל קרקר, הבודהה הענק בטודאי־ג׳י ומקדש קאסוגה עם אלפי הפנסים.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>בדרך כלל לא ישנים: יורדים בתחנת קינטטסו נארה, כ־5 דק׳ הליכה מהפארק. מי שנשאר: סביב התחנה ונאראמאצ׳י</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>נכנס כמעט בכל מסלול של ישראלים כטיול יום. אין בית חב״ד.</span></div><div class=\"gd-fact\"><b>עונה</b><span>כמו קיוטו: אביב וסתיו הכי יפים, קיץ חם ולח. בחורף שקט ונעים לטיול יום</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:106\"><div class=\"gd-dest-head\"><h3>אוסקה</h3><span class=\"gd-nights\">2 עד 3 לילות</span></div><p class=\"gd-p\">עיר האוכל של יפן: דוטונבורי עם שלטי הניאון, טאקויאקי ואוקונומיאקי ברחוב, שוק קורומון, טירת אוסקה ויוניברסל סטודיוס. משוחררת ורועשת יותר משאר יפן.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>נאמבה/דוטונבורי – לב העניינים, האוכל וחיי הלילה (גם מזרחניק ממליצים). נוח לרכבות ולשינקנסן: אומדה</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>הרבה ישראלים ישנים כאן ועושים טיולי יום לקיוטו ולנארה. באוסקה עצמה אין בית חב״ד: הקרוב הוא חב״ד קובה ואוסקה בקובה (כ־30 דק׳ ברכבת), עם ארוחות שבת בהזמנה מראש.</span></div><div class=\"gd-fact\"><b>עונה</b><span>אביב וסתיו הכי טובים. יוני גשום, יולי–אוגוסט חם ולח מאוד. בחורף קר אבל נוח לעיר</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x ja-sum\" style=\"order:107\"><div class=\"gd-dest-head\"><h3 class=\"ja-sumh\">תוספות בטיסה פנימית</h3></div><p class=\"gd-p\">סאפורו בצפון ואוקינאווה בדרום רחוקות מהמסלול הראשי. טיסה פנימית בחברת לואו־קוסט זולה וקצרה יותר מרכבת.</p></div><div class=\"gd-dest ja-x\" style=\"order:108\"><div class=\"gd-dest-head\"><h3>סאפורו</h3><span class=\"gd-nights\">2 עד 4 לילות</span></div><p class=\"gd-p\">בירת האי הצפוני: מיסו ראמן, בירה וסרטני ים, סוסוקינו בלילה, ומשם סקי, אונסנים ופארקים לאומיים. מגיעים בטיסה, רק בטיול של כ־3 שבועות.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>בין אודורי לסוסוקינו – המרכז, האוכל וחיי הלילה בהליכה, והרכבת לשדה ולניסקו קרובה</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>פחות נפוץ בטיול ראשון, פופולרי אצל חובבי סקי. אין בית חב״ד.</span></div><div class=\"gd-fact\"><b>עונה</b><span>דצמבר–פברואר שלג אמיתי: פסטיבל השלג בתחילת פברואר וסקי בניסקו ובטלמאי. יוני–ספטמבר נעים, בלי עונת הגשמים, ולבנדר בפוראנו ביולי. מרץ–אפריל ונובמבר בוץ ואפור</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div><div class=\"gd-dest ja-x\" style=\"order:109\"><div class=\"gd-dest-head\"><h3>אוקינאווה – נאהה</h3><span class=\"gd-nights\">3 עד 6 לילות</span></div><p class=\"gd-p\">החופים של יפן: מים טורקיז, שנורקלינג וצלילה באיי קראמה, ותרבות ריוקיו שונה משאר יפן. נאהה היא הבסיס, ולחופים הכי יפים כדאי רכב או מעבורת.</p><div class=\"gd-fact\"><b>איפה כדאי לישון</b><span>סביב רחוב קוקוסאי והמונוריל – מסעדות, שוק ואוטובוסים בהליכה. המעבורות לאיי קראמה יוצאות מנמל טומארי, כ־15 דק׳ הליכה</span></div><div class=\"gd-fact\"><b>ישראלים</b><span>יעד חופים לסוף טיול ארוך, מעט ישראלים. אין בית חב״ד.</span></div><div class=\"gd-fact\"><b>עונה</b><span>מרץ–אפריל ואוקטובר–נובמבר הכי טובים. אמצע מאי–יוני גשמים, אוגוסט–אוקטובר טייפונים. בחורף כ־17–22 מעלות, קריר לים</span></div><div class=\"gd-empty ja-empty\">הלינות כאן בבדיקה, ויעלו אחרי אישור.</div></div>", AVOID = "<details class=\"gd-det ja-x\"><summary>ממה כדאי להתרחק</summary><ul class=\"gd-facts-l\"><li><b>ברים ומועדונים עם ״מלווים״ ברחוב בקבוקיצ׳ו וברופונגי.</b> מגישים חשבון מנופח מאוד. נכנסים רק למקום שבחרתם בעצמכם, עם מחירים כתובים.</li><li><b>לצלם גיישות ולהיכנס לסמטאות פרטיות בגיון.</b> בחלק מהסמטאות יש קנס. מצלמים רק ברחובות הראשיים, ובלי להטריד.</li><li><b>לקנות JR Pass ארצי בלי לחשב.</b> מאז שהמחיר עלה, למסלול טוקיו–קיוטו–אוסקה כרטיסים בודדים יוצאים לרוב זולים יותר.</li><li><b>להגיע להר פוג׳י ביום מעונן.</b> ההר מתגלה בעיקר בבוקר מוקדם. בודקים תחזית ומצלמות חיות לפני הנסיעה.</li></ul></details>";
 if (!document.getElementById('ja-css')) { const s = document.createElement('style'); s.id = 'ja-css'; s.textContent = '.ja-on>.gd-empty:not(.ja-empty){display:none}.ins-has>.ja-empty{display:none}.ja-sum{background:#ffeef1;border-radius:16px;padding:12px 14px}.ja-sumh{color:#8c0f2e}'; document.head.appendChild(s); }
 const isJp = () => document.querySelector('.gd-tab.is-on')?.textContent.split('·')[0].trim() === 'יפן';
-window.__jpApply = () => {
+window.__japanApply = () => {
   const band = document.querySelector('.gd-tabs')?.parentElement; if (!band) return;
-  if (!isJp()) { document.querySelectorAll('.ja-x').forEach(e => e.remove()); band.classList.remove('ja-on'); return; }
-  band.classList.add('ja-on');
+  if (!isJp()) { document.querySelectorAll('.ja-x').forEach(e => e.remove()); if (band.classList.contains('ja-on')) band.classList.remove('ja-on'); return; }
+  if (!band.classList.contains('ja-on')) band.classList.add('ja-on');
   if (band.querySelector(':scope>.ja-x')) return;
   const t = document.createElement('template'); t.innerHTML = AVOID + HTML;
   const lastDet = [...band.children].filter(c => c.matches('details.gd-det')).pop();
   const ref = lastDet ? lastDet.nextSibling : null;
   [...t.content.children].forEach(n => band.insertBefore(n, ref));
 };
-if (!window.__jpObs) { window.__jpObs = new MutationObserver(window.__coal(() => { window.__jpObs.disconnect(); try { window.__jpApply(); } finally { window.__jpObs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }); } })); window.__jpObs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }); }
-window.__jpApply();
+if (!window.__japanObs) { window.__japanObs = new MutationObserver(window.__coal(() => { window.__japanObs.disconnect(); try { window.__japanApply(); } finally { window.__japanObs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }); } })); window.__japanObs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }); }
+window.__japanApply();
 return 'japan ok';
 
 })()).slice(0,80));}catch(e){__log.push("japan.js"+' ERR '+e);}

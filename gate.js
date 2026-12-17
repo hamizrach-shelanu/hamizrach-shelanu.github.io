@@ -38,8 +38,16 @@
     return hex(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: new TextEncoder().encode(salt), iterations: 120000 }, k, 256));
   }
 
+  // Photos and document files (IndexedDB) are kept apart per trip too (16.12.2026, for syncing them): each trip opens its own
+  // copy of these databases ("name@tripid"). The first trip opened on a phone keeps the original ones, as it keeps the old keys.
+  const FILEDB = /^(gdJournalPhotos|gdDocs|gdTripFiles)$/;
+  function useTripFiles(id) {
+    if (R.get("gdTripAdopted") === id || !window.IDBFactory) return;
+    const io = IDBFactory.prototype.open;
+    IDBFactory.prototype.open = function (name, ver) { const n = FILEDB.test(String(name)) ? name + "@" + id : name; return ver === undefined ? io.call(this, n) : io.call(this, n, ver); };
+  }
   const cur = R.get(CUR), trips = reg(), mine = cur && Object.values(trips).find(t => t.id === cur);
-  if (mine) { useTrip(mine.id); window.__tripInfo = { id: mine.id, name: mine.name }; }
+  if (mine) { useTrip(mine.id); useTripFiles(mine.id); window.__tripInfo = { id: mine.id, name: mine.name }; }
   window.__gate = { reg, nkey, hash, test, open: () => gate(), exit() { R.del(CUR); try { sessionStorage.setItem("gdViewNext", "guide"); } catch (e) {} location.reload(); } };
 
   // ---------- the trip's name in the top bar, with switching ----------
