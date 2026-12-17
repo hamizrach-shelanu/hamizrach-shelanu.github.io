@@ -7405,6 +7405,12 @@ st.textContent = `.vw-tabs{position:sticky;top:0;z-index:60;display:flex;gap:8px
 .vw-tabs button[aria-selected=true]{background:#a5431a;border-color:#a5431a;color:#fff}
 html[data-view=trip] .vw-g,html[data-view=guide] .vw-t,.vw-hide{display:none!important}
 html[data-view=trip] #mytrip{margin-top:4px}
+.nt-ov{position:fixed;inset:0;z-index:99970;background:rgba(40,20,10,.55);display:flex;align-items:flex-end;justify-content:center;direction:rtl}
+.nt-p{background:#fffaf3;border-radius:22px 22px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));max-width:520px;width:100%;text-align:center;color:#3b2716;box-shadow:0 -8px 30px rgba(0,0,0,.2)}
+.nt-p h3{margin:6px 0 8px;font-size:21px;color:#7d3213}.nt-p p{margin:0 0 10px;font-size:15.5px;line-height:1.6}.nt-p .nt-s{color:#7a5a40;font-size:14px}
+.nt-i{display:inline-flex;width:54px;height:54px;border-radius:16px;background:#fbe6cc;align-items:center;justify-content:center}.nt-i .gi{width:28px;height:28px;color:#a5431a}
+.nt-r{display:flex;flex-direction:column;gap:8px;margin-top:6px}.nt-r button{font:inherit;font-weight:700;font-size:16px;min-height:50px;border-radius:14px;cursor:pointer}
+.nt-go{background:#a5431a;color:#fff;border:0;display:flex;align-items:center;justify-content:center;gap:8px}.nt-go .gi{width:22px;height:22px}.nt-x{background:#fff;color:#7d3213;border:1px solid #ecd9c2}
 .gd-entry input[aria-label="תמונה לזכור"][value=""]{display:none}
 #mytrip .mt-quick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 12px}
 #mytrip .mt-quick button{min-height:62px;border-radius:14px;border:1px solid #ecd9c2;background:#fff;color:#3b2716;font:inherit;font-size:13.5px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;padding:6px 2px}
@@ -7557,6 +7563,20 @@ function setSub(s) {
   document.querySelectorAll("#mytrip .mt-sub button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.s === s)));
   document.querySelectorAll("#mytrip .mt-pane").forEach(p => p.classList.toggle("on", p.dataset.p === s));
 }
+// "open a trip first" for the journal, the expenses and the people we met
+function needTrip(c) {
+  const k = c.dataset.ic, what = k === "receipt" ? "מי שילם מה" : k === "people" ? "מי שהכרנו בדרך" : "היומן";
+  document.querySelector(".nt-ov")?.remove();
+  const o = document.createElement("div"); o.className = "nt-ov"; o.setAttribute("role", "dialog"); o.setAttribute("aria-modal", "true");
+  o.innerHTML = `<div class="nt-p"><div class="nt-i">${gi(k || "jrnl")}</div><h3>${what} נמצא בתוך הטיול שלכם</h3>
+<p>כדי שהמידע יישמר מוצפן, ורק מי שיש לו את שם הטיול והסיסמה יוכל לראות אותו, פותחים טיול משלכם. כך הכול נשמר במקום אחד, בלי כפילויות, ומסתנכרן עם כל מי שבטיול.</p>
+<p class="nt-s">מה שכבר כתבתם בטלפון הזה עובר לבד לטיול הראשון שתפתחו.</p>
+<div class="nt-r"><button type="button" class="nt-go">${gi("bag")} לפתוח טיול או להיכנס לטיול</button><button type="button" class="nt-x">סגירה</button></div></div>`;
+  const shut = () => o.remove();
+  o.addEventListener("click", e => { if (e.target === o || e.target.closest(".nt-x")) shut(); });
+  o.querySelector(".nt-go").onclick = () => { shut(); window.__gate && window.__gate.open(); };
+  document.body.appendChild(o); o.querySelector(".nt-go").focus();
+}
 // which part belongs where (run again whenever the page changes: parts are added later and some are drawn again)
 const secByTitle = re => [...document.querySelectorAll(".gd-wrap>section.acc")].find(s => re.test(s.querySelector("h2")?.textContent || ""));
 function mark() {
@@ -7568,6 +7588,9 @@ function mark() {
     const both = J.includes(c), trip = c.id === "mytrip" || c.id === "hm2-today";
     c.classList.toggle("vw-t", trip && !both); c.classList.toggle("vw-g", !trip && !both); c.classList.toggle("vw-j", both);
   }
+  // without a trip of your own, these three only explain and lead to opening one (17.12.2026: encrypted, one place, no copies)
+  J.forEach(c => { if (c.dataset.nt) return; c.dataset.nt = "1";
+    c.addEventListener("click", ev => { if (hasTrip() || gateTest() || !window.__gate) return; ev.preventDefault(); ev.stopPropagation(); needTrip(c); }, true); });
   J.forEach((c, i) => { const k = ["jrnl", "receipt", "people"][i]; if (c && c.dataset.ic !== k) { c.dataset.ic = k; c.style.setProperty("--ic", icURL(k)); } });
   // the trip's own links in the hero are the tab now
   document.querySelectorAll(".gd-hero .gd-chip, .gd-chips.hn .gd-chip").forEach(b => { if (b.classList.contains("my-nav")) b.classList.add("vw-hide"); });
