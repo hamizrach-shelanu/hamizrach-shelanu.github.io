@@ -1443,26 +1443,52 @@ async function draw(e, recs) {
   const imgs = (await Promise.all(recs.slice(0, 3).map(async r => { try { return await loadImg(await H().blobOf(r)); } catch (x) { return null; } }))).filter(Boolean);
   const top = Y0 + fs + 175, pad = 80, pw = W - pad * 2;
   const text = String(e.text || "").trim(), likes = ((H().jrFor && H().jrFor(e.id)) || []).slice().sort((a, b) => b.v - a.v).slice(0, 2);
-  // room for the words below the photos
-  const textH = (text ? 4 * 62 : 0) + likes.length * 64 + 40;
-  const ph = Math.max(560, HT - top - textH - 400);
+  // room for the words below the photos (17.12.2026: the whole day's text, smaller letters when it is long; no empty card when it needs the room)
+  const avail = HT - 330 - top, likesH = likes.length * 64, minPh = imgs.length ? 600 : 0;
+  let tf = 46, lines = [], rest = [];
+  if (text) {
+    for (tf = 46; tf >= 36; tf -= 2) { c.font = `400 ${tf}px ${B}`; lines = wrap(c, text, pw, 999); if (lines.length * Math.round(tf * 1.36) + likesH + 130 <= avail - minPh) break; }
+    // still too long to read on one picture: the story goes on in more pictures ("המשך")
+    if (tf < 36) { tf = 40; c.font = `400 40px ${B}`; const all = wrap(c, text, pw, 999), fit = Math.max(4, Math.floor((avail - minPh - likesH - 170) / 54)); lines = all.slice(0, fit); rest = all.slice(fit); }
+  }
+  const lh = Math.round(tf * 1.36), textH = (text ? lines.length * lh + 10 : 0) + likesH + 40;
+  let ph = imgs.length ? Math.min(1000, Math.max(600, avail - textH - 90)) : Math.min(700, avail - textH - 90);
+  if (!imgs.length && ph < 240) ph = 0;
   c.save(); c.shadowColor = "rgba(60,30,10,.22)"; c.shadowBlur = 40; c.shadowOffsetY = 14;
   if (imgs.length === 1) { c.fillStyle = "#fff"; rr(c, pad, top, pw, ph, 36); c.fill(); c.restore(); cover(c, imgs[0], pad, top, pw, ph, 36); }
   else if (imgs.length === 2) { const h2 = (ph - 24) / 2; c.fillStyle = "#fff"; rr(c, pad, top, pw, h2, 32); c.fill(); rr(c, pad, top + h2 + 24, pw, h2, 32); c.fill(); c.restore();
     cover(c, imgs[0], pad, top, pw, h2, 32); cover(c, imgs[1], pad, top + h2 + 24, pw, h2, 32); }
   else if (imgs.length === 3) { const h1 = Math.round(ph * .6), h2 = ph - h1 - 24, w2 = (pw - 24) / 2; c.fillStyle = "#fff"; rr(c, pad, top, pw, h1, 32); c.fill(); rr(c, pad, top + h1 + 24, w2, h2, 28); c.fill(); rr(c, pad + w2 + 24, top + h1 + 24, w2, h2, 28); c.fill(); c.restore();
     cover(c, imgs[0], pad, top, pw, h1, 32); cover(c, imgs[1], pad + w2 + 24, top + h1 + 24, w2, h2, 28); cover(c, imgs[2], pad, top + h1 + 24, w2, h2, 28); }
+  else if (!ph) c.restore();
   else { c.restore(); // no photos: a big soft card with the place's first letter as a stamp
     c.fillStyle = "rgba(255,255,255,.55)"; rr(c, pad, top, pw, ph, 40); c.fill();
     c.fillStyle = acc; c.globalAlpha = .35; c.textAlign = "center"; c.font = `700 ${Math.round(ph * .55)}px ${F}`; c.fillText(place.charAt(0), W / 2, top + ph * .7); c.globalAlpha = 1; c.textAlign = "right"; }
   // the day's words
-  let y = top + ph + 90;
-  if (text) { c.fillStyle = ink; c.font = `400 46px ${B}`; for (const l of wrap(c, text, pw, 4)) { c.fillText(l, R, y); y += 62; } y += 10; }
+  let y = top + (ph ? ph + 90 : 40);
+  if (text) { c.fillStyle = ink; c.font = `400 ${tf}px ${B}`; for (const l of lines) { c.fillText(l, R, y); y += lh; } if (rest.length) { c.globalAlpha = .7; c.font = `600 34px ${B}`; c.fillText("ההמשך בתמונה הבאה ←", R, y + 6); c.globalAlpha = 1; y += 50; } y += 10; }
   for (const r of likes) { c.font = `600 40px ${B}`; c.fillStyle = ink; const t = `${r.v > 0 ? "👍" : "👎"} ${r.n}`; c.fillText(wrap(c, t, pw, 1)[0] || "", R, y); y += 64; }
   // footer
   c.fillStyle = ink; c.globalAlpha = .6; c.font = `500 32px ${B}`; c.textAlign = "center";
   c.fillText(H().SIGN(), W / 2, HT - 270); c.globalAlpha = 1;
-  return new Promise(res => cv.toBlob(b => res(b), "image/jpeg", .92));
+  const blob = await new Promise(res => cv.toBlob(b => res(b), "image/jpeg", .92));
+  if (!rest.length) return blob;
+  // the continuation pictures: the same paper, the place small at the top, the rest of the day's words
+  const per = Math.floor((HT - 330 - (Y0 + 140)) / 54), pages = [];
+  for (let i = 0; i < rest.length; i += per) pages.push(rest.slice(i, i + per));
+  const out = [blob];
+  for (let k = 0; k < pages.length; k++) {
+    const cv2 = document.createElement("canvas"); cv2.width = W; cv2.height = HT; const d = cv2.getContext("2d");
+    d.direction = "rtl"; d.textAlign = "right"; d.fillStyle = bg; d.fillRect(0, 0, W, HT); const g2 = d.createRadialGradient(W * .8, HT * .1, 60, W * .8, HT * .1, 1100); g2.addColorStop(0, "rgba(255,255,255,.75)"); g2.addColorStop(1, "rgba(255,255,255,0)"); d.fillStyle = g2; d.fillRect(0, 0, W, HT);
+    d.fillStyle = ink; d.globalAlpha = .75; d.font = `500 34px ${B}`; d.fillText(`${place} · ${H().heDate(e.date)} · המשך ${k + 2}/${pages.length + 1}`, R, Y0); d.globalAlpha = 1;
+    d.fillStyle = acc; rr(d, R - 140, Y0 + 40, 140, 10, 5); d.fill();
+    d.fillStyle = ink; d.font = `400 40px ${B}`; let yy = Y0 + 140;
+    for (const l of pages[k]) { d.fillText(l, R, yy); yy += 54; }
+    if (k < pages.length - 1) { d.globalAlpha = .7; d.font = `600 34px ${B}`; d.fillText("ההמשך בתמונה הבאה ←", R, yy + 6); d.globalAlpha = 1; }
+    d.fillStyle = ink; d.globalAlpha = .6; d.font = `500 32px ${B}`; d.textAlign = "center"; d.fillText(H().SIGN(), W / 2, HT - 270);
+    out.push(await new Promise(res => cv2.toBlob(b => res(b), "image/jpeg", .92)));
+  }
+  return out;
 }
 
 if (!document.getElementById("st-css")) {
@@ -1477,6 +1503,7 @@ if (!document.getElementById("st-css")) {
 .st-modal .st-ig{background:#fff;color:#c13584}
 .st-modal .st-close{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
 .st-modal .st-wait{color:#fff;font-size:17px}
+.st-modal .st-pages{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;max-width:100%;padding-bottom:4px}.st-modal .st-pages img{scroll-snap-align:center;flex:0 0 auto}
 .st-modal .st-tip{color:#fde4cc;font-size:13.5px;text-align:center;max-width:340px;line-height:1.5}
 .jp-row .jp-st{background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af);color:#fff;border:0;border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}`;
   document.head.appendChild(s);
@@ -1489,18 +1516,21 @@ async function open(el) {
   try {
     const e = H().entryOf(el); if (!e) { m.innerHTML = `<div class="st-wait">רגע, היום עוד נשמר. נסו שוב בעוד שנייה.</div><div class="st-row"><button type="button" class="st-close">סגירה</button></div>`; return; }
     const recs = (await H().listFor(e.id)).sort((a, b) => a.ts - b.ts);
-    const blob = await draw(e, recs); if (!blob) throw new Error("no image");
+    const got = await draw(e, recs); if (!got) throw new Error("no image");
+    const blobs = Array.isArray(got) ? got : [got], blob = blobs[0];
     const name = `story-${e.date || "day"}.jpg`, file = new File([blob], name, { type: "image/jpeg" }), u = m._u = URL.createObjectURL(blob);
+    const files = blobs.map((b, i) => i ? new File([b], `story-${e.date || "day"}-${i + 1}.jpg`, { type: "image/jpeg" }) : file);
+    const datas = await Promise.all(blobs.slice(1).map(b => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => r(""); fr.readAsDataURL(b); })));
     // a data: address too, so a long press on the picture can save it even where downloads are blocked (inside apps)
     const data = await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => r(u); fr.readAsDataURL(blob); });
     let can = false; try { can = !!(navigator.canShare && navigator.canShare({ files: [file] })); } catch (x) {}
     const tryShare = !!navigator.share; // some phones share files without saying so in canShare
-    m.innerHTML = `<img src="${data}" alt="הסטורי של היום">
-<div class="st-row">${tryShare ? `<button type="button" class="st-go">📲 לסטורי באינסטגרם</button>` : ""}<a class="st-save" href="${data}" download="${name}">שמירת התמונה</a><a class="st-ig" href="instagram://story-camera">פתיחת אינסטגרם</a><button type="button" class="st-close">סגירה</button></div>
+    m.innerHTML = `${datas.length ? `<div class="st-pages"><img src="${data}" alt="הסטורי של היום, תמונה 1">${datas.map((d, i) => `<img src="${d}" alt="המשך, תמונה ${i + 2}">`).join("")}</div><p class="st-tip">הטקסט ארוך, אז הסטורי מחולק ל־${blobs.length} תמונות. מחליקים הצידה כדי לראות את כולן.</p>` : `<img src="${data}" alt="הסטורי של היום">`}
+<div class="st-row">${tryShare ? `<button type="button" class="st-go">📲 לסטורי באינסטגרם</button>` : ""}<a class="st-save" href="${data}" download="${name}">${datas.length ? "שמירת תמונה 1" : "שמירת התמונה"}</a>${datas.map((d, i) => `<a class="st-save" href="${d}" download="story-${e.date || "day"}-${i + 2}.jpg">שמירת תמונה ${i + 2}</a>`).join("")}<a class="st-ig" href="instagram://story-camera">פתיחת אינסטגרם</a><button type="button" class="st-close">סגירה</button></div>
 <p class="st-tip">${can ? "בחלון השיתוף בוחרים אינסטגרם ← סטורי, או סטטוס בוואטסאפ." : "אם אין חלון שיתוף: לחיצה ארוכה על התמונה ← שמירה לתמונות. אחר כך \"פתיחת אינסטגרם\" ובוחרים את התמונה מהגלריה (החלקה למעלה)."}${recs.length > 3 ? " בסטורי נכנסות שלוש התמונות הראשונות של היום." : ""}</p>`;
     const go = m.querySelector(".st-go");
     if (go) go.onclick = async () => {
-      try { await navigator.share({ files: [file] }); }
+      try { await navigator.share({ files: navigator.canShare && !navigator.canShare({ files }) ? [file] : files }); }
       catch (err) {
         if (err && err.name === "AbortError") return;
         go.remove(); m.querySelector(".st-tip").textContent = "השיתוף הישיר לא נתמך כאן. לחיצה ארוכה על התמונה ← שמירה לתמונות, ואז \"פתיחת אינסטגרם\" ובוחרים אותה מהגלריה. מתוך Safari או Chrome השיתוף הישיר עובד.";
@@ -7318,7 +7348,8 @@ st.textContent = `.vw-tabs{position:sticky;top:0;z-index:60;display:flex;gap:8px
 .vw-tabs button[aria-selected=true]{background:#a5431a;border-color:#a5431a;color:#fff}
 html[data-view=trip] .vw-g,html[data-view=guide] .vw-t,.vw-hide{display:none!important}
 html[data-view=trip] #mytrip{margin-top:4px}
-#mytrip .mt-quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 12px}
+.gd-entry input[aria-label="תמונה לזכור"][value=""]{display:none}
+#mytrip .mt-quick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 12px}
 #mytrip .mt-quick button{min-height:62px;border-radius:14px;border:1px solid #ecd9c2;background:#fff;color:#3b2716;font:inherit;font-size:13.5px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;padding:6px 2px}
 #mytrip .mt-quick button b{font-size:21px;line-height:1}
 #mytrip .mt-quick button.add{background:#a5431a;border-color:#a5431a;color:#fff}
@@ -7507,7 +7538,7 @@ function build() {
     const h2 = my.querySelector(":scope>h2"), lead = my.querySelector(":scope>p.my-lead");
     if (lead) lead.textContent = "ההזמנות, התאריכים והכלים לטיול, במקום אחד. הכול נשמר רק בטלפון הזה.";
     const box = document.createElement("div"); box.className = "mt-box";
-    box.innerHTML = `<div class="mt-quick"><button type="button" data-q="sos"><b>${gi("sos")}</b>חירום</button><button type="button" data-q="conv"><b>${gi("coin")}</b>מטבע</button><button type="button" data-q="lang"><b>${gi("talk")}</b>משפטים</button><button type="button" class="add" data-q="add" aria-expanded="false"><b>${gi("plus")}</b>להוסיף</button></div>
+    box.innerHTML = `<div class="mt-quick"><button type="button" data-q="sos"><b>${gi("sos")}</b>חירום</button><button type="button" data-q="conv"><b>${gi("coin")}</b>מטבע</button><button type="button" data-q="lang"><b>${gi("talk")}</b>משפטים</button><button type="button" data-q="jrnl"><b>${gi("jrnl")}</b>יומן</button><button type="button" data-q="exp"><b>${gi("receipt")}</b>מי שילם מה</button><button type="button" class="add" data-q="add" aria-expanded="false"><b>${gi("plus")}</b>להוסיף</button></div>
 <div class="mt-addp" hidden><p>מה מוסיפים?</p><div class="mt-adds"></div></div>
 <nav class="mt-sub" role="tablist" aria-label="חלקי הטיול">${SUBS.map(([k, i, l]) => `<button type="button" role="tab" data-s="${k}" aria-selected="false"><i aria-hidden="true">${gi(i)}</i>${l}<span class="n" hidden></span></button>`).join("")}</nav>
 ${SUBS.map(([k]) => `<div class="mt-pane" data-p="${k}" role="tabpanel"></div>`).join("")}`;
@@ -7517,6 +7548,7 @@ ${SUBS.map(([k]) => `<div class="mt-pane" data-p="${k}" role="tabpanel"></div>`)
       const s = e.target.closest(".mt-sub button[data-s]"); if (s) { setSub(s.dataset.s); return; }
       const q = e.target.closest(".mt-quick button[data-q]"); if (!q) return;
       if (q.dataset.q === "add") { const p = box.querySelector(".mt-addp"); p.hidden = !p.hidden; q.setAttribute("aria-expanded", String(!p.hidden)); if (!p.hidden) p.scrollIntoView({ behavior: "smooth", block: "nearest" }); return; }
+      if (q.dataset.q === "jrnl" || q.dataset.q === "exp") { const k = q.dataset.q === "jrnl" ? "journal" : "expenses", N = window.__navA; if (N && N[k]) N[k](); else { const el = k === "expenses" ? document.getElementById("expenses") : secByTitle(/לכתוב את הטיול|יומן/); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
       const d = document.getElementById("my-up-" + q.dataset.q); if (!d) return;
       setSub("tools"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -8292,7 +8324,7 @@ async function home() {
   if (a) a.click(); else { history.pushState({}, "", "/"); dispatchEvent(new PopStateEvent("popstate")); }
   await waitFor("#gd-countries, #mytrip");
 }
-const A = {
+const A = window.__navA = {
   top: () => { const r = $("#root"); if (r) r.scrollTo({ top: 0, behavior: "smooth" }); scrollTo({ top: 0, behavior: "smooth" }); },
   choose: () => { toGuide(); go($("#choose")); },
   plan: () => { toGuide(); go($("#plan")); },
