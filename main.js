@@ -14194,7 +14194,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           const left = ov ? ov[0] : st3.x > m.w * 0.55;
           const dy = ov ? ov[1] : 0;
           return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("g", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("text", { x: left ? st3.x - 16 : st3.x + 16, y: st3.y + 5 + dy, textAnchor: left ? "end" : "start", direction: "ltr", className: "gd-map-t", children: st3.he }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("text", { x: left ? st3.x - 16 : st3.x + 16, y: st3.y + 5 + dy, textAnchor: left ? "start" : "end", direction: "rtl", className: "gd-map-t", children: st3.he }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("circle", { cx: st3.x, cy: st3.y, r: "10.5", fill: col(i), stroke: "#fff", strokeWidth: "2.2" }),
             /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("text", { x: st3.x, y: st3.y + 4.2, textAnchor: "middle", className: "gd-map-n", children: i + 1 })
           ] }, st3.en);
