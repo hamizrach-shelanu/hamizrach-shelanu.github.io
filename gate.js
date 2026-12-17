@@ -110,6 +110,8 @@
         T[k] = { id, name, salt, pw: await hash(a, salt), t: Date.now() }; saveReg(T);
         if (!Object.values(T).some(t => t.id !== id)) adopt(id);
         if (window.__sync) { try { await window.__sync.remember(id, name, a); } catch (x) {} }
+        // anonymous count of new trips (asked by Talia 17.12.2026): one hit, no name, no data; skipped for tests and ?nocount phones
+        try { if (!navigator.webdriver && !R.get("hmNoCount") && /github\.io$/.test(location.hostname)) fetch("https://abacus.jasoncameron.dev/hit/hamizrach-shelanu-gh/trips", { mode: "cors" }).catch(() => {}); } catch (x) {}
         enter(id);
       } catch (x) { err("משהו השתבש. נסו שוב."); } finally { busy(f, false); }
     });
