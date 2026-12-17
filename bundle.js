@@ -1391,11 +1391,30 @@ function countryOf(place) {
 const fontOf = () => '"fb",sans-serif';
 const bodyFont = () => '"fb",sans-serif';
 const loadImg = blob => new Promise(res => { const u = URL.createObjectURL(blob), i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = u; });
+// the bottom of every story picture: the site's logo (heart and plane) and its name (she asked 17.12.2026)
+let logoP = null;
+const logoImg = () => logoP || (logoP = new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = (window.__ICONS && window.__ICONS[192]) || "icon-192.png"; }));
+async function foot(c, ink) {
+  // two lines (17.12.2026): the name, and the logo under it
+  const L = await logoImg(), name = "המזרח שלנו", y = HT - 255, s = 80;
+  c.save(); c.globalAlpha = 1; c.fillStyle = ink; c.font = `700 44px ${bodyFont()}`; c.textBaseline = "middle"; c.direction = "rtl";
+  c.textAlign = "center"; c.fillText(name, W / 2, y);
+  if (L) { const lx = (W - s) / 2, ly = y + 36; c.save(); rr(c, lx, ly, s, s, 20); c.clip(); c.drawImage(L, lx, ly, s, s); c.restore(); }
+  c.restore();
+}
 function rr(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
+// each photo can be moved and enlarged inside its frame (she asked 17.12.2026): {x, y} = 0..1 where the picture sits, z = zoom
+const ADJK = "gdStAdj";
+const adjAll = () => { try { return JSON.parse(localStorage.getItem(ADJK) || "{}"); } catch (e) { return {}; } };
+const adjFor = id => Object.assign({ x: .5, y: .5, z: 1 }, adjAll()[id] || {});
+const adjSave = (id, a) => { const m = adjAll(); if (a) m[id] = a; else delete m[id]; try { localStorage.setItem(ADJK, JSON.stringify(m)); } catch (e) {} };
+let SLOTS = [];
 function cover(c, img, x, y, w, h, r) {
+  const a = img._adj || { x: .5, y: .5, z: 1 };
+  SLOTS.push({ img, id: img._id, w, h });
   c.save(); rr(c, x, y, w, h, r); c.clip();
-  const k = Math.max(w / img.width, h / img.height), iw = img.width * k, ih = img.height * k;
-  c.drawImage(img, x + (w - iw) / 2, y + (h - ih) / 2, iw, ih); c.restore();
+  const k = Math.max(w / img.width, h / img.height) * a.z, iw = img.width * k, ih = img.height * k;
+  c.drawImage(img, x + (w - iw) * a.x, y + (h - ih) * a.y, iw, ih); c.restore();
 }
 // right-to-left word wrap; the last line gets "…" when the text is longer
 function wrap(c, text, maxW, maxLines) {
@@ -1440,7 +1459,8 @@ async function draw(e, recs) {
   // a short ink line
   c.fillStyle = acc; rr(c, R - 140, Y0 + fs + 125, 140, 10, 5); c.fill();
   // photos: 0, 1, 2 or 3 (more than 3 → the first 3)
-  const imgs = (await Promise.all(recs.slice(0, 3).map(async r => { try { return await loadImg(await H().blobOf(r)); } catch (x) { return null; } }))).filter(Boolean);
+  SLOTS = [];
+  const imgs = (await Promise.all(recs.slice(0, 3).map(async r => { try { const i = await loadImg(await H().blobOf(r)); if (i) { i._id = r.id; i._adj = adjFor(r.id); } return i; } catch (x) { return null; } }))).filter(Boolean);
   const top = Y0 + fs + 175, pad = 80, pw = W - pad * 2;
   const text = String(e.text || "").trim(), likes = ((H().jrFor && H().jrFor(e.id)) || []).slice().sort((a, b) => b.v - a.v).slice(0, 2);
   // room for the words below the photos (17.12.2026: the whole day's text, smaller letters when it is long; no empty card when it needs the room)
@@ -1469,8 +1489,7 @@ async function draw(e, recs) {
   if (text) { c.fillStyle = ink; c.font = `400 ${tf}px ${B}`; for (const l of lines) { c.fillText(l, R, y); y += lh; } if (rest.length) { c.globalAlpha = .7; c.font = `600 34px ${B}`; c.fillText("ההמשך בתמונה הבאה ←", R, y + 6); c.globalAlpha = 1; y += 50; } y += 10; }
   for (const r of likes) { c.font = `600 40px ${B}`; c.fillStyle = ink; const t = `${r.v > 0 ? "👍" : "👎"} ${r.n}`; c.fillText(wrap(c, t, pw, 1)[0] || "", R, y); y += 64; }
   // footer
-  c.fillStyle = ink; c.globalAlpha = .6; c.font = `500 32px ${B}`; c.textAlign = "center";
-  c.fillText(H().SIGN(), W / 2, HT - 270); c.globalAlpha = 1;
+  await foot(c, ink);
   const blob = await new Promise(res => cv.toBlob(b => res(b), "image/jpeg", .92));
   if (!rest.length) return blob;
   // the continuation pictures: the same paper, the place small at the top, the rest of the day's words
@@ -1485,7 +1504,7 @@ async function draw(e, recs) {
     d.fillStyle = ink; d.font = `400 40px ${B}`; let yy = Y0 + 140;
     for (const l of pages[k]) { d.fillText(l, R, yy); yy += 54; }
     if (k < pages.length - 1) { d.globalAlpha = .7; d.font = `600 34px ${B}`; d.fillText("ההמשך בתמונה הבאה ←", R, yy + 6); d.globalAlpha = 1; }
-    d.fillStyle = ink; d.globalAlpha = .6; d.font = `500 32px ${B}`; d.textAlign = "center"; d.fillText(H().SIGN(), W / 2, HT - 270);
+    await foot(d, ink);
     out.push(await new Promise(res => cv2.toBlob(b => res(b), "image/jpeg", .92)));
   }
   return out;
@@ -1504,6 +1523,12 @@ if (!document.getElementById("st-css")) {
 .st-modal .st-close{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
 .st-modal .st-wait{color:#fff;font-size:17px}
 .st-modal .st-pages{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;max-width:100%;padding-bottom:4px}.st-modal .st-pages img{scroll-snap-align:center;flex:0 0 auto}
+.st-modal .sa-p{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:400px}.st-modal .sa-p h3{color:#fff;margin:0;font-size:20px}
+.st-modal .sa-box{position:relative;overflow:hidden;border-radius:16px;background:#fff6ee;touch-action:none;box-shadow:0 10px 40px rgba(0,0,0,.4);cursor:grab}
+.st-modal .sa-box img{position:absolute;max-width:none;max-height:none;border-radius:0;box-shadow:none;user-select:none;-webkit-user-select:none;pointer-events:none}
+.st-modal .sa-tabs{display:flex;gap:8px}.st-modal .sa-tabs button{background:rgba(255,255,255,.15);color:#fff;padding:8px 14px;font-size:14px;border:1px solid rgba(255,255,255,.5)}.st-modal .sa-tabs button[aria-pressed=true]{background:#fff6ee;color:#7a2a10}
+.st-modal .sa-z{color:#fff;display:flex;align-items:center;gap:10px;font-weight:700}.st-modal .sa-z input{width:200px;accent-color:#f58529}
+.st-modal .st-adj{background:#fff6ee;color:#7a2a10}
 .st-modal .st-tip{color:#fde4cc;font-size:13.5px;text-align:center;max-width:340px;line-height:1.5}
 .jp-row .jp-st{background:linear-gradient(135deg,#f58529,#dd2a7b 55%,#8134af);color:#fff;border:0;border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;cursor:pointer}`;
   document.head.appendChild(s);
@@ -1526,8 +1551,9 @@ async function open(el) {
     let can = false; try { can = !!(navigator.canShare && navigator.canShare({ files: [file] })); } catch (x) {}
     const tryShare = !!navigator.share; // some phones share files without saying so in canShare
     m.innerHTML = `${datas.length ? `<div class="st-pages"><img src="${data}" alt="הסטורי של היום, תמונה 1">${datas.map((d, i) => `<img src="${d}" alt="המשך, תמונה ${i + 2}">`).join("")}</div><p class="st-tip">הטקסט ארוך, אז הסטורי מחולק ל־${blobs.length} תמונות. מחליקים הצידה כדי לראות את כולן.</p>` : `<img src="${data}" alt="הסטורי של היום">`}
-<div class="st-row">${tryShare ? `<button type="button" class="st-go">📲 לסטורי באינסטגרם</button>` : ""}<a class="st-save" href="${data}" download="${name}">${datas.length ? "שמירת תמונה 1" : "שמירת התמונה"}</a>${datas.map((d, i) => `<a class="st-save" href="${d}" download="story-${e.date || "day"}-${i + 2}.jpg">שמירת תמונה ${i + 2}</a>`).join("")}<a class="st-ig" href="instagram://story-camera">פתיחת אינסטגרם</a><button type="button" class="st-close">סגירה</button></div>
+<div class="st-row">${tryShare ? `<button type="button" class="st-go">📲 לסטורי באינסטגרם</button>` : ""}${SLOTS.length ? `<button type="button" class="st-adj">✋ לכוון את התמונות</button>` : ""}<a class="st-save" href="${data}" download="${name}">${datas.length ? "שמירת תמונה 1" : "שמירת התמונה"}</a>${datas.map((d, i) => `<a class="st-save" href="${d}" download="story-${e.date || "day"}-${i + 2}.jpg">שמירת תמונה ${i + 2}</a>`).join("")}<a class="st-ig" href="instagram://story-camera">פתיחת אינסטגרם</a><button type="button" class="st-close">סגירה</button></div>
 <p class="st-tip">${can ? "בחלון השיתוף בוחרים אינסטגרם ← סטורי, או סטטוס בוואטסאפ." : "אם אין חלון שיתוף: לחיצה ארוכה על התמונה ← שמירה לתמונות. אחר כך \"פתיחת אינסטגרם\" ובוחרים את התמונה מהגלריה (החלקה למעלה)."}${recs.length > 3 ? " בסטורי נכנסות שלוש התמונות הראשונות של היום." : ""}</p>`;
+    const ab = m.querySelector(".st-adj"); if (ab) { const slots = SLOTS.slice(); ab.onclick = () => adjust(m, slots, () => { close(); open(el); }); }
     const go = m.querySelector(".st-go");
     if (go) go.onclick = async () => {
       try { await navigator.share({ files: navigator.canShare && !navigator.canShare({ files }) ? [file] : files }); }
@@ -1540,6 +1566,37 @@ async function open(el) {
     console.warn("story", err);
     m.innerHTML = `<div class="st-wait">לא הצלחנו להכין את הסטורי. נסו שוב.</div><div class="st-row"><button type="button" class="st-close">סגירה</button></div>`;
   }
+}
+// the photo editor: one frame per photo, in the story's own shape; drag to move, the slider (or two fingers) to enlarge
+function adjust(m, slots, done) {
+  let cur = 0; const st = slots.map(s => adjFor(s.id));
+  m.innerHTML = `<div class="sa-p"><h3>לכוון את התמונות</h3><p class="st-tip">גוררים את התמונה עם האצבע כדי להזיז, ומגדילים בפס למטה או בשתי אצבעות.</p>
+${slots.length > 1 ? `<div class="sa-tabs">${slots.map((s, i) => `<button type="button" data-i="${i}">תמונה ${i + 1}</button>`).join("")}</div>` : ""}
+<div class="sa-box"><img alt="" draggable="false"></div>
+<label class="sa-z">הגדלה <input type="range" min="1" max="3" step="0.01"></label>
+<div class="st-row"><button type="button" class="st-go sa-ok">שמירה ועדכון הסטורי</button><button type="button" class="st-save sa-reset">איפוס</button><button type="button" class="st-close">ביטול</button></div></div>`;
+  const box = m.querySelector(".sa-box"), im = box.querySelector("img"), zr = m.querySelector(".sa-z input");
+  let BW = 0, BH = 0;
+  const lay = () => { const s = slots[cur], a = st[cur], i = s.img, k = Math.max(BW / i.width, BH / i.height) * a.z, iw = i.width * k, ih = i.height * k;
+    im.style.width = iw + "px"; im.style.height = ih + "px"; im.style.left = (BW - iw) * a.x + "px"; im.style.top = (BH - ih) * a.y + "px"; return [iw, ih]; };
+  const pick = i => { cur = i; const s = slots[i]; BW = Math.min(innerWidth * .86, 360); BH = BW * s.h / s.w; if (BH > innerHeight * .5) { BH = innerHeight * .5; BW = BH * s.w / s.h; }
+    box.style.width = BW + "px"; box.style.height = BH + "px"; im.src = s.img.src; zr.value = st[i].z; lay();
+    m.querySelectorAll(".sa-tabs button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === i))); };
+  const cl = v => Math.max(0, Math.min(1, v));
+  const pts = new Map(); let last = null, pinch0 = 0, z0 = 1;
+  box.addEventListener("pointerdown", ev => { box.setPointerCapture(ev.pointerId); pts.set(ev.pointerId, [ev.clientX, ev.clientY]); last = [ev.clientX, ev.clientY];
+    if (pts.size === 2) { const [p, q] = [...pts.values()]; pinch0 = Math.hypot(p[0] - q[0], p[1] - q[1]); z0 = st[cur].z; } ev.preventDefault(); });
+  box.addEventListener("pointermove", ev => { if (!pts.has(ev.pointerId)) return; pts.set(ev.pointerId, [ev.clientX, ev.clientY]); const a = st[cur];
+    if (pts.size >= 2 && pinch0) { const [p, q] = [...pts.values()]; a.z = Math.max(1, Math.min(3, z0 * Math.hypot(p[0] - q[0], p[1] - q[1]) / pinch0)); zr.value = a.z; lay(); return; }
+    const [iw, ih] = lay(), dx = ev.clientX - last[0], dy = ev.clientY - last[1]; last = [ev.clientX, ev.clientY];
+    if (iw > BW) a.x = cl(a.x + dx / (BW - iw)); if (ih > BH) a.y = cl(a.y + dy / (BH - ih)); lay(); ev.preventDefault(); });
+  const up = ev => { pts.delete(ev.pointerId); if (pts.size < 2) pinch0 = 0; const r = [...pts.values()][0]; if (r) last = r; };
+  box.addEventListener("pointerup", up); box.addEventListener("pointercancel", up);
+  zr.oninput = () => { st[cur].z = +zr.value; lay(); };
+  m.querySelectorAll(".sa-tabs button").forEach(b => b.onclick = () => pick(+b.dataset.i));
+  m.querySelector(".sa-reset").onclick = () => { st[cur] = { x: .5, y: .5, z: 1 }; zr.value = 1; lay(); };
+  m.querySelector(".sa-ok").onclick = () => { slots.forEach((s, i) => { const a = st[i]; adjSave(s.id, a.x === .5 && a.y === .5 && a.z === 1 ? null : { x: +a.x.toFixed(3), y: +a.y.toFixed(3), z: +(+a.z).toFixed(2) }); }); done(); };
+  pick(0);
 }
 window.__stApply = () => {
   if (!H()) return;
