@@ -5225,7 +5225,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf114";
+const TAG = "uf115";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5665,7 +5665,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf114", KEY = "gdMyLodges";
+const TAG = "uf115", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6573,7 +6573,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf114";
+const TAG = "uf115";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -6788,6 +6788,22 @@ async function local(q) {
 let lastQ = "";
 async function ask(q, box, btn) {
   lastQ = q; add(box, "u", q); const out = add(box, "a", "רגע, בודק…"); btn.disabled = true;
+  // "איזה 7-11 הכי קרוב אליי": answer from the visitor's location (svc.js), before anything else (Talia 18.12.2026)
+  const sk = window.__svc && window.__svc.match(q);
+  if (sk) {
+    const nm0 = (window.__svc.CATS.find(c => c.k === sk) || {}).t || "";
+    out.textContent = "מאתרים את המיקום שלכם…";
+    try {
+      const r = await window.__svc.nearest(sk, 3);
+      const gml = `<a href="${esc(r.gm)}" target="_blank" rel="noopener noreferrer">לחפש בגוגל מפות</a>`;
+      if (r.off) out.innerHTML = `בתצוגה הזו אין גישה למיקום. באתר המלא אני מוצא לכם את ה${esc(nm0)} הכי קרוב: <a href="https://hamizrach-shelanu.github.io/" target="_blank" rel="noopener noreferrer">לפתוח את האתר המלא</a>, או ${gml}.`;
+      else if (!r.items.length) out.innerHTML = `לא מצאתי <bdi>${esc(nm0)}</bdi> עד 5 ק״מ מכם במפה הפתוחה. אפשר ${gml}.`;
+      else out.innerHTML = `${r.items.length > 1 ? `ה־${r.items.length} הכי קרובים אליכם` : "הכי קרוב אליכם"}:` + r.items.map(x => `<br>• <b><bdi>${esc(x.name)}</bdi></b> · ${esc(x.dist)}, ${esc(x.how)}${x.hours ? ` · שעות: <span dir="ltr">${esc(x.hours)}</span>` : ""}${x.fee ? ` · עמלה לכרטיס מחו״ל: ${esc(x.fee)}` : ""} · <a href="${esc(x.nav)}" target="_blank" rel="noopener noreferrer">ניווט</a>`).join("")
+        + `<br><button type="button" class="ai-srch ai-svc">עוד אפשרויות במפה</button>`;
+      const b2 = out.querySelector(".ai-svc"); if (b2) b2.onclick = () => window.__svc.open(sk);
+    } catch (e) { out.innerHTML = `לא הצלחתי ${e && e.code === 1 ? "לקבל הרשאת מיקום. אפשר לאשר בהגדרות הדפדפן" : "לבדוק עכשיו (אולי אין קליטה)"}. אפשר <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(((window.__svc.CATS.find(c => c.k === sk) || {}).g || "") + " near me")}" target="_blank" rel="noopener noreferrer">לחפש בגוגל מפות</a>.`; }
+    box.scrollTop = box.scrollHeight; btn.disabled = false; return;
+  }
   try {
     if (sample) {
       hist.push({ role: "user", content: q });
@@ -6811,7 +6827,7 @@ function mount() {
   { let last = 0, tk = 0; const sc = () => document.getElementById("root") && document.getElementById("root").scrollHeight > innerHeight + 50 ? document.getElementById("root") : document.scrollingElement;
     addEventListener("scroll", () => { if (tk) return; tk = requestAnimationFrame(() => { tk = 0; const y = sc().scrollTop; if (y > last + 8 && y > 300) fab.classList.add("mini"); else if (y < last - 40 || y < 300) fab.classList.remove("mini"); last = y; }); }, { capture: true, passive: true }); }
   const box = p.querySelector(".ai-m"), f = p.querySelector("form"), btn = f.querySelector("button"), note = p.querySelector(".ai-n");
-  const chips = ["בית קפה הכי קרוב ללינה שלנו", "איפה לאכול ערב ליד הלינה", "עיסוי טוב בסביבה", "מה עושים מחר בבוקר", "איזו לינה הכי מתאימה לנו"];
+  const chips = ["איזה 7-11 הכי קרוב אליי", "בית קפה הכי קרוב ללינה שלנו", "איפה לאכול ערב ליד הלינה", "עיסוי טוב בסביבה", "מה עושים מחר בבוקר", "איזו לינה הכי מתאימה לנו"];
   p.querySelector(".ai-c").innerHTML = chips.map(c => `<button type="button">${esc(c)}</button>`).join("");
   p.querySelector(".ai-c").addEventListener("click", e => { const b = e.target.closest("button"); if (b && !btn.disabled) ask(b.textContent, box, btn); });
   const toSr = (mode, q) => { if (!window.__srOpen) return; p.classList.remove("on"); fab.style.display = ""; window.__srOpen(mode); if (q) { const i = document.querySelector(".sr-ov input"); if (i) { i.value = q; i.dispatchEvent(new Event("input", { bubbles: true })); } } };
@@ -8508,6 +8524,7 @@ const A = window.__navA = {
   people: () => go($("#people")),
   ai: () => { const f = $(".ai-fab"); if (f) f.click(); },
   near: () => window.__near && window.__near.nearMe(),
+  svc: () => window.__svc && window.__svc.open(),
   docs: () => { const v = vw(); if (v && v.view !== "trip") v.setView("trip", true); if (v && v.setSub) v.setSub("route"); later(() => window.__docs && window.__docs.open()); },
   pwa: () => { const b = $(".pwa-btn"); if (b) b.click(); },
   rec: () => window.__rfOpen && window.__rfOpen()
@@ -8525,7 +8542,7 @@ function panelHTML() {
 ${cur && parts.length ? `<div class="nv-sub"><p>ב${cur}:</p><div class="nv-c">${parts.map(([k, t]) => chip("part", k, t, "sub")).join("")}</div></div>` : ""}</div>
 <div class="nv-g"><h3>לפני הנסיעה</h3><div class="nv-c">${chip("bt", "visa", "ויזה וטיסה")}${chip("bt", "health", "בריאות וביטוח")}${chip("bt", "cost", "כמה זה עולה")}${chip("bt", "pack", "מה לארוז")}</div></div>
 <div class="nv-g"><h3>הטיול שלכם</h3><div class="nv-c">${chip("trip", "route", "המסלול וההזמנות")}${window.__docs ? chip("docs", "", "מסמכים וקבלות") : ""}${chip("trip", "favs", "שמורים ⭐")}${chip("trip", "todo", "לשים לב")}${chip("trip", "tools", "כלים")}${chip("quick", "add", "➕ להוסיף הזמנה")}${chip("quick", "sos", "חירום")}${chip("quick", "conv", "מטבע")}${chip("quick", "lang", "משפטים")}</div></div>
-<div class="nv-g"><h3>בדרך</h3><div class="nv-c">${window.__near ? chip("near", "", "📍 מה לידי עכשיו") : ""}${chip("journal", "", "יומן")}${chip("book", "", "📖 ספר הטיול")}${chip("expenses", "", "מי שילם מה")}${chip("people", "", "מי שהכרנו")}${$(".ai-fab") ? chip("ai", "", "שאלו את העוזר") : ""}</div></div>`;
+<div class="nv-g"><h3>בדרך</h3><div class="nv-c">${window.__near ? chip("near", "", "📍 מה לידי עכשיו") : ""}${window.__svc ? chip("svc", "", "🏧 כספומט, מכבסה ועוד לידי") : ""}${chip("journal", "", "יומן")}${chip("book", "", "📖 ספר הטיול")}${chip("expenses", "", "מי שילם מה")}${chip("people", "", "מי שהכרנו")}${$(".ai-fab") ? chip("ai", "", "שאלו את העוזר") : ""}</div></div>`;
 }
 let ov = null, btn = null;
 function close(back) { if (!ov) return; ov.remove(); ov = null; if (btn) { btn.setAttribute("aria-expanded", "false"); if (back) btn.focus(); } }
@@ -8729,6 +8746,241 @@ try{__log.push("near.js"+': '+String(await (async()=>{
 })();
 
 })()).slice(0,80));}catch(e){__log.push("near.js"+' ERR '+e);}
+try{__log.push("svc.js"+': '+String(await (async()=>{
+// "שירותים לידי" (Talia 18.12.2026): after a tap and the browser's location permission, the 3 nearest useful places
+// (7-Eleven, ATM with its fee, laundry, pharmacy...). Places: OpenStreetMap via the public Overpass API, called from the visitor's browser.
+// The location goes only to Overpass, nothing is kept by us. ATM fees: researched 18.12.2026, see SRC below.
+(() => {
+  if (window.__svcOn) return; window.__svcOn = 1;
+  const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const km = (a, b, c, d) => { const p = Math.PI / 180, x = Math.sin((c - a) * p / 2) ** 2 + Math.cos(a * p) * Math.cos(c * p) * Math.sin((d - b) * p / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
+  const how = k => { const r = k * 1.3, w = Math.round(r / 4.8 * 60); if (w <= 2) return "ממש ליד, כ־2 דק׳ ברגל"; if (w <= 25) return `כ־${w} דק׳ ברגל`; const s = Math.round(r / 25 * 60 + 3); return s <= 90 ? `כ־${s} דק׳ בקטנוע או מונית` : `כ־${Math.round(k)} ק״מ`; };
+  const dist = k => k < 1 ? `${Math.round(k * 1000 / 10) * 10} מ׳` : `${k.toFixed(1)} ק״מ`;
+  // line icons in the site's own style (same stroke look as near.js; Talia 18.12.2026: no emoji next to the places)
+  const IC = {
+    seven: '<path d="M4 10v10h16V10"/><path d="M3 10l2-6h14l2 6"/><path d="M3 10c0 1.4 1.3 2.4 3 2.4S9 11.4 9 10c0 1.4 1.3 2.4 3 2.4s3-1 3-2.4c0 1.4 1.3 2.4 3 2.4s3-1 3-2.4"/><path d="M10 20v-4.5h4V20"/>',
+    atm: '<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M3 9h18M7 13.5h4M12 17v3M9 20h6"/>',
+    laundry: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 7.5h16"/><circle cx="12" cy="14" r="4"/><path d="M7 5.3h.01M10 5.3h.01"/>',
+    pharmacy: '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/>',
+    doctor: '<path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/>',
+    market: '<path d="M3 4h2.5l2.2 10.5h10.6L20.5 7H6.4"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>',
+    exchange: '<path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/>',
+    scooter: '<circle cx="6" cy="17" r="2.6"/><circle cx="18" cy="17" r="2.6"/><path d="M8.6 17h6.8l2.6-7.5h-3.5M15 5h2.5l1.2 4.5"/><path d="M6 14.4V11h5.5l2 6"/>',
+    fuel: '<path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3.5 21h13M7.5 7h5v4h-5z"/><path d="M15 9h1.5a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V9.5l-3-3"/>',
+    sim: '<path d="M7 3h7l4 4v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><rect x="8.5" y="11" width="7" height="6" rx="1"/><path d="M12 11v6M8.5 14h7"/>',
+    pin: '<path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    nav: '<path d="M3 11l18-8-8 18-2-8z"/>',
+    search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+    lock: '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/>',
+    bulb: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',
+    park: '<path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11z"/><path d="M10.5 13.5V7h2.2a2 2 0 0 1 0 4h-2.2"/>'
+  };
+  const ic = (k, c = "sv-ic") => `<span class="${c}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${IC[k] || IC.pin}</svg></span>`;
+  const SEVEN = '["brand"~"7-Eleven|7-11|セブン",i]', SEVEN2 = '["name"~"7-Eleven|7-11|7 Eleven|เซเว่น|セブン",i]';
+  const CATS = [
+    { k: "seven", t: "7-Eleven", q: [`nwr${SEVEN}`, `nwr${SEVEN2}`], g: "7-Eleven" },
+    { k: "atm", t: "כספומט", q: ['nwr["amenity"="atm"]', 'nwr["amenity"="bank"]["atm"="yes"]'], g: "ATM" },
+    { k: "laundry", t: "מכבסה", q: ['nwr["shop"~"^(laundry|dry_cleaning)$"]'], g: "laundry" },
+    { k: "pharmacy", t: "בית מרקחת", q: ['nwr["amenity"="pharmacy"]', 'nwr["healthcare"="pharmacy"]'], g: "pharmacy" },
+    { k: "doctor", t: "רופא או בית חולים", q: ['nwr["amenity"~"^(hospital|clinic|doctors)$"]'], g: "clinic" },
+    { k: "market", t: "מינימרקט וסופר", q: ['nwr["shop"~"^(convenience|supermarket)$"]'], g: "supermarket" },
+    { k: "fuel", t: "תחנת דלק", q: ['nwr["amenity"="fuel"]'], g: "gas station" },
+    { k: "scooter", t: "השכרת קטנוע", q: ['nwr["amenity"="motorcycle_rental"]', 'nwr["shop"="rental"]["rental"~"motorcycle|scooter"]', 'nwr["shop"="motorcycle_rental"]'], g: "scooter rental" },
+    { k: "exchange", t: "החלפת כסף", q: ['nwr["amenity"="bureau_de_change"]'], g: "currency exchange" },
+    { k: "sim", t: "סים וטלפונים", q: ['nwr["shop"~"^(mobile_phone|telecommunication)$"]'], g: "SIM card shop" }
+  ];
+  // ATM operator fee for a card from abroad, per withdrawal. Only figures we could tie to a source; "≈" = traveller reports, not the bank's own page.
+  // India: no reliable per-bank figure, so none is shown.
+  const FEES = {
+    TH: [[/kasikorn|kbank|k-bank|กสิกร/i, "220 באט"], [/krung ?thai|ktb|กรุงไทย/i, "220 באט"], [/aeon|อิออน/i, "≈150 באט", 150],
+      [/bangkok bank|กรุงเทพ|siam commercial|\bscb\b|ไทยพาณิชย์|krungsri|ayudhya|กรุงศรี|\bttb\b|tmb|thanachart|ธนชาต|government savings|\bgsb\b|ออมสิน/i, "≈220 באט"]],
+    VN: [[/vpbank|vp bank|thịnh vượng/i, "≈0, לפי מטיילים", 0], [/vietcombank|\bvcb\b/i, "≈50,000 דונג", 50000], [/tpbank|tiên phong|tienphong/i, "≈50,000 דונג או ~3%", 60000]],
+    LA: [[/bcel|ການຄ້າຕ່າງປະເທດ/i, "20,000–30,000 קיפ", 30000], [/\bldb\b|lao development|ພັດທະນາລາວ/i, "≈20,000–30,000 קיפ", 30000]],
+    KH: [[/cambodian commercial|\bccb\b/i, "5$", 5], [/canadia|កាណាឌីយ៉ា/i, "≈5$", 5], [/acleda|អេស៊ីលីដា/i, "≈4–5$", 5], [/\baba\b|advanced bank of asia/i, "יקר יותר מהשאר", 9]],
+    PH: [[/\bbdo\b|banco de oro/i, "250 פסו", 250], [/hsbc/i, "≈0, מעט מכשירים", 0]],
+    LK: [[/bank of ceylon|\bboc\b|ලංකා බැංකුව|இலங்கை வங்கி/i, "500 רופי", 500]],
+    JP: [[/japan post|ゆうちょ|郵便局/i, "עד 220 ין", 220], [/seven bank|セブン銀行|7-eleven|7-11|セブン/i, "≈110–220 ין", 220]]
+  };
+  const NUM = { "220 באט": 220, "≈220 באט": 220, "250 פסו": 250, "500 רופי": 500 };
+  const feeOf = (cc, t) => { const s = [t.name, t["name:en"], t.brand, t.operator, t["brand:en"]].filter(Boolean).join(" | "); if (!s) return null;
+    for (const [re, txt, n] of FEES[cc] || []) if (re.test(s)) return { txt, n: n ?? NUM[txt] ?? null }; return null; };
+  const SRC = "מקורות: דפי העמלות של קסיקורן, קרונג תאי, BDO, Bank of Ceylon, BCEL ו־Japan Post, ומדריכי מטיילים מ־2025–2026. נבדק 18.12.2026.";
+  if (!document.getElementById("sv-css")) {
+    const s = document.createElement("style"); s.id = "sv-css";
+    s.textContent = `.sv-ov{position:fixed;inset:0;z-index:10000;background:#3b271655;display:flex;align-items:flex-end;justify-content:center}
+.sv-sh{background:#fffaf3;width:100%;max-width:560px;max-height:88vh;overflow-y:auto;overflow-x:hidden;border-radius:20px 20px 0 0;padding:16px 16px 22px;box-shadow:0 -8px 30px #0003;color:#3b2716;direction:rtl;box-sizing:border-box}
+.sv-hd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.sv-hd b{font-size:18px;color:#7a2a10}
+.sv-x{border:1px solid #d9b48a;background:#fff;color:#7a2a10;border-radius:99px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+.sv-p{font-size:13px;color:#7b6852;margin:4px 0 10px;line-height:1.5}
+.sv-cats{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.sv-cats button{border:1px solid #d9b48a;background:#fff;color:#7a2a10;border-radius:99px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.sv-cats button.on{background:#7a2a10;color:#fff;border-color:#7a2a10}
+.sv-go{display:block;width:100%;border:0;background:#7a2a10;color:#fff;border-radius:14px;padding:12px;font:inherit;font-size:16px;cursor:pointer;margin:4px 0 8px}
+.sv-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}.sv-it{border:1px solid #ecd9bf;border-radius:14px;background:#fff;padding:10px 12px;display:grid;gap:3px}
+.sv-it.best{border-color:#2f6b3a;box-shadow:0 0 0 1px #2f6b3a inset}.sv-n{font-weight:700;font-size:15px;overflow-wrap:anywhere}.sv-d{font-size:13px;color:#2f6b3a;font-weight:600}
+.sv-h{font-size:12px;color:#7b6852;overflow-wrap:anywhere}.sv-fee{font-size:13px;color:#5a4632}.sv-fee b{color:#2f6b3a}.sv-tag{display:inline-block;background:#e6f2e6;color:#2f6b3a;border-radius:99px;padding:1px 8px;font-size:12px;font-weight:700;margin-inline-start:6px}
+.sv-nav{justify-self:start;margin-top:4px;border:1px solid #d9b48a;border-radius:99px;padding:5px 12px;color:#7a2a10;text-decoration:none;font-size:14px;background:#fff}
+.sv-more,.sv-gm{display:inline-block;margin:10px 0 0;border:1px solid #d9b48a;background:#fff;color:#7a2a10;border-radius:99px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+.sv-ic{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#fbefe4;color:#a5431a;flex:none}
+.sv-ic svg,.sv-ci svg,.sv-ii svg{overflow:visible}.sv-ic svg{width:20px;height:20px}.sv-ic svg *,.sv-ci svg *,.sv-ii svg *{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sv-ci,.sv-ii{display:inline-flex;vertical-align:-3px;margin-inline-end:5px}.sv-ci svg,.sv-ii svg{width:17px;height:17px}
+.sv-it{grid-template-columns:auto minmax(0,1fr);column-gap:10px}.sv-it>.sv-row{grid-row:1/span 5;align-self:start}.sv-it>*:not(.sv-row){grid-column:2}
+.sv-h{display:flex;align-items:center}
+.sv-park{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;padding:12px;border:1px dashed #d9b48a;border-radius:14px;background:#fff6e8}.sv-park>div{display:grid;gap:3px;min-width:0}.sv-park small{font-size:13px;color:#7b6852}
+.sv-pb{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.sv-pb .sv-nav{margin:0;font:inherit;font-size:14px;cursor:pointer}.sv-msg{font-size:14px;color:#5a4632;margin:8px 0}.sv-note{font-size:12px;color:#7b6852;margin:12px 0 0;line-height:1.5}.sv-note a{color:#7b6852}`;
+    document.head.appendChild(s);
+  }
+  let here = null, ov = null, cat = "seven", shown = 3, cache = {}, cc = "";
+  const EPS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+  const query = (c, r) => `[out:json][timeout:20];is_in(${here.la},${here.lo})->.a;area.a["admin_level"="2"]["ISO3166-1"];out tags;(${c.q.map(f => `${f}(around:${r},${here.la},${here.lo});`).join("")});out center tags 80;`;
+  const fetchOP = async q => { let err; for (const u of EPS) { try { const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 25000);
+        const r = await fetch(u, { method: "POST", body: "data=" + encodeURIComponent(q), headers: { "Content-Type": "application/x-www-form-urlencoded" }, signal: ctl.signal }); clearTimeout(tm);
+        if (r.ok) return await r.json(); err = new Error("HTTP " + r.status); } catch (e) { err = e; } } throw err; };
+  const load = async c => {
+    const key = c.k + "|" + here.la.toFixed(3) + "," + here.lo.toFixed(3); if (cache[key]) return cache[key];
+    let items = [];
+    for (const r of [1500, 5000]) {
+      const j = await fetchOP(query(c, r));
+      const area = (j.elements || []).find(e => e.type === "area"); if (area) cc = (area.tags || {})["ISO3166-1"] || cc;
+      const seen = new Set();
+      items = (j.elements || []).filter(e => e.type !== "area").map(e => { const la = e.lat ?? e.center?.lat, lo = e.lon ?? e.center?.lon; return la == null ? null : { la, lo, t: e.tags || {}, k: km(here.la, here.lo, la, lo) }; })
+        .filter(Boolean).filter(x => { const s = x.la.toFixed(4) + x.lo.toFixed(4); if (seen.has(s)) return false; seen.add(s); return true; }).sort((a, b) => a.k - b.k);
+      if (items.length >= 3) break;
+    }
+    return (cache[key] = items);
+  };
+  const nm = (x, c) => x.t["name:he"] || x.t.name || x.t["name:en"] || x.t.brand || x.t.operator || c.t;
+  const gm = c => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.g + (here ? ` near ${here.la.toFixed(4)},${here.lo.toFixed(4)}` : " near me"))}`;
+  const nav = x => `https://www.google.com/maps/dir/?api=1&destination=${x.la.toFixed(6)},${x.lo.toFixed(6)}&travelmode=walking`;
+  const $ = s => ov && ov.querySelector(s);
+  const body = () => $(".sv-body");
+  const paintCats = () => { $(".sv-cats").innerHTML = CATS.map(c => `<button type="button" data-k="${c.k}" class="${c.k === cat ? "on" : ""}" aria-pressed="${c.k === cat}">${ic(c.k, "sv-ci")}<bdi>${c.t}</bdi></button>`).join(""); };
+  const render = items => {
+    const c = CATS.find(x => x.k === cat);
+    const top = items.slice(0, shown);
+    let best = null;
+    if (cat === "atm") {
+      items.forEach(x => { x.fee = feeOf(cc, x.t); });
+      const lim = items.length ? Math.max(1.2, items[0].k * 2) : 0;
+      const cand = items.filter(x => x.k <= lim && x.fee && x.fee.n != null);
+      if (cand.length >= 2 && new Set(cand.map(x => x.fee.n)).size > 1) { best = cand.slice().sort((a, b) => a.fee.n - b.fee.n || a.k - b.k)[0]; if (!top.includes(best)) top.push(best); }
+    }
+    const li = x => `<li class="sv-it${x === best ? " best" : ""}">${ic(cat, "sv-ic sv-row")}<span class="sv-n"><bdi>${esc(nm(x, c))}</bdi>${x === best ? '<span class="sv-tag">העמלה הכי נמוכה בסביבה</span>' : ""}</span>
+<span class="sv-d">${dist(x.k)} · ${how(x.k)}</span>${x.t.opening_hours ? `<span class="sv-h">${ic("clock", "sv-ii")}<span dir="ltr">${esc(x.t.opening_hours)}</span></span>` : ""}
+${x.fee ? `<span class="sv-fee">עמלת הכספומט לכרטיס מחו״ל: <b>${esc(x.fee.txt)}</b></span>` : cat === "atm" && cc !== "IN" ? '<span class="sv-fee">עמלה: לא ידועה לנו, תופיע במסך</span>' : ""}
+<a class="sv-nav" href="${nav(x)}" target="_blank" rel="noopener noreferrer">${ic("nav", "sv-ii")}ניווט</a></li>`;
+    body().innerHTML = (items.length ? `<p class="sv-msg">${items.length > 1 ? `${Math.min(shown, items.length)} הכי קרובים אליכם${best && !items.slice(0, shown).includes(best) ? ", ועוד אחד עם עמלה נמוכה יותר" : ""}:` : "הכי קרוב אליכם:"}</p><ul class="sv-list">${top.map(li).join("")}</ul>
+${items.length > shown ? `<button type="button" class="sv-more">${items.length - shown === 1 ? "עוד אחד קרוב" : `עוד ${Math.min(5, items.length - shown)} קרובים`}</button> ` : ""}` : `<p class="sv-msg">לא מצאנו <bdi>${esc(c.t)}</bdi> עד 5 ק״מ מכם במפה הפתוחה. אפשר לחפש גם בגוגל מפות:</p>`)
+      + `<a class="sv-gm" href="${gm(c)}" target="_blank" rel="noopener noreferrer">${ic("search", "sv-ii")}לחפש <bdi>${esc(c.t)}</bdi> בגוגל מפות</a>`
+      + (cat === "atm" ? `<p class="sv-note">${ic("bulb", "sv-ii")}העמלה היא של הכספומט בלבד. הבנק או חברת האשראי שלכם בארץ גובים בנוסף. הסכום הקובע מופיע במסך לפני האישור. כשהמכשיר מציע להמיר לשקלים, לבחור חיוב במטבע המקומי, זה כמעט תמיד זול יותר. עמלה קבועה? משיכה אחת גדולה עדיפה על כמה קטנות.<br>${SRC}${cc === "IN" ? "<br>בהודו לא מצאנו מקור אמין לעמלות לפי בנק." : ""}</p>` : "");
+    const m = $(".sv-more"); if (m) m.onclick = () => { shown += 5; render(items); };
+  };
+  const run = async () => {
+    const c = CATS.find(x => x.k === cat);
+    body().innerHTML = `<p class="sv-msg">מחפשים <bdi>${esc(c.t)}</bdi> לידכם…</p>`;
+    try { const items = await load(c); if (ov && cat === c.k) render(items); }
+    catch (e) { if (ov && cat === c.k) body().innerHTML = `<p class="sv-msg">המפה הפתוחה לא ענתה כרגע (אולי אין קליטה). אפשר לנסות שוב, או לחפש בגוגל מפות:</p><button type="button" class="sv-more sv-retry">לנסות שוב</button> <a class="sv-gm" href="${gm(c)}" target="_blank" rel="noopener noreferrer">${ic("search", "sv-ii")}לחפש <bdi>${esc(c.t)}</bdi> בגוגל מפות</a>`;
+      const r = $(".sv-retry"); if (r) r.onclick = run; }
+  };
+  const locate = () => {
+    if (!navigator.geolocation) { body().innerHTML = '<p class="sv-msg">הדפדפן לא מאפשר מיקום.</p>'; return; }
+    body().innerHTML = '<p class="sv-msg">מאתרים את המיקום שלכם…</p>';
+    navigator.geolocation.getCurrentPosition(p => { here = { la: p.coords.latitude, lo: p.coords.longitude }; cache = {}; if (ov) { run(); paintPark(); } },
+      () => { if (ov) body().innerHTML = '<p class="sv-msg">לא קיבלנו הרשאת מיקום. אפשר לאשר בהגדרות הדפדפן ולנסות שוב.</p><button type="button" class="sv-go sv-loc">' + ic("pin", "sv-ii") + 'לנסות שוב</button>'; const b = $(".sv-loc"); if (b) b.onclick = locate; },
+      { enableHighAccuracy: true, timeout: 15000, maximumAge: 120000 });
+  };
+  // the claude.ai preview blocks location and outside requests: there, send to the full site, and to Google Maps
+  const live = () => window.__svcLive ?? /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  const paintOff = () => { const c = CATS.find(x => x.k === cat); body().innerHTML = `<p class="sv-msg">בתצוגה הזו הדפדפן לא נותן גישה למיקום. באתר המלא זה עובד:</p><a class="sv-go" style="text-align:center;text-decoration:none" href="https://hamizrach-shelanu.github.io/" target="_blank" rel="noopener noreferrer">לפתוח את האתר המלא</a><a class="sv-gm" href="${gm(c)}" target="_blank" rel="noopener noreferrer">${ic("search", "sv-ii")}או לחפש <bdi>${esc(c.t)}</bdi> בגוגל מפות</a>`; };
+  // "איפה החנינו": keep where the scooter was parked, on this device only (Talia 18.12.2026)
+  const PK = "gdPark";
+  const getPk = () => { try { return JSON.parse(localStorage.getItem(PK) || "null"); } catch (e) { return null; } };
+  const hm = t => { const d = new Date(t); return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`; };
+  const paintPark = () => { const el = $(".sv-park"); if (!el) return; const k = getPk();
+    el.innerHTML = `${ic("park", "sv-ic")}<div><b>איפה החנינו את הקטנוע?</b>${k ? `<small>נשמר ב־${hm(k.t)}${here ? (km(here.la, here.lo, k.la, k.lo) < .02 ? ", ממש כאן" : `, ${dist(km(here.la, here.lo, k.la, k.lo))} מכם`) : ""}</small>` : "<small>שומרים את המקום כשמחנים, ומוצאים אותו אחר כך</small>"}
+<span class="sv-pb">${k ? `<a class="sv-nav" href="${nav(k)}" target="_blank" rel="noopener noreferrer">${ic("nav", "sv-ii")}ניווט לקטנוע</a><button type="button" class="sv-nav sv-pdel">מחיקה</button>` : ""}<button type="button" class="sv-nav sv-psave">${k ? "לשמור מקום חדש" : "לשמור את המקום שלי עכשיו"}</button></span></div>`;
+    el.querySelector(".sv-psave").onclick = () => { const m = el.querySelector("small"); m.textContent = "מאתרים…";
+      navigator.geolocation.getCurrentPosition(p => { here = { la: p.coords.latitude, lo: p.coords.longitude }; try { localStorage.setItem(PK, JSON.stringify({ la: here.la, lo: here.lo, t: Date.now() })); } catch (e) {} paintPark(); },
+        () => { m.textContent = "לא קיבלנו הרשאת מיקום."; }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }); };
+    const d = el.querySelector(".sv-pdel"); if (d) d.onclick = () => { try { localStorage.removeItem(PK); } catch (e) {} paintPark(); }; };
+  const close = () => { if (!ov) return; ov.remove(); ov = null; document.removeEventListener("keydown", onKey); };
+  const onKey = e => { if (e.key === "Escape") close(); };
+  const open = k => {
+    if (k && CATS.some(c => c.k === k)) cat = k;
+    close(); shown = 3;
+    ov = document.createElement("div"); ov.className = "sv-ov";
+    ov.innerHTML = `<div class="sv-sh" role="dialog" aria-modal="true" aria-label="שירותים לידי"><div class="sv-hd"><b>${ic("pin", "sv-ii")}שירותים לידי</b><button type="button" class="sv-x">סגירה ✕</button></div>
+<p class="sv-p">מה צריך? בוחרים, ונראה את 3 המקומות הכי קרובים אליכם.</p><div class="sv-cats"></div><div class="sv-body"></div><div class="sv-park"></div>
+<p class="sv-note">${ic("lock", "sv-ii")}המיקום נשלח רק לשרת המפה הפתוחה (OpenStreetMap) כדי למצוא מקומות, ולא נשמר אצלנו. מקומות: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">תורמי OpenStreetMap</a>. המפה הפתוחה לא שלמה בכל מקום, ולכן יש גם חיפוש בגוגל מפות.</p></div>`;
+    document.body.appendChild(ov); paintCats();
+    ov.addEventListener("click", e => { if (e.target === ov || e.target.closest(".sv-x")) return close();
+      const b = e.target.closest(".sv-cats button"); if (b) { cat = b.dataset.k; shown = 3; paintCats(); !live() ? paintOff() : here ? run() : null; } });
+    document.addEventListener("keydown", onKey);
+    if (!live()) { $(".sv-park").remove(); return paintOff(); }
+    paintPark();
+    if (here) run(); else { body().innerHTML = `<button type="button" class="sv-go sv-loc">${ic("pin", "sv-ii")}לאתר את המיקום שלי</button>`; $(".sv-loc").onclick = locate; }
+    $(".sv-x").focus();
+  };
+  // for the assistant ("איזה 7-11 הכי קרוב אליי"): which place the question asks for, and the nearest ones
+  const QK = [["seven", /7-?11|7-?eleven|סבן|סבנ אילבן|שבע אחת עשרה|seven/i], ["atm", /כספומט|\bATM\b|למשוך (כסף|מזומן)/i], ["laundry", /מכבס|כביס|laundry/i], ["pharmacy", /בית מרקחת|פארם|תרופ|pharmacy/i],
+    ["doctor", /רופא|בית חולים|מרפאה|קליניק|hospital|clinic/i], ["fuel", /דלק|תדלק|בנזין|gas station/i], ["scooter", /(להשכיר|השכרת|לשכור|שוכרים) (קטנוע|אופנוע)|קטנוע להשכרה/], ["market", /סופר|מינימרקט|מכולת|supermarket/i],
+    ["exchange", /החלפת כסף|להחליף כסף|צ׳יינג׳|ציינג|exchange/i], ["sim", /סים|e-?sim|כרטיס סים/i]];
+  const match = q => { if (!/(קרוב|קרובה|לידי|ליד(י)? (המקום|אליי)|אליי|אלי |בסביבה|באזור שלי|near me|nearest)/i.test(q) || /לינה|מלון|הוסטל/.test(q)) return null; const m = QK.find(([, re]) => re.test(q)); return m ? m[0] : null; };
+  const pos = () => new Promise((res, rej) => { if (!navigator.geolocation) return rej(new Error("nogeo")); navigator.geolocation.getCurrentPosition(p => { here = { la: p.coords.latitude, lo: p.coords.longitude }; res(here); }, e => rej(e), { enableHighAccuracy: true, timeout: 15000, maximumAge: 120000 }); });
+  const nearest = async (k, n = 3) => { const c = CATS.find(x => x.k === k); if (!live()) return { c, off: true, gm: gm(c) };
+    await pos(); const items = await load(c); items.forEach(x => { x.fee = k === "atm" ? feeOf(cc, x.t) : null; });
+    return { c, cc, gm: gm(c), items: items.slice(0, n).map(x => ({ name: nm(x, c), dist: dist(x.k), how: how(x.k), hours: x.t.opening_hours || "", fee: x.fee ? x.fee.txt : "", nav: nav(x) })) }; };
+  window.__svc = { open, CATS, FEES, feeOf, match, nearest };
+  return "svc " + CATS.length;
+})();
+
+})()).slice(0,80));}catch(e){__log.push("svc.js"+' ERR '+e);}
+try{__log.push("price.js"+': '+String(await (async()=>{
+// price level next to each recommendation (Talia 18.12.2026): green cheap, orange mid, red expensive, from the price line written in it.
+// Local prices go to shekels at rough rates; per person when the line says "for two". No price line, no mark.
+(() => {
+  if (window.__plOn) return; window.__plOn = 1;
+  const RATE = [[/ש["״]?ח|₪|שקל/, 1], [/באט|฿|THB/i, 0.105], [/דונג|VND/i, 0.000145], [/קיפ|LAK/i, 0.00017], [/פסו|פזו|PHP/i, 0.064], [/₹|INR/i, 0.043], [/רופי|LKR/i, 0], [/ין|JPY|¥/i, 0.024], [/\$|דולר|USD/i, 3.65], [/ריאל|KHR/i, 0.0009]];
+  const RUP = { srilanka: 0.0121, india: 0.043 };
+  // ₪ per person: [cheap up to, mid up to]
+  const LIM = { "מסעדה": [35, 90], "בית קפה": [25, 60], "שוק": [30, 80], "ספא": [90, 220], "אטרקציה": [40, 150], "סדנה": [80, 250], "כושר": [40, 120], "חוף": [20, 80], "קניות": [60, 200] };
+  const W = { cheap: ["pl-g", "זול"], mid: ["pl-o", "בינוני"], high: ["pl-r", "יקר"], free: ["pl-p", "כניסה חופשית"] };
+  const level = (p, cat, ctry) => {
+    p = String(p || ""); const lim = LIM[cat]; if (!p || !lim) return null;
+    if (/^\s*(הכניסה |כניסה )?(חינם|בחינם|ללא תשלום|חופשית)/.test(p)) return "free";
+    if (/^\s*(כניסה )?(סמלית|בתרומה|בתשלום קטן)/.test(p)) return "cheap";
+    const nums = [];
+    for (const m of p.matchAll(/(\d[\d,.]*)(?:\s*[-–]\s*(\d[\d,.]*))?\s*(אלף|K)?\s*([^\d\s,.;()]{0,6}(?:\s?[^\d\s,.;()]{0,6})?)/g)) {
+      const a = parseFloat(m[1].replace(/,/g, "")), b = m[2] ? parseFloat(m[2].replace(/,/g, "")) : a; let v = (a + b) / 2; if (m[3]) v *= 1000;
+      const aft = p.slice(m.index, m.index + m[0].length + 2), pre = p.slice(Math.max(0, m.index - 2), m.index);
+      let r = null; for (const t of [aft, pre]) { for (const [re, x] of RATE) if (re.test(t)) { r = x || RUP[ctry] || 0.0121; break; } if (r != null) break; }
+      if (r == null || /^(דק|שע|ק"מ|ק״מ|קומ|מטר|%|ימ|לילו|ס"מ)/.test((m[4] || "").trim())) continue;
+      nums.push({ v: v * r, sh: r === 1, two: /לשניים|לשניים|לשני אנשים/.test(p.slice(m.index, m.index + m[0].length + 14)) });
+    }
+    if (nums.length) { const n = nums.find(x => x.sh) || nums[0]; const v = n.two ? n.v / 2 : n.v; return v <= lim[0] ? "cheap" : v <= lim[1] ? "mid" : "high"; }
+    if (/יקר/.test(p)) return "high"; if (/זול|זולים|זולה/.test(p)) return "cheap"; if (/סביר|בינוני|ממוצע/.test(p)) return "mid";
+    return null;
+  };
+  window.__pl = { level, W };
+  if (typeof document === "undefined") return "pl";
+  if (!document.getElementById("pl-css")) { const s = document.createElement("style"); s.id = "pl-css";
+    s.textContent = ".pl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;border-radius:99px;padding:1px 9px 1px 8px;margin-inline-start:6px;vertical-align:2px;white-space:nowrap}.pl::before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}.pl-g{color:#2f6b3a;background:#e6f2e6}.pl-o{color:#a5560f;background:#fcebd6}.pl-r{color:#a3261b;background:#f9e0dc}.pl-p{color:#a3306b;background:#fbe4ef}";
+    document.head.appendChild(s); }
+  const ctryOf = el => { const t = el.closest(".gd-country,[data-country]"); const h = (t && (t.dataset.country || "")) || ""; return /סרי|srilanka/i.test(h) ? "srilanka" : /הודו|india/i.test(h) ? "india" : ""; };
+  const byId = () => { if (window.__plIdx) return window.__plIdx; const m = {}; for (const [d, L] of Object.entries(window.__RECS || {})) for (const r of L) m[r.id] = r; return (window.__plIdx = m); };
+  const paint = () => document.querySelectorAll(".rc-card[data-id]:not([data-pl])").forEach(cd => {
+    cd.dataset.pl = "1"; const r = byId()[cd.dataset.id]; if (!r) return;
+    const k = level(r.p, r.cat, r.ctry || ctryOf(cd)); if (!k) return;
+    const n = cd.querySelector(".rc-n"); if (!n) return;
+    const e = document.createElement("span"); e.className = "pl " + W[k][0]; e.textContent = W[k][1]; e.title = "לפי המחיר שכתוב בהמלצה: " + r.p;
+    n.appendChild(e);
+  });
+  let t = 0; new MutationObserver(() => { clearTimeout(t); t = setTimeout(paint, 150); }).observe(document.body, { subtree: true, childList: true });
+  paint();
+  return "pl";
+})();
+
+})()).slice(0,80));}catch(e){__log.push("price.js"+' ERR '+e);}
 try{__log.push("docs.js"+': '+String(await (async()=>{
 // "מסמכים וקבלות" (Talia 16.12.2026): one place in the trip tab to upload passports, tickets, visas, insurance, booking confirmations
 // and receipts, sorted into folders. Files stay on this phone (IndexedDB, through window.__trip like the booking confirmations).
