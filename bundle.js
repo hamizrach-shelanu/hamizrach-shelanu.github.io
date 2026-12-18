@@ -5225,7 +5225,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf116";
+const TAG = "uf117";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5665,7 +5665,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf116", KEY = "gdMyLodges";
+const TAG = "uf117", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6557,7 +6557,9 @@ ${shared ? `<div class="rb-shared"><p>פתחתם מסלול ששיתפו אית�
   let t = 0;
   window.__planObs = new MutationObserver(() => { if (t) return; t = setTimeout(() => { t = 0; mount(); }, 300); });
   window.__planObs.observe(document.body, { childList: true, subtree: true });
-  window.__PLAN = { C, L, M, NIGHTS, MON, season, SL };
+  // used by the assistant's "תבנה לי מסלול" (Talia 18.12.2026): same planner, same dates
+  const openWith = st => { save(st); const sec = document.getElementById("plan"); if (!sec) return; try { render(sec); sec.scrollIntoView({ block: "start" }); } catch (e) { console.warn("plan", e); } };
+  window.__PLAN = { C, L, M, NIGHTS, MON, season, SL, plan, iso, fd, bIn, bkUrl, defStart, pd, openWith };
 })();
 
 })()).slice(0,80));}catch(e){__log.push("plan.js"+' ERR '+e);}
@@ -6573,7 +6575,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf116";
+const TAG = "uf117";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -6804,6 +6806,8 @@ async function ask(q, box, btn) {
     } catch (e) { out.innerHTML = `לא הצלחתי ${e && e.code === 1 ? "לקבל הרשאת מיקום. אפשר לאשר בהגדרות הדפדפן" : "לבדוק עכשיו (אולי אין קליטה)"}. אפשר <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(((window.__svc.CATS.find(c => c.k === sk) || {}).g || "") + " near me")}" target="_blank" rel="noopener noreferrer">לחפש בגוגל מפות</a>.`; }
     box.scrollTop = box.scrollHeight; btn.disabled = false; return;
   }
+  // "תבנה לי מסלול ללאוס": a finished route from the site's own planner, with the top lodging per stop and dated links (Talia 18.12.2026)
+  if (window.__aRoute && window.__aRoute.match(q)) { try { window.__aRoute.run(q, out, box); } catch (e) { console.warn("aroute", e); out.textContent = "משהו השתבש בבניית המסלול. אפשר לבנות אותו ב״בונים מסלול״."; } box.scrollTop = box.scrollHeight; btn.disabled = false; return; }
   try {
     if (sample) {
       hist.push({ role: "user", content: q });
@@ -6827,7 +6831,7 @@ function mount() {
   { let last = 0, tk = 0; const sc = () => document.getElementById("root") && document.getElementById("root").scrollHeight > innerHeight + 50 ? document.getElementById("root") : document.scrollingElement;
     addEventListener("scroll", () => { if (tk) return; tk = requestAnimationFrame(() => { tk = 0; const y = sc().scrollTop; if (y > last + 8 && y > 300) fab.classList.add("mini"); else if (y < last - 40 || y < 300) fab.classList.remove("mini"); last = y; }); }, { capture: true, passive: true }); }
   const box = p.querySelector(".ai-m"), f = p.querySelector("form"), btn = f.querySelector("button"), note = p.querySelector(".ai-n");
-  const chips = ["איזה 7-11 הכי קרוב אליי", "בית קפה הכי קרוב ללינה שלנו", "איפה לאכול ערב ליד הלינה", "עיסוי טוב בסביבה", "מה עושים מחר בבוקר", "איזו לינה הכי מתאימה לנו"];
+  const chips = ["🗺️ תבנה לי מסלול", "איזה 7-11 הכי קרוב אליי", "בית קפה הכי קרוב ללינה שלנו", "איפה לאכול ערב ליד הלינה", "עיסוי טוב בסביבה", "מה עושים מחר בבוקר", "איזו לינה הכי מתאימה לנו"];
   p.querySelector(".ai-c").innerHTML = chips.map(c => `<button type="button">${esc(c)}</button>`).join("");
   p.querySelector(".ai-c").addEventListener("click", e => { const b = e.target.closest("button"); if (b && !btn.disabled) ask(b.textContent, box, btn); });
   const toSr = (mode, q) => { if (!window.__srOpen) return; p.classList.remove("on"); fab.style.display = ""; window.__srOpen(mode); if (q) { const i = document.querySelector(".sr-ov input"); if (i) { i.value = q; i.dispatchEvent(new Event("input", { bubbles: true })); } } };
@@ -8991,6 +8995,143 @@ ${out.length > top.length ? `<button type="button" class="sv-more sv-rmore">עו
 })();
 
 })()).slice(0,80));}catch(e){__log.push("svc.js"+' ERR '+e);}
+try{__log.push("aroute.js"+': '+String(await (async()=>{
+// "תבנה לי מסלול" in the assistant (Talia 18.12.2026): "תבנה לי מסלול ללאוס", with a length or "בלי מגבלת זמן",
+// and it sends back a finished route: stops with dates and nights, the transfers, and for each stop the site's best-rated
+// lodging with a link that opens on those exact dates. Built only from the site's own planner (window.__PLAN.plan) and the
+// site's vetted lodgings (window.__LODGE): nothing invented. Live availability cannot be read from here (no open API),
+// so each link opens the booking page on the right dates, and the text says so plainly.
+(() => {
+  const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const P = () => window.__PLAN;
+  const LODGE = () => window.__LODGE || {};
+  const CTRY = [["תאילנד", /תאילנד|תאי(?![א-ת])/], ["לאוס", /לאוס/], ["וייטנאם", /וי?יטנאם|ויאטנם|וויטנאם/], ["הפיליפינים", /פיליפינ/], ["סרי לנקה", /סרי ?לנקה|ציילון/], ["קמבודיה", /קמבודי/], ["הודו", /הודו/], ["יפן", /יפן/]];
+  const MONS = ["ינואר", "פברואר", "מרץ", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"];
+  const ctries = q => CTRY.map(([c, re]) => { const m = re.exec(q); return m ? [m.index, c] : null; }).filter(Boolean).sort((a, b) => a[0] - b[0]).map(x => x[1]).filter(c => P() && P().C[c]);
+  const match = q => /מסלול/.test(q) && !/(איך|כמה עולה|מה המרחק)/.test(q);
+  // length: "16 ימים", "שבועיים", "3 שבועות", "חודש"; or no limit
+  const daysIn = q => {
+    if (/בלי מגבל|ללא מגבל|אין מגבל|לא משנה כמה|כמה שצריך|בלי הגבל/.test(q)) return "free";
+    let m = q.match(/(\d{1,3})\s*(ימים|יום|לילות|לילה)/); if (m) return +m[1];
+    m = q.match(/(\d{1,2})\s*שבועות/); if (m) return 7 * m[1];
+    m = q.match(/(\d{1,2})\s*חודשים/); if (m) return 30 * m[1];
+    if (/שלושה שבועות/.test(q)) return 21; if (/ארבעה שבועות/.test(q)) return 28;
+    if (/שבועיים/.test(q)) return 14; if (/חודשיים/.test(q)) return 60; if (/שבוע/.test(q)) return 7; if (/חודש/.test(q)) return 30;
+    return 0;
+  };
+  // start date: "מ־20.1", "ב־20/1/27", or a month name (the 1st of the next such month)
+  const dateIn = q => {
+    const t = new Date(), y0 = t.getFullYear(), iso = P().iso;
+    let m = q.match(/(?<![\d.])(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?(?![\d.])/);
+    if (m) { const dd = +m[1], mm = +m[2]; if (dd >= 1 && dd <= 31 && mm >= 1 && mm <= 12) { let y = m[3] ? (+m[3] < 100 ? 2000 + +m[3] : +m[3]) : y0; let d = new Date(y, mm - 1, dd); if (!m[3] && d < t) d = new Date(y0 + 1, mm - 1, dd); return iso(d); } }
+    const i = MONS.findIndex(x => q.includes("ב" + x) || q.includes("מ" + x) || q.includes(x));
+    if (i >= 0) { let d = new Date(y0, i, 1); if (d < t) d = new Date(y0 + 1, i, 1); return iso(d); }
+    return "";
+  };
+  // the same date link rules as the lodging cards (Agoda / Booking / Airbnb)
+  const dated = (orig, a, b, n) => {
+    let u; try { u = new URL(orig); } catch (e) { return orig; }
+    const h = u.hostname;
+    if (/(^|\.)agoda\.com$/.test(h)) { const ck = u.searchParams.has("checkIn") ? "checkIn" : "checkin"; u.searchParams.set(ck, a); u.searchParams.set("los", String(n)); u.searchParams.set("adults", "2"); u.searchParams.set("rooms", "1"); }
+    else if (/(^|\.)booking\.com$/.test(h)) { u.searchParams.set("checkin", a); u.searchParams.set("checkout", b); u.searchParams.set("group_adults", "2"); u.searchParams.set("no_rooms", "1"); u.searchParams.set("group_children", "0"); }
+    else if (/(^|\.)airbnb\.[a-z.]+$/.test(h) && /\/rooms\//.test(u.pathname)) { u.searchParams.set("check_in", a); u.searchParams.set("check_out", b); u.searchParams.set("adults", "2"); }
+    return u.toString();
+  };
+  const keyOf = n => { const L = LODGE(); if (L[n]) return n; const p = n.split("/").map(x => x.trim()); return Object.keys(L).find(k => k.split("/").map(x => x.trim()).some(x => p.includes(x))) || ""; };
+  const num = v => { const m = String(v ?? "").replace(/,/g, "").match(/\d+(\.\d+)?/); return m ? +m[0] : 0; };
+  // "most recommended" = the site's own vetted list, best review score first, then more reviews
+  const best = n => (LODGE()[keyOf(n)] || []).filter(l => l && l.n).slice().sort((a, b) => (num(b.s) - num(a.s)) || (num(b.r) - num(a.r))).slice(0, 2);
+  const base = (c, s) => ({ c, d: 21, s, v: {}, y: [], rev: {} });
+  const nightsOf = r => r.sel.reduce((x, o) => x + o.nights, 0);
+  const span = r => Math.round((r.end - r.S) / 864e5);
+  // no limit: every stop gets the middle of its recommended range (the season-wrong ones stay out)
+  const freeDays = (c, s) => { const p = P().plan({ ...base(c, s), d: 999 }); const travel = span(p) - nightsOf(p); return p.sel.reduce((x, o) => x + o.mid, 0) + travel; };
+
+  function build(c, d, s) {
+    const X = P(), st = { ...base(c, s), d: d === "free" ? freeDays(c, s) : d };
+    const r = X.plan(st), fd = X.fd, iso = X.iso;
+    const D = x => `<bdi>${fd(x)}</bdi>`;
+    const days = span(r), txt = [];
+    let h = `<b>🗺️ מסלול ${c.map(x => "ל" + x).join(" ול")}</b><br>${days} ימים · מ־${D(r.S)} עד ${D(r.end)}${d === "free" ? " · בלי מגבלת זמן, בקצב נוח" : ""}`;
+    txt.push(`מסלול ${c.join(" ו")} · ${days} ימים · ${fd(r.S)} עד ${fd(r.end)}`);
+    if (!r.sel.length) return { h: h + "<br>לא נשאר יעד שמתאים לחודש הזה. נסו תאריך אחר.", st, t: "" };
+    const first = r.sel[0], C0 = X.C[first.c];
+    if (C0 && C0.start) { const t0 = C0.start(first.n); h += `<br><br>✈️ ${esc(t0)}`; txt.push("✈️ " + t0); }
+    r.sel.forEach((o, k) => {
+      if (k && o.c !== r.sel[k - 1].c) { const t0 = (X.C[o.c].start || (() => ""))(o.n); h += `<br><br><b>${esc(o.c)}</b>${t0 ? "<br>✈️ " + esc(t0) : ""}`; txt.push("", o.c, t0 ? "✈️ " + t0 : ""); }
+      if (o.legT) { h += `<br><br>🚌 ${esc(o.legT)}${o.legFull ? " (יום מעבר)" : ""}`; txt.push("🚌 " + o.legT); }
+      const a = X.bIn(o), nn = Math.round((o.out - a) / 864e5), sz = X.season(o.n, o.mon);
+      // on a full travel day you arrive in the evening and already sleep there, so the stay starts that night
+      const eve = a < o.in ? " (מגיעים בערב)" : "", nl = nn === 1 ? "לילה" : "לילות";
+      h += `<br><br><b>${k + 1}. ${esc(o.n)}</b> · ${D(a)} עד ${D(o.out)} · ${nn} ${nl}${eve}`;
+      txt.push(`${k + 1}. ${o.n} · ${fd(a)} עד ${fd(o.out)} · ${nn} ${nl}${eve}`);
+      if (sz && sz.s === "O" && sz.note) h += `<br>⚠️ ${esc(sz.note)}`;
+      const B = best(o.n);
+      if (B.length) {
+        B.forEach((l, i) => {
+          const u = l.u ? dated(l.u, iso(a), iso(o.out), nn) : "";
+          h += `<br>${i ? "או" : "🛏️ הכי מומלצת באתר:"} <b><bdi>${esc(l.n)}</bdi></b>${l.p ? " · " + esc(l.p) : ""}${l.s ? " · ציון " + esc(l.s) : ""}${u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">לבדוק זמינות מ־${D(a)} עד ${D(o.out)}</a>` : ""}`;
+          txt.push(`${i ? "   או" : "   🛏️"} ${l.n}${l.p ? " · " + l.p : ""}${u ? " · " + u : ""}`);
+        });
+      } else { const u = X.bkUrl(o); h += `<br>🛏️ אין עדיין לינה מומלצת באתר ליעד הזה · <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">חיפוש לינה בתאריכים</a>`; txt.push("   🛏️ " + u); }
+    });
+    if (r.tail) { h += `<br><br>✈️ ${esc(r.tail[0])}`; txt.push("✈️ " + r.tail[0]); }
+    const out = r.skipped.map(o => o.n), cut = r.dropped.map(o => o.n);
+    if (out.length) h += `<br><br>לא נכנסו כי זו לא העונה שלהם בתאריכים האלה: ${esc(out.join(", "))}.`;
+    if (cut.length) h += `<br>לא נכנסו כי אין מספיק ימים: ${esc(cut.join(", "))}.`;
+    if (d !== "free" && days < d) h += `<br>המסלול יוצא ${days} ימים מתוך ${d}, כי חלק מהנסיעות לוקחות רק חצי יום. את הימים שנשארו אפשר להוסיף ב״בונים מסלול״.`;
+    else if (r.left > 0) h += `<br>נשארו ${r.left} ימים פנויים, אפשר להוסיף לילות ב״בונים מסלול״.`;
+    h += `<br><br><small>הקישורים נפתחים על התאריכים של כל יעד, ושם רואים מיד אם יש חדר פנוי ובכמה. מכאן אי אפשר לבדוק זמינות אוטומטית, ואין הזמנה דרכנו. אם אין מקום, לכל יעד יש באתר עוד לינות שנבדקו.</small>`;
+    return { h, st, t: txt.filter(x => x !== "").join("\n") };
+  }
+
+  const LENS = [["שבוע", 7], ["10 ימים", 10], ["שבועיים", 14], ["3 שבועות", 21], ["חודש", 30], ["חודשיים", 60]];
+  function form(out, box, c0, d0, s0) {
+    const X = P(), s = s0 || X.defStart();
+    out.innerHTML = `<b>🗺️ בונים מסלול</b>${c0.length ? "" : `<br>לאיזו מדינה? <small>(אפשר כמה)</small><div class="ar-cs">${Object.keys(X.C).map(c => `<label><input type="checkbox" value="${esc(c)}"><span>${esc(c)}</span></label>`).join("")}</div>`}`
+      + `<br>לכמה זמן?<div class="ar-ds">${LENS.map(([t, n]) => `<button type="button" data-d="${n}"${d0 === n ? ' aria-pressed="true"' : ""}>${t}</button>`).join("")}<button type="button" data-d="free"${d0 === "free" ? ' aria-pressed="true"' : ""}>בלי מגבלת זמן</button></div>`
+      + `<label class="ar-dt">או מספר ימים <input type="number" class="ar-n" inputmode="numeric" min="3" max="120" value="${typeof d0 === "number" && d0 ? d0 : ""}"></label>`
+      + `<label class="ar-dt">יוצאים ב־<input type="date" class="ar-s" value="${esc(s)}"></label>`
+      + `<button type="button" class="ar-go">לבנות את המסלול</button><div class="ar-err" role="alert"></div>`;
+    let d = d0;
+    out.querySelectorAll(".ar-ds button").forEach(b => b.onclick = () => { d = b.dataset.d === "free" ? "free" : +b.dataset.d; out.querySelectorAll(".ar-ds button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); out.querySelector(".ar-n").value = ""; });
+    out.querySelector(".ar-n").oninput = e => { const n = +e.target.value; if (n) { d = n; out.querySelectorAll(".ar-ds button").forEach(x => x.setAttribute("aria-pressed", "false")); } };
+    out.querySelector(".ar-go").onclick = () => {
+      const c = c0.length ? c0 : [...out.querySelectorAll(".ar-cs input:checked")].map(i => i.value), err = out.querySelector(".ar-err");
+      const sv = out.querySelector(".ar-s").value;
+      if (!c.length) { err.textContent = "בחרו לפחות מדינה אחת."; return; }
+      if (!d || (d !== "free" && (d < 3 || d > 120))) { err.textContent = "בחרו לכמה זמן (בין 3 ל־120 ימים), או ״בלי מגבלת זמן״."; return; }
+      if (!X.pd(sv)) { err.textContent = "בחרו תאריך יציאה."; return; }
+      show(out, box, c, d, sv);
+    };
+  }
+  function show(out, box, c, d, s) {
+    const r = build(c, d, s);
+    out.innerHTML = r.h + `<div class="ar-act"><button type="button" class="ar-open">לפתוח ולשנות ב״בונים מסלול״</button><button type="button" class="ar-copy">להעתיק את המסלול</button><button type="button" class="ar-edit">לשנות משך או תאריך</button></div>`;
+    out.querySelector(".ar-open").onclick = () => { const p = document.querySelector(".ai-p"); if (p) { p.classList.remove("on"); const f = document.querySelector(".ai-fab"); if (f) f.style.display = ""; } P().openWith(r.st); };
+    out.querySelector(".ar-copy").onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText(r.t); b.textContent = "הועתק ✓"; } catch (x) { b.textContent = "לא הצלחתי להעתיק"; } };
+    out.querySelector(".ar-edit").onclick = () => form(out, box, c, d, s);
+    box.scrollTop = box.scrollHeight;
+  }
+  function run(q, out, box) {
+    if (!P() || !P().plan) { out.textContent = "בונה המסלולים עוד נטען. נסו שוב בעוד רגע."; return; }
+    const c = ctries(q), d = daysIn(q), s = dateIn(q);
+    if (c.length && d) show(out, box, c, d, s || P().defStart()); else form(out, box, c, d, s);
+  }
+  const st = document.createElement("style");
+  st.textContent = `.ai-b .ar-cs,.ai-b .ar-ds,.ai-b .ar-act{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.ai-b .ar-cs label{display:flex;align-items:center;gap:4px;border:1px solid #e3c9a6;border-radius:999px;padding:4px 10px;background:#fff;min-height:36px}
+.ai-b .ar-ds button,.ai-b .ar-act button,.ai-b .ar-go{border:1px solid #e3c9a6;background:#fff;color:#7a4a1e;border-radius:999px;padding:6px 12px;font:14px inherit;font-family:inherit;cursor:pointer;min-height:38px}
+.ai-b .ar-ds button[aria-pressed="true"]{background:#3b2716;color:#fff8ef;border-color:#3b2716}
+.ai-b .ar-go{display:block;margin-top:8px;background:#a5431a;color:#fff;border-color:#a5431a;font-weight:600}
+.ai-b .ar-dt{display:flex;align-items:center;gap:8px;margin-top:6px}.ai-b .ar-dt input{font:15px inherit;font-family:inherit;border:1px solid #e3c9a6;border-radius:10px;padding:6px 8px;background:#fff;color:#3b2716}.ai-b .ar-n{width:80px}
+.ai-b .ar-err{color:#a3302b;font-size:14px;margin-top:4px}.ai-b small{color:#8a7760;font-size:13px}`;
+  document.head.appendChild(st);
+  window.__aRoute = { match, run, build, daysIn, dateIn, ctries };
+  return "aroute";
+})();
+
+})()).slice(0,80));}catch(e){__log.push("aroute.js"+' ERR '+e);}
 try{__log.push("price.js"+': '+String(await (async()=>{
 // price level next to each recommendation (Talia 18.12.2026): green cheap, orange mid, red expensive, from the price line written in it.
 // Local prices go to shekels at rough rates; per person when the line says "for two". No price line, no mark.
