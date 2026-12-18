@@ -5236,7 +5236,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf121";
+const TAG = "uf122";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5259,7 +5259,7 @@ if (!document.getElementById("rcm-css")) {
 .rcm-hint{background:#fff;border-top:1px solid #ecd9c2;padding:8px 12px;font-size:13px;color:#5a4632}
 .rcm-off{background:#fffdf8;border-top:1px solid #ecd9c2;padding:8px 12px;font-size:13px;color:#5a4632;line-height:1.5}
 .rcm .alb{cursor:pointer}
-.rcm .alb text{font:700 13px system-ui,sans-serif;fill:#7a2a10}
+.rcm .alb text{font:700 13px system-ui,sans-serif;fill:#7a2a10;letter-spacing:0!important;word-spacing:0!important}.rcm .alb text.em{font-size:12px}
 .rcm-pop ul{margin:4px 0 0;padding:0 18px 0 0;display:flex;flex-direction:column;gap:3px}
 .rcm-pop .nt{font-size:12px;color:#8a7760;margin-top:4px}
 .rcm-src{background:#fffdf8;padding:0 12px 8px;font-size:11px;color:#8a7760}
@@ -5288,7 +5288,7 @@ function draw(box, key, cur) {
   const v = S.v[key] || (S.v[key] = { s: 1, cx: W / 2, cy: H / 2 });
   const AR = m.areas || [];
   const ar = AR.length ? `<g class="ar" pointer-events="none">${AR.map(a => `<path d="${a.d}" fill="#a5431a" fill-opacity=".07" stroke="#a5431a" stroke-opacity=".75" stroke-width="1.6" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>`).join("")}</g>` : "";
-  const als = AR.map((a, i) => `<g class="alb" data-a="${i}" data-x="${a.lx}" data-y="${a.ly}" transform="translate(${a.lx} ${a.ly})"><rect class="bg" x="-40" y="-23" width="80" height="20" rx="10" fill="#fff" fill-opacity=".92" stroke="#a5431a" stroke-opacity=".45"/><text x="0" y="-8.5" text-anchor="middle" direction="rtl">${esc(a.n)} 🛵</text><rect class="hit" x="-40" y="-30" width="80" height="34" fill="transparent"/></g>`).join("");
+  const als = AR.map((a, i) => `<g class="alb" data-a="${i}" data-x="${a.lx}" data-y="${a.ly}" transform="translate(${a.lx} ${a.ly})"><rect class="bg" x="-40" y="-23" width="80" height="20" rx="10" fill="#fff" fill-opacity=".92" stroke="#a5431a" stroke-opacity=".45"/><text class="nm" x="9" y="-8.5" text-anchor="middle" direction="rtl" style="letter-spacing:0;word-spacing:0">${esc(a.n)}</text><text class="em" x="-30" y="-8" text-anchor="middle" style="letter-spacing:0">🛵</text><rect class="hit" x="-40" y="-30" width="80" height="34" fill="transparent"/></g>`).join("");
   const wrap = document.createElement("div"); wrap.className = "rcm";
   const pins = on.map(x => { const [px, py] = P(x.id); return `<g class="pin" data-id="${esc(x.id)}" transform="translate(${px.toFixed(1)} ${py.toFixed(1)})" style="cursor:pointer"><circle r="22" fill="transparent"/><circle class="d" r="9" fill="${col(x.cat)}" stroke="#fff" stroke-width="3"/></g>`; }).join("");
   wrap.innerHTML = `<div class="rcm-box"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="מפת ההמלצות">
@@ -5338,7 +5338,7 @@ ${off.length ? `<div class="rcm-off"><b>לא על המפה (${off.length}):</b> 
     });
     const h = wrap.querySelector(".alh"); if (h) h.hidden = !hid;
   };
-  wrap.querySelectorAll("g.alb").forEach(g => { let w = 80; try { w = g.querySelector("text").getComputedTextLength() + 22; } catch (_) {} g.dataset.w = w; g.querySelectorAll("rect").forEach(r => { r.setAttribute("x", (-w / 2).toFixed(1)); r.setAttribute("width", w.toFixed(1)); }); });
+  wrap.querySelectorAll("g.alb").forEach(g => { let w = 80; try { w = g.querySelector("text.nm").getComputedTextLength() + 40; } catch (_) {} g.dataset.w = w; const em = g.querySelector("text.em"); if (em) em.setAttribute("x", (-w / 2 + 13).toFixed(1)); g.querySelectorAll("rect").forEach(r => { r.setAttribute("x", (-w / 2).toFixed(1)); r.setAttribute("width", w.toFixed(1)); }); });
   const upd = () => { apply(); fix(); };
   const ro = new ResizeObserver(upd); ro.observe(svg);
   upd();
@@ -5690,7 +5690,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf121", KEY = "gdMyLodges";
+const TAG = "uf122", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6600,7 +6600,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf121";
+const TAG = "uf122";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -9203,7 +9203,7 @@ try{__log.push("price.js"+': '+String(await (async()=>{
   window.__pl = { level, W };
   if (typeof document === "undefined") return "pl";
   if (!document.getElementById("pl-css")) { const s = document.createElement("style"); s.id = "pl-css";
-    s.textContent = ".pl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;border-radius:99px;padding:1px 9px 1px 8px;margin-inline-start:6px;vertical-align:2px;white-space:nowrap}.pl::before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}.pl-g{color:#2f6b3a;background:#e6f2e6}.pl-o{color:#a5560f;background:#fcebd6}.pl-r{color:#a3261b;background:#f9e0dc}.pl-p{color:#a3306b;background:#fbe4ef}";
+    s.textContent = "span.pl{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;border-radius:99px;padding:1px 9px 1px 8px;margin-inline-start:6px;vertical-align:2px;white-space:nowrap}span.pl::before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}.pl-g{color:#2f6b3a;background:#e6f2e6}.pl-o{color:#a5560f;background:#fcebd6}.pl-r{color:#a3261b;background:#f9e0dc}.pl-p{color:#a3306b;background:#fbe4ef}";
     document.head.appendChild(s); }
   const ctryOf = el => { const t = el.closest(".gd-country,[data-country]"); const h = (t && (t.dataset.country || "")) || ""; return /סרי|srilanka/i.test(h) ? "srilanka" : /הודו|india/i.test(h) ? "india" : ""; };
   const byId = () => { if (window.__plIdx) return window.__plIdx; const m = {}; for (const [d, L] of Object.entries(window.__RECS || {})) for (const r of L) m[r.id] = r; return (window.__plIdx = m); };
