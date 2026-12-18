@@ -1,0 +1,21 @@
+@font-face{font-family:fh;src:url(/assets/ASWH2R37.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:fb;src:url(/assets/YGLGW472.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#fdfcfb;color:#3b2716;font:16px/1.6 fb,system-ui,sans-serif}
+header.hero{background:url(/assets/25GFJUNG.webp) center/cover;padding:28px 18px 34px;text-align:center}
+header.hero a.home{display:inline-block;color:#3a2a22;font:700 15px fh,sans-serif;text-decoration:none;background:#fff8eecc;border-radius:99px;padding:4px 14px}
+h1{font:800 clamp(30px,7vw,48px)/1.15 fh,sans-serif;color:#3a2a22;margin:14px 0 6px;text-shadow:0 1px 0 #fff8}
+.sub{display:inline-block;color:#3a2a22;font-weight:700;margin:4px 0 0;background:#fff8eee6;border-radius:99px;padding:2px 14px}
+main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+h2{font:800 24px fh,sans-serif;color:#bb4f1d;margin:30px 0 10px}
+.cta{display:block;text-align:center;background:#bb4f1d;color:#fff;font:700 18px fh,sans-serif;text-decoration:none;border-radius:99px;padding:12px 18px;margin:18px 0}
+.cta:hover{background:#a5431a}
+.box{background:#fff8ee;border:2px dashed #e0b88c;border-radius:18px;padding:14px 16px;margin:12px 0}
+.box h3{font:700 19px fh,sans-serif;margin:0 0 4px;color:#3a2a22}
+.pill{display:inline-block;background:#bb4f1d;color:#fff;border-radius:99px;padding:2px 12px;font-weight:700;font-size:15px;margin:2px 0 6px}
+.tag{display:inline-block;background:#f6e3cf;color:#a5431a;border-radius:99px;padding:1px 10px;font-size:14px;margin-bottom:4px}
+.bad{background:#fdf1d8;border-radius:12px;padding:8px 12px;margin-top:8px;font-size:15px}
+.m{color:#5f544b;font-size:15px}p{margin:6px 0}a{color:#a5431a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.grid a{display:block;background:#fff8ee;border:2px dashed #e0b88c;border-radius:14px;padding:10px 12px;text-decoration:none;color:#3a2a22;font-weight:700}
+.grid a small{display:block;color:#5f544b;font-weight:400}
+footer{text-align:center;color:#5f544b;font-size:14px;padding:20px}
