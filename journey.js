@@ -340,7 +340,7 @@ ${U.map(u => `<circle class="jy-pt" data-n="${esc(u.name)}" cx="${u.p.x}" cy="${
     let h;
     if (st.before) { el.classList.add("pre"); h = `<b>✈️ עוד ${st.before === 1 ? "יום אחד" : fmtN(st.before) + " ימים"} לטיול</b><span>${fmtN(st.total)} ימים מתוכננים, מ־${esc(dmy(st.start))}</span>`; }
     else if (st.after) { el.classList.remove("pre"); h = `<b>🧳 ${fmtN(st.total)} ימים בטיול</b><span>${esc(dmy(st.start))} – ${esc(dmy(st.end))}</span>`; }
-    else { el.classList.remove("pre"); h = `<b>🌏 יום ${fmtN(st.sofar)} בטיול</b><span>מתוך ${fmtN(st.total)} ימים שמתוכננים עד עכשיו</span>`; }
+    else { el.classList.remove("pre"); h = `<b>🌏 יום ${fmtN(st.sofar)} בטיול</b>`; }
     if (el.innerHTML !== h) el.innerHTML = h;
   }
   async function statsCard() {
@@ -373,7 +373,7 @@ ${U.map(u => `<circle class="jy-pt" data-n="${esc(u.name)}" cx="${u.p.x}" cy="${
       return;
     }
     const t = (b, l) => `<div class="jy-t"><b>${b}</b><span>${l}</span></div>`;
-    const daysT = !st ? t("–", "ימים") : st.before ? t(fmtN(st.total), "ימים מתוכננים") : st.sofar < st.total ? t(`${fmtN(st.sofar)}<small> / ${fmtN(st.total)}</small>`, "ימים בטיול") : t(fmtN(st.total), "ימים בטיול");
+    const daysT = !st ? t("–", "ימים") : st.before ? t(fmtN(st.total), "ימים מתוכננים") : st.sofar < st.total ? t(fmtN(st.sofar), "ימים בטיול") : t(fmtN(st.total), "ימים בטיול");
     const mx = st && st.top.length ? st.top[0].n : 1;
     card.innerHTML = `<div class="jy-sh"><b>הטיול במספרים</b>${st ? `<small>${esc(dmy(st.start))} – ${esc(dmy(st.end))}</small>` : ""}</div>
 <div class="jy-grid">${daysT}${t(st ? fmtN(st.countries) : "–", st && st.countries === 1 ? "מדינה" : "מדינות")}${t(st ? fmtN(st.dests) : "–", st && st.dests === 1 ? "יעד" : "יעדים")}${t(st && st.km > 0 ? fmtN(Math.round(st.km / 10) * 10) : "–", "ק״מ בערך, בקו אווירי")}${t(fmtN(ents), "ימים ביומן")}${t(fmtN(pc), "תמונות")}</div>
@@ -397,7 +397,7 @@ ${st && st.top.length ? `<div class="jy-top"><p>איפה הכי הרבה זמן<
     const names = S.map(s => s.name).filter((n, i, a) => n !== a[i - 1]);
     x.fillStyle = "#fff"; x.font = "400 34px fb, sans-serif"; x.fillText(fit(x, names.join(" ← "), 940), 990, 260);
     const tiles = [
-      [st.before ? fmtN(st.total) : st.sofar < st.total ? `${fmtN(st.sofar)} / ${fmtN(st.total)}` : fmtN(st.total), st.before ? "ימים מתוכננים" : "ימים בטיול"],
+      [st.before ? fmtN(st.total) : st.sofar < st.total ? fmtN(st.sofar) : fmtN(st.total), st.before ? "ימים מתוכננים" : "ימים בטיול"],
       [fmtN(st.countries), st.countries === 1 ? "מדינה" : "מדינות"], [fmtN(st.dests), st.dests === 1 ? "יעד" : "יעדים"],
       [st.km > 0 ? "כ־" + fmtN(Math.round(st.km / 10) * 10) : "–", "ק״מ בקו אווירי"], [fmtN(C3.ents || 0), "ימים ביומן"], [fmtN(C3.pc || 0), "תמונות"]];
     tiles.forEach(([b, l], i) => {
