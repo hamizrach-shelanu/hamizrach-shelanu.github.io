@@ -5225,7 +5225,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf115";
+const TAG = "uf116";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5665,7 +5665,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf115", KEY = "gdMyLodges";
+const TAG = "uf116", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6573,7 +6573,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf115";
+const TAG = "uf116";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -7515,7 +7515,7 @@ html[data-view=trip] #mytrip{margin-top:4px}
 #mytrip .mt-quick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 12px}
 #mytrip .mt-quick button{min-height:62px;border-radius:14px;border:1px solid #ecd9c2;background:#fff;color:#3b2716;font:inherit;font-size:13.5px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;padding:6px 2px}
 #mytrip .mt-quick button b{font-size:21px;line-height:1}
-#mytrip .mt-quick button.add{background:#a5431a;border-color:#a5431a;color:#fff}
+#mytrip .mt-quick button.add{grid-column:1/-1;flex-direction:row;min-height:48px;gap:8px;background:#a5431a;border-color:#a5431a;color:#fff}
 #mytrip .mt-quick button[aria-expanded=true]{box-shadow:inset 0 0 0 2px #7d3213}
 #mytrip .mt-addp{margin:0 0 14px;padding:12px;border-radius:14px;background:#fff;border:1.5px dashed #d9b48a}
 #mytrip .mt-addp>p{margin:0 0 8px;font-weight:700;color:#3b2716}
@@ -7620,6 +7620,8 @@ const icURL = k => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='ht
 
 // ---------- the drawn icons (she chose option 1, the plain thin line, 16.12.2026: "יותר עדין") instead of emoji ----------
 const IC = {
+  pin: '<path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
+  atm: '<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v.01M17.5 14.5v.01"/>',
   book: '<path d="M3 5.5C5.5 4.5 8.5 4.5 12 6.5c3.5-2 6.5-2 9-1v13c-2.5-1-5.5-1-9 1-3.5-2-6.5-2-9-1z"/><path d="M12 6.5v13"/>',
   bag: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M8 7v13M16 7v13"/>',
   compass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
@@ -7718,7 +7720,7 @@ function build() {
     const h2 = my.querySelector(":scope>h2"), lead = my.querySelector(":scope>p.my-lead");
     if (lead) lead.textContent = "ההזמנות, התאריכים והכלים לטיול, במקום אחד. הכול נשמר רק בטלפון הזה.";
     const box = document.createElement("div"); box.className = "mt-box";
-    box.innerHTML = `<div class="mt-quick"><button type="button" data-q="sos"><b>${gi("sos")}</b>חירום</button><button type="button" data-q="conv"><b>${gi("coin")}</b>מטבע</button><button type="button" data-q="lang"><b>${gi("talk")}</b>משפטים</button><button type="button" data-q="jrnl"><b>${gi("jrnl")}</b>יומן</button><button type="button" data-q="exp"><b>${gi("receipt")}</b>מי שילם מה</button><button type="button" class="add" data-q="add" aria-expanded="false"><b>${gi("plus")}</b>להוסיף</button></div>
+    box.innerHTML = `<div class="mt-quick"><button type="button" data-q="sos"><b>${gi("sos")}</b>חירום</button><button type="button" data-q="conv"><b>${gi("coin")}</b>מטבע</button><button type="button" data-q="lang"><b>${gi("talk")}</b>משפטים</button><button type="button" data-q="jrnl"><b>${gi("jrnl")}</b>יומן</button><button type="button" data-q="exp"><b>${gi("receipt")}</b>מי שילם מה</button><button type="button" data-q="svc"><b>${gi("pin")}</b>לידי</button><button type="button" class="add" data-q="add" aria-expanded="false"><b>${gi("plus")}</b>להוסיף</button></div>
 <div class="mt-addp" hidden><p>מה מוסיפים?</p><div class="mt-adds"></div></div>
 <nav class="mt-sub" role="tablist" aria-label="חלקי הטיול">${SUBS.map(([k, i, l]) => `<button type="button" role="tab" data-s="${k}" aria-selected="false"><i aria-hidden="true">${gi(i)}</i>${l}<span class="n" hidden></span></button>`).join("")}</nav>
 ${SUBS.map(([k]) => `<div class="mt-pane" data-p="${k}" role="tabpanel"></div>`).join("")}`;
@@ -7728,6 +7730,7 @@ ${SUBS.map(([k]) => `<div class="mt-pane" data-p="${k}" role="tabpanel"></div>`)
       const s = e.target.closest(".mt-sub button[data-s]"); if (s) { setSub(s.dataset.s); return; }
       const q = e.target.closest(".mt-quick button[data-q]"); if (!q) return;
       if (q.dataset.q === "add") { const p = box.querySelector(".mt-addp"); p.hidden = !p.hidden; q.setAttribute("aria-expanded", String(!p.hidden)); if (!p.hidden) p.scrollIntoView({ behavior: "smooth", block: "nearest" }); return; }
+      if (q.dataset.q === "svc") { window.__svc && window.__svc.open(); return; }
       if (q.dataset.q === "jrnl" || q.dataset.q === "exp") { const k = q.dataset.q === "jrnl" ? "journal" : "expenses", N = window.__navA; if (N && N[k]) N[k](); else { const el = k === "expenses" ? document.getElementById("expenses") : secByTitle(/לכתוב את הטיול|יומן/); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
       const d = document.getElementById("my-up-" + q.dataset.q); if (!d) return;
       setSub("tools"); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -8542,7 +8545,7 @@ function panelHTML() {
 ${cur && parts.length ? `<div class="nv-sub"><p>ב${cur}:</p><div class="nv-c">${parts.map(([k, t]) => chip("part", k, t, "sub")).join("")}</div></div>` : ""}</div>
 <div class="nv-g"><h3>לפני הנסיעה</h3><div class="nv-c">${chip("bt", "visa", "ויזה וטיסה")}${chip("bt", "health", "בריאות וביטוח")}${chip("bt", "cost", "כמה זה עולה")}${chip("bt", "pack", "מה לארוז")}</div></div>
 <div class="nv-g"><h3>הטיול שלכם</h3><div class="nv-c">${chip("trip", "route", "המסלול וההזמנות")}${window.__docs ? chip("docs", "", "מסמכים וקבלות") : ""}${chip("trip", "favs", "שמורים ⭐")}${chip("trip", "todo", "לשים לב")}${chip("trip", "tools", "כלים")}${chip("quick", "add", "➕ להוסיף הזמנה")}${chip("quick", "sos", "חירום")}${chip("quick", "conv", "מטבע")}${chip("quick", "lang", "משפטים")}</div></div>
-<div class="nv-g"><h3>בדרך</h3><div class="nv-c">${window.__near ? chip("near", "", "📍 מה לידי עכשיו") : ""}${window.__svc ? chip("svc", "", "🏧 כספומט, מכבסה ועוד לידי") : ""}${chip("journal", "", "יומן")}${chip("book", "", "📖 ספר הטיול")}${chip("expenses", "", "מי שילם מה")}${chip("people", "", "מי שהכרנו")}${$(".ai-fab") ? chip("ai", "", "שאלו את העוזר") : ""}</div></div>`;
+<div class="nv-g"><h3>בדרך</h3><div class="nv-c">${window.__svc ? chip("svc", "", "📍 לידי: המלצות, כספומט, מכבסה ועוד") : window.__near ? chip("near", "", "📍 מה לידי עכשיו") : ""}${chip("journal", "", "יומן")}${chip("book", "", "📖 ספר הטיול")}${chip("expenses", "", "מי שילם מה")}${chip("people", "", "מי שהכרנו")}${$(".ai-fab") ? chip("ai", "", "שאלו את העוזר") : ""}</div></div>`;
 }
 let ov = null, btn = null;
 function close(back) { if (!ov) return; ov.remove(); ov = null; if (btn) { btn.setAttribute("aria-expanded", "false"); if (back) btn.focus(); } }
@@ -8825,23 +8828,32 @@ try{__log.push("svc.js"+': '+String(await (async()=>{
 .sv-ic svg,.sv-ci svg,.sv-ii svg{overflow:visible}.sv-ic svg{width:20px;height:20px}.sv-ic svg *,.sv-ci svg *,.sv-ii svg *{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .sv-ci,.sv-ii{display:inline-flex;vertical-align:-3px;margin-inline-end:5px}.sv-ci svg,.sv-ii svg{width:17px;height:17px}
 .sv-it{grid-template-columns:auto minmax(0,1fr);column-gap:10px}.sv-it>.sv-row{grid-row:1/span 5;align-self:start}.sv-it>*:not(.sv-row){grid-column:2}
-.sv-h{display:flex;align-items:center}
+.sv-h{display:flex;align-items:center}.sv-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:#f3e6d6;border-radius:14px;margin:4px 0 10px}.sv-seg button{border:0;background:transparent;border-radius:11px;padding:9px 6px;font:inherit;font-size:15px;font-weight:600;color:#7a2a10;cursor:pointer}.sv-seg button[aria-pressed=true]{background:#fff;box-shadow:0 1px 4px #0002}.sv-mrecs .sv-cats,.sv-mrecs .sv-park{display:none}.sv-cat{font-size:12px;color:#7b6852;font-weight:400}.sv-h.sv-on{color:#2f6b3a;font-weight:600}.sv-h.sv-off{color:#a3302b;font-weight:600}.sv-h.sv-unk{color:#9a8a76}
 .sv-park{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;padding:12px;border:1px dashed #d9b48a;border-radius:14px;background:#fff6e8}.sv-park>div{display:grid;gap:3px;min-width:0}.sv-park small{font-size:13px;color:#7b6852}
 .sv-pb{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.sv-pb .sv-nav{margin:0;font:inherit;font-size:14px;cursor:pointer}.sv-msg{font-size:14px;color:#5a4632;margin:8px 0}.sv-note{font-size:12px;color:#7b6852;margin:12px 0 0;line-height:1.5}.sv-note a{color:#7b6852}`;
     document.head.appendChild(s);
   }
   let here = null, ov = null, cat = "seven", shown = 3, cache = {}, cc = "";
-  const EPS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
-  const query = (c, r) => `[out:json][timeout:20];is_in(${here.la},${here.lo})->.a;area.a["admin_level"="2"]["ISO3166-1"];out tags;(${c.q.map(f => `${f}(around:${r},${here.la},${here.lo});`).join("")});out center tags 80;`;
-  const fetchOP = async q => { let err; for (const u of EPS) { try { const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 25000);
-        const r = await fetch(u, { method: "POST", body: "data=" + encodeURIComponent(q), headers: { "Content-Type": "application/x-www-form-urlencoded" }, signal: ctl.signal }); clearTimeout(tm);
-        if (r.ok) return await r.json(); err = new Error("HTTP " + r.status); } catch (e) { err = e; } } throw err; };
+  // several public Overpass servers, asked at the same time; the first good answer wins (18.12.2026: one server alone timed out on the phone)
+  const EPS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass.kumi.systems/api/interpreter"];
+  // country from the nearest reference town (no heavy "is_in" query on the server); only used for the ATM fee table
+  const REF = { TH: [[13.75, 100.5], [18.79, 98.98], [7.88, 98.39], [9.5, 100.0], [10.1, 99.83], [17.4, 102.8], [19.36, 98.44], [15.24, 104.85]], LA: [[17.97, 102.6], [19.89, 102.13], [18.92, 102.45], [20.7, 102.67], [15.12, 105.8], [17.4, 104.8], [20.95, 101.4], [14.0, 105.92]],
+    VN: [[21.03, 105.85], [20.25, 105.97], [20.66, 105.06], [22.34, 103.84], [22.82, 104.98], [16.46, 107.59], [15.88, 108.33], [10.78, 106.7], [10.03, 105.78], [10.2, 103.96]], KH: [[11.56, 104.92], [13.36, 103.86], [10.6, 104.18], [10.7, 103.25]],
+    PH: [[14.6, 121.0], [11.2, 119.4], [12.0, 120.2], [11.97, 121.92], [10.3, 123.9]], LK: [[6.93, 79.85], [7.29, 80.63], [6.87, 81.05], [5.95, 80.45], [6.03, 80.22]],
+    IN: [[28.6, 77.2], [30.1, 78.3], [26.49, 74.55], [24.58, 73.68], [25.3, 83.0], [15.6, 73.74], [15.01, 74.02], [14.55, 74.32], [15.33, 76.46], [8.73, 76.71], [32.24, 77.19], [32.0, 77.31], [32.25, 76.32], [32.05, 76.71]],
+    JP: [[35.68, 139.7], [35.23, 139.1], [35.5, 138.76], [36.14, 137.25], [35.0, 135.77], [34.68, 135.82], [34.69, 135.5], [43.06, 141.35], [26.2, 127.68]] };
+  const ccOf = (la, lo) => { let best = "", bd = 1e9; for (const k in REF) for (const [a, b] of REF[k]) { const d = km(la, lo, a, b); if (d < bd) { bd = d; best = k; } } return bd < 600 ? best : ""; };
+  const query = (c, r) => `[out:json][timeout:12];(${c.q.map(f => `${f}(around:${r},${here.la},${here.lo});`).join("")});out center tags 60;`;
+  const one = (u, q, ctl) => fetch(u, { method: "POST", body: "data=" + encodeURIComponent(q), headers: { "Content-Type": "application/x-www-form-urlencoded" }, signal: ctl.signal })
+    .then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))).then(j => j && Array.isArray(j.elements) ? j : Promise.reject(new Error("bad")));
+  const fetchOP = q => { const ctls = EPS.map(() => new AbortController()), tm = setTimeout(() => ctls.forEach(c => c.abort()), 16000);
+    return Promise.any(EPS.map((u, i) => one(u, q, ctls[i]))).then(j => { clearTimeout(tm); ctls.forEach(c => c.abort()); return j; }, e => { clearTimeout(tm); throw e; }); };
   const load = async c => {
     const key = c.k + "|" + here.la.toFixed(3) + "," + here.lo.toFixed(3); if (cache[key]) return cache[key];
     let items = [];
-    for (const r of [1500, 5000]) {
+    cc = ccOf(here.la, here.lo) || cc;
+    for (const r of [2000, 6000]) {
       const j = await fetchOP(query(c, r));
-      const area = (j.elements || []).find(e => e.type === "area"); if (area) cc = (area.tags || {})["ISO3166-1"] || cc;
       const seen = new Set();
       items = (j.elements || []).filter(e => e.type !== "area").map(e => { const la = e.lat ?? e.center?.lat, lo = e.lon ?? e.center?.lon; return la == null ? null : { la, lo, t: e.tags || {}, k: km(here.la, here.lo, la, lo) }; })
         .filter(Boolean).filter(x => { const s = x.la.toFixed(4) + x.lo.toFixed(4); if (seen.has(s)) return false; seen.add(s); return true; }).sort((a, b) => a.k - b.k);
@@ -8849,8 +8861,33 @@ try{__log.push("svc.js"+': '+String(await (async()=>{
     }
     return (cache[key] = items);
   };
+  // "פתוח עכשיו / סגור" from OSM opening_hours (common formats only; anything else shows the hours as written)
+  const DAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
+  const ohNow = (oh, d = new Date()) => {
+    if (!oh) return null; oh = String(oh).trim(); if (/^24\/7$/.test(oh)) return { open: true, txt: "פתוח 24 שעות" };
+    const day = d.getDay(), mins = d.getHours() * 60 + d.getMinutes(); let state = null, until = "", allDays = true;
+    const dayIn = (spec, dd) => spec.split(",").some(p => { const m = p.trim().match(/^(Mo|Tu|We|Th|Fr|Sa|Su)(?:-(Mo|Tu|We|Th|Fr|Sa|Su))?$/); if (!m) throw 0; const a = DAYS.indexOf(m[1]), b = m[2] ? DAYS.indexOf(m[2]) : a; return a <= b ? dd >= a && dd <= b : dd >= a || dd <= b; });
+    const tm = t => { const m = t.match(/^(\d{1,2}):(\d{2})$/); if (!m) throw 0; return +m[1] * 60 + +m[2]; };
+    try {
+      for (let rule of oh.split(";")) { rule = rule.trim(); if (!rule || /^PH\b/.test(rule)) continue;
+        let m = rule.match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?,?)+)\s+(.+)$/), days = null, times = rule;
+        if (m) { days = m[1]; times = m[2]; } else allDays = false;
+        const todayHit = !days || dayIn(days, day), yHit = !days || dayIn(days, (day + 6) % 7);
+        if (/^off$|^closed$/i.test(times)) { if (todayHit) { state = false; until = ""; } continue; }
+        if (times === "24/7" || times === "00:00-24:00") { if (todayHit) { state = true; until = ""; } continue; }
+        let hit = false, u = "";
+        for (const r of times.split(",")) { const [a0, b0] = r.trim().split("-"); const a = tm(a0), b = tm(b0 === "24:00" ? "24:00" : b0);
+          if (b > a) { if (todayHit && mins >= a && mins < b) { hit = true; u = b0; } }
+          else { if ((todayHit && mins >= a) || (yHit && mins < b)) { hit = true; u = b0; } } }
+        if (todayHit || (yHit && hit)) { state = hit; until = u; }
+      }
+    } catch (e) { return null; }
+    if (state == null) { if (!allDays) return null; state = false; }
+    return state ? { open: true, txt: until && until !== "24:00" ? `פתוח עכשיו · עד ${until}` : "פתוח עכשיו" } : { open: false, txt: "סגור עכשיו" };
+  };
   const nm = (x, c) => x.t["name:he"] || x.t.name || x.t["name:en"] || x.t.brand || x.t.operator || c.t;
   const gm = c => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.g + (here ? ` near ${here.la.toFixed(4)},${here.lo.toFixed(4)}` : " near me"))}`;
+  const gplace = (x, c) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((x.t.name || x.t["name:en"] || x.t.brand || c.g) + " " + x.la.toFixed(5) + "," + x.lo.toFixed(5))}`;
   const nav = x => `https://www.google.com/maps/dir/?api=1&destination=${x.la.toFixed(6)},${x.lo.toFixed(6)}&travelmode=walking`;
   const $ = s => ov && ov.querySelector(s);
   const body = () => $(".sv-body");
@@ -8866,11 +8903,11 @@ try{__log.push("svc.js"+': '+String(await (async()=>{
       if (cand.length >= 2 && new Set(cand.map(x => x.fee.n)).size > 1) { best = cand.slice().sort((a, b) => a.fee.n - b.fee.n || a.k - b.k)[0]; if (!top.includes(best)) top.push(best); }
     }
     const li = x => `<li class="sv-it${x === best ? " best" : ""}">${ic(cat, "sv-ic sv-row")}<span class="sv-n"><bdi>${esc(nm(x, c))}</bdi>${x === best ? '<span class="sv-tag">העמלה הכי נמוכה בסביבה</span>' : ""}</span>
-<span class="sv-d">${dist(x.k)} · ${how(x.k)}</span>${x.t.opening_hours ? `<span class="sv-h">${ic("clock", "sv-ii")}<span dir="ltr">${esc(x.t.opening_hours)}</span></span>` : ""}
+<span class="sv-d">${dist(x.k)} · ${how(x.k)}</span>${(() => { const o = ohNow(x.t.opening_hours); return o ? `<span class="sv-h sv-${o.open ? "on" : "off"}">${ic("clock", "sv-ii")}${o.txt}</span>` : x.t.opening_hours ? `<span class="sv-h">${ic("clock", "sv-ii")}<span dir="ltr">${esc(x.t.opening_hours)}</span></span>` : `<span class="sv-h sv-unk">${ic("clock", "sv-ii")}שעות לא ידועות</span>`; })()}
 ${x.fee ? `<span class="sv-fee">עמלת הכספומט לכרטיס מחו״ל: <b>${esc(x.fee.txt)}</b></span>` : cat === "atm" && cc !== "IN" ? '<span class="sv-fee">עמלה: לא ידועה לנו, תופיע במסך</span>' : ""}
-<a class="sv-nav" href="${nav(x)}" target="_blank" rel="noopener noreferrer">${ic("nav", "sv-ii")}ניווט</a></li>`;
+<span class="sv-pb"><a class="sv-nav" href="${nav(x)}" target="_blank" rel="noopener noreferrer">${ic("nav", "sv-ii")}ניווט</a><a class="sv-nav sv-gr" href="${gplace(x, c)}" target="_blank" rel="noopener noreferrer">${ic("search", "sv-ii")}דירוג וביקורות בגוגל</a></span></li>`;
     body().innerHTML = (items.length ? `<p class="sv-msg">${items.length > 1 ? `${Math.min(shown, items.length)} הכי קרובים אליכם${best && !items.slice(0, shown).includes(best) ? ", ועוד אחד עם עמלה נמוכה יותר" : ""}:` : "הכי קרוב אליכם:"}</p><ul class="sv-list">${top.map(li).join("")}</ul>
-${items.length > shown ? `<button type="button" class="sv-more">${items.length - shown === 1 ? "עוד אחד קרוב" : `עוד ${Math.min(5, items.length - shown)} קרובים`}</button> ` : ""}` : `<p class="sv-msg">לא מצאנו <bdi>${esc(c.t)}</bdi> עד 5 ק״מ מכם במפה הפתוחה. אפשר לחפש גם בגוגל מפות:</p>`)
+${items.length > shown ? `<button type="button" class="sv-more">${items.length - shown === 1 ? "עוד אחד קרוב" : `עוד ${Math.min(5, items.length - shown)} קרובים`}</button> ` : ""}` : `<p class="sv-msg">לא מצאנו <bdi>${esc(c.t)}</bdi> עד 6 ק״מ מכם במפה הפתוחה. אפשר לחפש גם בגוגל מפות:</p>`)
       + `<a class="sv-gm" href="${gm(c)}" target="_blank" rel="noopener noreferrer">${ic("search", "sv-ii")}לחפש <bdi>${esc(c.t)}</bdi> בגוגל מפות</a>`
       + (cat === "atm" ? `<p class="sv-note">${ic("bulb", "sv-ii")}העמלה היא של הכספומט בלבד. הבנק או חברת האשראי שלכם בארץ גובים בנוסף. הסכום הקובע מופיע במסך לפני האישור. כשהמכשיר מציע להמיר לשקלים, לבחור חיוב במטבע המקומי, זה כמעט תמיד זול יותר. עמלה קבועה? משיכה אחת גדולה עדיפה על כמה קטנות.<br>${SRC}${cc === "IN" ? "<br>בהודו לא מצאנו מקור אמין לעמלות לפי בנק." : ""}</p>` : "");
     const m = $(".sv-more"); if (m) m.onclick = () => { shown += 5; render(items); };
@@ -8885,7 +8922,7 @@ ${items.length > shown ? `<button type="button" class="sv-more">${items.length -
   const locate = () => {
     if (!navigator.geolocation) { body().innerHTML = '<p class="sv-msg">הדפדפן לא מאפשר מיקום.</p>'; return; }
     body().innerHTML = '<p class="sv-msg">מאתרים את המיקום שלכם…</p>';
-    navigator.geolocation.getCurrentPosition(p => { here = { la: p.coords.latitude, lo: p.coords.longitude }; cache = {}; if (ov) { run(); paintPark(); } },
+    navigator.geolocation.getCurrentPosition(p => { here = { la: p.coords.latitude, lo: p.coords.longitude }; cache = {}; if (ov) { show(); paintPark(); } },
       () => { if (ov) body().innerHTML = '<p class="sv-msg">לא קיבלנו הרשאת מיקום. אפשר לאשר בהגדרות הדפדפן ולנסות שוב.</p><button type="button" class="sv-go sv-loc">' + ic("pin", "sv-ii") + 'לנסות שוב</button>'; const b = $(".sv-loc"); if (b) b.onclick = locate; },
       { enableHighAccuracy: true, timeout: 15000, maximumAge: 120000 });
   };
@@ -8903,22 +8940,41 @@ ${items.length > shown ? `<button type="button" class="sv-more">${items.length -
       navigator.geolocation.getCurrentPosition(p => { here = { la: p.coords.latitude, lo: p.coords.longitude }; try { localStorage.setItem(PK, JSON.stringify({ la: here.la, lo: here.lo, t: Date.now() })); } catch (e) {} paintPark(); },
         () => { m.textContent = "לא קיבלנו הרשאת מיקום."; }, { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }); };
     const d = el.querySelector(".sv-pdel"); if (d) d.onclick = () => { try { localStorage.removeItem(PK); } catch (e) {} paintPark(); }; };
+  // "לידי" (Talia 18.12.2026: one tile, like Easy): two tabs, the guide's recommendations near you, and services from the open map
+  let md = "recs";
+  const paintRecs = () => {
+    const X = (window.__near && window.__near.XY) || {}, R = window.__RECS || {}, out = [];
+    for (const [d, ls] of Object.entries(R)) for (const x of ls || []) { const p = X[x.id]; if (p) { const k = km(here.la, here.lo, p[0], p[1]); if (k <= 25) out.push({ x, d, k, la: p[0], lo: p[1] }); } }
+    out.sort((a, b) => a.k - b.k);
+    const top = out.slice(0, shown + 5);
+    body().innerHTML = top.length ? `<p class="sv-msg">ההמלצות מהמדריך שהכי קרובות אליכם:</p><ul class="sv-list">${top.map(({ x, k, la, lo }) => `<li class="sv-it">${ic("pin", "sv-ic sv-row")}<span class="sv-n"><bdi>${esc(x.n)}</bdi> <small class="sv-cat">${esc(x.cat || "")}</small></span>
+<span class="sv-d">${dist(k)} · ${how(k)}</span><span class="sv-pb"><a class="sv-nav" href="${nav({ la, lo })}" target="_blank" rel="noopener noreferrer">${ic("nav", "sv-ii")}ניווט</a><a class="sv-nav sv-gr" href="${esc(x.u || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.n + " " + la + "," + lo)}`)}" target="_blank" rel="noopener noreferrer">${ic("search", "sv-ii")}דירוג וביקורות בגוגל</a></span></li>`).join("")}</ul>
+${out.length > top.length ? `<button type="button" class="sv-more sv-rmore">עוד המלצות קרובות</button> ` : ""}<button type="button" class="sv-more sv-rall">כל ההמלצות של היעד, לפי מרחק</button>`
+      : `<p class="sv-msg">אין המלצות מהמדריך עד 25 ק״מ מכם. אפשר לעבור ל"שירותים" למטה, או לראות את ההמלצות של היעד הכי קרוב:</p><button type="button" class="sv-more sv-rall">ליעד הכי קרוב במדריך</button>`;
+    const m = $(".sv-rmore"); if (m) m.onclick = () => { shown += 5; paintRecs(); };
+    const a = $(".sv-rall"); if (a) a.onclick = () => { close(); window.__near && window.__near.nearMe(); };
+  };
+  const show = () => { if (!here) return; md === "recs" ? paintRecs() : run(); };
+  const paintMode = () => { ov.querySelectorAll(".sv-seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.m === md)));
+    ov.classList.toggle("sv-mrecs", md === "recs"); $(".sv-p").textContent = md === "recs" ? "מסעדות, בתי קפה ואטרקציות מהמדריך, לפי המרחק מכם." : "מה צריך? בוחרים, ונראה את 3 המקומות הכי קרובים אליכם."; };
   const close = () => { if (!ov) return; ov.remove(); ov = null; document.removeEventListener("keydown", onKey); };
   const onKey = e => { if (e.key === "Escape") close(); };
   const open = k => {
-    if (k && CATS.some(c => c.k === k)) cat = k;
+    if (k && CATS.some(c => c.k === k)) { cat = k; md = "svc"; } else md = k === "svc" ? "svc" : "recs";
     close(); shown = 3;
     ov = document.createElement("div"); ov.className = "sv-ov";
-    ov.innerHTML = `<div class="sv-sh" role="dialog" aria-modal="true" aria-label="שירותים לידי"><div class="sv-hd"><b>${ic("pin", "sv-ii")}שירותים לידי</b><button type="button" class="sv-x">סגירה ✕</button></div>
+    ov.innerHTML = `<div class="sv-sh" role="dialog" aria-modal="true" aria-label="לידי"><div class="sv-hd"><b>${ic("pin", "sv-ii")}לידי</b><button type="button" class="sv-x">סגירה ✕</button></div>
+<div class="sv-seg" role="group" aria-label="מה לראות"><button type="button" data-m="recs">המלצות</button><button type="button" data-m="svc">שירותים</button></div>
 <p class="sv-p">מה צריך? בוחרים, ונראה את 3 המקומות הכי קרובים אליכם.</p><div class="sv-cats"></div><div class="sv-body"></div><div class="sv-park"></div>
 <p class="sv-note">${ic("lock", "sv-ii")}המיקום נשלח רק לשרת המפה הפתוחה (OpenStreetMap) כדי למצוא מקומות, ולא נשמר אצלנו. מקומות: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">תורמי OpenStreetMap</a>. המפה הפתוחה לא שלמה בכל מקום, ולכן יש גם חיפוש בגוגל מפות.</p></div>`;
-    document.body.appendChild(ov); paintCats();
+    document.body.appendChild(ov); paintCats(); paintMode();
     ov.addEventListener("click", e => { if (e.target === ov || e.target.closest(".sv-x")) return close();
+      const sg = e.target.closest(".sv-seg button"); if (sg) { md = sg.dataset.m; shown = 3; paintMode(); !live() ? paintOff() : show(); return; }
       const b = e.target.closest(".sv-cats button"); if (b) { cat = b.dataset.k; shown = 3; paintCats(); !live() ? paintOff() : here ? run() : null; } });
     document.addEventListener("keydown", onKey);
     if (!live()) { $(".sv-park").remove(); return paintOff(); }
     paintPark();
-    if (here) run(); else { body().innerHTML = `<button type="button" class="sv-go sv-loc">${ic("pin", "sv-ii")}לאתר את המיקום שלי</button>`; $(".sv-loc").onclick = locate; }
+    if (here) show(); else { body().innerHTML = `<button type="button" class="sv-go sv-loc">${ic("pin", "sv-ii")}לאתר את המיקום שלי</button>`; $(".sv-loc").onclick = locate; }
     $(".sv-x").focus();
   };
   // for the assistant ("איזה 7-11 הכי קרוב אליי"): which place the question asks for, and the nearest ones
