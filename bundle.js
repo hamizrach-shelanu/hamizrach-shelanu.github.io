@@ -3539,7 +3539,7 @@ if (!document.getElementById("my-css2")) {
 .my-air-f{background:#fff;border-radius:10px;padding:10px 12px;margin:0 0 8px}.my-air-f>b{display:block}.my-air-f>small{color:#6b625a}
 .my-air-codes{display:flex;flex-direction:column;gap:2px;margin:6px 0;font-size:14px}.my-air-docs{display:flex;gap:8px;flex-wrap:wrap}
 .my-air-docs a{background:#2c7a74;color:#fff!important;border-radius:99px;padding:7px 14px;font-weight:700;text-decoration:none}.my-air-docs span{color:#6b625a;font-size:14px}
-.my-inbox{margin:0 0 12px;background:#fbefe4;border:1px solid #e6cfb2;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}.my-inbox>summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}.my-inbox>summary::-webkit-details-marker{display:none}.my-inbox>summary b{color:#7a2a10;font-size:17px}.my-inbox>summary b::after{content:" ▾";font-size:13px}.my-inbox[open]>summary b::after{content:" ▴"}.my-inbox>span{font-size:14px;color:#6b625a}.my-inbox .my-qshot{align-self:flex-start}.my-qshot{display:inline-block;white-space:nowrap;width:max-content;max-width:100%}.my-inbox>span{display:block}.my-inbox .my-qshot{margin-top:10px}.gd-dest-head{flex-wrap:nowrap!important;align-items:center}.gd-dest-head>h3{flex:1 0 auto!important}.gd-dest-head .gd-nights{min-width:0;flex:0 1 auto;text-align:center}
+.my-inbox{margin:0 0 12px;background:#fbefe4;border:1px solid #e6cfb2;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}.my-inbox>summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px}.my-inbox>summary::-webkit-details-marker{display:none}.my-inbox>summary b{color:#7a2a10;font-size:17px}.my-inbox>summary b::after{content:" ▾";font-size:13px}.my-inbox[open]>summary b::after{content:" ▴"}.my-inbox>span{font-size:14px;color:#6b625a}.my-inbox .my-qshot{align-self:flex-start}.my-qshot{display:inline-block;white-space:nowrap;width:max-content;max-width:100%}.my-inbox>span{display:block}.my-inbox .my-qshot{margin-top:10px}.gd-dest-head{flex-wrap:nowrap!important;align-items:center}.gd-dest-head>h3{flex:1 0 auto!important}.gd-dest-head .gd-nights{min-width:0;flex:0 0 auto;text-align:center;white-space:nowrap}
 .my-in-line{margin:0;background:#fff;border-radius:10px;padding:8px 10px;font-size:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.my-in-move{font:inherit;font-size:14px;border:1px solid #d9b48a;border-radius:8px;padding:4px 6px;background:#fffaf3}
 .my-air-note{font-size:13.5px;color:#6b625a;margin:0 0 8px}.my-air-slots{display:flex;flex-direction:column;gap:8px;margin:0 0 6px}
 .my-air-slot{background:#fff;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}.my-air-slot>small{color:#6b625a;font-size:13.5px}
@@ -4332,7 +4332,8 @@ ${addHtml()}
   document.querySelectorAll(".gd-dest.my-has").forEach(d => {
     d.querySelectorAll("details").forEach(x => { if (/^כמה לילות כאן/.test(x.querySelector("summary")?.textContent.trim() || "") && !x.hidden) x.hidden = true; });
     const pill = d.querySelector(".gd-dest-head .gd-nights"), name = d.querySelector(".gd-dest-head h3")?.textContent.trim();
-    const t = B.filter(b => b.dest === name && b.from).map(b => `${fmt(b.from)}–${fmt(b.to)} · ${nights(b) === 1 ? "לילה אחד" : nights(b) + " לילות"}`).join(" + ");
+    const seen = new Set(), n = B.filter(b => b.dest === name && b.from && nights(b) > 0 && !seen.has(b.from + b.to) && seen.add(b.from + b.to)).reduce((a, b) => a + nights(b), 0);
+    const t = n ? (n === 1 ? "לילה אחד" : n + " לילות") : "";
     if (pill && t && pill.textContent !== t) pill.textContent = t;
   });
   document.querySelectorAll(".gd-dest").forEach(d => {
@@ -5236,7 +5237,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf122";
+const TAG = "uf125";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5690,7 +5691,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf122", KEY = "gdMyLodges";
+const TAG = "uf125", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6600,7 +6601,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf122";
+const TAG = "uf125";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -7150,7 +7151,7 @@ function applyDest(dd) {
   // head chips
   let hc = head.querySelector(".hm2-hd"); if (!hc) { hc = document.createElement("span"); hc.className = "hm2-hd"; head.appendChild(hc); }
   const bt = bookedTitle(dest), fc = favCount(dest);
-  const hh = (dd2 ? `<span class="hm2-chip">📅 ${fd(pd(dd2.in))}–${fd(pd(dd2.out))}</span>` : "") + (bt ? `<span class="hm2-chip ok">✅ יש לינה</span>` : fc ? `<span class="hm2-chip">⭐ ${fc === 1 ? "מועדפת אחת" : fc + " מועדפות"}</span>` : "");
+  const hh = dd2 && bt ? `<span class="hm2-chip ok" title="יש לינה">✅ ${fd(pd(dd2.in))}–${fd(pd(dd2.out))}</span>` : (dd2 ? `<span class="hm2-chip">📅 ${fd(pd(dd2.in))}–${fd(pd(dd2.out))}</span>` : "") + (bt ? `<span class="hm2-chip ok">✅ יש לינה</span>` : fc ? `<span class="hm2-chip">⭐ ${fc === 1 ? "מועדפת אחת" : fc + " מועדפות"}</span>` : "");
   if (hc.dataset.h !== hh) { hc.dataset.h = hh; hc.innerHTML = hh; }
   // notes from later features
   const nb = ctl.querySelector(".hm2-notes");
@@ -7242,6 +7243,7 @@ function favHTML() {
     return `<p class="hm2-h">${esc(d)}${c ? ` <small>(${esc(c)})</small>` : ""}${dd ? ` · <small>${esc(fd(pd(dd.in)) + "–" + fd(pd(dd.out)))}</small>` : ""}</p><ul class="hm2-l">${by.get(d).filter(x => !isR(x)).sort((a, b) => (b[1].bk || 0) - (a[1].bk || 0)).concat(by.get(d).filter(isR)).map(([k, v]) => v.r ? `<li class="rec"><b>⭐ ${esc(v.n)}</b><span>${esc(v.cat || "המלצה")}</span><span class="hm2-fa"><button type="button" class="hm2-btn p" data-fa="gor" data-d="${esc(d)}" data-id="${esc(v.id || "")}" data-c="${esc(c)}">להמלצה</button><button type="button" class="hm2-btn" data-fa="rm" data-k="${esc(k)}" aria-label="להסיר את ${esc(v.n)} מהמועדפים">להסיר ⭐</button></span></li>` : `<li class="${v.bk ? "ok" : ""}"><b>${v.bk ? "✅ " : "⭐ "}${esc(v.n)}</b><span>${v.p ? esc(v.p) : ""}</span><span class="hm2-fa"><button type="button" class="hm2-btn p" data-fa="go" data-d="${esc(d)}" data-n="${esc(v.n)}" data-c="${esc(c)}">לכרטיס הלינה</button>${v.fav ? `<button type="button" class="hm2-btn" data-fa="rm" data-k="${esc(k)}" aria-label="להסיר את ${esc(v.n)} מהמועדפים">להסיר ⭐</button>` : ""}</span></li>`).join("")}</ul>`; }).join("")}</div>`;
 }
 function goLodge(c, d, n) {
+  if (window.__vw && window.__vw.view !== "guide") window.__vw.setView("guide");   // the destinations live in the guide view
   const tab = [...document.querySelectorAll(".gd-tab")].find(t => t.textContent.trim() === c);
   if (tab && !tab.classList.contains("is-on")) tab.click();
   let tries = 0;
@@ -7253,7 +7255,7 @@ function goLodge(c, d, n) {
     if (!l) { if (++tries < 30) { setTimeout(step, 150); return; } dd.scrollIntoView({ block: "start" }); return; }
     for (let p = l.parentElement; p && p !== dd; p = p.parentElement) if (p.tagName === "DETAILS" && !p.open) p.open = true;
     if (l.hidden || l.offsetParent === null) { l.hidden = false; l.style.removeProperty("display"); }
-    const sc = () => l.scrollIntoView({ block: "start", behavior: "auto" }); sc(); setTimeout(sc, 400);
+    const sc = () => { l.scrollIntoView({ block: "start", behavior: "auto" }); const r = l.getBoundingClientRect(); let cover = 0; for (const x of [innerWidth * 0.3, innerWidth * 0.5, innerWidth * 0.7]) { let e = document.elementFromPoint(x, Math.max(1, r.top + 4)); if (!e || l.contains(e)) continue; while (e && e !== document.body && e.id !== "root") { const cs = getComputedStyle(e); if (cs.position === "sticky" || cs.position === "fixed") { cover = Math.max(cover, e.getBoundingClientRect().bottom); break; } e = e.parentElement; } } if (cover > r.top) { const sr = document.getElementById("root"); const by = -(cover - r.top + 12); if (sr && sr.scrollHeight > sr.clientHeight) sr.scrollBy(0, by); else scrollBy(0, by); } }; sc(); setTimeout(sc, 400);
     l.classList.add("hm2-flash"); setTimeout(() => l.classList.remove("hm2-flash"), 1800);
   };
   setTimeout(step, 150);
@@ -7335,6 +7337,7 @@ function applyStart() {
   if (el.dataset.h !== h) { el.dataset.h = h; el.innerHTML = h; }
 }
 function goRecFav(c, d, id) {
+  if (window.__vw && window.__vw.view !== "guide") window.__vw.setView("guide");   // the destinations live in the guide view
   const tab = [...document.querySelectorAll(".gd-tab")].find(t => t.textContent.trim() === c);
   if (tab && !tab.classList.contains("is-on")) tab.click();
   let tries = 0;
@@ -8628,7 +8631,7 @@ try{__log.push("near.js"+': '+String(await (async()=>{
     s.textContent = `.nr-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;padding:10px 12px;background:#fff6e8;border-radius:12px;font-size:14px;color:#5a4632}
 .nr-bar b{color:#7a2a10}.nr-bar select{font:inherit;font-size:14px;border:1px solid #d9b48a;border-radius:10px;padding:5px 8px;background:#fff;color:#3b2716;max-width:100%}
 .nr-bar button{border:1px solid #d9b48a;background:#fff;color:#7a2a10;border-radius:99px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
-.nr-bar button.on{background:#7a2a10;color:#fff;border-color:#7a2a10}.nr-msg{flex-basis:100%;font-size:12px;color:#7b6852}
+.nr-bar button.on{background:#7a2a10;color:#fff;border-color:#7a2a10}.nr-sorts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;flex-basis:100%}.nr-msg{flex-basis:100%;font-size:12px;color:#7b6852}
 .rc-near{font-size:13px;color:#2f6b3a;font-weight:600}.rc-near.nr-none{color:#7b6852;font-weight:400}`;
     document.head.appendChild(s);
   }
@@ -8650,11 +8653,11 @@ try{__log.push("near.js"+': '+String(await (async()=>{
     const ls = (LG()[d] || []).filter(x => x.la);
     const known = (RECS()[d] || []).filter(x => XY[x.id]).length;
     if (!known) { rc.querySelectorAll(".rc-card[data-id]").forEach(cd => addUpd(cd, d)); return; }
-    const st = get(), sort = !!st["s:" + d];
+    const st = get(), sm = st["s:" + d] === true ? "near" : (st["s:" + d] || ""), sort = sm === "near";
     let bar = body.querySelector(".nr-bar");
     if (!bar) {
       bar = document.createElement("div"); bar.className = "nr-bar";
-      bar.innerHTML = `<b>📍 מרחק מ:</b><select aria-label="מאיפה למדוד מרחק">${ls.map((l, i) => `<option value="${i}">${esc(short(l.n))}</option>`).join("")}<option value="here">איפה שאני עכשיו</option></select><button type="button" class="nr-sort">הכי קרוב קודם</button><span class="nr-msg"></span>`;
+      bar.innerHTML = `<b>📍 מרחק מ:</b><select aria-label="מאיפה למדוד מרחק">${ls.map((l, i) => `<option value="${i}">${esc(short(l.n))}</option>`).join("")}<option value="here">איפה שאני עכשיו</option></select><span class="nr-sorts"><b>סדר:</b><button type="button" class="nr-sort" data-s="near">📍 הכי קרוב</button><button type="button" class="nr-sort" data-s="cheap" title="קודם מה שבחינם, אחר כך זול, בינוני ויקר">💸 הכי זול</button></span><span class="nr-msg"></span>`;
       body.insertBefore(bar, body.querySelector(".rc-cats")?.nextSibling || body.firstChild);
       bar.querySelector("select").addEventListener("change", e => {
         const o = get(); o[d] = e.target.value; put(o);
@@ -8667,10 +8670,10 @@ try{__log.push("near.js"+': '+String(await (async()=>{
         }
         all();
       });
-      bar.querySelector(".nr-sort").addEventListener("click", () => { const o = get(); o["s:" + d] = !o["s:" + d]; put(o); all(); });
+      bar.querySelectorAll(".nr-sort").forEach(b => b.addEventListener("click", () => { const o = get(), cur = o["s:" + d] === true ? "near" : (o["s:" + d] || ""); o["s:" + d] = cur === b.dataset.s ? "" : b.dataset.s; put(o); all(); }));
     }
     const sel = bar.querySelector("select"); if (sel.value !== (st[d] || "0")) sel.value = st[d] || "0";
-    bar.querySelector(".nr-sort").classList.toggle("on", sort);
+    bar.querySelectorAll(".nr-sort").forEach(b => { const on = b.dataset.s === sm; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
     const f = from(d, st);
     const m = bar.querySelector(".nr-msg");
     if (f && f.name === "המקום שלכם עכשיו") { const k = km(f.la, f.lo, ...centre(ls)); const mt = k > 40 ? `אתם כ־${Math.round(k)} ק״מ מכאן, אז המרחקים פחות שימושיים כרגע.` : ""; if (m.textContent !== mt) m.textContent = mt; }
@@ -8684,7 +8687,10 @@ try{__log.push("near.js"+': '+String(await (async()=>{
     rc.querySelectorAll(".rc-grid").forEach(g => {
       const cs = [...g.children];
       if (!g.__nrOrder) g.__nrOrder = cs.slice();
-      const want = sort ? cs.slice().sort((a, b) => (+a.dataset.km || 9999) - (+b.dataset.km || 9999)) : g.__nrOrder.filter(x => x.parentNode === g);
+      const base = g.__nrOrder.filter(x => x.parentNode === g).concat(cs.filter(x => !g.__nrOrder.includes(x)));
+      const PR = { free: 0, cheap: 1, mid: 2, high: 3 }, byR = {}; (RECS()[d] || []).forEach(r => byR[r.id] = r);
+      const pr = x => { const r = byR[x.dataset.id]; const k = r && window.__pl ? window.__pl.level(r.p, r.cat, r.ctry || "") : null; return k in PR ? PR[k] : 9; };
+      const want = sort ? cs.slice().sort((a, b) => (+a.dataset.km || 9999) - (+b.dataset.km || 9999)) : sm === "cheap" ? base.slice().sort((a, b) => pr(a) - pr(b) || base.indexOf(a) - base.indexOf(b)) : base;
       if (want.some((x, i) => cs[i] !== x)) want.forEach(x => g.appendChild(x));
     });
   };
