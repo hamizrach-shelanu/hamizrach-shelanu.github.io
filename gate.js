@@ -111,7 +111,8 @@
         if (!Object.values(T).some(t => t.id !== id)) adopt(id);
         if (window.__sync) { try { await window.__sync.remember(id, name, a); } catch (x) {} }
         // anonymous count of new trips (asked by Talia 17.12.2026): one hit, no name, no data; skipped for tests and ?nocount phones
-        try { if (!navigator.webdriver && !R.get("hmNoCount") && /github\.io$/.test(location.hostname)) fetch("https://abacus.jasoncameron.dev/hit/hamizrach-shelanu-gh/trips", { mode: "cors" }).catch(() => {}); } catch (x) {}
+        // keepalive + a short wait: the reload in enter() used to cancel the request before it left the phone (fixed 19.12.2026)
+        try { if (!navigator.webdriver && !R.get("hmNoCount") && /github\.io$/.test(location.hostname)) await Promise.race([fetch("https://abacus.jasoncameron.dev/hit/hamizrach-shelanu-gh/trips", { mode: "cors", keepalive: true }).catch(() => {}), new Promise(r => setTimeout(r, 1500))]); } catch (x) {}
         enter(id);
       } catch (x) { err("משהו השתבש. נסו שוב."); } finally { busy(f, false); }
     });
