@@ -1,0 +1,61 @@
+{
+ "cycle": 1,
+ "started": "2026-12-19",
+ "order": [
+  "קו טאו",
+  "קו פנגן",
+  "פאי",
+  "צ׳יאנג מאי",
+  "בנגקוק",
+  "לאוס",
+  "וייטנאם",
+  "קמבודיה",
+  "פיליפינים",
+  "סרי לנקה",
+  "הודו",
+  "יפן",
+  "לינות"
+ ],
+ "done": {
+  "קו טאו": {
+   "date": "2026-12-19",
+   "kind": "המלצות",
+   "n": 48,
+   "file": "audit/kt_out.json",
+   "awaiting_talia": [
+    "kt-nangyuan",
+    "kt-barracuda",
+    "kt-majestic",
+    "kt-gift",
+    "kt-seashell",
+    "r3-karaweik",
+    "r3-fruit-shakes-by-net",
+    "r3-uncle-bew-s-cafe-roastery",
+    "r3-summit-viewpoint",
+    "r3-mountain-view-restaurant",
+    "r3-fatboy-burger",
+    "r3-the-rock-hill",
+    "r3-may-co",
+    "r3-lost-vintage",
+    "r3-beeritos",
+    "r3-krua-khun-yai"
+   ],
+   "resolved": {
+    "date": "2026-12-19",
+    "uf": "uf130",
+    "fixed": [
+     "kt-nangyuan",
+     "kt-majestic"
+    ],
+    "talia_choice": "א",
+    "removed_by_talia": [
+     "r3-uncle-bew-s-cafe-roastery"
+    ],
+    "added": [
+     "Fizz Beach Lounge",
+     "High the Moon"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1984 @@
+{
+ "וייטנאם-בתי-קפה": {
+  "h1": "10 בתי קפה",
+  "h2": "בווייטנאם ששווה לעצור בהם",
+  "pool": [
+   "clip:hue",
+   "clip:sapa",
+   "ph:hoian2",
+   "ph:hanoi",
+   "ph:halong",
+   "ph:maichau"
+  ],
+  "items": [
+   {
+    "dn": "Bancông Cafe & Restaurant",
+    "line": "מרפסות קטנות מעל הרחוב הכי שוקק ברובע העתיק",
+    "r": "4.8 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Little HaNoi Egg Coffee",
+    "line": "קפה הביצה של האנוי, באמצע סייגון",
+    "r": "4.8 בגוגל",
+    "city": "הו צ׳י מין",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "XLIII Specialty Coffee",
+    "line": "סניף בהוי אן של קולה ספשלטי מוכרת מדה נאנג",
+    "r": "4.9 בגוגל",
+    "city": "הוי אן",
+    "bg": [
+     "ph:hoian2",
+     "ph:hoian"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Mê Hội An Rooftop",
+    "line": "קפה על גג עם נוף לגגות הרעפים של העיר העתיקה",
+    "r": "4.9 בגוגל",
+    "city": "הוי אן",
+    "bg": [
+     "ph:hoian2",
+     "ph:hoian"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Tonkin Specialty Coffee",
+    "line": "ספשלטי בקומה השנייה של בית קולוניאלי ישן",
+    "r": "4.8 בגוגל",
+    "city": "הו צ׳י מין",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "C.O.C Legacy Specialty Coffee",
+    "line": "קפה ביצה וקפה קוקוס מעולים ברובע העתיק",
+    "r": "4.9 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Hanoi Coffee Station",
+    "line": "בית קפה בקומה שנייה בסמטה ברובע העתיק",
+    "r": "4.8 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Phin Coffee Restaurant",
+    "line": "גינה ירוקה ושקטה בסוף סמטה",
+    "r": "4.8 בגוגל",
+    "city": "הוי אן",
+    "bg": [
+     "ph:hoian2",
+     "ph:hoian"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "The Mist Sapa",
+    "line": "בית קפה עם גינה ופינות ישיבה בחוץ",
+    "r": "4.9 בגוגל",
+    "city": "סאפה",
+    "bg": [
+     "clip:sapa"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "ChocoHouse Hue",
+    "line": "בית קפה ושוקולד עם משקאות ועוגות שוקולד",
+    "r": "4.9 בגוגל",
+    "city": "הואה",
+    "bg": [
+     "clip:hue",
+     "ph:hue"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "וייטנאם",
+  "more": 24,
+  "pl": "בתי קפה",
+  "cat": "קפה"
+ },
+ "וייטנאם-מסעדות": {
+  "h1": "10 מסעדות",
+  "h2": "בווייטנאם שחייבים לנסות",
+  "pool": [
+   "clip:hue",
+   "clip:sapa",
+   "ph:hoian2",
+   "ph:hanoi",
+   "ph:halong",
+   "ph:maichau"
+  ],
+  "items": [
+   {
+    "dn": "MẸT Vietnamese Restaurant",
+    "line": "אוכל וייטנאמי מסורתי ותפריט צמחוני ענק",
+    "r": "4.9 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Pizza 4P’s Tràng Tiền",
+    "line": "פיצה איטלקית עם הקפדה יפנית וגבינות מתוצרת עצמית",
+    "r": "4.9 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Pandan Leaf Saigon",
+    "line": "מסעדה וייטנאמית עם בר על הגג",
+    "r": "4.9 בגוגל",
+    "city": "הו צ׳י מין",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Red Bean Hoi An Restaurant",
+    "line": "מסעדה אלגנטית עם עיצוב מסורתי ואוכל וייטנאמי מוקפד",
+    "r": "5.0 בגוגל",
+    "city": "הוי אן",
+    "bg": [
+     "ph:hoian2",
+     "ph:hoian"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Smile Restaurant",
+    "line": "מסעדה משפחתית פשוטה עם מנות וייטנאמיות ומקומיות",
+    "r": "4.9 בגוגל",
+    "city": "סאפה",
+    "bg": [
+     "clip:sapa"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Hủ Tiếu Hồng Phát",
+    "line": "מסעדה ותיקה מ-1975 במחוז 3 שמגישה הו טיו נאם ואנג",
+    "r": "4.9 בגוגל",
+    "city": "הו צ׳י מין",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Pizza Here",
+    "line": "פיצרייה נפוליטנית בעיר הא ג׳יאנג",
+    "r": "4.8 בגוגל",
+    "city": "הא ג׳יאנג",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Tim's Sa Pa Kitchen",
+    "line": "אוכל מושקע מחומרי גלם של סאפה, גם צמחוני",
+    "r": "4.9 בגוגל",
+    "city": "סאפה",
+    "bg": [
+     "clip:sapa"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "MAAZI Hoi An",
+    "line": "מסעדה הודית בעיר העתיקה, קרוב לגשר היפני",
+    "r": "4.8 בגוגל",
+    "city": "הוי אן",
+    "bg": [
+     "ph:hoian2",
+     "ph:hoian"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Madam Thu",
+    "line": "מסעדה מקומית לטעימות של מנות הואה הקלאסיות",
+    "r": "4.7 בגוגל",
+    "city": "הואה",
+    "bg": [
+     "clip:hue",
+     "ph:hue"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "וייטנאם",
+  "more": 31,
+  "pl": "מסעדות",
+  "cat": "אוכל"
+ },
+ "וייטנאם-מה-לעשות": {
+  "h1": "10 דברים",
+  "h2": "שחייבים לעשות בווייטנאם",
+  "pool": [
+   "clip:hue",
+   "clip:sapa",
+   "ph:hoian2",
+   "ph:hanoi",
+   "ph:halong",
+   "ph:maichau"
+  ],
+  "items": [
+   {
+    "dn": "Trang An boat tour",
+    "line": "שייט בסירת משוטים בין צוקי גיר, דרך מערות ומקדשים",
+    "r": "4.6 בגוגל",
+    "city": "נין בין",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Rose Kitchen Cooking Class",
+    "line": "מתחילים בשוק ואוכלים את מה שבישלתם",
+    "r": "5.0 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Coconut basket boat tour",
+    "line": "שייט בסירות קש עגולות בין עצי הקוקוס",
+    "r": "4.8 בגוגל",
+    "city": "הוי אן",
+    "bg": [
+     "ph:hoian2",
+     "ph:hoian"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Sun World Fansipan Legend",
+    "line": "רכבל אל פסגת פאנסיפאן, ההר הגבוה בהודו-סין",
+    "r": "4.5 בגוגל",
+    "city": "סאפה",
+    "bg": [
+     "clip:sapa"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "פגודת לין פואוק",
+    "line": "פגודה מכוסה כולה בפסיפס של שברי חרסינה וזכוכית",
+    "r": "4.6 בגוגל",
+    "city": "דאלאת",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "מפל דטנלה ומגלשת ההרים",
+    "line": "מגלשת הרים על מסילה שיורדת בתוך היער אל המפל",
+    "r": "4.4 בגוגל",
+    "city": "דאלאת",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Tu Duc Mausoleum",
+    "line": "קבר קיסרי בתוך גן עם אגם וביתני עץ",
+    "r": "4.5 בגוגל",
+    "city": "הואה",
+    "bg": [
+     "clip:hue",
+     "ph:hue"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Banana Mama Rooftop",
+    "line": "משקה בשקיעה על גג עם נוף לקווי הרקיע של מחוז 1",
+    "r": "4.8 בגוגל",
+    "city": "הו צ׳י מין",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Vietnamese Women's Museum",
+    "line": "מוזיאון על חיי נשים בווייטנאם, נישואים, אמהות",
+    "r": "4.5 בגוגל",
+    "city": "האנוי",
+    "bg": [
+     "ph:hanoi"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "רכבל לאגם טוין לאם ומנזר הזן טרוק לאם",
+    "line": "רכבל של כ־12 דקות מגבעת רובין מעל יער האורנים",
+    "r": "4.6 בגוגל",
+    "city": "דאלאת",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "וייטנאם",
+  "more": 45,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "תאילנד-בתי-קפה": {
+  "h1": "10 בתי קפה",
+  "h2": "בתאילנד ששווה לעצור בהם",
+  "pool": [
+   "clip:ao_sunset",
+   "ph:kotao",
+   "ph:chiangmai",
+   "ph:phranang",
+   "ph:mayabay"
+  ],
+  "items": [
+   {
+    "dn": "7 Senses Gelato",
+    "line": "גלידה איטלקית של זוג תאי־איטלקי (סטפנו מכין אותה)",
+    "r": "4.8 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Living Juices & Yoga",
+    "line": "בית קפה בריאות עם קערות סמוּתי, מיצים טריים",
+    "r": "4.9 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Dough Koh Tao",
+    "line": "מאפייה וקפה טוב לארוחת בוקר",
+    "r": "4.7 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "The Factory Cafe",
+    "line": "בית קפה צמחוני וטבעוני עם קערות, טוסטים וקפה טוב",
+    "r": "4.6 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Akha Ama Coffee",
+    "line": "סניף של רשת הקפה המוכרת בצ׳יאנג מאי",
+    "r": "4.6 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Om Garden Cafe",
+    "line": "גינה ירוקה, ארוחות בוקר בריאות ומנות טבעוניות",
+    "r": "4.6 בגוגל",
+    "city": "פאי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "What's Cup!",
+    "line": "בית קפה על צוק עם נוף מושלם לים",
+    "r": "4.6 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "You & Me Cafe",
+    "line": "אוכל תאילנדי ומערבי במקום ממוזג, משתלם",
+    "r": "5.0 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Fern Forest Cafe",
+    "line": "בית קפה בגן ירוק ומוצל בתוך העיר העתיקה",
+    "r": "4.4 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Bubba's Coffee Thong Sala",
+    "line": "בית קפה פופולרי בטונג סאלה עם קפה טוב וארוחות בוקר",
+    "r": "4.7 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "תאילנד",
+  "more": 34,
+  "pl": "בתי קפה",
+  "cat": "קפה"
+ },
+ "תאילנד-מסעדות": {
+  "h1": "10 מסעדות",
+  "h2": "בתאילנד שחייבים לנסות",
+  "pool": [
+   "clip:ao_sunset",
+   "ph:kotao",
+   "ph:chiangmai",
+   "ph:phranang",
+   "ph:mayabay"
+  ],
+  "items": [
+   {
+    "dn": "The Mango Garden",
+    "line": "מסעדת בראנץ׳ וקינוחי מנגו על הרחוב הראשי של סאירי",
+    "r": "4.9 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "995 Roasted Duck",
+    "line": "ברווז צלוי על אורז: זול, מהיר ואהוב מאוד",
+    "r": "4.7 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Centrico Pai Mexican Restaurant",
+    "line": "מסעדה מקסיקנית ברחוב ההליכה, עם טאקו, בוריטו",
+    "r": "4.8 בגוגל",
+    "city": "פאי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Neng Earthen Jar Roast Pork",
+    "line": "מסעדה מקומית שצולה בטן חזיר בכדי חרס שעתיים",
+    "r": "4.6 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Khao Soi Maesai",
+    "line": "מאחד הקאו סוי הטובים בעיר, וזול",
+    "r": "4.5 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "It’s Good Kitchen",
+    "line": "מסעדה תאילנדית מקומית בעיר העתיקה ליד ואט פרה סינג",
+    "r": "4.6 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Pork Leg Thaifood Restaurant",
+    "line": "מסעדה תאילנדית משפחתית וזולה בסאירי",
+    "r": "4.7 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Fisherman's Restaurant",
+    "line": "מסעדת דגים ופירות ים על החוף בבאן טאי",
+    "r": "4.7 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Pum Pui",
+    "line": "מסעדה תאילנדית לערב, טעימה עם מנות גדולות",
+    "r": "4.7 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Peppina Sukhumvit",
+    "line": "מהפיצריות הנפוליטניות המוכרות בבנגקוק",
+    "r": "4.5 בגוגל",
+    "city": "בנגקוק",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "תאילנד",
+  "more": 42,
+  "pl": "מסעדות",
+  "cat": "אוכל"
+ },
+ "תאילנד-מה-לעשות": {
+  "h1": "10 דברים לעשות",
+  "h2": "בתאילנד שהם לא עוד מקדש",
+  "pool": [
+   "clip:ao_sunset",
+   "ph:kotao",
+   "ph:chiangmai",
+   "ph:phranang",
+   "ph:mayabay"
+  ],
+  "items": [
+   {
+    "dn": "Thai Farm Cooking School",
+    "line": "סדנת בישול בחווה אורגנית מחוץ לעיר",
+    "r": "5.0 בגוגל",
+    "city": "צ׳יאנג מאי",
+    "bg": [
+     "ph:chiangmai"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Ang Thong National Marine Park",
+    "line": "שמורה ימית של עשרות איים, קיאקים",
+    "r": "4.7 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Crystal Dive Koh Tao",
+    "line": "מהמקומות הכי זולים בעולם לצלילת היכרות",
+    "r": "4.9 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Pai Canyon",
+    "line": "רכסים צרים של אדמה אדומה מעל יער",
+    "r": "4.5 בגוגל",
+    "city": "פאי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kho Ku So Bamboo Bridge",
+    "line": "גשר במבוק ארוך מעל שדות אורז ירוקים",
+    "r": "4.6 בגוגל",
+    "city": "פאי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Octave Rooftop Bar",
+    "line": "בר גג פתוח בקומות העליונות של המריוט בתונגלור",
+    "r": "4.4 בגוגל",
+    "city": "בנגקוק",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Koh Nang Yuan Viewpoint",
+    "line": "שלושה איים קטנים המחוברים בלשונות חול",
+    "r": "4.6 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Two Huts Pai",
+    "line": "נקודת תצפית על גבעה עם שתי בקתות ונוף לעמק",
+    "r": "4.7 בגוגל",
+    "city": "פאי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Cooling Tower Rooftop",
+    "line": "בר גג בקומה 34 של מלון Carlton בסוקומוויט",
+    "r": "4.6 בגוגל",
+    "city": "בנגקוק",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Ao Hin Wong",
+    "line": "מפרץ סלעים שקט בחוף המזרחי עם מים צלולים",
+    "r": "4.5 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "תאילנד",
+  "more": 25,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "תאילנד-חופים": {
+  "h1": "6 חופים",
+  "h2": "בקו פנגן ובקו טאו",
+  "pool": [
+   "clip:ao_sunset",
+   "ph:kotao",
+   "ph:chiangmai",
+   "ph:phranang",
+   "ph:mayabay"
+  ],
+  "items": [
+   {
+    "dn": "Secret Beach",
+    "line": "מפרץ קטן בחוף המערבי (האד סון)",
+    "r": "4.5 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Tanote Bay",
+    "line": "שנורקלינג קרוב לחוף וסלע לקפיצה למים",
+    "r": "4.6 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Mae Haad & Ko Ma",
+    "line": "אי זעיר המחובר לחוף מאה האד בלשון חול",
+    "r": "4.5 בגוגל",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Taa Toh Lagoon",
+    "line": "לגונה רגועה ושקטה בצ׳לוק באן קאו, טובה לשחייה",
+    "r": "4.4 בגוגל",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Malibu Beach",
+    "line": "חוף רגוע עם חול רך ומים צלולים בקצה מפרץ צ׳אלוקלום",
+    "r": "",
+    "city": "קו פנגן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Freedom Beach",
+    "line": "חוף קטן ויפה בקצה הדרומי של האי",
+    "r": "",
+    "city": "קו טאו",
+    "bg": [
+     "ph:kotao"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "תאילנד",
+  "more": 13,
+  "pl": "חופים",
+  "cat": "חוף"
+ },
+ "לאוס-מסעדות": {
+  "h1": "10 מסעדות",
+  "h2": "בלאוס שחייבים לנסות",
+  "pool": [
+   "clip:kuangsi",
+   "ph:vangvieng",
+   "ph:nongkhiaw",
+   "ph:xiengthong",
+   "ph:mekong4000"
+  ],
+  "items": [
+   {
+    "dn": "Manda de Laos",
+    "line": "ארוחת ערב בין בריכות לוטוס מוארות",
+    "r": "4.6 בגוגל",
+    "city": "לואנג פרבאנג",
+    "bg": [
+     "ph:xiengthong",
+     "ph:phousi",
+     "ph:lpbridge"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Khaiphaen",
+    "line": "מסעדה חברתית שמכשירה צעירים",
+    "r": "4.7 בגוגל",
+    "city": "לואנג פרבאנג",
+    "bg": [
+     "ph:xiengthong",
+     "ph:phousi",
+     "ph:lpbridge"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Popolo Restaurant",
+    "line": "פיצה מתנור עצים בבניין מורשת משופץ",
+    "r": "4.6 בגוגל",
+    "city": "לואנג פרבאנג",
+    "bg": [
+     "ph:xiengthong",
+     "ph:phousi",
+     "ph:lpbridge"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Mama Leuah",
+    "line": "מסעדה משפחתית בצד הזריחה של דון דט",
+    "r": "4.9 בגוגל",
+    "city": "4000 האיים",
+    "bg": [
+     "ph:liphi",
+     "ph:mekong4000"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Noi & Ni Restaurant",
+    "line": "מסעדה משפחתית מקומית עם מנות גדולות",
+    "r": "4.8 בגוגל",
+    "city": "נונג קיאו",
+    "bg": [
+     "ph:nongkhiaw"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Emily's Noodle",
+    "line": "מרק נודלס ואוכל לאוי פשוט בדון קון",
+    "r": "4.8 בגוגל",
+    "city": "4000 האיים",
+    "bg": [
+     "ph:liphi",
+     "ph:mekong4000"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Dok Mai Lao Trattoria",
+    "line": "מסעדה איטלקית במרכז פקסה, פסטה ופיצה",
+    "r": "4.6 בגוגל",
+    "city": "פקסה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Happy Mango",
+    "line": "תאילנדי עם תפריט ענק. תזמינו מנגו סטיקי רייס",
+    "r": "4.4 בגוגל",
+    "city": "ואנג ויינג",
+    "bg": [
+     "ph:vangvieng",
+     "ph:vangvieng2"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "3 Merchants Restaurant",
+    "line": "מסעדת השף של מלון קראון פלאזה",
+    "r": "4.8 בגוגל",
+    "city": "ויינטיאן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Golden Bamboo Restaurant",
+    "line": "מסעדה מול ההרים והנהר עם מנות בריאות, קערות ופלאפל",
+    "r": "4.7 בגוגל",
+    "city": "ואנג ויינג",
+    "bg": [
+     "ph:vangvieng",
+     "ph:vangvieng2"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "לאוס",
+  "more": 12,
+  "pl": "מסעדות",
+  "cat": "אוכל"
+ },
+ "לאוס-מה-לעשות": {
+  "h1": "10 דברים",
+  "h2": "שחייבים לעשות בלאוס",
+  "pool": [
+   "clip:kuangsi",
+   "ph:vangvieng",
+   "ph:nongkhiaw",
+   "ph:xiengthong",
+   "ph:mekong4000"
+  ],
+  "items": [
+   {
+    "dn": "Vang Vieng Paramotor",
+    "line": "טיסת פרמוטור של 15–20 דקות מעל הנהר וצוקי הגיר",
+    "r": "5.0 בגוגל",
+    "city": "ואנג ויינג",
+    "bg": [
+     "ph:vangvieng",
+     "ph:vangvieng2"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Above Laos Ballooning",
+    "line": "כדור פורח מעל צוקי הקרסט, בזריחה או בשקיעה",
+    "r": "4.9 בגוגל",
+    "city": "ואנג ויינג",
+    "bg": [
+     "ph:vangvieng",
+     "ph:vangvieng2"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Nam Xay Viewpoint",
+    "line": "עלייה קצרה ותלולה לנקודת תצפית עם נוף פנורמי לעמק",
+    "r": "4.7 בגוגל",
+    "city": "ואנג ויינג",
+    "bg": [
+     "ph:vangvieng",
+     "ph:vangvieng2"
+    ],
+    "pk": "ph:nongkhiaw"
+   },
+   {
+    "dn": "Phadeng Peak Viewpoint",
+    "line": "נקודת תצפית מעל העיירה והנהר",
+    "r": "4.8 בגוגל",
+    "city": "נונג קיאו",
+    "bg": [
+     "ph:nongkhiaw"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "מערת קונג לור",
+    "line": "מערה באורך כ־7.5 ק״מ שנהר עובר בה",
+    "r": "4.7 בגוגל",
+    "city": "הלופ של טאקק",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Wat Phousalao",
+    "line": "מקדש על גבעה מעבר לנהר הסדון",
+    "r": "4.6 בגוגל",
+    "city": "פקסה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Sa Sa Sunset Cruise",
+    "line": "שעתיים על המקונג בשקיעה, עם בר על הסיפון",
+    "r": "4.6 בגוגל",
+    "city": "לואנג פרבאנג",
+    "bg": [
+     "ph:xiengthong",
+     "ph:phousi",
+     "ph:lpbridge"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "מפלי ליפי",
+    "line": "מפלים סוערים בדון קון, עם שבילים ונקודות תצפית",
+    "r": "4.4 בגוגל",
+    "city": "4000 האיים",
+    "bg": [
+     "ph:liphi",
+     "ph:mekong4000"
+    ],
+    "pk": "ph:liphi"
+   },
+   {
+    "dn": "מפלי קון פאפנג",
+    "line": "המפלים הגדולים באזור",
+    "r": "4.5 בגוגל",
+    "city": "4000 האיים",
+    "bg": [
+     "ph:liphi",
+     "ph:mekong4000"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Tipsy Elephant",
+    "line": "בר על גג בקומה ה־10, עם נוף למקונג",
+    "r": "",
+    "city": "ויינטיאן",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "לאוס",
+  "more": 13,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "קמבודיה-מה-לעשות": {
+  "h1": "9 דברים לעשות",
+  "h2": "בקמבודיה מעבר למקדשים",
+  "pool": [
+   "clip:kbal",
+   "ph:angkor",
+   "ph:bayon",
+   "ph:taprohm"
+  ],
+  "items": [
+   {
+    "dn": "Phare, The Cambodian Circus",
+    "line": "קרקס ואקרובטיקה של צעירים קמבודים. ערב מרגש",
+    "r": "4.8 בגוגל",
+    "city": "סיאם ריפ",
+    "bg": [
+     "ph:bayon",
+     "ph:angkor",
+     "ph:taprohm"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Kanika Boat",
+    "line": "שייט שקיעה על המקונג עם נוף לארמון המלוכה",
+    "r": "4.8 בגוגל",
+    "city": "פנום פן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kayak & Co",
+    "line": "חצי יום בקיאק במורד הנהר עד הים",
+    "r": "4.9 בגוגל",
+    "city": "קמפוט / קו רונג",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Pub Street",
+    "line": "רחוב הבילויים של סיאם ריפ",
+    "r": "",
+    "city": "סיאם ריפ",
+    "bg": [
+     "ph:bayon",
+     "ph:angkor",
+     "ph:taprohm"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Bassac Lane",
+    "line": "סמטת ברים קטנה ושוקקת ב־BKK1",
+    "r": "",
+    "city": "פנום פן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Long Set Beach",
+    "line": "חוף לבן וארוך בקו רונג",
+    "r": "4.7 בגוגל",
+    "city": "קמפוט / קו רונג",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Angkor Zipline",
+    "line": "מסלול אומגות בין צמרות הג׳ונגל בתוך פארק אנגקור",
+    "r": "",
+    "city": "סיאם ריפ",
+    "bg": [
+     "ph:bayon",
+     "ph:angkor",
+     "ph:taprohm"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Phnom Penh Sunset Cruise",
+    "line": "שייט שקיעה של שעה וחצי–שעתיים מהטיילת",
+    "r": "",
+    "city": "פנום פן",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kampot Firefly Cruise",
+    "line": "שייט שקיעה איטי על נהר קמפוט ליד הגשר הצרפתי",
+    "r": "",
+    "city": "קמפוט / קו רונג",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "קמבודיה",
+  "more": 5,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "סרי לנקה-מה-לעשות": {
+  "h1": "10 דברים",
+  "h2": "שחייבים לעשות בסרי לנקה",
+  "pool": [
+   "ph:kandy",
+   "ph:demodara",
+   "ph:ella"
+  ],
+  "items": [
+   {
+    "dn": "Galle Fort",
+    "line": "הליכה על חומות המבצר ההולנדי בשקיעה",
+    "r": "4.7 בגוגל",
+    "city": "מיריסה / גאל",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Peradeniya Botanic Gardens",
+    "line": "גן בוטני ענק עם שדרות דקלים ועצים עתיקים",
+    "r": "4.6 בגוגל",
+    "city": "קנדי",
+    "bg": [
+     "ph:kandy"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Coconut Tree Hill",
+    "line": "גבעה עם דקלים מעל הים, נקודת שקיעה מצולמת ורומנטית",
+    "r": "4.4 בגוגל",
+    "city": "מיריסה / גאל",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Little Adam's Peak",
+    "line": "הליכה קלה לפסגה עם נוף מרהיב, במיוחד בזריחה",
+    "r": "4.7 בגוגל",
+    "city": "אלה",
+    "bg": [
+     "ph:demodara",
+     "ph:ella"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Udawatta Kele Sanctuary",
+    "line": "יער גשם מוגן על הרכס מעל העיר",
+    "r": "",
+    "city": "קנדי",
+    "bg": [
+     "ph:kandy"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Ravana Pool Club",
+    "line": "מועדון בריכה עם בריכת אינסוף מול הנוף של אלה",
+    "r": "",
+    "city": "אלה",
+    "bg": [
+     "ph:demodara",
+     "ph:ella"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Whale watching Mirissa",
+    "line": "שייט בוקר לראות לווייתנים כחולים ודולפינים",
+    "r": "",
+    "city": "מיריסה / גאל",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Galle Face Green",
+    "line": "טיילת רחבה על הים",
+    "r": "",
+    "city": "קולומבו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Hanthana Mountain Range",
+    "line": "רכס של שבע פסגות ממש מעל קנדי, עם שבילים ירוקים",
+    "r": "",
+    "city": "קנדי",
+    "bg": [
+     "ph:kandy"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Upper Diyaluma Falls",
+    "line": "בריכות טבעיות בראש מפל של 220 מ׳",
+    "r": "",
+    "city": "אלה",
+    "bg": [
+     "ph:demodara",
+     "ph:ella"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "סרי לנקה",
+  "more": 14,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "פיליפינים-מה-לעשות": {
+  "h1": "10 דברים",
+  "h2": "שחייבים לעשות בפיליפינים",
+  "pool": [
+   "ph:batad"
+  ],
+  "items": [
+   {
+    "dn": "Siete Pecados Marine Park",
+    "line": "שונית אלמוגים צבעונית במרחק שייט קצר מהעיר",
+    "r": "4.7 בגוגל",
+    "city": "קורון",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Big Lagoon",
+    "line": "טיול סירה A כולל קיאק בלגונה הגדולה",
+    "r": "4.9 בגוגל",
+    "city": "אל נידו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Las Cabañas Beach",
+    "line": "חוף עם השקיעה היפה באזור",
+    "r": "4.5 בגוגל",
+    "city": "אל נידו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kayangan Lake",
+    "line": "אגם מים צלולים בין צוקי גיר",
+    "r": "4.7 בגוגל",
+    "city": "קורון",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "שייט לשלושת האיים: נייקד, דאקו וגויאם",
+    "line": "סיור הסירה הקלאסי מג׳נרל לונה, נייקד איילנד",
+    "r": "4.5 בגוגל",
+    "city": "שירגאו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Nagkalit-kalit Falls",
+    "line": "מסלול הליכה דרך שדות אורז",
+    "r": "",
+    "city": "אל נידו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Maquinit Hot Spring",
+    "line": "מעיין חם של מי ים בתוך מנגרובים",
+    "r": "",
+    "city": "קורון",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Paraw Sailing Boracay",
+    "line": "שיט בשקיעה בסירת מפרש מסורתית מחוף לבן",
+    "r": "",
+    "city": "בורקאי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Siargao Wakepark",
+    "line": "פארק ווייקבורד בכבל על אגם",
+    "r": "",
+    "city": "שירגאו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Puka Shell Beach",
+    "line": "חול של שברי צדפים ומים כחולים",
+    "r": "",
+    "city": "בורקאי",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "פיליפינים",
+  "more": 9,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "פיליפינים-מסעדות": {
+  "h1": "10 מסעדות",
+  "h2": "בפיליפינים שחייבים לנסות",
+  "pool": [
+   "ph:batad"
+  ],
+  "items": [
+   {
+    "dn": "Bella Vita",
+    "line": "מסעדה איטלקית בחוף קורונג קורונג עם פסטה ופיצה טובות",
+    "r": "4.8 בגוגל",
+    "city": "אל נידו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Las Barricas",
+    "line": "בר טאפאס ספרדי, פינצ׳וס, טאפאס ורשימת יינות ארוכה",
+    "r": "4.9 בגוגל",
+    "city": "שירגאו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Happiness Restaurant El Nido",
+    "line": "מסעדה ים-תיכונית בבעלות ישראלית על החוף, עם שקשוקה",
+    "r": "4.7 בגוגל",
+    "city": "אל נידו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "CEV: Ceviche & Kinilaw Shack",
+    "line": "קינילאו, הסביצ׳ה הפיליפיני, בצריף קטן",
+    "r": "4.8 בגוגל",
+    "city": "שירגאו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Tutto Passa",
+    "line": "מסעדה איטלקית קטנה וזוגית",
+    "r": "4.7 בגוגל",
+    "city": "אל נידו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Gavin's kitchen + bar",
+    "line": "מסעדה פופולרית עם מנות פיליפיניות ובינלאומיות",
+    "r": "4.6 בגוגל",
+    "city": "קורון",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kermit Siargao",
+    "line": "מסעדה איטלקית מפורסמת בתוך ריזורט גלישה",
+    "r": "4.5 בגוגל",
+    "city": "שירגאו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Castizo",
+    "line": "מסעדה ספרדית קטנה ברחוב רוסאריו עם טאפאס",
+    "r": "4.7 בגוגל",
+    "city": "קורון",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Trattoria Altrove",
+    "line": "האיטלקית הכי מומלצת בקורון",
+    "r": "",
+    "city": "קורון",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "CYMA Greek Taverna Boracay",
+    "line": "טברנה יוונית עם מנות ים-תיכוניות מוכרות לישראלים",
+    "r": "",
+    "city": "בורקאי",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "פיליפינים",
+  "more": 7,
+  "pl": "מסעדות",
+  "cat": "אוכל"
+ },
+ "הודו-מה-לעשות": {
+  "h1": "10 דברים",
+  "h2": "שחייבים לעשות בהודו",
+  "pool": [
+   "ph:varanasi",
+   "ph:scindia",
+   "ph:taj",
+   "ph:sadhu"
+  ],
+  "items": [
+   {
+    "dn": "Arambol Drum Circle",
+    "line": "כל ערב בשקיעה, מעגל תופים על החוף",
+    "r": "",
+    "city": "ארמבול, גואה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Chalal Trek Trail",
+    "line": "הליכה קלה של כחצי שעה לאורך נהר הפרווטי ביער אורנים",
+    "r": "",
+    "city": "קסול",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Gokarna Beach Trek",
+    "line": "מסלול הליכה על הצוקים לאורך החוף",
+    "r": "",
+    "city": "גוקרנה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Gunehar Waterfall",
+    "line": "הליכה קצרה בין שדות ויער למפל עם בריכה",
+    "r": "",
+    "city": "ביר",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Hampta Pass Trek",
+    "line": "4–5 ימים מעמק ירוק למדבר הררי, עד 4,270 מ׳",
+    "r": "",
+    "city": "מנאלי העתיקה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kappil Lake Kayaking",
+    "line": "קיאק בשקיעה בין מנגרובים",
+    "r": "",
+    "city": "ורקלה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kareri Lake",
+    "line": "טרק של 2–3 ימים לאגם הררי צלול",
+    "r": "",
+    "city": "דרמקוט",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Mainapi Waterfall",
+    "line": "טרק של כ־5 ק״מ בתוך שמורת נטרוולי, עם חציות נחלים",
+    "r": "",
+    "city": "פלולם, גואה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Patna Waterfall",
+    "line": "הליכה קלה ביער למפל קטן עם בריכות",
+    "r": "",
+    "city": "רישיקש",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Hauz Khas Village",
+    "line": "מרכז חיי הלילה של דלהי",
+    "r": "",
+    "city": "דלהי",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "הודו",
+  "more": 54,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "הודו-בתי-קפה": {
+  "h1": "10 בתי קפה",
+  "h2": "בהודו ששווה לעצור בהם",
+  "pool": [
+   "ph:varanasi",
+   "ph:scindia",
+   "ph:taj",
+   "ph:sadhu"
+  ],
+  "items": [
+   {
+    "dn": "Laura's Cafe",
+    "line": "בית קפה צמחוני ותיק עם תפריט ספרדי, איטלקי והודי",
+    "r": "4.4 בגוגל",
+    "city": "פושקר",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Moon Dance Cafe",
+    "line": "בית קפה ותיק שפועל מאז 1992",
+    "r": "",
+    "city": "קסול",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Mantra Cafe",
+    "line": "מרפסת על הגבעה מעל חוף קודלה, בתוך זוסטל",
+    "r": "",
+    "city": "גוקרנה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Musafir Cafe",
+    "line": "בית קפה חברותי ותוסס בצ'אוגן",
+    "r": "",
+    "city": "ביר",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Cafe 1947",
+    "line": "בית קפה מעץ על גדת הנהר, עם תפריט ישראלי",
+    "r": "",
+    "city": "מנאלי העתיקה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Coffee Temple Varkala",
+    "line": "פינה שקטה ליד הצוק, עם עוגות טבעוניות",
+    "r": "",
+    "city": "ורקלה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "The Sunset Cafe",
+    "line": "אחד מנופי השקיעה הכי יפים מעל העמק",
+    "r": "",
+    "city": "דרמקוט",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "The Beatles Cafe",
+    "line": "בית קפה בטאפובן עם נוף לנהר ואווירה של הביטלס",
+    "r": "",
+    "city": "רישיקש",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Indian Coffee House",
+    "line": "בית קפה היסטורי מ־1957 על גג בניין בקונוט פלייס",
+    "r": "",
+    "city": "דלהי",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Jheel's Ginger Coffee",
+    "line": "בית קפה ומאפייה על שפת האגם",
+    "r": "",
+    "city": "אודייפור",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "הודו",
+  "more": 20,
+  "pl": "בתי קפה",
+  "cat": "קפה"
+ },
+ "הודו-חופים": {
+  "h1": "10 חופים",
+  "h2": "בהודו שחייבים לראות",
+  "pool": [
+   "ph:varanasi",
+   "ph:scindia",
+   "ph:taj",
+   "ph:sadhu"
+  ],
+  "items": [
+   {
+    "dn": "Arambol Beach",
+    "line": "חוף היפי עם מעגל תופים בשקיעה",
+    "r": "",
+    "city": "ארמבול, גואה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kudle Beach",
+    "line": "החוף הכי נוח ורגוע ליד העיר",
+    "r": "",
+    "city": "גוקרנה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Black Beach",
+    "line": "חוף בקצה הצפוני של הצוק עם חול כהה",
+    "r": "",
+    "city": "ורקלה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Palolem Beach",
+    "line": "מפרץ בצורת סהר עם דקלים וצריפים על החוף",
+    "r": "",
+    "city": "פלולם, גואה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Goa Beach",
+    "line": "חוף חול לבן על גדת הגנגס, שמכונה מיני גואה",
+    "r": "",
+    "city": "רישיקש",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Mandrem Beach",
+    "line": "חוף שקט ופחות מתוייר שנראה כמו צפון גואה של פעם",
+    "r": "",
+    "city": "ארמבול, גואה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Om Beach",
+    "line": "חוף בצורת האות אום, עם נקודת תצפית לשקיעה",
+    "r": "",
+    "city": "גוקרנה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Odayam Beach",
+    "line": "חוף רגוע ופחות מתוייר מצפון לבלאק ביץ'",
+    "r": "",
+    "city": "ורקלה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Butterfly Beach",
+    "line": "מפרץ קטן ומבודד שמגיעים אליו בעיקר בסירה מפלולם",
+    "r": "",
+    "city": "פלולם, גואה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Ashwem Beach",
+    "line": "חוף רגוע עם צריפים וחושות על החוף",
+    "r": "",
+    "city": "ארמבול, גואה",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "הודו",
+  "more": 3,
+  "pl": "חופים",
+  "cat": "חוף"
+ },
+ "יפן-מה-לעשות": {
+  "h1": "10 דברים",
+  "h2": "שחייבים לעשות ביפן",
+  "pool": [
+   "clip:fuji",
+   "ph:kinkakuji",
+   "ph:fuji",
+   "ph:kiyomizu",
+   "ph:fujipagoda"
+  ],
+  "items": [
+   {
+    "dn": "Fuji Panoramic Ropeway",
+    "line": "3 דקות ברכבל, ופוג׳י מאחורי האגם",
+    "r": "",
+    "city": "פוג׳י",
+    "bg": [
+     "clip:fuji",
+     "ph:fuji",
+     "ph:fujipagoda"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Tokashiki Island",
+    "line": "יום באיי קראמה, מים צלולים בגוון ״כחול קראמה״",
+    "r": "",
+    "city": "אוקינאווה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Dotonbori",
+    "line": "רחוב התעלה המפורסם של אוסקה, שלטי ניאון ענקיים",
+    "r": "",
+    "city": "אוסקה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Sapporo Beer Museum",
+    "line": "מוזיאון הבירה במבנה לבנים היסטורי",
+    "r": "",
+    "city": "סאפורו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Shinhotaka Ropeway",
+    "line": "רכבל דו־קומתי לגובה 2,156 מ׳ באלפים היפניים הצפוניים",
+    "r": "",
+    "city": "טקאיאמה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Lake Ashi pedal boats",
+    "line": "ברבור על האגם, והטורי האדום בלי תור",
+    "r": "",
+    "city": "הקונה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Taito Station Akihabara",
+    "line": "קומות על גבי קומות של מכונות מנוף, משחקי קצב",
+    "r": "",
+    "city": "טוקיו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Hozugawa River Boat Ride",
+    "line": "שייט של בערך שעתיים בסירת עץ בין הרים ונקיקים",
+    "r": "",
+    "city": "קיוטו",
+    "bg": [
+     "ph:kinkakuji",
+     "ph:kiyomizu"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Nara Park",
+    "line": "פארק ענק שבו מסתובבים חופשי כאלף צבאים",
+    "r": "",
+    "city": "נארה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Nakanokura Pass View Point",
+    "line": "תצפית על אגם מוטוסו ופוג׳י",
+    "r": "",
+    "city": "פוג׳י",
+    "bg": [
+     "clip:fuji",
+     "ph:fuji",
+     "ph:fujipagoda"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "יפן",
+  "more": 33,
+  "pl": "אטרקציות",
+  "cat": "לעשות"
+ },
+ "יפן-מסעדות": {
+  "h1": "10 מקומות לאכול",
+  "h2": "ביפן שחייבים לנסות",
+  "pool": [
+   "clip:fuji",
+   "ph:kinkakuji",
+   "ph:fuji",
+   "ph:kiyomizu",
+   "ph:fujipagoda"
+  ],
+  "items": [
+   {
+    "dn": "Hoto Fudo",
+    "line": "הוטו: אטריות עבות ודלעת בסיר לוהט",
+    "r": "",
+    "city": "פוג׳י",
+    "bg": [
+     "clip:fuji",
+     "ph:fuji",
+     "ph:fujipagoda"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Jozo Sakaba Ajito",
+    "line": "מבשלת בירה ומסבאה קטנה בסמטאות מאקישי",
+    "r": "",
+    "city": "אוקינאווה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kushikatsu Daruma",
+    "line": "הסניף הראשי של הרשת שנחשבת לממציאת הקושיקצו",
+    "r": "",
+    "city": "אוסקה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Soup Curry GARAKU",
+    "line": "מקום מפורסם לקארי־מרק, המאכל המקומי של סאפורו",
+    "r": "",
+    "city": "סאפורו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Hida Takayama Sengokuya",
+    "line": "צולים בעצמכם בקר הידה. סט צהריים משתלם",
+    "r": "",
+    "city": "טקאיאמה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Tamura Ginkatsutei",
+    "line": "המסעדה הכי מפורסמת בגורה, ׳טופו קאטסו־ני׳",
+    "r": "",
+    "city": "הקונה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Nagi Golden Gai",
+    "line": "דוכן ראמן זעיר בקומה שנייה בגולדן גאי",
+    "r": "",
+    "city": "טוקיו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Menya Inoichi",
+    "line": "ראמן עם מרק דגים צלול שזכה להמלצת מישלן",
+    "r": "",
+    "city": "קיוטו",
+    "bg": [
+     "ph:kinkakuji",
+     "ph:kiyomizu"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Kamaiki",
+    "line": "מסעדת אודון מקומית ליד תחנת קינטטסו",
+    "r": "",
+    "city": "נארה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Kosaku",
+    "line": "מוסד ותיק להוטו, בבית עץ מסורתי",
+    "r": "",
+    "city": "פוג׳י",
+    "bg": [
+     "clip:fuji",
+     "ph:fuji",
+     "ph:fujipagoda"
+    ],
+    "pk": null
+   }
+  ],
+  "country": "יפן",
+  "more": 19,
+  "pl": "מסעדות",
+  "cat": "אוכל"
+ },
+ "יפן-מרחצאות": {
+  "h1": "10 מרחצאות חמים",
+  "h2": "ביפן: אונסן וסנטו",
+  "pool": [
+   "clip:fuji",
+   "ph:kinkakuji",
+   "ph:fuji",
+   "ph:kiyomizu",
+   "ph:fujipagoda"
+  ],
+  "items": [
+   {
+    "dn": "Fuji Yurari Onsen",
+    "line": "אונסן עם אמבטיות פתוחות מול פוג׳י",
+    "r": "",
+    "city": "פוג׳י",
+    "bg": [
+     "clip:fuji",
+     "ph:fuji",
+     "ph:fujipagoda"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Ryujin no Yu",
+    "line": "אונסן עם אמבטיה פתוחה מול הים בסנגג׳ימה",
+    "r": "",
+    "city": "אוקינאווה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Naniwa no Yu",
+    "line": "מעיין חם טבעי אמיתי על גג בניין בצפון אוסקה",
+    "r": "",
+    "city": "אוסקה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Spa Safro",
+    "line": "אחד ממתחמי המעיינות החמים הטבעיים הגדולים בסוסוקינו",
+    "r": "",
+    "city": "סאפורו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Hakone Yuryo",
+    "line": "מתחם אונסן ליום אחד בתוך יער",
+    "r": "",
+    "city": "הקונה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Koganeyu",
+    "line": "סנטו שכונתי שעבר מהפך עיצובי ב־2020, סאונה חמה",
+    "r": "",
+    "city": "טוקיו",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Gokoyu",
+    "line": "סנטו עם סאונה ואמבטיה על הגג. מותר עם קעקועים",
+    "r": "",
+    "city": "קיוטו",
+    "bg": [
+     "ph:kinkakuji",
+     "ph:kiyomizu"
+    ],
+    "pk": null
+   },
+   {
+    "dn": "Spa World",
+    "line": "מתחם מרחצאות ענק, כל קומה בעיצוב של מדינה אחרת",
+    "r": "",
+    "city": "אוסקה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Tenzan Onsen",
+    "line": "מעיינות חמים ציבוריים ביער, עם בריכות בחוץ",
+    "r": "",
+    "city": "הקונה",
+    "bg": [],
+    "pk": null
+   },
+   {
+    "dn": "Spa LaQua",
+    "line": "מתחם מעיינות חמים בטוקיו דום סיטי",
+    "r": "",
+    "city": "טוקיו",
+    "bg": [],
+    "pk": null
+   }
+  ],
+  "country": "יפן",
+  "more": 3,
+  "pl": "מרחצאות",
+  "cat": "אונסן"
+ }
+}

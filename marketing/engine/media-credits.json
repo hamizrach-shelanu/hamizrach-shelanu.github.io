@@ -1,0 +1,325 @@
+{
+ "photos": {
+  "kuangsi": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "lpbridge": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "xiengthong": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "vangvieng": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "vangvieng2": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "liphi": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "mekong4000": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "phousi": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "monks": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "nongkhiaw": {
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0"
+  },
+  "angkor": {
+   "author": "Satdeep Gill",
+   "license": "CC BY-SA 4.0"
+  },
+  "bayon": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "taprohm": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "bakheng": {
+   "author": "Satdeep Gill",
+   "license": "CC BY-SA 4.0"
+  },
+  "hue": {
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0"
+  },
+  "maichau": {
+   "author": "Steven C. Price",
+   "license": "CC BY-SA 4.0"
+  },
+  "chiangmai": {
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 4.0"
+  },
+  "batad": {
+   "author": "Vinnie Cartabiano",
+   "license": "CC BY 2.0"
+  },
+  "fuji": {
+   "author": "Romain Guy from San Francisco, USA",
+   "license": "CC0"
+  },
+  "kandy": {
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "demodara": {
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "kinkakuji": {
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0"
+  },
+  "hanoi": {
+   "author": "Christopher Crouzet",
+   "license": "CC BY-SA 4.0"
+  },
+  "clownfish": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0"
+  },
+  "fujipagoda": {
+   "author": "Ximonic (Simo Räsänen)",
+   "license": "CC BY-SA 4.0"
+  },
+  "ella": {
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "ayutthaya": {
+   "author": "Evilarry",
+   "license": "Public domain"
+  },
+  "kiyomizu": {
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0"
+  },
+  "halong": {
+   "author": "Steven C. Price",
+   "license": "CC BY-SA 4.0"
+  },
+  "kotao": {
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0"
+  },
+  "hoian": {
+   "author": "Supanut Arunoprayote",
+   "license": "CC BY 4.0"
+  },
+  "halong2": {
+   "author": "Steffen Schmitz",
+   "license": "CC BY-SA 4.0"
+  },
+  "hoian2": {
+   "author": "Steffen Schmitz",
+   "license": "CC BY-SA 4.0"
+  },
+  "sadhu": {
+   "author": "Pierre-Emmanuel BOITON",
+   "license": "CC BY-SA 4.0"
+  },
+  "scindia": {
+   "author": "travelwayoflife",
+   "license": "CC BY-SA 2.0"
+  },
+  "taj": {
+   "author": "Yann; edited by King of Hearts",
+   "license": "CC BY-SA 4.0"
+  },
+  "varanasi": {
+   "author": "Marcin Białek",
+   "license": "CC BY-SA 3.0"
+  },
+  "phongnha": {
+   "author": "[Tycho]  talk , http://shansov.net",
+   "license": "CC BY-SA 3.0"
+  },
+  "thienmu": {
+   "author": "CEphoto, Uwe Aranas",
+   "license": "CC BY-SA 3.0"
+  },
+  "shirakawa": {
+   "author": "Jordy Meow",
+   "license": "CC BY-SA 3.0"
+  },
+  "taal": {
+   "author": "micluna",
+   "license": "CC BY-SA 4.0"
+  },
+  "horton": {
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "nara": {
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0"
+  },
+  "incense": {
+   "author": "Trantuanviet",
+   "license": "CC BY-SA 4.0"
+  },
+  "anuradhapura": {
+   "author": "A.Savin",
+   "license": "FAL"
+  },
+  "ayutthaya2": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "mayacave": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "mayabay": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "phiphilay": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "phranang": {
+   "author": "kallerna",
+   "license": "CC BY-SA 3.0"
+  },
+  "tonsai": {
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0"
+  },
+  "railay": {
+   "author": "kallerna",
+   "license": "CC BY-SA 3.0"
+  },
+  "phiphi": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  },
+  "maya": {
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "clips": {
+  "fire": {
+   "author": "Christophe95",
+   "license": "CC BY-SA 4.0",
+   "wikimedia_file": "Dragon Bridge breathing fire.ogv"
+  },
+  "kuangsi": {
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "wikimedia_file": "20171112 Kuang Si Falls in Laos.ogv"
+  },
+  "mk_walk": {
+   "author": "Luciana Junqueira",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "Maeklong Station - Folding Umbrella Market - Thailand.webm"
+  },
+  "mk_train": {
+   "author": "Luciana Junqueira",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "Maeklong Station - Folding Umbrella Market - Thailand.webm"
+  },
+  "food_ban": {
+   "author": "https://www.youtube.com/user/handysheriff",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "THAILAND KRABI NIGHT MARKET Nachtmarkt - Slow Motion タイ ประเทศไทย תאילנד.webm"
+  },
+  "food_fish": {
+   "author": "https://www.youtube.com/user/handysheriff",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "THAILAND KRABI NIGHT MARKET Nachtmarkt - Slow Motion タイ ประเทศไทย תאילנד.webm"
+  },
+  "food_fruit": {
+   "author": "https://www.youtube.com/user/handysheriff",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "THAILAND KRABI NIGHT MARKET Nachtmarkt - Slow Motion タイ ประเทศไทย תאילנד.webm"
+  },
+  "food_stall": {
+   "author": "https://www.youtube.com/user/handysheriff",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "THAILAND KRABI NIGHT MARKET Nachtmarkt - Slow Motion タイ ประเทศไทย תאילנד.webm"
+  },
+  "hue": {
+   "author": "Gaodanielbo",
+   "license": "CC BY 4.0",
+   "wikimedia_file": "Aerial view hoang thanh hue video.webm"
+  },
+  "sapa": {
+   "author": "Le Monde en Vidéo",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "Sapa , Vietnam.webm"
+  },
+  "fuji": {
+   "author": "The Nature Box",
+   "license": "CC BY-SA 4.0",
+   "wikimedia_file": "Mount Fuji at sunset (timelapse).webm"
+  },
+  "ao_sunset": {
+   "author": "POPtravel",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "Walking in AO NANG - Thailand - 4K 60fps (UHD).webm"
+  },
+  "ao_walk": {
+   "author": "POPtravel",
+   "license": "CC BY 3.0",
+   "wikimedia_file": "Walking in AO NANG - Thailand - 4K 60fps (UHD).webm"
+  },
+  "kbal": {
+   "author": "Dmitry Makeev",
+   "license": "CC BY-SA 4.0",
+   "wikimedia_file": "Kbal Chhay Waterfall Cambodia.webm"
+  },
+  "own2": {
+   "own_footage": true
+  },
+  "own8": {
+   "own_footage": true
+  },
+  "own9": {
+   "own_footage": true
+  },
+  "own10": {
+   "own_footage": true
+  },
+  "own12": {
+   "own_footage": true
+  },
+  "own14": {
+   "own_footage": true
+  },
+  "own15": {
+   "own_footage": true
+  },
+  "own1": {
+   "own_footage": true
+  },
+  "own6": {
+   "own_footage": true
+  },
+  "own11": {
+   "own_footage": true
+  },
+  "own4": {
+   "own_footage": true
+  }
+ }
+}
