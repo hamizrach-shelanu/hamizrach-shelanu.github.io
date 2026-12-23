@@ -5248,7 +5248,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf141";
+const TAG = "uf142";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5707,7 +5707,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf141", KEY = "gdMyLodges";
+const TAG = "uf142", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6649,7 +6649,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf141";
+const TAG = "uf142";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -6657,7 +6657,7 @@ const mapsP = () => window.__mapsP || (window.__mapsP = fetch("maps.json?v=" + T
 const RECS = () => window.__RECS || {};
 const LODGE = () => window.__LODGE || {};
 const norm = s => String(s || "").toLowerCase().replace(/[׳'’"״\-–—·,.()]/g, " ").replace(/\s+/g, " ").trim();
-const CAT = [["בית קפה", /קפה|cafe|coffee|בראנץ|ארוחת בוקר|ארוחות בוקר/], ["מסעדה", /אוכל|לאכול|מסעד|ארוח|ערב|צהר|רעב|street food|פאד|ראמן|פו /], ["ספא", /עיסוי|מסאז|ספא|massage/], ["כושר", /יוגה|כושר|חדר כושר|gym|אימון|מואי/], ["חוף", /חוף|ים|שקיע|שנורק|טבע|מפל/], ["שוק", /שוק|קניות|market/], ["סדנה", /סדנ|קורס|בישול/], ["אטרקציה", /לעשות|אטרקצי|בר |ברים|מסיבה|לילה|טיול/]];
+const CAT = [["בית קפה", /קפה|cafe|coffee|בראנץ|ארוחת בוקר|ארוחות בוקר/], ["מסעדה", /אוכל|לאכול|מסעד|ארוח|ערב|צהר|רעב|street food|פאד|ראמן|פו /], ["ספא", /עיסוי|מסאז|ספא|massage/], ["כושר", /יוגה|כושר|חדר כושר|gym|אימון|מואי/], ["חוף", /חוף|(^|[^א-ת])ים($|[^א-ת])|שקיע|שנורק|טבע|מפל/], ["שוק", /שוק|קניות|market/], ["סדנה", /סדנ|קורס|בישול/], ["אטרקציה", /אטרקצי|(^|[^א-ת])ברים?($|[^א-ת])|מסיב|בלילה|חיי לילה|סיור|תצפית|מקדש/]];
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const hasW = (h, p) => { let i = h.indexOf(p); while (i >= 0) { if (!/[\u05D0-\u05EA]/.test(h.charAt(i + p.length))) return true; i = h.indexOf(p, i + 1); } return false; };
 const keyOf = (h, obj) => { h = String(h || ""); const hl = h.toLowerCase(); return Object.keys(obj || {}).find(k => k.split("/").map(x => x.trim()).some(p => p && hasW(h, p))) || Object.keys(obj || {}).find(k => (DAL[k] || []).some(p => hl.includes(p))) || Object.keys(obj || {}).find(k => hasW(h, k)); };
@@ -6749,7 +6749,7 @@ function add(box, who, text) { const d = document.createElement("div"); d.classN
 const PLAN = () => window.__PLAN || null;
 const CTRY = [["תאילנד", /תאילנד|תאי(?![א-ת])/], ["לאוס", /לאוס/], ["וייטנאם", /וי?יטנאם|ויאטנם|וויטנאם/], ["הפיליפינים", /פיליפינ/], ["סרי לנקה", /סרי ?לנקה|ציילון/], ["קמבודיה", /קמבודי/], ["הודו", /הודו/], ["יפן", /יפן/]];
 const MONS = ["ינואר", "פברואר", "מרץ", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"];
-const strip = h => { const d = document.createElement("div"); d.innerHTML = String(h || "").replace(/<\/(div|p|span)>/g, "$& "); return d.textContent.replace(/\s+/g, " ").trim(); };
+const strip = h => { const d = document.createElement("div"); d.innerHTML = String(h || "").replace(/<\/(div|p|span|b|strong|dt|dd|li|h\d)>|<br\s*\/?>/g, "$& "); return d.textContent.replace(/\s+/g, " ").trim(); };
 const ctryIn = q => (CTRY.find(([, re]) => re.test(q)) || [])[0] || "";
 const allDests = () => { const P = PLAN(); return [...new Set([...(P ? Object.keys(P.NIGHTS) : []), ...Object.keys(LODGE()), ...Object.keys(RECS())])]; };
 const DAL = {"שירגאו": ["שירגאו", "סיארגאו", "שיארגאו", "סירגאו", "שרגאו", "ג׳נרל לונה", "גנרל לונה", "siargao", "general luna"], "דאלאת": ["דאלאת", "דלאט", "דה לאט", "דלאת", "דאלט", "דאלאט", "da lat", "dalat", "đà lạt"], "לואנג נאמתה": ["לואנג נאמתה", "לואנג נמתה", "לואנג נאם תה", "נאמתה", "luang namtha", "luang nam tha", "namtha", "na teuy", "נה טוי"], "הלופ של טאקק": ["טאקק", "תאקק", "טאקהק", "תאקהק", "thakhek", "tha khaek", "thakhaek", "קונג לור", "קונגלור", "kong lor", "konglor", "kong lo"], "הלופ של פקסה / רמת בולאבן": ["פקסה", "פאקסה", "פאקסא", "pakse", "paksé", "בולאבן", "בולובן", "בולוון", "bolaven", "פאקסונג", "paksong", "צמפסק", "champasak", "ואט פו", "vat phou", "wat phu"], "דון דט / 4000 האיים": ["דון דט", "דון דאט", "4000 האיים", "ארבעת אלפים האיים", "4000 איים", "don det", "dondet", "4000 islands", "4,000 islands", "si phan don", "סי פאן דון", "דון קון", "don khon", "nakasang", "נקסאנג"]};
@@ -6762,25 +6762,25 @@ const SZ = { G: "✅ עונה טובה", O: "⚠️ בסדר, עם הסתייג�
 const goodMonths = d => { const P = PLAN(); const x = P && P.M[d]; if (!x || !x.sz) return ""; const g = [...x.sz].map((s, i) => s === "G" ? MONS[i] : "").filter(Boolean); return g.length ? g.join(", ") : ""; };
 // follow-ups and "most recommended / cheapest" (Talia 20.12.2026: "איזה הכי מומלצת וזולה" right after "מכבסה לידי")
 let ctx = null;
-const WANT = q => ({ rec: /מומלצ|מומלץ|הכי טוב|ביקורות|דירוג|הכי שווה/.test(q), cheap: /זול|חסכונ|מחיר נמוך/.test(q) });
-const isFollow = q => { const w = WANT(q); return (w.rec || w.cheap) && q.trim().length < 40 && !destHits(q).length && !CAT.some(([, re]) => re.test(q)) && !(window.__svc && window.__svc.match(q)) && !/לינ|לישון|מלון|הוסטל|מדינה/.test(q); };
+const WANT = q => ({ rec: /מומלצ|מומלץ|הכי טוב|ביקורות|דירוג|הכי שווה/.test(q) || (/שווה|מה עושים|מה לעשות|מה יש לעשות|דברים לעשות|אטרקציות|מה לראות|מה יש ב/.test(q) && !/ליד|קרוב|במרחק|הליכה/.test(q)), cheap: /זול|חסכונ|מחיר נמוך/.test(q) });
+const isFollow = q => { const w = WANT(q); return (w.rec || w.cheap) && q.trim().length < 40 && !destHits(q).length && !ctryIn(q) && !CAT.some(([, re]) => re.test(q)) && !(window.__svc && window.__svc.match(q)) && !/לינ|לישון|מלון|הוסטל|מדינה/.test(q); };
 const CTRYK = d => { const c = ctryOfDest(d); return c === "הודו" ? "india" : c === "סרי לנקה" ? "srilanka" : ""; };
 function rank(dest, cat, q) {
   const RV = window.__RVD || {}, PL = window.__pl, w = WANT(q), ck = CTRYK(dest), LV = { free: 0, cheap: 1, mid: 2, high: 3 };
   const sc = id => { const v = RV[id]; return v ? (v[1] * v[0] + 100 * 4.3) / (v[1] + 100) : -1; };
-  let L = (RECS()[dest] || []).filter(r => !cat || r.cat === cat).map(r => ({ r, s: sc(r.id), l: PL ? PL.level(r.p, r.cat, ck) : null }));
+  let L = (RECS()[dest] || []).filter(r => !cat || r.cat === cat).filter(r => cat || !/עושים|לעשות|לראות|אטרקצי|שווה|לבקר/.test(q) || /אוכל|לאכול|קפה|מסעד/.test(q) || !/מסעדה|בית קפה/.test(r.cat)).map(r => ({ r, s: sc(r.id), l: PL ? PL.level(r.p, r.cat, ck) : null }));
   if (!L.length) return "";
   if (w.cheap && w.rec) { const c = L.filter(x => x.l === "free" || x.l === "cheap"); if (c.length) L = c; L.sort((a, b) => b.s - a.s); }
   else if (w.cheap) L.sort((a, b) => (LV[a.l] ?? 2.5) - (LV[b.l] ?? 2.5) || b.s - a.s);
   else L.sort((a, b) => b.s - a.s);
   const what = w.cheap && w.rec ? "הכי מומלצים מבין הזולים" : w.cheap ? "מהזול" : "הכי מומלצים לפי הביקורות";
-  return `${cat ? CATN[cat] || cat : "המלצות"} ב${dest}, ${what}:\n` + L.slice(0, 3).map(({ r, l }) => { const v = RV[r.id]; return `• ${r.n}${v ? ` · גוגל ${v[0]} מ־${Number(v[1]).toLocaleString("en")} ביקורות` : ""}${l && PL ? " · " + PL.W[l][1] : ""}${r.p ? "\n  מחיר: " + r.p : ""}${r.u ? "\n" + r.u : ""}`; }).join("\n") + (L.slice(0, 3).every(x => x.s < 0) ? "\n\nלמקומות האלה אין לי דירוג מגוגל, אז הסדר לא לפי ביקורות." : "");
+  return `${cat ? CATN[cat] || cat : "המלצות"} ב${dest}, ${what}:\n` + L.slice(0, cat ? 3 : 5).map(({ r, l }) => { const v = RV[r.id]; return `• ${r.n}${v ? ` · גוגל ${v[0]} מ־${Number(v[1]).toLocaleString("en")} ביקורות` : ""}${l && PL ? " · " + PL.W[l][1] : ""}${r.p ? "\n  מחיר: " + r.p : ""}${r.u ? "\n" + r.u : ""}`; }).join("\n") + (L.slice(0, cat ? 3 : 5).every(x => x.s < 0) ? "\n\nלמקומות האלה אין לי דירוג מגוגל, אז הסדר לא לפי ביקורות." : "");
 }
 const px = (p, w) => p + (/^ו[^ו]/.test(w || "") ? "ו" : "") + (w || "");
 function facts(q) {
   const P = PLAN(), dh = destHits(q), d0 = dh[0] || "", c0 = ctryIn(q) || (d0 ? ctryOfDest(d0) : ""), mon = monthIn(q);
   // visa
-  if (/ויז|דרכון|כניסה ל|אשר(ת)? כניסה|e-?visa|eta/i.test(q)) {
+  if (/ויז|דרכון|כניסה ל|אשר(ה|ת)|e-?visa|(^|[^a-z])eta([^a-z]|$)/i.test(q)) {
     if (!c0) return "על איזו מדינה? יש באתר מידע על ויזה לתאילנד, לאוס, וייטנאם, הפיליפינים, סרי לנקה, קמבודיה, הודו ויפן, לבעלי דרכון ישראלי.";
     const v = (window.__ftVisa || {})[c0]; if (!v) return "אין לי מידע על ויזה " + px("ל", c0) + ".";
     return `ויזה ${px("ל", c0)} (לבעלי דרכון ישראלי, לפי מה שבדקנו באתר):\n${strip(v).replace(/מקורות רשמיים.*$/, "").trim()}\n\nכדאי לוודא באתר הרשמי לפני הטיסה. המקורות מופיעים בפרק של ${c0}, ב״בדיקת ויזה מהירה״.`;
@@ -6796,12 +6796,12 @@ function facts(q) {
     if (t.money) return `כסף ${px("ב", c0)}: ${strip(t.money)}\n\nבחלק ״מחשבון מטבע״ ב״הטיול שלכם״ אפשר להמיר לשקלים.`;
   }
   // diet
-  if (/טבעונ|צמחונ|vegan|vegetarian|ללא גלוטן|כשר/i.test(q)) {
+  if (/טבעונ|צמחונ|vegan|vegetarian|ללא גלוטן|כשר|חב״ד|חבד/i.test(q)) {
     const key = d0 && keyOf(d0, RECS()); if (!key) return "באיזה יעד? למשל: מסעדה טבעונית בצ׳יאנג מאי.";
-    const re = /כשר/.test(q) ? /כשר|חב״ד|חבד/ : /ללא גלוטן/.test(q) ? /גלוטן/ : /טבעונ|צמחונ|vegan|vegetarian/i;
+    const re = /כשר|חב״ד|חבד/.test(q) ? /כשר|חב״ד|חבד/ : /ללא גלוטן/.test(q) ? /גלוטן/ : /טבעונ|צמחונ|vegan|vegetarian/i;
     const neg = /(אין|בלי|לא)[^.]{0,14}(צמחונ|טבעונ|גלוטן|כשר)/;
     const R = (RECS()[key] || []).filter(r => { const t = (r.d || "") + " " + (r.c || "") + " " + (r.n || ""); return re.test(t) && !neg.test(t); }).sort((a, b) => (/מסעדה|בית קפה/.test(b.cat) ? 1 : 0) - (/מסעדה|בית קפה/.test(a.cat) ? 1 : 0));
-    if (!R.length) return `לא מצאתי ב${key} המלצה באתר שכתוב בה במפורש ${/כשר/.test(q) ? "כשר" : /גלוטן/.test(q) ? "ללא גלוטן" : "טבעוני או צמחוני"}. לא אמליץ על מקום בלי לדעת.`;
+    if (!R.length) return `לא מצאתי ב${key} המלצה באתר שכתוב בה במפורש ${/חב״ד|חבד/.test(q) ? "בית חב״ד" : /כשר/.test(q) ? "כשר" : /גלוטן/.test(q) ? "ללא גלוטן" : "טבעוני או צמחוני"}. לא אמליץ על מקום בלי לדעת.`;
     return `ב${key}, המלצות שכתוב בהן במפורש:\n` + R.slice(0, 4).map(r => `• ${r.n}${/\d/.test(r.m || "") ? " · " + r.m : ""}\n  ${r.d || ""}${r.u ? "\n" + r.u : ""}`).join("\n");
   }
   // transfers between two destinations
@@ -6859,13 +6859,93 @@ const tripAns = q => { const A = window.__asst; if (!A || !A.providers || !A.qwo
   for (const pr of A.providers) { try { const r = pr(q, words); if (r) out.push(...[].concat(r)); } catch (e) {} }
   return out.slice(0, 3).map(a => `${strip(a.h)}${a.b ? ": " + strip(a.b) : ""}`).join("\n\n"); };
 // search every recommendation on the site (name, description, notes, category) for the question's words
-const SFSTOP = new Set("של על עם את זה זו מה איפה איך יש אני אנחנו לנו לי מקום מקומות הכי טוב טובה כדאי אפשר רוצה רוצים מחפש מחפשת בבקשה תמליץ תמליצי המלצה המלצות באתר לא כן גם או".split(" "));
-const siteFind = q => { const R0 = RECS(); const w = String(q).toLowerCase().replace(/[^\u0590-\u05FFa-z0-9 ]/g, " ").split(/\s+/).map(x => x.replace(/^[ובהלמש](?=[\u0590-\u05FF]{3})/, "")).filter(x => x.length >= 3 && !SFSTOP.has(x)); if (!w.length) return "";
+const SFSTOP = new Set("של על עם את זה זו מה איפה איך יש אני אנחנו לנו לי מקום מקומות הכי טוב טובה כדאי אפשר רוצה רוצים מחפש מחפשת בבקשה תמליץ תמליצי המלצה המלצות באתר לא כן גם או לעשות לאכול לראות ללכת לטוס לנסוע לעשות שווה יודע יודעת יכול יכולה צריך צריכים משהו דברים עושים עושה הולכים נוסעים טסים אוכלים רואים מומלץ מומלצת טובים יותר איזה איזו אילו עשות אכול ראות לכת נסוע בקר".split(" "));
+const siteFind = q => { const R0 = RECS(); const w = String(q).toLowerCase().replace(/[^\u0590-\u05FFa-z0-9 ]/g, " ").split(/\s+/).map(x => x.replace(/^[ובהלמש](?=[\u0590-\u05FF]{3})/, "")).filter(x => x.length >= 3 && !SFSTOP.has(x)).map(x => x.length >= 5 ? x.replace(/(ות|ים|ה)$/, "") : x); if (!w.length) return "";
   const hits = []; for (const [d, L] of Object.entries(R0 || {})) for (const r of L || []) { const t = [r.n, r.d, r.c, r.cat, r.dist].join(" ").toLowerCase(); const k = w.filter(x => t.includes(x)).length; if (k) hits.push([k + (String(r.n).toLowerCase().includes(w[0]) ? .5 : 0), d, r]); }
   if (!hits.length) return ""; hits.sort((a, b) => b[0] - a[0]); const top = hits[0][0]; if (top < Math.min(2, w.length)) return "";
   return "מצאתי במדריך:\n" + hits.filter(h => h[0] >= top - .5).slice(0, 4).map(([, d, r]) => `• ${r.n} (${d})${r.d ? ": " + r.d : ""}${r.u ? "\n" + r.u : ""}`).join("\n"); };
+// aichat 23.12.2026: spelling, synonyms, typos, follow-ups, small talk and more question shapes, all from the site's data
+const HELP = "אני עונה מתוך המידע שבאתר. אפשר לשאול למשל:\n• מה עושים בצ׳יאנג מאי / איפה אוכלים בפאי\n• לינה זולה בדאלאת עד 100 ₪\n• מזג האוויר בסאפה בינואר / לאן כדאי לטוס בפברואר\n• כמה ימים בהוי אן / פאי או צ׳יאנג מאי?\n• איך מגיעים מבנגקוק לקו טאו\n• ויזה לווייטנאם, סים בפיליפינים, כספומט בלאוס\n• כמה עולה קטנוע בפאי, ממה להיזהר בהאנוי\n• 🗺️ תבנה לי מסלול לתאילנד לשבועיים\nאפשר גם לשאול המשך, כמו ״ומה עם לינה שם?״";
+const GER = q => String(q || "").replace(/([גזצתחש])['’`]/g, "$1׳").replace(/([א-ת])["“”]([א-ת])/g, "$1״$2");
+const ENN = { "bangkok": "בנגקוק", "chiang mai": "צ׳יאנג מאי", "pai": "פאי", "koh tao": "קו טאו", "ko tao": "קו טאו", "koh phangan": "קו פנגן", "ko phangan": "קו פנגן", "hanoi": "האנוי", "ninh binh": "נין בין", "sapa": "סאפה", "ha giang": "הא ג׳יאנג", "hue": "הואה", "hoi an": "הוי אן", "da nang": "הוי אן", "ho chi minh": "הו צ׳י מין", "saigon": "הו צ׳י מין", "phu quoc": "פו קווק", "luang prabang": "לואנג פרבאנג", "vang vieng": "ואנג ויינג", "vientiane": "ויינטיאן", "el nido": "אל נידו", "coron": "קורון", "boracay": "בורקאי", "kandy": "קנדי", "ella": "אלה", "mirissa": "מיריסה", "siem reap": "סיאם ריפ", "phnom penh": "פנום פן", "kampot": "קמפוט", "tokyo": "טוקיו", "kyoto": "קיוטו", "osaka": "אוסקה", "rishikesh": "רישיקש" };
+const HEN = { "סייגון": "הו צ׳י מין", "הוצימין": "הו צ׳י מין", "קופנגן": "קו פנגן", "קוטאו": "קו טאו", "דה נאנג": "הוי אן", "דנאנג": "הוי אן", "אנגקור": "סיאם ריפ" };
+const SYN = [[/אשרה|אשרת/, "ויזה"], [/חב״ד|חבד/, "כשר"], [/ללון|מקום לישון|איפה ישנים|גסט ?האוס|בית הארחה/, "לינה"],
+  [/טמפרטור|כמה מעלות|חם שם|קר שם|יורד גשם|אקלים|מה לגבי גשם/, "מזג"], [/כמה זמן להישאר|כמה זמן לבלות|כמה זמן צריך|כמה לילות|כמה זמן מומלץ/, "כמה ימים"],
+  [/אוכל טוב|הכי טעים|מסעדה טובה|איפה כדאי לאכול/, "מומלץ"], [/טעים/, "אוכל"], [/מה לראות|שווה לראות|לבקר/, "הכי שווה"]];
+const STOPF = new Set("המפה המפות הכי היום הזה הזאת אותה אותו מאוד כמה למה איפה מתי שבוע שבועות חודש חודשים ימים לילות לינה לינות מלון אוכל חוף חופים שוק שווקים קפה טיול טיולים מסלול מומלץ ויזה כסף זמן שווה".split(" "));
+const lev = (a, b) => { if (Math.abs(a.length - b.length) > 2) return 9; let pr = Array.from({ length: b.length + 1 }, (_, j) => j); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c.push(Math.min(pr[j] + 1, c[j - 1] + 1, pr[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1))); pr = c; } return pr[b.length]; };
+const fuzzDest = q => { const w = norm(q).split(" ").filter(Boolean), al = [];
+  for (const d of allDests()) for (const x of [...d.split("/"), ...(DAL[d] || [])]) { const a = norm(x).replace(/\s+/g, ""); if (a.length >= 4 && /[א-ת]/.test(a)) al.push([a, d]); }
+  for (let n = 3; n >= 1; n--) for (let i = 0; i + n <= w.length; i++) { const part = w.slice(i, i + n); if (n === 1 && STOPF.has(part[0])) continue; const g = part.join("");
+    for (const v of [g, g.replace(/^[בלמוה]/, ""), g.replace(/^(ול|וב|ומ|מה|בה|לה)/, "")]) { if (v.length < 4 || STOPF.has(v)) continue; const tol = v.length >= 7 ? 2 : 1; for (const [a, d] of al) if (lev(v, a) <= tol) return d; } }
+  return ""; };
+let lastDest = "";
+const enrich = q0 => { let q = GER(q0); const ql = " " + q.toLowerCase().replace(/[^a-z\u0590-\u05ff]+/g, " ") + " ";
+  for (const [e, h] of Object.entries(ENN)) if (ql.includes(" " + e + " ")) q += " ב" + h;
+  for (const [h, c] of Object.entries(HEN)) if (q.includes(h)) q += " ב" + c;
+  for (const [re, w] of SYN) if (re.test(q)) q += " " + w;
+  if (!destHits(q).length && !keyOf(q, RECS()) && !ctryIn(q)) { const f = fuzzDest(q); if (f) q += " ב" + f.split("/")[0].trim(); }
+  if (lastDest && !destHits(q).length && !ctryIn(q) && !/לאן|איזו מדינה|איזה יעד|אילו יעדים/.test(q) && (/(^|\s)(שם|לשם|משם|באותו מקום|באזור|בעיר|באי)(?=$|[\s?!.,])/.test(q) || /^\s*ו[א-ת]/.test(q0) || /^מה עם(\s|$)/.test(q0.trim()))) q += " ב" + lastDest.split("/")[0].trim();
+  return q; };
+const SMALL = q => { const t = q.trim().replace(/[!?.…,\s]+$/, "");
+  if (/^(היי|הי|שלום|אהלן|הלו|בוקר טוב|ערב טוב|לילה טוב|מה קורה|מה נשמע|מה המצב|מה שלומך)( לך| שם| עוזר)?$/.test(t)) return "היי! 👋 " + HELP;
+  if (/^(תודה|תודה רבה|תודה לך|מעולה|אחלה|סבבה|יופי|מגניב|אלוף|אלופה|thanks|thank you|תנקס)( רבה| לך| ממש)?$/i.test(t)) return "בכיף! אם יש עוד שאלה, אני פה.";
+  if (/מה אתה (יודע|יכול)|מה את (יודעת|יכולה)|מי אתה|מי את$|איך זה עובד|על מה (אתה|את) (עונה|יודע)|^עזרה$|^help$|במה (אתה|את) (יכול|יכולה) לעזור/i.test(t)) return HELP;
+  return ""; };
+const scR = id => { const v = (window.__RVD || {})[id]; return v ? (v[1] * v[0] + 100 * 4.3) / (v[1] + 100) : -1; };
+const topRec = d => { const L = (RECS()[keyOf(d, RECS()) || d] || []).slice().sort((a, b) => scR(b.id) - scR(a.id)); const r = L[0]; if (!r) return ""; const v = (window.__RVD || {})[r.id]; return r.n + (v ? ` · גוגל ${v[0]}` : ""); };
+const minLodge = d => { const k = keyOf(d, LODGE()); const ps = k ? LODGE()[k].map(l => priceN(l.p)).filter(x => x != null) : []; return ps.length ? Math.min(...ps) : null; };
+const destsOf = c => allDests().filter(d => ctryOfDest(d) === c);
+function more(q) {
+  const P = PLAN(), dh = destHits(q), d0 = dh[0] || "", c0 = ctryIn(q), mon = monthIn(q), T = (window.__TIPS || {}).d || {};
+  // "לאן כדאי לטוס בפברואר" / "איפה טוב במרץ בווייטנאם"
+  if (P && mon && !d0 && /לאן|איפה|איזה יעד|אילו יעדים|איזו מדינה|לאיזו|לאיזה|מה מומלץ|מה כדאי/.test(q)) {
+    const cs = c0 ? [c0] : Object.keys(P.C), out = [];
+    for (const c of cs) { const g = destsOf(c).filter(d => P.M[d] && P.season(d, mon).s === "G"); if (g.length) out.push(`• ${c}: ${g.join(", ")}`); }
+    if (!out.length) return `לא מצאתי באתר יעדים ${c0 ? px("ב", c0) + " " : ""}שבעונה טובה ב${MONS[mon - 1]}.`;
+    return `יעדים בעונה טובה ב${MONS[mon - 1]}:\n${out.join("\n")}\n\nאפשר לשאול על יעד אחד, למשל: מזג האוויר ${px("ב", (out[0].match(/: ([^,]+)/) || [])[1] || "")} ב${MONS[mon - 1]}.`;
+  }
+  // "פאי או צ׳יאנג מאי?"
+  if (dh.length >= 2 && /(^|\s)או(\s|$)|מול|לעומת|השוו|עדיף|ההבדל|הבדל בין/.test(q) && !/איך (מגיעים|עוברים|נוסעים|להגיע)|להגיע|לעבור|טיסה|אוטובוס|מעבורת/.test(q)) {
+    const m = new Date().getMonth() + 1;
+    const row = d => { const n = P && P.NIGHTS[d], s = P && P.M[d] ? P.season(d, m) : null, ml = minLodge(d), k = keyOf(d, RECS()), tr = topRec(d);
+      return `• ${d}: ${n ? `${n[0]}–${n[1]} לילות` : ""}${goodMonths(d) ? ` · עונה טובה: ${goodMonths(d)}` : ""}${s ? ` · ב${MONS[m - 1]}: ${SZ[s.s] || ""}` : ""}${ml != null ? ` · לינה באתר מכ־${ml} ₪` : ""}${k ? ` · ${(RECS()[k] || []).length} המלצות` : ""}${tr ? `\n  הכי מומלץ: ${tr}` : ""}`; };
+    const [a, b] = dh, l = P && (P.L[a + ">" + b] || P.L[b + ">" + a]);
+    return `${a} מול ${b}, לפי האתר:\n${row(a)}\n${row(b)}${l ? `\n\nאפשר גם את שתיהן: מ${a} ל${b} ${l[0]}.` : ""}`;
+  }
+  // a destination's prices, scams, tips, scooter rental
+  const td = d0 && T[d0];
+  if (td && dh.length < 2) {
+    if (/עקיצ|הונא|להיזהר|נוכל|רמא|scam|סכנ|בטוח|בטיחות/i.test(q) && (td.scams || []).length) return `ממה להיזהר ב${d0}:\n` + td.scams.map(x => "• " + x).join("\n");
+    if (/טיפים|כדאי לדעת|חשוב לדעת|מה לדעת/.test(q) && (td.tips || []).length) return `טיפים ל${d0}:\n` + td.tips.map(x => "• " + x).join("\n");
+    if (/קטנוע|אופנוע|השכרת|לשכור/.test(q) && ((td.bikes || []).length || (td.prices || []).length)) { const pr = (td.prices || []).filter(x => /קטנוע|אופנוע/.test(x.i)); return `קטנוע ב${d0}:${pr.length ? "\n" + pr.map(x => `• ${x.i}: ${x.p}${x.n ? " (" + x.n + ")" : ""}`).join("\n") : ""}${(td.bikes || []).length ? "\nהשכרה שבדקנו:\n" + td.bikes.map(x => `• ${x.n}: ${x.d}${x.u ? "\n" + x.u : ""}`).join("\n") : ""}${(td.scams || []).length ? "\nלהיזהר: " + td.scams[0] : ""}`; }
+    if (/כמה עולה|כמה עולים|מחיר|מחירים|כמה זה|יקר|כמה כסף/.test(q) && !/לישון|לינ|מלון|הוסטל|חדר/.test(q) && (td.prices || []).length) {
+      const ws = norm(q).split(" ").filter(x => x.length >= 3 && !/כמה|עולה|עולים|מחיר|מחירים/.test(x)), hit = td.prices.filter(x => ws.some(w => norm(x.i).includes(w.replace(/^[בלמוה]/, ""))));
+      return `מחירים ב${d0} (הערכה מהאתר):\n` + (hit.length ? hit : td.prices).map(x => `• ${x.i}: ${x.p}${x.n ? " (" + x.n + ")" : ""}`).join("\n");
+    }
+  }
+  // country-wide cost: "מה הכי זול בלאוס"
+  if (c0 && !d0 && /זול|תקציב|עלות|כמה עולה|יקר|כמה כסף/.test(q) && !/ויז|סים|כספומט|מזומן/.test(q)) {
+    const cd = cards().find(x => x.n === c0), L = destsOf(c0).map(d => [d, minLodge(d)]).filter(x => x[1] != null).sort((a, b) => a[1] - b[1]);
+    return `${c0}${cd && cd["עלות"] ? `: ${cd["עלות"]}` : ""}${L.length ? `\nהלינה הכי זולה באתר בכל יעד:\n` + L.map(([d, p]) => `• ${d}: מכ־${p} ₪ ללילה`).join("\n") : ""}\n\nלשאלה על יעד אחד: מה הכי זול ב${(L[0] || [destsOf(c0)[0] || c0])[0]}.`;
+  }
+  return "";
+}
+// a country with no destination: "המלצות בתאילנד", "מה עושים בווייטנאם"
+function country(q) {
+  const c0 = ctryIn(q), P = PLAN(); if (!c0 || destHits(q).length) return "";
+  const ds = destsOf(c0); if (!ds.length) return "";
+  return `${c0} באתר: ${ds.length} יעדים. מה הכי מומלץ בכל אחד:\n` + ds.map(d => { const n = P && P.NIGHTS[d], tr = topRec(d); return `• ${d}${n ? ` (${n[0]}–${n[1]} לילות)` : ""}${tr ? ": " + tr : ""}`; }).join("\n") + `\n\nכתבו שם של יעד ואפרט, למשל: מה עושים ב${ds[1] || ds[0]}.`;
+}
+window.__aiDest = q => destHits(GER(q)).length > 0;
 // the local answer, when Claude is not available here
-async function local(q) {
+async function local(q0) {
+  const sm = SMALL(GER(q0)); if (sm) return sm;
+  const q = enrich(q0); let a = "";
+  try { a = more(q) || facts(q) || country(q) || await local0(q); } finally { const d = destHits(q)[0] || keyOf(q, RECS()); if (d) lastDest = d; else if (ctryIn(q)) lastDest = ""; }
+  return a;
+}
+async function local0(q) {
   { const fx = facts(q); if (fx) return fx; }
   const cat = (CAT.find(([, re]) => re.test(q)) || [])[0];
   if (/איזו לינה|איפה לישון|לינה הכי|מלון|הוסטל/.test(q)) {
@@ -6878,12 +6958,12 @@ async function local(q) {
   const dest = qd || (st && keyOf(st.dest, RECS()));
   if (!dest) { const ta = tripAns(q); if (ta) return ta; }
   if (!dest) { const sf = siteFind(q); if (sf) return sf; }
-  if (!dest) return "לא הבנתי באיזה יעד מדובר. אני יודע לענות על: ויזה לכל מדינה, מזג אוויר ועונה לפי חודש, כמה ימים צריך, איך מגיעים בין יעדים, לינות לפי תקציב, ומקומות ליד הלינה. למשל: מזג האוויר בסאפה בינואר.";
+  if (!dest) return "לא בטוח שהבנתי. " + HELP;
   if (WANT(q).rec || WANT(q).cheap) { const t = rank(dest, cat, q); if (t) { ctx = { dest, cat }; return t; } }
   ctx = { dest, cat };
   const r = await nearby({ dest, lodging: st && keyOf(st.dest, RECS()) === dest ? st.n : null, lat: st && st.la, lng: st && st.lo, category: cat, limit: 3 });
   if (r.error) return r.error;
-  if (!r.places.length) return `לא מצאתי באתר ${cat ? CATN[cat] : "המלצות"} ב${dest}.`;
+  if (!r.places.length) { const t = cat ? rank(dest, null, "הכי מומלץ") : ""; return `לא מצאתי באתר ${cat ? CATN[cat] : "המלצות"} ב${dest}.` + (t ? "\n\n" + t : ""); }
   const head = r.places[0].time ? `הכי קרובים ל־${st ? st.n : "לינה"}:` : `אין לי מיקום של הלינה, אז אלה ${cat ? CATN[cat] : "ההמלצות"} ב${dest}:`;
   return head + "\n" + r.places.map(p => `• ${p.name}${p.time ? " · " + p.time : ""}${/\d/.test(p.rating || "") ? " · " + p.rating : ""}\n  ${p.about || ""}${p.link ? "\n" + p.link : ""}`).join("\n");
 }
@@ -6925,7 +7005,7 @@ async function ask(q, box, btn) {
     if (e && (e.code === "not_granted" || e.code === "rate_limited")) { sample = e.code === "not_granted" ? null : sample; hist.pop(); out.innerHTML = linkify(await local(q) + (e.code === "rate_limited" ? "\n\n(העוזר החכם עמוס כרגע, אז זו תשובה בסיסית.)" : "")); }
     else { console.warn("ai", e && e.code, e && e.message); hist.pop(); let t = ""; try { t = await local(q); } catch (e2) {} out.innerHTML = linkify((t || "משהו השתבש. נסו שוב.") + (t ? "\n\n(העוזר החכם לא ענה הפעם" + (e && e.code ? " · " + e.code : "") + ", אז זו תשובה בסיסית מתוך האתר.)" : "")); }
   }
-  if (window.__srOpen && /לא הבנתי|לא מצאתי|אין לי|אין באתר|משהו השתבש/.test(out.textContent)) { const b = document.createElement("button"); b.type = "button"; b.className = "ai-srch"; b.dataset.sr = "q"; b.dataset.q = q; b.textContent = "🔎 לחפש את זה בכל המדריך"; out.appendChild(b); }
+  if (window.__srOpen && /לא הבנתי|לא בטוח שהבנתי|לא מצאתי|אין לי|אין באתר|משהו השתבש/.test(out.textContent)) { const b = document.createElement("button"); b.type = "button"; b.className = "ai-srch"; b.dataset.sr = "q"; b.dataset.q = q; b.textContent = "🔎 לחפש את זה בכל המדריך"; out.appendChild(b); }
   btn.disabled = false;
 }
 function mount() {
@@ -9286,7 +9366,8 @@ try{__log.push("aroute.js"+': '+String(await (async()=>{
     if (!(f.pace || f.lp || ans || ((d || s) && last && !/[?？]/.test(q) && q.length < 30 && !/מזג|ויזה|עונה|גשם|טיס|חם|קר/.test(q)))) return false;
     if (/מסלול/.test(q) && !last) return false;
     if (!P() || !P().plan) return false;
-    if (!last) { form(out, box, c, d, s, f.pace, f.lp); return true; }
+    if (!/מסלול/.test(q) && window.__aiDest && window.__aiDest(q)) return false; // aichat: a question about a place
+    if (!last) { if (!f.pace && !ans) return false; form(out, box, c, d, s, f.pace, f.lp); return true; }
     if (f.lp && !f.pace && !ans && !d && !s && !/מסלול|לינ|לישון|מלון|הוסטל|מעבר/.test(q)) return false;
     show(out, box, c.length ? c : last.c, d || last.d, s || last.s, f.pace || last.pace, f.lp || last.lp);
     return true;
