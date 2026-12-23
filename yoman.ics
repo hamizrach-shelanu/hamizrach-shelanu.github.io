@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//hamizrach-shelanu//yoman//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yoman-2130@hamizrach-shelanu.github.io
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T213000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:📝 לכתוב ביומן הטיול
+DESCRIPTION:כמה שורות על היום: איפה הייתם\, מה ראיתם\, מה אסור לשכוח.
+URL:https://hamizrach-shelanu.github.io/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:לכתוב ביומן הטיול
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

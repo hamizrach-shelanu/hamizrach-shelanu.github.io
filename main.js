@@ -12595,6 +12595,19 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const t = /* @__PURE__ */ new Date(d + "T12:00:00");
     return isNaN(t.getTime()) ? d : t.toLocaleDateString("he-IL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   };
+  function JRem() {
+    const R = import_react30, X = import_jsx_runtime27;
+    const [open, setOpen] = R.useState(false);
+    const a = (href, t, dl) => X.jsx("a", { className: "jr-b", href, target: "_blank", rel: "noopener", ...(dl ? { download: "yoman.ics" } : {}), children: t });
+    return X.jsxs("section", { className: "gd-sec jr-rem", children: [
+      X.jsx("button", { type: "button", className: "jr-t", onClick: () => setOpen(!open), "aria-expanded": open, children: (open ? "▴ " : "▾ ") + "\u{1F514} הוספת תזכורת" }),
+      open ? X.jsxs("div", { children: [
+        X.jsx("p", { children: "כל ערב ב־21:30, לפי השעה בטלפון. מוסיפים פעם אחת ליומן של הטלפון." }),
+        X.jsxs("div", { className: "jr-bs", children: [a("https://hamizrach-shelanu.github.io/yoman.ics", "\u{1F4F1} אייפון: להוסיף ליומן", 0), a("https://calendar.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%93%9D+%D7%9C%D7%9B%D7%AA%D7%95%D7%91+%D7%91%D7%99%D7%95%D7%9E%D7%9F+%D7%94%D7%98%D7%99%D7%95%D7%9C&dates=20261223T213000/20261223T214000&recur=RRULE:FREQ%3DDAILY&details=https://hamizrach-shelanu.github.io/", "\u{1F4C5} יומן גוגל / אנדרואיד", 0)] }),
+        X.jsx("p", { className: "jr-n", children: "לביטול: מוחקים את האירוע מהיומן." })
+      ] }) : null
+    ] });
+  }
   function Journal() {
     const [s0, set0, v0] = yl("journal.s0.v1", []);
     const [s1, set1, v1] = yl("journal.s1.v1", []);
@@ -12647,6 +12660,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("h1", { className: "gd-title gd-title-s", children: "\u05D9\u05D5\u05DE\u05DF \u05D4\u05D8\u05D9\u05D5\u05DC" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "gd-sub", children: "\u05DB\u05DE\u05D4 \u05E9\u05D5\u05E8\u05D5\u05EA \u05E2\u05DC \u05DB\u05DC \u05D9\u05D5\u05DD. \u05DE\u05D4 \u05E8\u05D0\u05D9\u05EA\u05DD, \u05D0\u05D9\u05E4\u05D4 \u05D9\u05E9\u05E0\u05EA\u05DD, \u05DE\u05D4 \u05D0\u05E1\u05D5\u05E8 \u05DC\u05E9\u05DB\u05D5\u05D7." })
       ] }),
+      (0, import_jsx_runtime27.jsx)(JRem, {}),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("section", { className: "gd-sec gd-band", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "gd-tag", children: "\u05D0\u05D9\u05DA \u05D6\u05D4 \u05E2\u05D5\u05D1\u05D3" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("ul", { className: "gd-list", children: [
