@@ -50,6 +50,10 @@ N=[
 ("pai-bombowls","בית קפה","Bom Bowls","בית קפה טבעוני קטן לקערות אסאי וסמוזי ולפנקייקים. קערת האסאי היא המנה שהכי משבחים.","סוגרים מוקדם, בערך ב־16:00–16:30. יום הסגירה שונה ממקור למקור, אז כדאי לבדוק בגוגל מפות לפני שהולכים.","","באזור Mae Hi בפאי","Bom Bowls Pai","Tripadvisor 4.5 · 47"),
 ("pai-hungrybird","בית קפה","Hungry Bird","מקום לבראנץ׳ עם אוכל מערבי ותאילנדי, שייקים וקפה.","לא מצאנו שעות פתיחה מאומתות, אז כדאי לבדוק בגוגל מפות לפני שהולכים.","","ברחוב Rat Damrong, במרכז העיירה","Hungry Bird Pai","Google 4.9 · 270 (לפי אתר שמרכז ביקורות)"),
 ("pai-lili","בית קפה","Lili Breakfast Cafe","בית קפה קטן לארוחות בוקר, עם מנות אירופאיות ותאילנדיות.","הציון מבוסס על מעט ביקורות. לפי Tripadvisor נפתח ב־08:00 וסגור בימי ראשון, וכדאי לבדוק בגוגל מפות לפני שהולכים.","","בעיירה פאי","Lili Breakfast Cafe Pai","ציון 4.8 · 94 (לפי Restaurant Guru)"),
+# שלוש חנויות יד שנייה שטליה אישרה בדף האישורים, 24.12.2026
+("pai-tassanee","קניות","Tassanee Second-hand","חנות קטנה לבגדי יד שנייה וינטג׳, שמתוארת כמקום עם מבחר מוקפד ויחס חם.","לא מצאנו שעות פתיחה ומחירים. כדאי לבדוק בגוגל מפות לפני שהולכים.","","בעיירה פאי, ברחוב בלי שם. הכי קל לנווט עם גוגל מפות","Tassanee Second-hand clothing Pai","ציון 5 · 36 ביקורות (לפי אתר שמרכז ביקורות)"),
+("pai-secondhand","קניות","Second-hand clothes shop Pai","חנות בגדי יד שנייה פשוטה, בלי שם של ממש. מומלצת בשביל המבחר והמחירים.","לא מצאנו עליה מידע מעבר להמלצה. כדאי לבדוק בגוגל מפות שהיא פתוחה לפני שהולכים.","","בפאי, לפי הסימון בגוגל מפות","Second-hand clothes shop Pai",NOR),
+("pai-pangpai","קניות","Pang Pai","חנות בגדי יד שנייה, עם וינטג׳ ופריטים חדשים יותר.","לא מצאנו שעות פתיחה ומחירים. כדאי לבדוק בגוגל מפות לפני שהולכים.","",(19.35981,98.441435),"Pang Pai",NOR),
 ]
 lst=R[K];have={x['id'] for x in lst}
 for x in lst:
@@ -64,9 +68,10 @@ for (id,cat,n,d,c,p,loc,mq,m) in N:
   print(n,'|',ds)
 # קישורים מדויקים למקום בגוגל מפות, ותוספת לגשר הבמבוק (המלצות שטליה קיבלה, 24.12.2026)
 PID={"pai-mua":("MU%40Pai","ChIJs8KtXgCB2jARHKVZeqY2Jhg"),"pai-joy":("JOY+YOGA+STUDIO","ChIJZQ99dKKB2jARWgrvBoDjXKk"),"pai-thapai":("Tha+Pai+Hot+Spring","ChIJTYvcnZCA2jARJ0cTRELloL0"),"pai-bombowls":("Bom+Bowls","ChIJ75E8uS-A2jAR_Gi3AS91TXs"),
- "pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
+ "pai-secondhand":("Second-hand+clothes+shop+Pai","ChIJoWm1wHWB2jARhnLUElG3aLc"),"pai-pangpai":("Pang+Pai","ChIJRaLTZgCB2jAReo5yBD8ApoA"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
 for x in lst:
   if x['id'] in PID:x['u']=G+PID[x['id']][0]+'&query_place_id='+PID[x['id']][1]
+  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
   if x['id']=='pai-omgarden':x['c']+='. לפי רוב המקורות סגור בימי שני, ובשאר הימים פתוח בערך 08:30–17:00, אז מתאים לבוקר ולצהריים'
   if x['id']=='pai-bamboo':x['d']+=' כדאי לבוא בלי לחץ, לשבת לקפה ולהישאר שם כמה שעות.'
 json.dump(M,open('out/maps.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))

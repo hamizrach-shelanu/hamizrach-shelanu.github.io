@@ -61,4 +61,17 @@ if (window.__INS && !window.__INS5) {
   document.querySelectorAll('.ins-lodge').forEach(e => e.remove());
   window.__insApply && window.__insApply();
 }
+// טליה אישרה בדף האישורים, 24.12.2026. החדר שעומד בתנאים (מזגן ומקלחת פרטית) מעל 120 ₪, והכרטיס אומר את זה.
+const PAI = [
+  { n: "<bdi>Pai Country Hut</bdi> · ליד הנהר", p: "כ־145 ₪ ללילה (בונגלו ממוזג)", s: "ציון 8.7 · 1,557 ביקורות", pl: "Booking", lt: "לעמוד המקום ב־Booking",
+    c: "חלק מהבונגלוס בלי מזגן או עם מקלחת משותפת, אז לבחור חדר שכתוב בו מזגן, מיטה זוגית ומקלחת פרטית. חוזרות תלונות על מים חמים חלשים, על מיטות קשות ועל ריח בשירותים.",
+    f: ["כ־3–5 דק׳ הליכה מרחוב ההליכה, דרך הגשר, בלי הרעש שלו", "בונגלוס במבוק בגינה, עם ערסל בחוץ. לפי אתר ביקורות אחד, ארוחת הבוקר כלולה", "בונגלו ממוזג כ־22 מ״ר, לפי אתרי הזמנות", "הבונגלוס הפשוטים זולים בהרבה, מכ־40–60 ₪. המחירים לפי אתרי השוואה ולא לתאריכים שלכם"],
+    u: "https://www.booking.com/hotel/th/pai-country-hut.html", g: "https://www.google.com/maps/search/?api=1&query=Pai+Country+Hut&query_place_id=ChIJjXhDBDKA2jARdNJ0K2XA4Oc" },
+];
+if (window.__INS && !window.__INS6) {
+  window.__INS6 = 1;
+  window.__INS["פאי"] = (window.__INS["פאי"] || "") + PAI.map(card).join("");
+  document.querySelectorAll('.ins-lodge').forEach(e => e.remove());
+  window.__insApply && window.__insApply();
+}
 return "kpglodge " + (window.__INS ? "ok" : "no INS");
