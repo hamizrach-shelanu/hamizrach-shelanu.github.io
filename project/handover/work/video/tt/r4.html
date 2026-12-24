@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W=1080,H=1920;const cv=document.getElementById('c'),x=cv.getContext('2d');
+const C={acc:'#bb4f1d',deep:'#a5431a',ink:'#3b2716',cream:'#fffaf3',peach:'#ffe0c2'};
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),eo=t=>1-Math.pow(1-t,3),seg=(t,a,b)=>cl((t-a)/(b-a));
+const back=t=>{const c1=2.2,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+let V,M,icon,S=[],noise=[];const img=s=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>j(s);i.src=s});
+const cache=new Map();async function cf(name,k){const n=M[name].n;const per=2*(n-1);let m=k%per;if(m>=n)m=per-m;const key=name+m;if(cache.has(key))return cache.get(key);
+ const im=await img(`clips/${name}/${String(m+1).padStart(4,'0')}.jpg`);cache.set(key,im);if(cache.size>60)cache.delete(cache.keys().next().value);return im}
+async function load(id){const f=new FontFace('fh','url(fonts/fh.woff2)');await f.load();document.fonts.add(f);
+ V=(await (await fetch('v4.json')).json())[id];M=await (await fetch('clips/meta.json')).json();icon=await img('icon-512.png');
+ for(const b of V.bg)if(b.startsWith('ph:'))PH[b]=await img('ph/'+b.slice(3)+'.jpg');for(const r of V.recs)if(r.pk&&r.pk.startsWith('ph:'))PH[r.pk]=await img('ph/'+r.pk.slice(3)+'.jpg');
+ for(let i=0;i<4;i++){const c=document.createElement('canvas');c.width=540;c.height=960;const g=c.getContext('2d');const d=g.createImageData(540,960);for(let p=0;p<d.data.length;p+=4){const v=Math.random()*255;d.data[p]=d.data[p+1]=d.data[p+2]=v;d.data[p+3]=22}g.putImageData(d,0,0);noise.push(c)}
+ let fr=0;const add=(k,len,d)=>S.push({k,a:fr,b:fr+=len,d});add('rhook',66);V.recs.forEach((r,i)=>add('rec',105,{r,i}));add('rend',72);return {frames:fr}}
+const PH={};async function bgim(i,lf){const b=V.bg[i%V.bg.length];if(b.startsWith('clip:'))return await cf(b.slice(5),lf);return PH[b]}
+function draw(im,z,px=0){const s=Math.max(W/im.width,H/im.height)*z;const iw=im.width*s,ih=im.height*s;x.drawImage(im,(W-iw)/2+px,(H-ih)/2,iw,ih)}
+function T(s,X,Y,size,col,a=1,mw=940){if(a<=0||!s)return;x.save();x.globalAlpha=a;x.font=`${size}px fh`;while(x.measureText(s).width>mw&&size>28){size-=2;x.font=`${size}px fh`}
+ x.direction='rtl';x.textAlign='center';x.textBaseline='middle';x.fillStyle=col;x.shadowColor='rgba(0,0,0,.75)';x.shadowBlur=26;x.shadowOffsetY=6;x.fillText(s,X,Y);x.restore()}
+function words(s,X,Y,size,col,lf,st=0,sp=3){const w=s.split(' ');x.font=`${size}px fh`;let n=0;for(let i=0;i<w.length;i++)if(lf>=st+i*sp)n=i+1;
+ const shown=w.slice(0,n).join(' ');const p=n?eo(seg(lf,st+(n-1)*sp,st+(n-1)*sp+6)):0;x.save();x.translate(X,Y);const sc=n===w.length?1:0.98+0.02*p;x.scale(sc,sc);T(shown,0,0,size,col,1);x.restore()}
+function pill(s,X,Y,size,bg,fg,sc=1,a=1){if(a<=0||sc<=0)return;x.save();x.globalAlpha=a;x.font=`${size}px fh`;x.direction='rtl';const w=x.measureText(s).width+size*1.1,h=size*1.6;x.translate(X,Y);x.scale(sc,sc);
+ x.shadowColor='rgba(0,0,0,.4)';x.shadowBlur=24;x.fillStyle=bg;x.beginPath();x.roundRect(-w/2,-h/2,w,h,h/2);x.fill();x.shadowColor='transparent';x.fillStyle=fg;x.textAlign='center';x.textBaseline='middle';x.fillText(s,0,size*.06);x.restore()}
+function grade(f,dark=.25){let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,`rgba(20,10,4,${dark+.25})`);g.addColorStop(.35,'rgba(20,10,4,0)');g.addColorStop(.65,'rgba(20,10,4,0)');g.addColorStop(1,`rgba(20,10,4,${dark+.35})`);x.fillStyle=g;x.fillRect(0,0,W,H);
+ const r=x.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,H*.75);r.addColorStop(0,'rgba(0,0,0,0)');r.addColorStop(1,'rgba(0,0,0,.45)');x.fillStyle=r;x.fillRect(0,0,W,H);
+ x.save();x.globalCompositeOperation='soft-light';x.fillStyle='rgba(255,150,80,.18)';x.fillRect(0,0,W,H);x.restore();
+ x.save();x.globalCompositeOperation='overlay';x.drawImage(noise[f%4],0,0,W,H);x.restore()}
+function brand(){x.save();x.globalAlpha=.95;x.drawImage(icon,W-150,250,60,60);x.restore();T('המזרח שלנו',W-260,282,38,'#fff')}
+function flash(lf,len=4,a0=.7){const a=(1-seg(lf,0,len))*a0;if(a>0){x.fillStyle=`rgba(255,248,238,${a})`;x.fillRect(0,0,W,H)}}
+function punch(lf){return 1.14-0.14*eo(seg(lf,0,9))}
+function bar(p){x.fillStyle='rgba(255,255,255,.35)';x.fillRect(110,215,W-220,8);x.fillStyle='#fff';x.fillRect(W-110-(W-220)*p,215,(W-220)*p,8)}
+function wrap(s,size,mw){x.font=`${size}px fh`;const w=s.split(' ');const L=[];let c='';for(const t of w){const n=c?c+' '+t:t;if(x.measureText(n).width>mw&&c){L.push(c);c=t}else c=n}L.push(c);return L}
+function card(s,Y,sc,a,hot){if(a<=0||sc<=0)return 0;const size=64,mw=860;const L=wrap(s,size,mw);const h=L.length*size*1.3+50;const w=Math.max(...L.map(l=>x.measureText(l).width))+90;
+ x.save();x.globalAlpha=a;x.translate(W/2,Y+h/2);x.scale(sc,sc);x.shadowColor='rgba(0,0,0,.4)';x.shadowBlur=30;x.shadowOffsetY=8;x.fillStyle=hot?C.acc:'rgba(255,250,243,.96)';x.beginPath();x.roundRect(-w/2,-h/2,w,h,26);x.fill();x.shadowColor='transparent';
+ x.fillStyle=hot?'#fff':C.ink;x.font=`${size}px fh`;x.direction='rtl';x.textAlign='center';x.textBaseline='middle';L.forEach((l,i)=>x.fillText(l,0,-h/2+25+size*.65+i*size*1.3));x.restore();return h}
+
+function isHe(s){return /[\u0590-\u05FF]/.test(s)}
+function nameT(s,Y,size){x.save();x.font=`${size}px fh`;while(x.measureText(s).width>920&&size>40){size-=2;x.font=`${size}px fh`}x.direction=isHe(s)?'rtl':'ltr';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#fff';x.shadowColor='rgba(0,0,0,.8)';x.shadowBlur=26;x.shadowOffsetY=6;x.fillText(s,W/2,Y);x.restore()}
+
+function designBg(f,i,cat){const P=[['#a5431a','#e07a3c'],['#3b2716','#a5431a'],['#bb4f1d','#f0a35e'],['#6b2f14','#c8642a']][i%4];
+ const a=f*0.012+i;const g=x.createLinearGradient(W/2+Math.cos(a)*900,H/2+Math.sin(a)*900,W/2-Math.cos(a)*900,H/2-Math.sin(a)*900);g.addColorStop(0,P[0]);g.addColorStop(1,P[1]);x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.save();x.filter='blur(60px)';for(let k=0;k<3;k++){const t=f*0.02+k*2.1+i;x.fillStyle=['rgba(255,224,194,.35)','rgba(255,250,243,.22)','rgba(59,39,22,.35)'][k];x.beginPath();x.arc(W/2+Math.cos(t)*360,H*0.42+Math.sin(t*1.3)*520,300+k*60,0,7);x.fill()}x.restore();
+ }
+async function recFrame(sc,lf,t,f){const d=sc.d;
+ if(sc.k==='rhook'){if(V.bg.length){const im=await bgim(0,lf+10);const px=im.width>im.height*1.2?(-0.5+t)*120:0;draw(im,1.22-0.12*eo(t),px)}else designBg(f,0,V.bgw||'');grade(f,.4);x.fillStyle='rgba(20,10,4,.38)';x.fillRect(0,0,W,H);brand();
+  const HL=wrap(V.hook,104,940);HL.forEach((l,i)=>T(l,W/2,860-(HL.length-1)*60+i*120,104,'#fff',eo(seg(lf,i*5,10+i*5))));pill(V.pill||'4 מקומות שלא מפספסים',W/2,1060,62,C.acc,'#fff',back(seg(lf,12,22)));T('מהמדריך שלנו',W/2,1170,50,'#fff',eo(seg(lf,20,28)));flash(lf,4,.6);return}
+ const r=d.r;if(r.pk){const im=r.pk.startsWith('clip:')?await cf(r.pk.slice(5),lf):PH[r.pk];const z=punch(lf)+0.05*t;const px=(d.i%2?1:-1)*(im.width>im.height*1.2?140:30)*(t-0.5);draw(im,z,px)}else designBg(f,d.i,({'אטרקציה':'לעשות','מסעדה':'אוכל','בית קפה':'קפה','חוף':'חוף','ספא':'אונסן','שוק':'שוק','קניות':'שופינג','כושר':'יוגה'})[r.cat]||V.bgw||'');grade(f,.35);
+ let g=x.createLinearGradient(0,H*.42,0,H);g.addColorStop(0,'rgba(20,10,4,0)');g.addColorStop(.35,'rgba(20,10,4,.55)');g.addColorStop(1,'rgba(20,10,4,.85)');x.fillStyle=g;x.fillRect(0,H*.42,W,H*.58);
+ brand();bar((d.i+t)/V.recs.length);
+ pill(`${d.i+1}/${V.recs.length}`,W/2-0,560,48,'rgba(255,250,243,.95)',C.ink,back(seg(lf,0,8)));
+ pill(r.cat,W/2,1060,50,C.acc,'#fff',back(seg(lf,2,10)));
+ x.save();const a=eo(seg(lf,4,12));x.globalAlpha=a;x.translate(0,(1-a)*30);nameT(r.dn||r.n,1190,92);x.restore();
+ const L=wrap(r.line,54,900).slice(0,3);L.forEach((l,i)=>T(l,W/2,1310+i*72,54,'#fff',eo(seg(lf,10+i*3,18+i*3))));
+ if(r.r)T(r.r,W/2,1310+L.length*72+40,44,C.peach,eo(seg(lf,18,26)));flash(lf,4,.45)}
+async function frame(f){x.clearRect(0,0,W,H);const sc=S.find(s=>f>=s.a&&f<s.b)||S[S.length-1];const lf=f-sc.a,L=sc.b-sc.a,t=lf/L,d=sc.d;
+ if(sc.k==='rhook'||sc.k==='rec'){await recFrame(sc,lf,t,f)}
+ else if(sc.k==='rend'){const a=eo(seg(lf,0,12));x.fillStyle=C.cream;x.fillRect(0,0,W,H);x.save();x.globalAlpha=a;x.drawImage(icon,W/2-95,500,190,190);x.restore();T(V.endT||('כל ההמלצות על '+V.dest),W/2,840,76,C.deep,a,960);pill('במדריך החינמי · קישור בביו',W/2,990,56,C.acc,'#fff',back(seg(lf,8,20)));x.save();x.globalAlpha=eo(seg(lf,16,28));x.font='42px fh';x.direction='rtl';x.textAlign='center';x.fillStyle=C.ink;x.fillText(V.endS||'עם דירוג, מחירים ומרחק מהלינה',W/2,1130);x.restore()}
+ else if(sc.k==='hook'){const im=await cf(V.hookClip,lf+20);draw(im,1.25-0.1*t);grade(f,.45);x.fillStyle='rgba(20,10,4,.35)';x.fillRect(0,0,W,H);
+  pill(V.hook[0],W/2,860,120,C.acc,'#fff',back(seg(lf,0,9)));words(V.hook[1],W/2,1050,96,'#fff',lf,8,4);brand()}
+ else if(sc.k==='mi'){const r=d.r;const im=await cf(r.clip,lf);draw(im,punch(lf)+0.03*t,(d.i%2?-1:1)*20*t);grade(f);brand();bar((d.i+t)/V.items.length);
+  T(r.ctry,W/2,1360,50,C.peach,eo(seg(lf,3,9)));words(r.place,W/2,1260,104,'#fff',lf,1,3);flash(lf,4,.55)}
+ else if(sc.k==='beat'){const b=d.b;const im=await cf(b.clip,(b.from||0)+lf);draw(im,(d.i===2?1.0+0.04*t:punch(lf)+0.03*t));grade(f,.3);brand();
+  if(d.i===2&&lf>=20){x.save();const sh=Math.sin(lf*1.7)*6*(1-seg(lf,20,60));x.translate(sh,0);x.restore()}
+  words(b.big,W/2,d.i===2?1500:1180,d.i===2?120:104,'#fff',lf,2,4);T(b.small,W/2,d.i===2?1640:1300,54,C.peach,eo(seg(lf,10,18)));if(d.i>0)flash(lf,4,.5)}
+ else if(sc.k==='qhook'||sc.k==='ans'){const cs=V.clips;let ci,k;if(sc.k==='qhook'){ci=0;k=lf}else{ci=Math.floor(lf/60)%cs.length;k=lf%60+30}
+  const im=await cf(cs[ci],k);const lcut=sc.k==='qhook'?lf:lf%60;draw(im,(cs.length>1||sc.k==='qhook'?punch(lcut):1.0)+0.03*(lcut/60));grade(f,.35);x.fillStyle=`rgba(20,10,4,${sc.k==='qhook'?.45:.4})`;x.fillRect(0,0,W,H);brand();
+  if(sc.k==='qhook'){pill('שאלה שכולם שואלים',W/2,640,52,C.peach,C.ink,back(seg(lf,0,10)));const Lq=wrap(V.q,104,920);let st=6;Lq.forEach((l,i)=>{words(l,W/2,800+i*130,104,'#fff',lf,st,3);st+=l.split(' ').length*3})}
+  else{if(cs.length>1&&lf%60<5&&lf>5)flash(lf%60,4,.35);const Lq=wrap(V.q,60,900);Lq.forEach((l,i)=>T(l,W/2,420+i*76,60,C.peach));let Y=470+Lq.length*76+60;
+   V.a.forEach((s,i)=>{const st=i*60;const p=seg(lf,st,st+12);if(p<=0)return;Y+=card(s,Y,back(p),cl(p*2),i===V.a.length-1)+28});bar(cl(lf/(V.a.length*60)))}}
+ else{const a=eo(seg(lf,0,12));x.fillStyle=C.cream;x.fillRect(0,0,W,H);x.save();x.globalAlpha=a;const s=190;x.drawImage(icon,W/2-s/2,520,s,s);x.restore();
+  T(V.end[0],W/2,860,84,C.deep,a);pill(V.end[1],W/2,1010,58,C.acc,'#fff',back(seg(lf,8,20)));
+  x.save();x.globalAlpha=eo(seg(lf,16,28));x.font='44px fh';x.direction='rtl';x.textAlign='center';x.fillStyle=C.ink;x.fillText('המזרח שלנו · מדריך חינמי לטיול במזרח',W/2,1160);x.restore()}
+ return cv.toDataURL('image/jpeg',.9).split(',')[1]}
+</script></body></html>

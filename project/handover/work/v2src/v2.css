@@ -1,0 +1,71 @@
+/* ==========================================================================
+   המזרח שלנו · V2 refinement layer
+   Same design line: fonts fb/fh, terracotta + cream, pills, accordions.
+   Only readability, contrast, rhythm, desktop width, focus and overlaps.
+   Selectors are prefixed with html[lang] to outrank runtime-injected styles.
+   ========================================================================== */
+
+/* ---------- 1. Tokens (documented in Design-System/DESIGN.md) ---------- */
+html[lang] .gd-wrap{
+  --v2-accent:#bb4f1d;          /* was #d9622b: white on it 4.9:1 (was 3.7) */
+  --v2-accent-deep:#a5431a;
+  --v2-text:#3b2716;            /* body text */
+  --v2-muted:#5f544b;           /* meta text, 6.9:1 on white */
+  --v2-focus:#1f5f55;
+}
+
+/* ---------- 2. Readability: same fonts, a touch larger and less thin ---------- */
+html[lang] .gd-wrap{font-size:15px;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+@media (min-width:900px){html[lang] .gd-wrap{font-size:15.5px}}
+html[lang] .gd-wrap :is(p,li){text-wrap:pretty}
+html[lang] .gd-wrap :is(h1,h2,h3,h4){text-wrap:balance;line-height:1.22}
+html[lang] .gd-wrap .gd-title{line-height:1.12}
+html[lang] .gd-wrap .gd-sub{color:var(--v2-text)}
+html[lang] .gd-wrap .gd-kicker{color:var(--v2-accent-deep);font-weight:600}
+
+/* ---------- 3. Top bar: same pill, readable text ---------- */
+html[lang] .gd-wrap .gd-topbar-links{color:#fff;opacity:1}
+
+/* ---------- 4. Desktop: use the width that is already there ---------- */
+@media (min-width:1100px){
+  html[lang] body main.file-card{max-width:1120px}
+  html[lang] .gd-wrap > section,
+  html[lang] .gd-wrap > .gd-sec{max-width:none;width:100%;box-sizing:border-box;margin-inline:0}
+}
+
+/* ---------- 5. Focus: visible on every surface ---------- */
+html[lang] .gd-wrap :is(a,button,summary,input,textarea,select,[tabindex]):focus-visible,
+html[lang] body > button:focus-visible{outline:3px solid var(--v2-focus)!important;outline-offset:2px!important;box-shadow:0 0 0 5px #fff!important}
+
+/* ---------- 6. Floating buttons never cover the end of the page ---------- */
+html[lang] body{padding-bottom:84px}
+@media (max-width:520px){
+  html[lang] body > .ai-fab{padding-inline:14px;min-height:46px}
+}
+
+/* ---------- 7. Tap targets: chips and small buttons at least 44px tall ---------- */
+@media (pointer:coarse){
+  html[lang] .gd-wrap .gd-chip{min-height:44px}
+}
+
+/* ---------- 8. Motion respects the system setting ---------- */
+@media (prefers-reduced-motion:reduce){
+  html[lang] *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+
+/* ---------- 9. Reading text that was set below 15px (measured with qa/smalltext.js) ---------- */
+html[lang] .gd-wrap :is(.gd-facts-l li,.gd-rv p,.gd-rv b,p.my-up-s,span.my-up-s,.ch-card .m,.ch-card .m b,.ch-card .t,.ch-card > div,.gd-comp span,.doc-n,.rb-sz,.my-bkf label,.qz-ch button,.ch-go,.gd-more > summary){font-size:15px;line-height:1.55}
+/* meta text: never below 13.5px */
+html[lang] .gd-wrap :is(.gd-cmp a,.gd-cmp span,.gd-lodge-meta span,.gd-price-pill,.gd-plat,.gd-fit span,.gd-fit b,.gd-comp b,.rb-tags span,.my-u2-l,small,.gd-chip,.rb-more,.rb-bk,.pl-go,.doc-add,.rb-pick button,.ft-nav button){font-size:max(13.5px,1em)}
+html[lang] .gd-wrap .gd-cmp small{font-size:13px}
+html[lang] .gd-wrap .gd-chip{font-size:14.5px}
+
+/* ---------- 10. Remaining contrast pairs found by impeccable detect ---------- */
+html[lang] .gd-wrap .gd-stat > span{color:#fff;line-height:1.35}
+html[lang] .gd-wrap .gd-tag{color:var(--v2-accent-deep)}
+/* WhatsApp button: same green family, readable white label */
+html[lang] .gd-wrap a.ft-wa{background:#0f7a45!important}
+/* comfortable line length on wide screens */
+@media (min-width:900px){html[lang] .gd-wrap :is(p.my-lead,p.pl-note,p.lead,p.gd-sub){max-width:37em!important}}
+/* "הטיול שלכם" keeps its original column (it shrink-wraps its content) */
+@media (min-width:900px){html[lang] .gd-wrap > #mytrip{width:100%;max-width:900px!important;margin-inline:auto!important;box-sizing:border-box}}

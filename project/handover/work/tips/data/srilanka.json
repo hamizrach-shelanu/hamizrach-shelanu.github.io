@@ -1,0 +1,336 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "PickMe",
+    "d": "אפליקציית ההסעות המקומית לטוק־טוק ומונית עם מחיר קבוע מראש, בדרך כלל הזולה ביותר.",
+    "u": "https://pickme.lk/"
+   },
+   {
+    "n": "Uber",
+    "d": "חלופה ל־PickMe, עובדת בקולומבו ובערים הגדולות; כדאי להשוות מחיר בין השתיים.",
+    "u": "https://www.uber.com/global/en/cities/colombo/"
+   },
+   {
+    "n": "Sri Lanka Railways – הזמנת מקומות",
+    "d": "האתר הרשמי להזמנת מקום שמור ברכבת; צריך מספר דרכון ולהחליף את השובר בכרטיס בתחנה.",
+    "u": "https://seatreservation.railway.gov.lk/"
+   },
+   {
+    "n": "12Go",
+    "d": "הזמנת רכבות, אוטובוסים והסעות; נוח כשהאתר הרשמי אזל, אבל יקר יותר.",
+    "u": "https://12go.asia/en/travel/sri-lanka"
+   },
+   {
+    "n": "Dialog",
+    "d": "חברת הסלולר הגדולה, חבילת תיירים עם הרבה גלישה בדלפק בשדה ובחנויות.",
+    "u": "https://www.dialog.lk/"
+   },
+   {
+    "n": "Booking",
+    "d": "הזמנת לינה; ברוב המקומות אפשר גם לשלם במזומן במקום.",
+    "u": "https://www.booking.com/"
+   }
+  ],
+  "money": "המטבע הוא רופי סרי לנקי (LKR); לטוק־טוק, לאוטובוס ולמסעדות מקומיות צריך מזומן, ובמלונות ובמסעדות גדולות אפשר בכרטיס. משיכה מכספומט עולה בערך כ־400–1,000 LKR לפעולה; מטיילים מדווחים ש־Commercial Bank ו־Bank of Ceylon זולים יותר, ותמיד לבחור לחייב ב־LKR בלי המרה. בהרבה מסעדות כבר יש 10% דמי שירות בחשבון, ואם אין, משאירים כ־5–10% ומעגלים לנהגים.",
+  "bike": "רישיון זר או IDP לבד לא מספיקים לפי החוק: צריך רישיון זמני מה־DMT (יש דלפק בשדה התעופה בקולומבו מאוגוסט 2025, לאופנוע ולרכב בלבד, עד 5 חודשים, רק עם רישיון פיזי מהבית שכולל אופנוע) או אישור הכרה (recognition permit) מ־AA Ceylon ל־IDP. המשטרה מבהירה שגם להשכיר לזר בלי רישיון תקף זו עבירה, ובמחסומים יש קנס של כמה אלפי רופי; בלי האישור ביטוח הנסיעות עלול לסרב לשלם אחרי תאונה, וקסדה חובה. לטוק־טוק צריך רישיון נפרד; חברות כמו tuktukrental.com משכירות מכ־14–30$ ליום ומסדרות את הרישיון המקומי (כ־40$). עדיף לא להשאיר דרכון כפיקדון אלא מזומן.",
+  "src": [
+   "https://www.police.lk/?p=20858",
+   "https://www.adaderana.lk/news/111107/temporary-driving-licenses-for-tourists-to-be-issued-at-bia-from-today",
+   "https://www.airport.lk/services/Driving",
+   "https://www.newswire.lk/2025/07/29/how-foreign-tourists-can-get-a-driving-licence-in-sri-lanka/",
+   "https://www.aant.com.au/node/283",
+   "https://lakpura.com/pages/international-driving-permit-idp",
+   "https://sundaytimes.lk/online/business/Indian-tourists-unable-to-obtain-temporary-motor-permits-at-BIA/10-1152317",
+   "https://tuktukrental.com",
+   "https://www.lonelyplanet.com/articles/guide-to-tuk-tuk-driving-sri-lanka",
+   "https://atmfeesaver.com/cash-atms-in-sri-lanka/",
+   "https://explore.atmfeesaver.com/community/money-travel-in-asia-atms/which-are-the-best-atms-in-sri-lanka-for-foreigners-free-high-limits/",
+   "https://intrepidtravel.com/za/sri-lanka/tipping-in-sri-lanka",
+   "https://gigago.com/dialog-srilanka-sim-cards/"
+  ],
+  "sim": {
+   "best": "הכי זול: SLT‑Mobitel, 7 ימים עם 15GB בכ־820 רופי. הכיסוי הכי רחב: Dialog, חבילת תיירים לחודש בכ־2,450 רופי. לשתי החברות יש דוכנים באולם ההגעה בשדה בקולומבו, אחרי המכס.",
+   "plans": [
+    {
+     "i": "SLT‑Mobitel, 7 ימים, 15GB",
+     "p": "820 LKR",
+     "n": ""
+    },
+    {
+     "i": "SLT‑Mobitel, 30 יום, 30GB",
+     "p": "1,540 LKR",
+     "n": ""
+    },
+    {
+     "i": "Dialog, חבילת תיירים לחודש",
+     "p": "2,450 LKR",
+     "n": "הכיסוי הכי טוב, גם בהרים"
+    }
+   ],
+   "need": "דרכון. Hutch זול עוד יותר, אבל מחוץ לערים הכיסוי שלו חלש.",
+   "esim": "אם הטלפון תומך ב־eSIM, אפשר לקנות חבילה לפני הטיסה (למשל Airalo או Saily) ולהיות מחוברים מהרגע שנוחתים, בלי דרכון ובלי תור. זה בדרך כלל יקר יותר מסים מקומי ובלי מספר מקומי. בכל מקרה: לכבות נדידה בסים הישראלי, כדי לא לקבל חשבון.",
+   "src": [
+    "https://www.mobitel.lk/node/8283",
+    "https://dialog.lk/service/faq/5fa540f8ab373d17944d5a1e/5fa540f2ab373d17944d5a1d",
+    "https://www.roafly.com/blog/sri-lanka-tourist-sim-card"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "קנדי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "כניסה למקדש השן",
+     "p": "כ־2,000 LKR",
+     "n": "המחיר לזרים עודכן מיולי 2026 ולא מצאנו את הסכום החדש; מזומן בכניסה"
+    },
+    {
+     "i": "רכב פרטי עם נהג לנאנו אויה",
+     "p": "כ־15,000–20,000 LKR",
+     "n": "כ־50–65$ לרכב, בערך שעה וחצי נסיעה"
+    },
+    {
+     "i": "נסיעה קצרה בעיר ב־PickMe",
+     "p": "לפי PickMe",
+     "n": "לא מצאנו מחיר מאומת; המחיר מופיע מראש באפליקציה"
+    },
+    {
+     "i": "אורז וקארי / קוטו במקום מקומי",
+     "p": "כ־400–1,000 LKR",
+     "n": "בערך; במקומות תיירותיים יותר"
+    },
+    {
+     "i": "בירה Lion בבר",
+     "p": "כ־400–600 LKR",
+     "n": "בחנות כ־250–350 LKR"
+    },
+    {
+     "i": "כרטיס SIM תיירים של Dialog",
+     "p": "כ־1,500–2,500 LKR",
+     "n": "בשדה יקר יותר מבחנות בעיר"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "מישהו 'נחמד' מספר על 'טקס מיוחד' במקדש אחר ומציע הסעה, והסיור נגמר בחנות אבני חן או בגן תבלינים שמשלמים לו עמלה.",
+    "בחנויות אבני חן מוכרים אבנים מזויפות או חלשות עם תעודות מזויפות במחיר מופקע.",
+    "ליד המקדשים מוכרים 'ברכות' וצמידים ואז דורשים סכום גבוה כ'תרומה'.",
+    "נהגי הטוק־טוק בתחנת הרכבת מתאמים ביניהם מחיר מנופח; עדיף להזמין ב־PickMe."
+   ],
+   "tips": [
+    "בסתיו 2026 הרכבת מקנדי לנאנו אויה עוד לא נסעה אחרי נזקי הסופה, אז לבדוק לפני. אם עדיין סגור, נוסעים ברכב פרטי לנאנו אויה ומשם ברכבת הנופית לאלה.",
+    "את הרכב לנאנו אויה אפשר להזמין דרך מקום הלינה או ב־12Go, ולתאם יציאה כך שתגיעו לתחנה שעה לפני הרכבת.",
+    "למקדש השן נכנסים בכתפיים וברכיים מכוסות וחולצים נעליים."
+   ],
+   "src": [
+    "https://www.newswire.lk/mdis",
+    "https://newsfirst.lk/2026/09/06/train-services-between-peradeniya-and-colombo-fort-to-resume-next-month",
+    "https://adaderana.lk/news/121148/restoration-of-damaged-upcountry-railway-track-still-ongoing-",
+    "https://amazinglanka.com/wp/temple-of-the-tooth/",
+    "https://www.lakpura.com/products/kandy-city-to-nanu-oya-city-transfer",
+    "https://12go.asia/en/travel/kandy/nanu-oya",
+    "https://www.rome2rio.com/s/Kandy/Nanu-Oya",
+    "https://tabiji.ai/scams/kandy/",
+    "https://www.smartertravel.com/tips-avoiding-kandy-tourist-traps/",
+    "https://www.lonelyplanet.com/articles/sri-lanka-on-a-budget",
+    "https://gigago.com/dialog-srilanka-sim-cards/"
+   ]
+  },
+  {
+   "dest": "אלה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "רכבת נאנו אויה–אלה, מחלקה 3 לא שמורה",
+     "p": "כ־200–300 LKR",
+     "n": "קונים בקופה ביום הנסיעה, בלי מקום מובטח"
+    },
+    {
+     "i": "רכבת נאנו אויה–אלה, מחלקה 1/2 שמורה",
+     "p": "לפי האתר הרשמי",
+     "n": "מחיר רשמי לא אומת; מוזמן ב־seatreservation.railway.gov.lk עם דרכון"
+    },
+    {
+     "i": "רכבת התיירים Ella Odyssey דרך סוכן",
+     "p": "כ־28–45$",
+     "n": "מחלקה 3 עד 1, לפי מחירי אתרי הזמנות"
+    },
+    {
+     "i": "טוק־טוק לגשר תשעת הקשתות",
+     "p": "לבדוק ב־PickMe",
+     "n": "לא מצאנו מחיר מאומת; לסגור מחיר לפני הנסיעה"
+    },
+    {
+     "i": "כניסה לגשר תשעת הקשתות",
+     "p": "חינם"
+    },
+    {
+     "i": "טיפוס ל־Little Adam's Peak",
+     "p": "חינם"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־2,500 LKR",
+     "n": "לפי ביקורות של לקוחות"
+    },
+    {
+     "i": "אורז וקארי / קוטו",
+     "p": "כ־400–1,000 LKR",
+     "n": "בערך"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Scooter Rental 4U Ella Bikes",
+     "d": "כ־4.9 מ־158 ביקורות (נתוני גוגל דרך אתר מצטבר); ממליצים על משלוח עד הדלת ותקשורת בוואטסאפ, כ־2,500 LKR ליום; לקוח אחד התלונן שלא החזירו כסף על דלק.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Scooter+Rental+4U+Ella+Bikes+Ella",
+     "src": "https://motorcycle-rental-world.pages.dev/asia/sri-lanka/ella/scooter-rental-4u-ella-bikes"
+    }
+   ],
+   "scams": [
+    "ליד תחנת אלה מוכרים כרטיסי רכבת שמורים במחיר כפול או מזויפים; הכרטיס חייב לשאת את מספר הדרכון שלכם, אחרת לא תעלו.",
+    "בשנים האחרונות נעצרו סוחרים שקנו את כל כרטיסי ה־Odyssey בשניות ומכרו לתיירים ביוקר, אז קונים רק באתר הרשמי או בסוכן מוכר.",
+    "נהגי טוק־טוק מציעים 'סיור' יקר לגשר ולמפלים; מחיר סוגרים מראש או בודקים ב־PickMe."
+   ],
+   "tips": [
+    "מקומות שמורים ברכבת אוזלים מהר: להזמין באתר הרשמי ברגע שנפתחים, ואם אזל, ב־12Go עם שם ומספר דרכון נכונים.",
+    "הקו נאנו אויה–אלה חזר לפעול ביוני 2026, אבל כדאי לוודא את לוח הזמנים יום לפני.",
+    "לגשר ול־Little Adam's Peak אפשר גם ללכת ברגל מהעיר, ולגשר כדאי להגיע מוקדם בבוקר לפני ההמונים."
+   ],
+   "src": [
+    "https://newsfirst.lk/2026/06/20/badullananu-oya-train-services-resume-today",
+    "https://pickyourtrail.com/blog/kandy-to-ella-train",
+    "https://www.expedia.com/things-to-do/train-tickets-from-nanu-oya-to-ella-or-badulla.a732342.activity-details",
+    "https://seatreservation.railway.gov.lk/",
+    "https://srilankahc.uk/?p=12190",
+    "https://www.newswire.lk/2025/08/11/booking-train-tickets-mandatory-identification-verification-system-launched/",
+    "https://english.newsfirst.lk/2025/01/23/three-arrested-in-ella-odyssey-e-ticket-scam",
+    "https://www.adaderana.lk/news.php?nid=105013",
+    "https://www.expedia.com.sg/things-to-do/ella-little-adams-peak.a52560741.activity-details",
+    "https://motorcycle-rental-world.pages.dev/asia/sri-lanka/ella/scooter-rental-4u-ella-bikes",
+    "https://12go.asia/en/travel/sri-lanka"
+   ]
+  },
+  {
+   "dest": "מיריסה / גאל",
+   "apps": [],
+   "prices": [
+    {
+     "i": "שיט לצפייה בלווייתנים (סירה משותפת)",
+     "p": "כ־8,000–16,000 LKR",
+     "n": "לאדם; העונה דצמבר–אפריל"
+    },
+    {
+     "i": "כניסה למבצר גאל וטיול על החומות",
+     "p": "חינם"
+    },
+    {
+     "i": "מוזיאון הארכאולוגיה הימית בגאל",
+     "p": "כ־1,600–1,700 LKR",
+     "n": "בערך"
+    },
+    {
+     "i": "אוטובוס מיריסה–גאל",
+     "p": "כ־200–350 LKR",
+     "n": "קווים 2 או 350 לכיוון גאל, כשעה; בערך"
+    },
+    {
+     "i": "טוק־טוק מיריסה–גאל",
+     "p": "כ־2,000–3,000 LKR",
+     "n": "ב־PickMe בדרך כלל בצד הנמוך"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־1,500–3,000 LKR",
+     "n": "בערך"
+    },
+    {
+     "i": "בירה Lion בבר על החוף",
+     "p": "כ־400–600 LKR",
+     "n": "בערך"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "בשיט הלווייתנים חלק מהסירות רודפות אחרי הלווייתנים בעשרות; לבחור מפעיל עם שם טוב ולא את הזול ביותר מהחוף.",
+    "נהגי טוק־טוק מבקשים מחיר כפול בין מיריסה לגאל; לבדוק קודם ב־PickMe.",
+    "במבצר גאל 'מדריכים' מציעים סיור ונגמרים בחנות אבני חן; אפשר להסתובב לבד בחינם."
+   ],
+   "tips": [
+    "לא מצאנו חנות השכרה במיריסה עם מספיק ביקורות מאומתות, אז כדאי לבדוק בגוגל מפות או לשאול במקום הלינה.",
+    "האוטובוס הציבורי לאורך החוף זול מאוד וחווייתי אבל צפוף; הטוק־טוק נוח יותר עם תיקים.",
+    "בשיט לווייתנים יוצאים מוקדם בבוקר ושווה לקחת כדור נגד בחילה."
+   ],
+   "src": [
+    "https://pickyourtrail.com/blog/whale-watching-mirissa",
+    "https://www.yamu.lk/highlights/spotting-blue-whales-in-mirissa-with-chaminda-whale-watching/",
+    "https://www.atlasandboots.com/?p=24037",
+    "https://www.gotripzi.com/destinations/galle-lk/cost",
+    "https://www.milehacker.com/travel/sri-lanka/getting-around-mirissa-public-transport-taxis-car-/",
+    "https://www.srilanka-villa.com/guide/?p=4265",
+    "https://www.halfhalftravel.com/travel-guides/why-galle-fort-should-be-on-your-sri-lanka-itinerary.html"
+   ]
+  },
+  {
+   "dest": "קולומבו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "שדה התעופה לבמבלפיטיה ב־PickMe / Uber",
+     "p": "כ־3,000–5,000 LKR",
+     "n": "PickMe לרוב זולה יותר; כביש האגרה (כ־400 LKR) לפעמים לא כלול"
+    },
+    {
+     "i": "מונית מהדלפק הרשמי בשדה",
+     "p": "כ־6,000–8,500 LKR",
+     "n": "מחירון קבוע; לפורט כ־8,100 LKR"
+    },
+    {
+     "i": "אוטובוס 187 בכביש המהיר לקולומבו פורט",
+     "p": "כ־325 LKR",
+     "n": "כ־50 דקות, ועוד 325 LKR על מזוודה מעל 23 ק\"ג"
+    },
+    {
+     "i": "טוק־טוק מפורט לבמבלפיטיה ב־PickMe",
+     "p": "לפי PickMe",
+     "n": "לא מצאנו מחיר מאומת; המחיר מופיע מראש באפליקציה"
+    },
+    {
+     "i": "כרטיס SIM תיירים של Dialog",
+     "p": "כ־1,500–2,500 LKR",
+     "n": "בדלפק באולם הנוסעים הנכנסים, עם דרכון"
+    },
+    {
+     "i": "רישיון נהיגה זמני לתיירים בדלפק DMT בשדה",
+     "p": "לא ידוע",
+     "n": "המחירים שפורסמו סותרים; לבדוק בדלפק"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "זר 'ידידותי' מציע לחלוק טוק־טוק ל'פסטיבל במקדש', והנסיעה נגמרת בחנות אבני חן עם עמלה לנהג.",
+    "בברים יש דיווחים על משקאות מסוממים מזרים שמזמינים אתכם לשתות.",
+    "טוק־טוק מהרחוב בלי מחיר מוסכם יגבה הרבה יותר; בעיר תמיד PickMe או Uber."
+   ],
+   "tips": [
+    "בקולומבו לא כדאי לשכור קטנוע: התנועה כבדה והנסיעות ב־PickMe זולות.",
+    "אם מגיעים באוטובוס 187 לפורט, משם לוקחים PickMe לבמבלפיטיה.",
+    "אם רוצים לנהוג בקטנוע בהמשך הטיול, הרישיון הזמני מוציאים בדלפק ה־DMT בשדה כבר בנחיתה, עם רישיון פיזי מהבית."
+   ],
+   "src": [
+    "https://www.thetraveler.org/uber-and-pickme-at-colombo-airport-a-practical-guide/",
+    "https://nomadlawyer.org/bandaranaike-airport-to-colombo-best-transfer-options-guide-2026",
+    "https://www.nomadlawyer.org/bandaranaike-airport-bus-187-budget-guide-to-colombo-fort",
+    "https://www.themorning.lk/articles/PkLQl8xMaRvvYAmOVOvP",
+    "https://www.uber.com/global/en/cities/colombo/",
+    "https://www.dialog.lk/si/node/3115",
+    "https://www.airport.lk/services/Driving",
+    "https://www.godigit.com/international-travel-insurance/tourist-scams/tourist-scams-in-sri-lanka",
+    "https://wanderon.in/blogs/tourist-scams-in-sri-lanka"
+   ]
+  }
+ ]
+}

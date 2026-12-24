@@ -1,0 +1,2368 @@
+{
+"kpg-angthong": {
+"r": 4.7,
+"c": 4439,
+"src": "Google",
+"via": "business.google.com listing (Mu Ko Ang Thong National Marine Park)"
+},
+"kpg-diamond": {
+"r": 4.7,
+"c": 195,
+"src": "Google",
+"via": "visitthailandtoday.com/activities-tours/koh-phangan/diamond-muay-thai"
+},
+"kpg-puravida": {
+"r": 4.6,
+"c": 755,
+"src": "Google",
+"via": "wanderlog.com/place/details/2408006"
+},
+"kpg-secretbeach": null,
+"kpg-kohma": {
+"r": 4.5,
+"c": 1328,
+"src": "Google",
+"via": "visitthailandtoday.com/beaches/koh-phangan/mae-haad-beach"
+},
+"kpg-malibu": {
+"r": 4.3,
+"c": 987,
+"src": "Google",
+"via": "visitthailandtoday.com/beaches/koh-phangan/malibu-beach"
+},
+"kpg-zen-beach": {
+"r": 4.5,
+"c": 2127,
+"src": "Google",
+"via": "visitthailandtoday.com/beaches/koh-phangan/zen-beach"
+},
+"kpg-khao-ra": null,
+"kpg-mama-market": {
+"r": 4.3,
+"c": 442,
+"src": "Google",
+"via": "visitthailandtoday.com/top-lists/best-markets-koh-phangan"
+},
+"kpg-bubbas": null,
+"kpg-fisherman": null,
+"kpg-whats-cup": {
+"r": 4.6,
+"c": 1534,
+"src": "Google",
+"via": "spinach.guide/venues/what-s-cup-38323 (Google Maps figure)"
+},
+"kpg-one-yoga": {
+"r": 4.8,
+"c": 274,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/koh-phangan/one-yoga-koh-phangan"
+},
+"kpg-you-me": null,
+"kpg-common-grounds": null,
+"kpg-kaia": null,
+"kpg-yoga-house": null,
+"kpg-haadrin": {
+"r": 4.5,
+"c": 1456,
+"src": "Google",
+"via": "visitthailandtoday.com/beaches/koh-phangan/haad-rin"
+},
+"kpg-leela": {
+"r": 4.5,
+"c": 256,
+"src": "Google",
+"via": "visitthailandtoday.com/beaches/koh-phangan/leela-beach"
+},
+"kpg-bottle": {
+"r": 4.4,
+"c": 1533,
+"src": "Google",
+"via": "visitthailandtoday.com (Koh Phangan beaches listing)"
+},
+"kpg-mama-kop": null,
+"kpg-pum-pui": null,
+"kpg-evolve": null,
+"kpg-farida": null,
+"kpg-foodfactory": null,
+"kpg-flamingo": null,
+"kpg-thansadet": {
+"r": 4.4,
+"c": 1058,
+"src": "Google",
+"via": "visitthailandtoday.com (listed as Haad Sadet Beach)"
+},
+"kpg-walking-street": {
+"r": 4.5,
+"c": 849,
+"src": "Google",
+"via": "visitthailandtoday.com/top-lists/best-markets-koh-phangan"
+},
+"kpg-chaloklum-market": {
+"r": 4.5,
+"c": 145,
+"src": "Google",
+"via": "visitthailandtoday.com/top-lists/best-markets-koh-phangan"
+},
+"kpg-pantip": {
+"r": 4.5,
+"c": 3943,
+"src": "Google",
+"via": "visitthailandtoday.com/markets-shopping/koh-phangan/pantip-market"
+},
+"kpg-haadyao": {
+"r": 4.5,
+"c": 922,
+"src": "Google",
+"via": "visitthailandtoday.com/beaches/koh-phangan"
+},
+"kpg-tomorrowx": null,
+"kpg-khaora-fall": null,
+"r3-full-moon-party-haad-rin": null,
+"kpg-sand-tan": {
+"r": 4.5,
+"c": 1060,
+"src": "Google",
+"via": "visitthailandtoday.com/top-lists/best-restaurants-koh-phangan (count given as about 1,060)"
+},
+"kpg-tipsy": {
+"r": 4.7,
+"c": 457,
+"src": "Google",
+"via": "visitthailandtoday.com/nightlife/koh-phangan/tipsy-cocktail-bar-and-restaurant"
+},
+"kpg-seatara": {
+"r": 4.3,
+"c": 402,
+"src": "Google",
+"via": "visitthailandtoday.com/restaurants/koh-phangan/seatara-restaurant-and-bar"
+},
+"kpg-umami": null,
+"kpg-zaks": null,
+"kpg-yumyum": null,
+"kpg-wasabi": null,
+"kpg-arcana": null,
+"kpg-cookies": {
+"r": 4.4,
+"c": 434,
+"src": "Google",
+"via": "spinach.guide/venues/cookies-cafe-38248 (Google Maps figure)"
+},
+"kpg-pure-relax": {
+"r": 4.7,
+"c": 1238,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/koh-phangan/pure-relax-massage-sri-thanu"
+},
+"kpg-lavella": {
+"r": 4.9,
+"c": 2084,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/koh-phangan/lavella-spa"
+},
+"kpg-homes-plate": null,
+"kpg-sun-chasers": null,
+"kpg-workshop-silver": null,
+"kpg-baanhorm": null,
+"kpg-ratatouille": null,
+"r3-amsterdam-bar": {
+"r": 4.0,
+"c": 3361,
+"src": "Google",
+"via": "visitthailandtoday.com/nightlife/koh-phangan/amsterdam-bar"
+},
+"r3-wat-pho-herbal-sauna": null,
+"lp-sasa-cruise": null,
+"lp-tamarind-cooking": null,
+"lp-grasshopper-yoga": null,
+"kt-crystaldive": {
+"r": 4.9,
+"c": 1547,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-nangyuan": {
+"r": 4.6,
+"c": 2388,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-monsoon": {
+"r": 4.5,
+"c": 323,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-factory": {
+"r": 4.6,
+"c": 1946,
+"src": "Google",
+"via": "wanderlog.com/place/details/2669414"
+},
+"kt-995duck": {
+"r": 4.7,
+"c": 4554,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-johnsuwit": {
+"r": 4.7,
+"c": 3466,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"spa-kt-impress": {
+"r": 4.5,
+"c": 575,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-freedom": {
+"r": 4.2,
+"c": 1689,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-mango": {
+"r": 3.7,
+"c": 469,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-taatoh": null,
+"kt-sairee": null,
+"kt-nui": {
+"r": 4.3,
+"c": 506,
+"src": "Google",
+"via": "spinach.guide"
+},
+"kt-gift": {
+"r": 3.7,
+"c": 113,
+"src": "Google",
+"via": "spinach.guide"
+},
+"kt-milkhoney": null,
+"kt-tanote": null,
+"kt-sharkbay": null,
+"kt-aoleuk": null,
+"kt-oxygen": null,
+"kt-bluechair": null,
+"kt-zest": null,
+"kt-lapizzeria": null,
+"kt-baantalay": null,
+"kt-seashell": null,
+"kt-majestic": {
+"r": 4.3,
+"c": 351,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"kt-barracuda": null,
+"r3-lotus-bar": null,
+"r3-sai-nuan-beach": null,
+"r3-karaweik": null,
+"r3-ao-hin-wong-freedom-bar": null,
+"r3-fruit-shakes-by-net": null,
+"r3-uncle-bew-s-cafe-roastery": null,
+"r3-summit-viewpoint": null,
+"r3-mountain-view-restaurant": {
+"r": 4.9,
+"c": 163,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-fatboy-burger": null,
+"r3-pork-leg-thaifood-restaurant": null,
+"r3-the-rock-hill": null,
+"r3-blue-shark-brunch": {
+"r": 4.8,
+"c": 5141,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-cafe-culture": null,
+"r3-mama-tam-mama-s": {
+"r": 4.4,
+"c": 1557,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-chu-chu": {
+"r": 4.6,
+"c": 1109,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-blue-water-caf-restaurant": null,
+"r3-fishbowl-beach-bar": {
+"r": 4.3,
+"c": 1352,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-secret-bar": {
+"r": 4.6,
+"c": 964,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-gym-and-fitness-koh-tao": null,
+"r3-may-co": null,
+"r3-lost-vintage": null,
+"r3-beeritos": null,
+"r3-krua-khun-yai": null,
+"cm-thaifarm": {
+"r": 5.0,
+"c": 1296,
+"src": "Google",
+"via": "visitthailandtoday.com (airial.travel shows 1433)"
+},
+"cm-khaosoimaesai": {
+"r": 4.5,
+"c": 6006,
+"src": "Google",
+"via": "visitthailandtoday.com (other sites 4.5 with 4885-5741)"
+},
+"cm-dash": {
+"r": 4.5,
+"c": 3257,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"cm-inthanon": null,
+"spa-chm-fahlanna": {
+"r": 4.5,
+"c": 1793,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-sunday-walking-street": null,
+"r3-grand-canyon-water-park": {
+"r": 4.3,
+"c": 4181,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-thapae-boxing-stadium": {
+"r": 3.8,
+"c": 428,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-chiangmai-muay-thai-gym": {
+"r": 4.7,
+"c": 588,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-canyon": {
+"r": 4.5,
+"c": 8343,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-bamboo": {
+"r": 4.5,
+"c": 3829,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-charnchai": {
+"r": 4.9,
+"c": 419,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-omgarden": {
+"r": 4.6,
+"c": 1703,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-charlielek": {
+"r": 4.6,
+"c": 1460,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-banrakthai": null,
+"pai-morpaeng": {
+"r": 4.1,
+"c": 1918,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-huachang": null,
+"pai-hotsprings-resort": null,
+"pai-saingam": {
+"r": 4.0,
+"c": 2326,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-twohuts": {
+"r": 4.7,
+"c": 1358,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-nilin": null,
+"pai-ganita": {
+"r": 4.8,
+"c": 693,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-nigiri": {
+"r": 4.7,
+"c": 291,
+"src": "Google",
+"via": "visitthailandtoday.com/restaurants/pai/nigiri"
+},
+"pai-limoncello": {
+"r": 4.3,
+"c": 386,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-siam": {
+"r": 4.0,
+"c": 679,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-time": null,
+"pai-nordic": null,
+"pai-crispy": null,
+"r3-pai-walking-street": {
+"r": 4.5,
+"c": 2551,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-nongbeer": {
+"r": 4.3,
+"c": 1566,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"pai-dearyourmind": null,
+"pai-truffles": null,
+"pai-spirit": {
+"r": 4.6,
+"c": 268,
+"src": "Google",
+"via": "visitthailandtoday.com/nightlife/pai/spirit-bar-and-jewelry (its top-list page shows 4.7/274)"
+},
+"pai-hommy": null,
+"pai-joy": {
+"r": 4.9,
+"c": 57,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/pai/joy-yoga-studio"
+},
+"pai-bodhi": {
+"r": 4.7,
+"c": 190,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/pai/bodhi-tree-yoga-pai"
+},
+"pai-mua": null,
+"spa-pai-phakamong": {
+"r": 4.8,
+"c": 453,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/pai/phakamong-thai-massage-10-15"
+},
+"pai-mystic": {
+"r": 4.9,
+"c": 125,
+"src": "Google",
+"via": "visitthailandtoday.com/wellness-spas/pai/mystic-village"
+},
+"pai-yogashala": null,
+"pai-fit": null,
+"r3-jungle-tubing-pai-tipsy-tubing": null,
+"ha-lantern-boat": null,
+"ha-healthfit": null,
+"ha-me-rooftop": {
+"r": 4.9,
+"c": 2205,
+"src": "Google",
+"via": "spinach.guide/venues/me-hoi-an-191293 (166 Tran Phu)"
+},
+"ha-red-bean": null,
+"ha-basket-boat": null,
+"ha-lynn": null,
+"ha-an-bang": null,
+"r3-tra-que-vegetable-village": {
+"r": 4.5,
+"c": 838,
+"src": "Google",
+"via": "bookingwolf.com/attractions/vietnam/hoi/tra-que-vegetable-village"
+},
+"r3-golden-bridge-sun-world-ba-na-": null,
+"r3-b-nh-m-ph-ng": {
+"r": 4.3,
+"c": 14856,
+"src": "Google",
+"via": "wanderlog.com/place/details/116865 (Google-sourced rating on Wanderlog)"
+},
+"r3-japanese-covered-bridge": null,
+"r3-dotonbori": {
+"r": 4.4,
+"c": 81684,
+"src": "Google",
+"via": "wanderlog.com/place/details/852/dotonbori"
+},
+"r3-shinsekai-tsutenkaku": {
+"r": 4.1,
+"c": 42553,
+"src": "Google",
+"via": "wanderlog.com/place/details/55659/tsutenkaku (Tsutenkaku tower listing)"
+},
+"r3-ura-namba": null,
+"r3-universal-studios-japan": {
+"r": 4.5,
+"c": 156680,
+"src": "Google",
+"via": "wanderlog.com/place/details/859"
+},
+"r3-osaka-tennen-onsen-naniwa-no-y": {
+"r": 4.2,
+"c": 7796,
+"src": "Google",
+"via": "wanderlog.com/place/details/740264/tennen-onsen-naniwanoyu"
+},
+"r3-kushikatsu-daruma-shinsekai-ma": {
+"r": 4.1,
+"c": 1962,
+"src": "Google",
+"via": "wanderlog.com/place/details/536036/kushikatsu-daruma-shinsekai-main-shop"
+},
+"r3-koga-ryu": {
+"r": 4.1,
+"c": 1940,
+"src": "Google",
+"via": "wanderlog.com/place/details/369332/kogaryu-takoyaki"
+},
+"r3-hozenji-yokocho": {
+"r": 4.4,
+"c": 570,
+"src": "Google",
+"via": "wanderlog.com/place/details/376080/hozenji-yokocho"
+},
+"r3-nakazakicho": null,
+"r3-onigiri-gorichan": null,
+"r3-minoh-falls": {
+"r": 4.4,
+"c": 11478,
+"src": "Google",
+"via": "wanderlog.com/explore/1029/mino (Minoh Falls)"
+},
+"r3-kuromon-ichiba-market": {
+"r": 4.1,
+"c": 21336,
+"src": "Google",
+"via": "wanderlog.com/place/details/26973/kuromon-market"
+},
+"r3-okonomiyaki-mizuno": {
+"r": 3.8,
+"c": 3032,
+"src": "Google",
+"via": "wanderlog.com/place/details/369326/okonomiyaki-mizuno"
+},
+"r3-osaka-castle": {
+"r": 4.4,
+"c": 97579,
+"src": "Google",
+"via": "wanderlog.com/place/details/19834/osaka-castle"
+},
+"r3-umeda-sky-building": {
+"r": 4.4,
+"c": 44575,
+"src": "Google",
+"via": "wanderlog.com list 97194 (best architecture in Osaka)"
+},
+"r3-mel-coffee-roasters": {
+"r": 4.6,
+"c": 1072,
+"src": "Google",
+"via": "wanderlog.com list 145 (best cafes in Osaka)"
+},
+"r3-spa-world": {
+"r": 4.0,
+"c": 7658,
+"src": "Google",
+"via": "wanderlog.com list 1508148 (ryokan in Osaka) - SPAWORLD HOTEL & RESORT"
+},
+"r3-himeji-castle": {
+"r": 4.6,
+"c": 58599,
+"src": "Google",
+"via": "wanderlog.com Himeji lists (unlabeled first score)"
+},
+"r3-hozugawa-river-boat-ride": {
+"r": 4.6,
+"c": 5094,
+"src": "Google",
+"via": "wanderlog.com/geoInMonth/291 (Kameoka)"
+},
+"r3-pontocho": {
+"r": 4.5,
+"c": 1052,
+"src": "Google",
+"via": "wanderlog.com/place/details/4823861/pontocho-alley"
+},
+"r3-gokoyu": {
+"r": 4.4,
+"c": 1253,
+"src": "Google",
+"via": "wanderlog.com list 107987 (best baths in Kyoto)"
+},
+"r3-sauna-no-umeyu": {
+"r": 4.4,
+"c": 1840,
+"src": "Google",
+"via": "wanderlog.com list (Ume-yu Kyoto, place 475784)"
+},
+"r3-fushimi-inari-taisha": {
+"r": 4.6,
+"c": 94889,
+"src": "Google",
+"via": "wanderlog.com Kyoto pages (place 776)"
+},
+"r3-adashino-nenbutsu-ji": {
+"r": 4.3,
+"c": 2143,
+"src": "Google",
+"via": "wanderlog.com/place/details/28256"
+},
+"r3-menya-inoichi": {
+"r": 4.4,
+"c": 4044,
+"src": "Google",
+"via": "wanderlog.com (Men-ya Inoichi, place 431805, Kyoto ramen lists)"
+},
+"r3-chao-chao-gyoza-sanjo-kiyamach": {
+"r": 4.6,
+"c": 2872,
+"src": "Google",
+"via": "wanderlog.com list 133 (trendy restaurants Kyoto)"
+},
+"r3-nishiki-market": {
+"r": 4.3,
+"c": 55009,
+"src": "Google",
+"via": "wanderlog.com/place/details/19796/nishiki-market"
+},
+"r3-yasaka-shrine": {
+"r": 4.4,
+"c": 33179,
+"src": "Google",
+"via": "wanderlog.com/place/details/5254/yasaka-shrine"
+},
+"r3-kiyomizu-dera": {
+"r": 4.6,
+"c": 73943,
+"src": "Google",
+"via": "wanderlog.com list 842406 (Kyoto roadside attractions)"
+},
+"r3-arashiyama-bamboo-grove": {
+"r": 4.3,
+"c": 26111,
+"src": "Google",
+"via": "wanderlog.com/list/itinerary/18 (Arashiyama Bamboo Forest, unlabeled first score)"
+},
+"r3-arabica-kyoto-higashiyama": {
+"r": 4.4,
+"c": 3041,
+"src": "Google",
+"via": "wanderlog.com Kyoto cafe lists (place 389259, unlabeled first score)"
+},
+"lp-saffron": null,
+"lp-ban-vat-sene": null,
+"lp-khaiphaen": null,
+"lp-manda": null,
+"lp-kuang-si": {
+"r": 4.7,
+"c": 11259,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"spa-lp-hibiscus": null,
+"lp-nightmarket": null,
+"lp-bears": null,
+"lp-bowling": null,
+"lp-khounkeo": null,
+"r3-the-view-tree-top-caf-bar-kuan": null,
+"r3-mainapi-waterfall": null,
+"r3-palolem-dolphin-boat-trip": null,
+"r3-tanshikar-spice-farm": null,
+"r3-dudhsagar-falls": null,
+"r3-palolem-beach": null,
+"r3-butterfly-beach": null,
+"r3-cola-beach": {
+"r": 4.6,
+"c": 12218,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-silent-noise-neptune-point": null,
+"r3-elite-palolem": {
+"r": 4.8,
+"c": 245,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-zest-agonda": {
+"r": 4.6,
+"c": 1711,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-agonda-beach": {
+"r": 4.6,
+"c": 5550,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-magic-italy": null,
+"r3-cotigao-wildlife-sanctuary": {
+"r": 4.3,
+"c": 781,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-cabo-de-rama-fort": {
+"r": 4.4,
+"c": 16624,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"vv-balloon": null,
+"vv-nam-xay": null,
+"vv-adams-climbing": {
+"r": 4.8,
+"c": 101,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"vv-hom-coffee": null,
+"vv-v-coffee": {
+"r": 4.6,
+"c": 78,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"vv-golden-bamboo": null,
+"vv-blue-lagoon-3": null,
+"spa-vv-utopia": {
+"r": 4.5,
+"c": 478,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"vv-lagoons": null,
+"vv-nightmarket": null,
+"vv-tipsy": null,
+"vv-paramotor": null,
+"r3-buggy-rental-vang-vieng": null,
+"pq-hon-thom": null,
+"pq-soma-yoga": null,
+"pq-lotus-home": {
+"r": 4.8,
+"c": 1183,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"pq-aroma": {
+"r": 4.8,
+"c": 404,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"pq-mi-te": null,
+"pq-spice-house": null,
+"pq-sao-beach": null,
+"spa-pq-dayspa": {
+"r": 4.7,
+"c": 1377,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-kiss-bridge-sunset-town": {
+"r": 4.6,
+"c": 2371,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-rach-vem-starfish-beach": null,
+"r3-phu-quoc-night-market-duong-do": null,
+"r3-kiss-of-the-sea-show-sunset-to": null,
+"kr-long-set": null,
+"kp-kayak-co": null,
+"kp-espresso-roastery": null,
+"kp-seafood-pepper": {
+"r": 4.6,
+"c": 478,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"kp-23-bistro": null,
+"r3-kampot-sunset-firefly-river-cr": null,
+"r3-sup-asia": null,
+"r3-bokor-national-park": null,
+"r3-la-plantation-kampot-pepper-fa": null,
+"r3-kep-crab-market": null,
+"r3-mt-fuji-panoramic-ropeway": null,
+"r3-nakanokura-pass-view-point": {
+"r": 4.5,
+"c": 451,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-fuji-q-highland": null,
+"r3-lake-bake": {
+"r": 4.2,
+"c": 1158,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-fuji-yurari-onsen": null,
+"r3-chureito-pagoda": null,
+"r3-oishi-park": null,
+"r3-hoto-fudo": null,
+"r3-kosaku": {
+"r": 4.2,
+"c": 6591,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-cafe-mimi": null,
+"r3-saiko-iyashi-no-sato-nenba": {
+"r": 4.4,
+"c": 7590,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-mansapurna-karni-mata-ropeway": {
+"r": 4.4,
+"c": 7969,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-bagore-ki-haveli": null,
+"r3-jheel-s-ginger-coffee-bar-bake": {
+"r": 4.1,
+"c": 6962,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-ambrai-restaurant": {
+"r": 4.0,
+"c": 4198,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-shashi-cooking-classes": {
+"r": 4.9,
+"c": 198,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-sajjangarh-monsoon-palace": {
+"r": 4.4,
+"c": 33754,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-city-palace": null,
+"r3-upre-by-1559-ad": null,
+"r3-cafe-edelweiss": {
+"r": 4.4,
+"c": 615,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-hathi-pol-bazaar": null,
+"r3-kumbhalgarh-fort": {
+"r": 4.6,
+"c": 43692,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"mc-sunset-view": null,
+"mc-ban-bakery": null,
+"mc-farm-coffee": null,
+"mc-no9-bistro": null,
+"mc-la-mai-chau": null,
+"mc-pu-luong": null,
+"r3-go-lao-waterfall": null,
+"r3-thung-khe-pass": null,
+"r3-kayaking-near-lac-village-hoa-": null,
+"r3-chalal-trek-trail": null,
+"r3-kheerganga": null,
+"r3-tosh": null,
+"r3-kalga": null,
+"r3-fairy-forest-pulga": null,
+"r3-the-evergreen": null,
+"r3-moon-dance-cafe": null,
+"r3-jim-morrison-cafe": null,
+"r3-stoned-age-cafe": null,
+"r3-holy-cow-cafe": null,
+"r3-soul-kitchen": null,
+"r3-gopi-guest-house-roof-restaura": null,
+"r3-coracle-ride-on-the-tungabhadr": null,
+"r3-hemakuta-hill-sunset": null,
+"r3-laughing-buddha-restaurant": {
+"r": 4.0,
+"c": 2536,
+"src": "Google",
+"via": "wanderlog"
+},
+"r3-matanga-hill": {
+"r": 4.7,
+"c": 647,
+"src": "Google",
+"via": "wanderlog"
+},
+"r3-vijaya-vittala-temple": null,
+"r3-anjanadri-hill": null,
+"r3-virupapur-gadde": null,
+"r3-sanapur-lake": null,
+"r3-mango-tree-restaurant": {
+"r": 4.3,
+"c": 8387,
+"src": "Google",
+"via": "wanderlog"
+},
+"r3-hampta-pass-trek": null,
+"r3-vashisht-hot-water-springs": null,
+"r3-atal-tunnel-sissu": null,
+"r3-the-lazy-dog-lounge": {
+"r": 4.3,
+"c": 7283,
+"src": "Google",
+"via": "wanderlog"
+},
+"r3-cafe-1947": null,
+"r3-dylan-s-toasted-roasted-coffee": null,
+"r3-shiva-garden-cafe": null,
+"r3-sunshine-cafe": null,
+"r3-hadimba-devi-temple": null,
+"r3-jogini-waterfall": null,
+"dd-liphi": {
+"r": 4.4,
+"c": 992,
+"src": "Google",
+"via": "wanderlog"
+},
+"dd-khonphapheng": null,
+"dd-mamaleuah": null,
+"dd-4000bar": null,
+"dd-oi": null,
+"dd-boathouse": null,
+"dd-emily": null,
+"r3-huay-tung-tao-reservoir": null,
+"r3-wild-rose-yoga-studio": {
+"r": 4.7,
+"c": 313,
+"src": "Google",
+"via": "visitthailandtoday"
+},
+"r3-chom-cafe-and-restaurant": null,
+"r3-no-39-cafe": null,
+"r3-neng-earthen-jar-roast-pork": {
+"r": 4.6,
+"c": 4238,
+"src": "Google",
+"via": "visitthailandtoday"
+},
+"r3-bua-tong-sticky-waterfall": null,
+"kd-peradeniya": {
+"r": 4.6,
+"c": 24028,
+"src": "Google",
+"via": "wanderlog"
+},
+"kd-buono": null,
+"kd-secret-alley": {
+"r": 4.7,
+"c": 2034,
+"src": "Google",
+"via": "wanderlog"
+},
+"kd-soul-food": null,
+"kd-terrazza": null,
+"spa-kd-greenchaya": null,
+"r3-udawatta-kele-sanctuary": null,
+"r3-hanthana-mountain-range": null,
+"r3-kitulgala-white-water-rafting": null,
+"r3-sembuwatta-lake": null,
+"r3-ambuluwawa-tower": null,
+"r3-hideout-lounge": null,
+"r3-temple-of-the-sacred-tooth-rel": null,
+"r3-kandy-lake-club-cultural-dance": null,
+"r3-patna-waterfall": null,
+"r3-jumpin-heights": null,
+"r3-prana-spa-ayurveda": null,
+"r3-little-buddha-cafe": {
+"r": 3.9,
+"c": 6702,
+"src": "Google",
+"via": "spinach.guide (wanderlog shows 3.9/6513)"
+},
+"r3-the-beatles-ashram": null,
+"r3-the-beatles-cafe": null,
+"r3-triveni-ghat": {
+"r": 4.6,
+"c": 61793,
+"src": "Google",
+"via": "wanderlog"
+},
+"r3-neer-garh-waterfall": null,
+"r3-shivpuri-river-rafting": null,
+"r3-parmarth-niketan": null,
+"r3-chotiwala": {
+"r": 3.5,
+"c": 19094,
+"src": "Google",
+"via": "spinach.guide (sluurpy: Google 3.5/16617)"
+},
+"r3-bistro-nirvana": null,
+"r3-goa-beach": null,
+"r3-kunjapuri-devi-temple": null,
+"sr-phare-circus": null,
+"sr-aum-yoga": null,
+"sr-sister-srey": null,
+"sr-little-red-fox": null,
+"sr-banlle": null,
+"sr-embassy": null,
+"spa-sr-frangipani": null,
+"r3-pub-street": null,
+"r3-angkor-zipline": null,
+"r3-quad-adventure-cambodia": null,
+"r3-west-baray": null,
+"r3-khmer-kitchen-restaurant": {
+"r": 4.2,
+"c": 2709,
+"src": "Google",
+"via": "wanderlog"
+},
+"r3-angkor-balloon": null,
+"r3-arambol-drum-circle": null,
+"r3-arambol-paragliding": null,
+"r3-totem-cafe-and-bar": null,
+"r3-arambol-beach": null,
+"r3-sweet-water-lake": null,
+"r3-fellini": null,
+"r3-hampi-bouldering": null,
+"pq-sunset-snorkel": null,
+"r3-bioluminescent-plankton-night-": null,
+"r3-koh-rong-sanloem": null,
+"r3-lake-kawaguchiko-bike-loop-fuj": null,
+"r3-lake-pichola-boat-ride": null,
+"mc-bike-valley": null,
+"mc-hang-kia": null,
+"r3-mandrem-beach": null,
+"r3-ashwem-beach": null,
+"r3-anjuna-flea-market": {
+"r": 3.9,
+"c": 2261,
+"src": "Google",
+"via": "airial.travel + wanderlog.com"
+},
+"r3-querim-beach": null,
+"r3-double-dutch": {
+"r": 4.3,
+"c": 498,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-chapora-fort": {
+"r": 4.2,
+"c": 21000,
+"src": "Google",
+"via": "lbb.in"
+},
+"r3-saturday-night-market-arpora": null,
+"sp-fansipan": null,
+"sp-the-mist": null,
+"sp-tims-kitchen": {
+"r": 4.9,
+"c": 1396,
+"src": "Google",
+"via": "spinach.guide"
+},
+"sp-smile": null,
+"sp-mama-si": null,
+"sp-green-valley": null,
+"sp-chabad": null,
+"spa-sp-eden": null,
+"r3-bac-ha-sunday-market": {
+"r": 4.3,
+"c": 2109,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-love-waterfall-th-c-t-nh-y-u": null,
+"r3-moana-sapa": null,
+"r3-little-sapa-restaurant": {
+"r": 4.5,
+"c": 1242,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-sapporo-beer-museum": null,
+"r3-jozankei-onsen": null,
+"r3-susukino": null,
+"r3-sapporo-teine": null,
+"r3-spa-safro": null,
+"r3-parfait-coffee-liquor-sato": null,
+"r3-soup-curry-garaku": {
+"r": 4.3,
+"c": 4993,
+"src": "Google",
+"via": "enprimeurclub.com"
+},
+"r3-soup-curry-suage": {
+"r": 4.3,
+"c": 4730,
+"src": "Google",
+"via": "footinder.app"
+},
+"r3-nijo-market": null,
+"r3-ganso-sapporo-ramen-yokocho": {
+"r": 3.9,
+"c": 2167,
+"src": "Google",
+"via": "footinder.app"
+},
+"r3-mt-moiwa-ropeway": null,
+"r3-otaru": null,
+"r3-ganga-laffa-falafel-restaurant": {
+"r": 4.5,
+"c": 1064,
+"src": "Google",
+"via": "wanderlog.com + restaurant-guru.in"
+},
+"r3-honey-spice": {
+"r": 4.8,
+"c": 552,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-sanatan-yog": null,
+"r3-laura-s-cafe": {
+"r": 4.5,
+"c": 293,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-little-tibet-restaurant": null,
+"r3-hotel-sunset-roof-top-restaura": null,
+"r3-savitri-mata-temple": null,
+"r3-jaipur-ghat": null,
+"r3-nutmeg-cafe-kothi-pushkar": null,
+"r3-brahma-temple": {
+"r": 4.6,
+"c": 36400,
+"src": "Google",
+"via": "travelpal.ai (Google Places)"
+},
+"r3-sadar-bazaar": null,
+"r3-ajmer-sharif-dargah": null,
+"r3-gokarna-beach-trek": null,
+"r3-vibhooti-falls": null,
+"r3-yana-rocks": null,
+"r3-netrani-island": null,
+"r3-mantra-cafe": {
+"r": 4.1,
+"c": 2827,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-kudle-beach": {
+"r": 4.4,
+"c": 695,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-om-beach": {
+"r": 4.5,
+"c": 7182,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-namaste-cafe": {
+"r": 3.7,
+"c": 10633,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-half-moon-beach": {
+"r": 4.6,
+"c": 776,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-paradise-beach": null,
+"r3-mahabaleshwar-temple": {
+"r": 4.6,
+"c": 24400,
+"src": "Google",
+"via": "travelpal.ai (Google Places)"
+},
+"pks-phousalao": {
+"r": 4.6,
+"c": 1027,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"pks-daoheuang": null,
+"pks-tadyuang": null,
+"pks-tadfane": null,
+"pks-tadlo": null,
+"pks-vatphou": null,
+"pks-dokmai": null,
+"pks-panorama": null,
+"pks-124": {
+"r": 4.7,
+"c": 217,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"pks-vida": {
+"r": 4.7,
+"c": 471,
+"src": "Google",
+"via": "travelpal.ai (Google Places)"
+},
+"pks-jhai": null,
+"r3-kareri-lake": null,
+"r3-triund": null,
+"r3-tushita-meditation-centre": null,
+"r3-the-sunset-cafe": null,
+"r3-bhagsu-waterfall": null,
+"r3-shiva-cafe": null,
+"r3-moonlight-cafe": null,
+"r3-morgan-s-place": null,
+"r3-the-nook-cafe": null,
+"r3-bodhi-greens": null,
+"thk-konglor": null,
+"thk-nangene": null,
+"thk-lacasa": null,
+"thk-remotara": null,
+"ln-discovering": {
+"r": 4.8,
+"c": 136,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"ln-nightmarket": {
+"r": 3.8,
+"c": 357,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"ln-zuela": null,
+"r3-cham-islands-c-lao-ch-m-snorke": null,
+"r3-hoi-an-central-market": null,
+"r3-reaching-out-teahouse": null,
+"r3-palmarosa-spa": null,
+"r3-my-son-sanctuary": null,
+"bkk-octave": {
+"r": 4.4,
+"c": 6014,
+"src": "Google",
+"via": "enprimeurclub.com + visitthailandtoday.com"
+},
+"bkk-khongsittha": {
+"r": 5.0,
+"c": 375,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"bkk-roots": null,
+"bkk-kaizen": {
+"r": 4.5,
+"c": 973,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"bkk-bangkrachao": {
+"r": 4.6,
+"c": 4779,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"spa-bkk-asiaherb": null,
+"bkk-emsphere": {
+"r": 4.5,
+"c": 7433,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-jodd-fairs-ratchada": {
+"r": 4.2,
+"c": 15982,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-wat-pho": null,
+"r3-wat-arun": {
+"r": 4.7,
+"c": 45132,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-chatuchak-weekend-market": {
+"r": 4.4,
+"c": 72000,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-thipsamai-pad-thai-pratu-phi": {
+"r": 4.2,
+"c": 12164,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-health-land-asoke": {
+"r": 4.2,
+"c": 8012,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-ayutthaya-historical-park": null,
+"mg-galle-fort": {
+"r": 4.7,
+"c": 21861,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"mg-coconut-hill": null,
+"mg-ama-surf": null,
+"mg-shady-lane": null,
+"mg-kixi": {
+"r": 4.7,
+"c": 1549,
+"src": "Google",
+"via": "spinach.guide"
+},
+"mg-dhanas": null,
+"mg-bungalow": null,
+"mg-jungle-beach": null,
+"r3-whale-watching-mirissa-raja-th": null,
+"r3-hiriketiya-beach": null,
+"r3-parrot-rock": {
+"r": 4.6,
+"c": 2168,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-secret-beach-mirissa": null,
+"r3-rukshan-yoga": null,
+"r3-secret-root-spa": null,
+"r3-hauz-khas-village": null,
+"r3-majnu-ka-tilla": null,
+"r3-lodhi-garden": null,
+"r3-sita-ram-diwan-chand": null,
+"r3-karim-s": {
+"r": 3.9,
+"c": 19993,
+"src": "Google",
+"via": "sluurpy.at"
+},
+"r3-paranthe-wali-gali": null,
+"r3-humayun-s-tomb": {
+"r": 4.5,
+"c": 48700,
+"src": "Google",
+"via": "travelpal.ai"
+},
+"r3-sunder-nursery": {
+"r": 4.6,
+"c": 22000,
+"src": "Google",
+"via": "travjoy.com"
+},
+"r3-hauz-khas-complex": null,
+"r3-qutub-minar": {
+"r": 4.5,
+"c": 146830,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-dilli-haat-ina": null,
+"r3-saravana-bhavan": null,
+"r3-indian-coffee-house": null,
+"r3-taj-mahal": null,
+"el-little-adams": null,
+"el-barn": null,
+"el-rainbow": {
+"r": 4.7,
+"c": 2847,
+"src": "Google",
+"via": "spinach.guide"
+},
+"el-ak-ristoro": null,
+"el-liptons-seat": {
+"r": 4.6,
+"c": 5134,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"spa-ella-helena": null,
+"r3-ravana-pool-club": null,
+"r3-upper-diyaluma-falls": null,
+"r3-yoga-hub-ella": null,
+"r3-nine-arch-bridge": null,
+"r3-cafe-chill": {
+"r": 4.5,
+"c": 11800,
+"src": "Google",
+"via": "travelpal.ai"
+},
+"r3-flying-ravana-mega-zipline": null,
+"r3-ravana-falls": null,
+"cor-kayangan": {
+"r": 4.6,
+"c": 2472,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"cor-siete": {
+"r": 4.7,
+"c": 1017,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"cor-leticia": null,
+"cor-mccafe": {
+"r": 4.6,
+"c": 440,
+"src": "Google",
+"via": "travelpal.ai"
+},
+"cor-gavins": null,
+"cor-castizo": {
+"r": 4.7,
+"c": 675,
+"src": "Google",
+"via": "pixidia.com"
+},
+"cor-malcapuya": null,
+"spa-cor-lou": null,
+"r3-maquinit-hot-spring": null,
+"r3-twin-lagoon": {
+"r": 4.8,
+"c": 946,
+"src": "Google",
+"via": "bookingwolf.com"
+},
+"r3-barracuda-lake": null,
+"r3-trattoria-altrove": null,
+"cm-galle-face": {
+"r": 4.5,
+"c": 16316,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"cm-grind": null,
+"cm-seed": {
+"r": 4.7,
+"c": 2476,
+"src": "Google",
+"via": "spinach.guide"
+},
+"cm-nuga-gama": null,
+"cm-gini": null,
+"cm-mount-lavinia": null,
+"cm-negombo": null,
+"spa-col-white": null,
+"r3-lotus-tower": null,
+"r3-saturday-good-market": null,
+"r3-on14-rooftop-lounge-bar": {
+"r": 4.3,
+"c": 1506,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-port-city-colombo-beach-park": null,
+"r3-tokashiki-island-aharen-beach": null,
+"r3-mihama-american-village": null,
+"r3-blue-cave-cape-maeda": null,
+"r3-ryukyu-onsen-ryujin-no-yu": null,
+"r3-naminoue-beach": null,
+"r3-coffee-potohoto": {
+"r": 4.7,
+"c": 387,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-makishi-public-market": {
+"r": 4.1,
+"c": 2456,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-kokusai-street": null,
+"r3-jozo-sakaba-ajito": null,
+"r3-pork-tamago-onigiri-makishi": null,
+"r3-senagajima-umikaji-terrace": null,
+"r3-sesoko-beach": null,
+"r3-assi-ghat": null,
+"r3-sunrise-boat-ride-on-the-gange": null,
+"r3-blue-lassi-shop": {
+"r": 4.0,
+"c": 7241,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-kashi-chat-bhandar": {
+"r": 4.1,
+"c": 26768,
+"src": "Google",
+"via": "enprimeurclub.com"
+},
+"r3-dashashwamedh-ghat": null,
+"r3-pizzeria-vaatika-cafe": null,
+"r3-dhamek-stupa": {
+"r": 4.6,
+"c": 9600,
+"src": "Google",
+"via": "travelpal.ai"
+},
+"r3-manikarnika-ghat": {
+"r": 4.6,
+"c": 9994,
+"src": "Google",
+"via": "bookingwolf.com"
+},
+"r3-shri-kashi-vishwanath-temple": null,
+"r3-brown-bread-bakery": null,
+"r3-deena-chat-bhandar": null,
+"r3-ramnagar-fort": null,
+"hcm-rooftop-sunset": null,
+"hcm-fight100": null,
+"hcm-tonkin": null,
+"hcm-little-hanoi-egg": null,
+"hcm-hong-phat": null,
+"hcm-pandan-leaf": null,
+"hcm-ben-tre": null,
+"spa-hcm-miumiu": null,
+"r3-the-cafe-apartments-42-nguy-n-": null,
+"r3-landmark-81-skyview": null,
+"r3-bui-vien-walking-street": null,
+"r3-kappil-lake-kayaking": null,
+"r3-ponnumthuruthu-island": null,
+"r3-soul-surf-varkala": null,
+"r3-coffee-temple-varkala": null,
+"r3-abba-restaurant-everest-german": {
+"r": 3.9,
+"c": 3067,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-varkala-cliff": null,
+"r3-darjeeling-cafe": {
+"r": 3.7,
+"c": 6207,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-cafe-sarwaa": null,
+"r3-black-beach": null,
+"r3-odayam-beach": null,
+"r3-kappil-beach": null,
+"nk-pha-daeng": null,
+"nk-100-waterfalls": null,
+"nk-couleur": null,
+"nk-trio-bar": {
+"r": 4.5,
+"c": 324,
+"src": "Google",
+"via": "spinach.guide"
+},
+"nk-toon-poh": null,
+"nk-muang-ngoi": null,
+"r3-delilah-s-cafe": {
+"r": 4.0,
+"c": 383,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-nong-khiaw-adventure": null,
+"r3-pha-tok-cave": null,
+"r3-nam-ou-river": null,
+"r3-gunehar-waterfall": null,
+"r3-rajgundha-valley": null,
+"r3-musafir-cafe": null,
+"r3-garden-cafe": null,
+"r3-silver-linings": null,
+"r3-cafe-buransh": null,
+"r3-chokling-monastery": null,
+"r3-emaho-cafe": null,
+"r3-billing-take-off-point": null,
+"r3-honke-owariya": {
+"r": 4.2,
+"c": 2242,
+"src": "Google",
+"via": "enprimeurclub.com"
+},
+"r3-to-ji-temple-kobo-san-market": null,
+"r3-funaoka-onsen": null,
+"r3-uji": null,
+"r3-taito-station-akihabara": null,
+"r3-omoide-yokocho": null,
+"r3-koganeyu": null,
+"r3-tokyo-metropolitan-government-": null,
+"r3-coffee-lodge-akaishi": {
+"r": 4.2,
+"c": 812,
+"src": "Google",
+"via": "enprimeurclub.com"
+},
+"r3-nagi-golden-gai": null,
+"r3-t-s-tantan-tokyo-station": null,
+"r3-tonkatsu-yamabe-okachimachi": {
+"r": 4.3,
+"c": 3087,
+"src": "Google",
+"via": "footinder.app"
+},
+"r3-kawagoe": null,
+"r3-tsukiji-outer-market": null,
+"r3-afuri-ebisu": {
+"r": 4.1,
+"c": 3007,
+"src": "Google",
+"via": "mapstr.com"
+},
+"r3-fuglen-asakusa": {
+"r": 4.1,
+"c": 2674,
+"src": "Google",
+"via": "enprimeurclub.com"
+},
+"r3-senso-ji": null,
+"r3-teamlab-planets-tokyo": {
+"r": 4.5,
+"c": 34660,
+"src": "Google",
+"via": "jw-webmagazine.com"
+},
+"r3-kamakura": null,
+"r3-spa-laqua": null,
+"en-toura": null,
+"en-lascabanas": null,
+"en-taraw": null,
+"en-hama": {
+"r": 4.6,
+"c": 853,
+"src": "Google",
+"via": "travelpal.ai"
+},
+"en-lazyhammock": null,
+"en-happiness": {
+"r": 4.7,
+"c": 2827,
+"src": "Google",
+"via": "spinach.guide"
+},
+"en-bellavita": null,
+"en-nacpan": {
+"r": 4.6,
+"c": 2102,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"en-duli": null,
+"spa-eln-oriental": null,
+"r3-nagkalit-kalit-falls": null,
+"r3-el-nido-tour-b-snake-island-cu": null,
+"r3-el-nido-tour-c-hidden-beach-se": null,
+"r3-lion-s-sunset-lounge-el-nido": null,
+"han-rose-kitchen": null,
+"han-om-factory": null,
+"han-coc-legacy": {
+"r": 4.9,
+"c": 2127,
+"src": "Google",
+"via": "business.google.com"
+},
+"han-bancong": null,
+"han-met": null,
+"han-ha-long": null,
+"han-ninh-binh-day": null,
+"han-train-street": null,
+"han-aeon-long-bien": null,
+"spa-han-omamori": null,
+"r3-ta-hien-beer-street": null,
+"r3-cafe-giang": {
+"r": 4.4,
+"c": 15609,
+"src": "Google",
+"via": "tabiji.pages.dev"
+},
+"r3-bun-cha-huong-lien": {
+"r": 4.1,
+"c": 11218,
+"src": "Google",
+"via": "joinpearl.co"
+},
+"r3-banh-mi-25": null,
+"vte-yopi": null,
+"vte-le-trio": {
+"r": 4.6,
+"c": 424,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"vte-common-grounds": {
+"r": 4.5,
+"c": 574,
+"src": "Google",
+"via": "spinach.guide"
+},
+"vte-3-merchants": null,
+"spa-vte-laophuthai": null,
+"vte-nightmarket": null,
+"vte-talatsao": {
+"r": 3.9,
+"c": 6809,
+"src": "Google",
+"via": "bookingwolf.com"
+},
+"vte-tipsy": null,
+"vte-greenhouse": null,
+"r3-mekong-riverside-park-chao-ano": null,
+"r3-pho-zap": null,
+"r3-kung-s-cafe-lao": {
+"r": 4.6,
+"c": 558,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-la-for-t": null,
+"hg-ma-pi-leng": null,
+"hg-nho-que-boat": null,
+"hg-loop-hike": null,
+"hg-phien": null,
+"hg-tham-ma": null,
+"hg-pizza-here": null,
+"hg-hmong-du-gia": null,
+"hg-du-gia": null,
+"hg-lung-cu": null,
+"hg-happii-loop": null,
+"hg-tusan-coffee": null,
+"r3-dong-van-old-quarter-sunday-ma": null,
+"r3-tham-ma-pass-d-c-th-m-m": null,
+"bor-paraw": null,
+"bor-puka": null,
+"bor-whitebeach": {
+"r": 4.6,
+"c": 2908,
+"src": "Google",
+"via": "gayout.com"
+},
+"bor-realcoffee": {
+"r": 4.3,
+"c": 1289,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"bor-cyma": null,
+"bor-subo": {
+"r": 4.8,
+"c": 3682,
+"src": "Google",
+"via": "spinach.guide"
+},
+"bor-ariels": null,
+"spa-bor-upperhouse": {
+"r": 4.4,
+"c": 57,
+"src": "Google",
+"via": "gayout.com"
+},
+"r3-bulabog-beach-kitesurfing": null,
+"r3-parasailing-boracay": null,
+"r3-jasper-s-tapsilugan-resto": {
+"r": 4.2,
+"c": 606,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-smoke-resto": null,
+"nb-trang-an": null,
+"nb-at-where": null,
+"nb-tam-coc-kitchen": null,
+"nb-tam-coc-boat": null,
+"nb-duck-farm": null,
+"spa-nb-garden": null,
+"r3-cuc-phuong-national-park": null,
+"r3-tam-coc-rice-field-bike-loop": null,
+"r3-chef-hien-restaurant-tam-coc": null,
+"r3-hang-mua": null,
+"r3-bich-dong-pagoda": null,
+"r3-thung-nham-bird-park": null,
+"r3-lake-ashi-pedal-boats-moto-hak": null,
+"r3-hakone-komagatake-ropeway": null,
+"r3-hakone-kowakien-yunessun": null,
+"r3-tamura-ginkatsutei": null,
+"r3-yubadon-naokichi": null,
+"r3-hakone-yuryo": null,
+"r3-hakone-shrine": null,
+"r3-owakudani": null,
+"r3-hakone-open-air-museum": {
+"r": 4.5,
+"c": 14380,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-amazake-chaya": {
+"r": 4.5,
+"c": 3031,
+"src": "Google",
+"via": "enprimeurclub.com"
+},
+"r3-hakone-yumoto-onsen-tenzan": null,
+"r3-hotel-tenseien": null,
+"pp-kanika": null,
+"pp-kingdom-fight": null,
+"pp-backyard": null,
+"pp-eleven-one": null,
+"pp-kravanh": null,
+"spa-pp-seeinghands": null,
+"r3-bassac-lane": null,
+"r3-phnom-penh-sunset-cruise-sisow": null,
+"r3-romdeng-restaurant": null,
+"r3-riverlight-rooftop-bar": null,
+"r3-russian-market-phsar-toul-tom-": null,
+"ct-cai-rang": null,
+"ct-ninh-kieu-night": null,
+"ct-moonvy": null,
+"ct-ngon-vegan": {
+"r": 4.9,
+"c": 522,
+"src": "Google",
+"via": "spinach.guide"
+},
+"ct-spices": null,
+"ct-tra-su": null,
+"r3-phong-dien-floating-market": null,
+"r3-sau-hoai-rice-noodle-factory": null,
+"r3-binh-thuy-ancient-house": null,
+"r3-ninh-kieu-night-market": null,
+"r3-muoi-cuong-cacao-farm": null,
+"r3-shinhotaka-ropeway": null,
+"r3-sanmachi-suji": null,
+"r3-rail-mountain-bike-gattan-go": null,
+"r3-hirayu-no-mori": null,
+"r3-hida-takayama-sengokuya": null,
+"r3-hida-kotte-ushi": null,
+"r3-sakaguchiya": {
+"r": 4.3,
+"c": 770,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-miyagawa-morning-market": null,
+"r3-menya-shirakawa": {
+"r": 4.2,
+"c": 1626,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"r3-matsuki-ushi": null,
+"r3-shirakawa-go": {
+"r": 4.5,
+"c": 40152,
+"src": "Google",
+"via": "wanderlog.com"
+},
+"hu-tu-duc": null,
+"hu-asgard-gym": null,
+"hu-chocohouse": null,
+"hu-cui-coffee": null,
+"hu-madam-thu": null,
+"hu-carambole": null,
+"spa-hue-sosono": null,
+"r3-bach-ma-national-park": null,
+"r3-sup-on-the-perfume-river-s-ng-": null,
+"r3-hanh-restaurant-qu-n-h-nh": null,
+"r3-kamaiki": {
+"r": 4.4,
+"c": 1168,
+"src": "Google",
+"via": "tabiji.pages.dev"
+},
+"r3-nara-park": null,
+"r3-nakatanidou": {
+"r": 4.3,
+"c": 4535,
+"src": "Google",
+"via": "footinder.app"
+},
+"r3-mizuya-chaya": {
+"r": 4.6,
+"c": 1188,
+"src": "Google",
+"via": "spinach.guide"
+},
+"r3-mount-wakakusa": null,
+"r3-todai-ji": null,
+"r3-nara-omotenashi-shokudo": null,
+"r3-high-the-moon": {
+"r": 4.6,
+"c": 575,
+"src": "Google",
+"via": "Google Maps (צילום מסך מטליה, 19.12)"
+},
+"r3-fizz-beach-lounge": null,
+"r3-mingle-bagel": null,
+"r3-the-mango-garden": {
+"r": 4.9,
+"c": 2298,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-kayo-healing-massage": {
+"r": 4.4,
+"c": 482,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-thipwimarn-farm-cafe": {
+"r": 4.6,
+"c": 300,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-love-koh-tao": {
+"r": 4.2,
+"c": 899,
+"src": "Google",
+"via": "visitthailandtoday.com"
+},
+"r3-silom-thai-cooking-school": {
+"r": 4.9,
+"c": 1071,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-lila-thai-massage-rachadamnoen": {
+"r": 4.5,
+"c": 1555,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-on-massage": {
+"r": 4.8,
+"c": 448,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-bebe-wok-n-roll-thai-cooking-c": {
+"r": 4.7,
+"c": 415,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-thai-cooking-with-joy": {
+"r": 5.0,
+"c": 747,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-ock-pop-tok-living-crafts-cent": {
+"r": 4.9,
+"c": 462,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-the-bamboo-experience": {
+"r": 4.7,
+"c": 124,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-food-sample-making-cafe-asakus": {
+"r": 4.9,
+"c": 723,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-tea-ceremony-camellia-flower": {
+"r": 4.7,
+"c": 354,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-hakone-craft-house": {
+"r": 4.8,
+"c": 7310,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-hida-takayama-craft-experience": {
+"r": 4.6,
+"c": 119,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-deepak-ayurveda": {
+"r": 5.0,
+"c": 954,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-ashoka-arts": {
+"r": 4.9,
+"c": 1362,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-rahul-cookery-class": {
+"r": 5.0,
+"c": 410,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-arti-spa": {
+"r": 4.8,
+"c": 2628,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-saffron-palate": {
+"r": 4.9,
+"c": 119,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-ella-spice-garden-cooking-scho": {
+"r": 4.9,
+"c": 1535,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-papa-s-kitchen-restaurant-and-": {
+"r": 4.8,
+"c": 132,
+"src": "Google",
+"via": "גוגל, דרך Wanderlog"
+},
+"r3-spas-hanoi": {
+"r": 4.8,
+"c": 3453,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות יוני–אוקטובר 2026)"
+},
+"r3-lotus-leaf-fine-arts-jewellery": {
+"r": 5.0,
+"c": 343,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות עד יוני 2026)"
+},
+"r3-lantern-making-class-with-lynn": {
+"r": 5.0,
+"c": 574,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות עד מרץ 2025)"
+},
+"r3-ammo-jewelry-design": {
+"r": 4.8,
+"c": 104,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות עד ינואר 2026)"
+},
+"r3-khmer-gourmet-cooking-class": {
+"r": 4.8,
+"c": 83,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות מרץ–אוגוסט 2026)"
+},
+"r3-relax-spa": {
+"r": 4.9,
+"c": 1921,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות מאי–נובמבר 2026)"
+},
+"r3-lemongrass-garden-spa": {
+"r": 4.5,
+"c": 593,
+"src": "Google",
+"via": "גוגל, דרך דף המקום ב־Wanderlog (ביקורות דצמבר 2025–אוקטובר 2026)"
+},
+"r3-living-juices-yoga": {
+"r": 4.9,
+"c": 756,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-coconut-monkey": {
+"r": 4.6,
+"c": 1752,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-cactus-cafe-beach-bar": {
+"r": 4.5,
+"c": 1112,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-prana-cafe-holistic-food": {
+"r": 4.8,
+"c": 254,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-the-pedlar": {
+"r": 4.5,
+"c": 450,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-lemon-thyme-cafe": {
+"r": 4.4,
+"c": 684,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-caf-de-pai": {
+"r": 4.4,
+"c": 399,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-little-cottage-cafe": {
+"r": 4.5,
+"c": 175,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-yun-lai-viewpoint": {
+"r": 4.4,
+"c": 5161,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-nourish-eatery-caf-restaurant": {
+"r": 4.9,
+"c": 1791,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-buttercup-by-rosie-s-cafe": {
+"r": 4.7,
+"c": 1095,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-mix-greek-restaurant-hoi-an": {
+"r": 4.6,
+"c": 3234,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-hi-n-sushi-bar": {
+"r": 4.9,
+"c": 1021,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-n-eatery": {
+"r": 4.6,
+"c": 2614,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-happy-mango-thai-restaurants": {
+"r": 4.4,
+"c": 1762,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-il-tavolo": {
+"r": 4.5,
+"c": 409,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-full-moon": {
+"r": 4.4,
+"c": 564,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-amazing-vang-vieng-paramotor-a": {
+"r": 5.0,
+"c": 1326,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"r3-mad-monkey-vang-vieng": {
+"r": 4.7,
+"c": 562,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-canyoning": {
+"r": 5.0,
+"c": 2450,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-luge-kart": null,
+"dl-linhphuoc": {
+"r": 4.6,
+"c": 11090,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-cablecar-truclam": {
+"r": 4.6,
+"c": 4046,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-datanla": {
+"r": 4.4,
+"c": 25702,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-mazebar": {
+"r": 4.6,
+"c": 1843,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-artistalley": {
+"r": 4.6,
+"c": 707,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-gochathanh": {
+"r": 4.4,
+"c": 1433,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-blueparrot": {
+"r": 4.7,
+"c": 2180,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-trangs": {
+"r": 4.8,
+"c": 1347,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-laviet": {
+"r": 4.5,
+"c": 3433,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-annas": {
+"r": 4.7,
+"c": 966,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-tamtrinh": {
+"r": 4.8,
+"c": 2067,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"dl-market": {
+"r": 4.5,
+"c": 1738,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-cloud9": {
+"r": 4.5,
+"c": 3423,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-surf": {
+"r": 4.5,
+"c": 1954,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-magpupungko": {
+"r": 4.5,
+"c": 1491,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-islands": {
+"r": 4.5,
+"c": 720,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-sugba": null,
+"sg-shaka": {
+"r": 4.6,
+"c": 2646,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-kermit": {
+"r": 4.5,
+"c": 1954,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-lasbarricas": {
+"r": 4.9,
+"c": 1572,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-cev": {
+"r": 4.8,
+"c": 1450,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-carinderia": {
+"r": 4.5,
+"c": 1448,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-bravo": {
+"r": 4.5,
+"c": 1324,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-whitebeard": {
+"r": 4.7,
+"c": 841,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+},
+"sg-brunchspot": {
+"r": 4.7,
+"c": 595,
+"src": "Google",
+"via": "Google דרך Wanderlog"
+}
+}

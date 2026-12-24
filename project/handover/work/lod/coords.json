@@ -1,0 +1,1466 @@
+{
+ "בנגקוק|Bourbon St. Boutique Hotel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Bourbon%20St.%20Boutique%20Hotel%20Bangkok",
+  "hits": [
+   "Bourbon St. Boutique Hotel",
+   "Avagard Capsule Hotel - Suvarnabhumi Airport",
+   "Prime Sleep by Miracle - Booked on Hourly Basis"
+  ],
+  "page": "https://www.booking.com/hotel/th/bourbon-st-boutique-bangkok.en-gb.html",
+  "ll": "13.722641799132719,100.58438837528229"
+ },
+ "בנגקוק|Thaisun Bangkok Hotel, פרה קאנונג": {
+  "src": "https://www.booking.com/searchresults.html?ss=Thaisun%20Bangkok%20Hotel%20Bangkok",
+  "hits": [
+   "Thaisun Bangkok Hotel",
+   "Avagard Capsule Hotel - Suvarnabhumi Airport",
+   "Prime Sleep by Miracle - Booked on Hourly Basis"
+  ],
+  "page": "https://www.booking.com/hotel/th/po-thaisun-bangkok-hotel-amphoe-phra-khanong.en-gb.html",
+  "ll": "13.713677406311035,100.5931167602539"
+ },
+ "בנגקוק|Blue House 191 Hometel, בנג רק": {
+  "src": "https://www.booking.com/searchresults.html?ss=Blue%20House%20191%20Hometel%20Bangkok",
+  "hits": [
+   "Blue House 191 Hometel",
+   "Livotel Hotel Hua Mak Bangkok",
+   "Hostel Bangkok Airport Comfort By MaTong \" Near Suvarnabhumi Airport BKK \""
+  ],
+  "page": "https://www.booking.com/hotel/th/blue-house-191-hometel.en-gb.html",
+  "ll": "13.719479,100.5163077"
+ },
+ "קו פנגן|The Ford Sunset Beach Resort · הין קונג": {
+  "src": "https://www.booking.com/searchresults.html?ss=The%20Ford%20Sunset%20Beach%20Resort%20Koh%20Phangan",
+  "hits": [
+   "The Ford SunSet Beach Resort",
+   "Boho Tropical Loft Apartment",
+   "Stunning Boho Chic Beach Bungalow"
+  ],
+  "page": "https://www.booking.com/hotel/th/the-ford-homes-saty.en-gb.html",
+  "ll": "9.742702907687764,99.97718185186386"
+ },
+ "קו פנגן|Seaflower Bungalows · סרי תאנו": {
+  "src": "https://www.booking.com/searchresults.html?ss=Seaflower%20Bungalows%20Koh%20Phangan",
+  "hits": [
+   "Seaflower Bungalows",
+   "Boho Tropical Loft Apartment",
+   "Stunning Boho Chic Beach Bungalow"
+  ],
+  "page": "https://www.booking.com/hotel/th/seaflower-bungalows.en-gb.html",
+  "ll": "9.76653872216993,99.9620246887207"
+ },
+ "קו פנגן|Nice Sea Resort · סרי תאנו": {
+  "src": "https://www.booking.com/searchresults.html?ss=Nice%20Sea%20Resort%20Koh%20Phangan",
+  "hits": [
+   "Nice Sea Resort",
+   "Boho Tropical Loft Apartment",
+   "Stunning Boho Chic Beach Bungalow"
+  ],
+  "page": "https://www.booking.com/hotel/th/nice-sea-resort.en-gb.html",
+  "ll": "9.754865545267569,99.96498584747314"
+ },
+ "קו פנגן|Malibu Beach Bungalows · צ׳אלוקלום": {
+  "src": "https://www.booking.com/searchresults.html?ss=Malibu%20Beach%20Bungalows%20Koh%20Phangan",
+  "hits": [
+   "Malibu Beach Bungalows",
+   "Boho Tropical Loft Apartment",
+   "Stunning Boho Chic Beach Bungalow"
+  ],
+  "page": "https://www.booking.com/hotel/th/malibu-beach-bungalows.en-gb.html",
+  "ll": "9.789164909740611,100.00041246414185"
+ },
+ "קו פנגן|Sun Moon Star Resort · האד יאו": {
+  "src": "https://www.booking.com/searchresults.html?ss=Sun%20Moon%20Star%20Resort%20Koh%20Phangan",
+  "hits": [
+   "Sun Moon Star Resort Koh Phangan",
+   "Boho Tropical Loft Apartment",
+   "Stunning Boho Chic Beach Bungalow"
+  ],
+  "page": "https://www.booking.com/hotel/th/sun-moon-star-resort-koh-phangan.en-gb.html",
+  "ll": "9.778150695120559,99.96885761618614"
+ },
+ "קו טאו|AC 2 Resort": {
+  "src": "https://www.booking.com/searchresults.html?ss=AC%202%20Resort%20Koh%20Tao",
+  "hits": [
+   "AC 2 Resort",
+   "Koh Tao Heritage",
+   "Malila Sea Breeze Hostel"
+  ],
+  "page": "https://www.booking.com/hotel/th/ac-2-resort.en-gb.html",
+  "ll": "10.091729526292339,99.82747167348862"
+ },
+ "קו טאו|Lotus Paradise Resort · סאירי": {
+  "src": "https://www.booking.com/searchresults.html?ss=Lotus%20Paradise%20Resort%20Koh%20Tao",
+  "hits": [
+   "Lotus Paradise Resort - SHA PLUS",
+   "Koh Tao Heritage",
+   "Malila Sea Breeze Hostel"
+  ],
+  "page": "https://www.booking.com/hotel/th/lotus-paradise-resort.en-gb.html",
+  "ll": "10.098184239859714,99.82914805412292"
+ },
+ "קו טאו|Seashell Resort · סאירי": {
+  "src": "https://www.booking.com/searchresults.html?ss=Seashell%20Resort%20Koh%20Tao",
+  "hits": [
+   "Seashell Resort Koh Tao-SHA Plus",
+   "Koh Tao Heritage",
+   "Malila Sea Breeze Hostel"
+  ],
+  "page": "https://www.booking.com/hotel/th/seashell-resort-koh-tao.en-gb.html",
+  "ll": "10.096842782692589,99.82891201972961"
+ },
+ "קו טאו|MAR24 Koh Tao Hotel, צ׳לוק באן קאושווה במיוחד": {
+  "src": "https://www.booking.com/searchresults.html?ss=MAR24%20Koh%20Tao%20Hotel%20Koh%20Tao",
+  "hits": [
+   "MAR24 Koh Tao Hotel",
+   "Koh Tao Heritage",
+   "Malila Sea Breeze Hostel"
+  ],
+  "page": "https://www.booking.com/hotel/th/mar-24.en-gb.html",
+  "ll": "10.070531929930754,99.82812227416389"
+ },
+ "צ׳יאנג מאי|Aphilapa Residence, העיר העתיקה": {
+  "src": "https://www.booking.com/searchresults.html?ss=Aphilapa%20Residence%20Chiang%20Mai",
+  "hits": [
+   "Aphilapa Residence",
+   "Horizon Village & Resort",
+   "Nakornping Boutique Hotel"
+  ],
+  "page": "https://www.booking.com/hotel/th/apilapa.en-gb.html",
+  "ll": "18.785738,98.983617"
+ },
+ "צ׳יאנג מאי|Baan Chinnakarn, ליד שער טאפה": {
+  "src": "https://www.booking.com/searchresults.html?ss=Baan%20Chinnakarn%20Chiang%20Mai",
+  "hits": [
+   "Baan Chinnakarn",
+   "Horizon Village & Resort",
+   "Nakornping Boutique Hotel"
+  ],
+  "page": "https://www.booking.com/hotel/th/baan-chinnakarn-ameph-emuue-ngechiiyngaihm4.en-gb.html",
+  "ll": "18.793596075299,98.994193445815"
+ },
+ "צ׳יאנג מאי|Ma Guesthouse, העיר העתיקה": {
+  "src": "https://www.booking.com/searchresults.html?ss=Ma%20Guesthouse%20Chiang%20Mai",
+  "hits": [
+   "Ma Guesthouse Chiang Mai",
+   "Horizon Village & Resort",
+   "Nakornping Boutique Hotel"
+  ],
+  "page": "https://www.booking.com/hotel/th/ma-guesthouse-chiang-mai-chiang-mai1.en-gb.html",
+  "ll": "18.7828259334643,98.9816086459905"
+ },
+ "צ׳יאנג מאי|Red Brick, צ׳אנג קלאן": {
+  "src": "https://www.booking.com/searchresults.html?ss=Red%20Brick%20Chiang%20Mai",
+  "hits": [],
+  "nomatch": 1
+ },
+ "פאי|Villa De Pai, ליד רחוב ההליכה": {
+  "src": "https://www.booking.com/searchresults.html?ss=Villa%20De%20Pai%20Pai",
+  "hits": [
+   "Villa De Pai",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/villa-de-pai.en-gb.html",
+  "ll": "19.358282007828,98.44475592132153"
+ },
+ "פאי|Family House @ Pai": {
+  "src": "https://www.booking.com/searchresults.html?ss=Family%20House%20%40%20Pai%20Pai",
+  "hits": [
+   "Family House @ Pai",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/family-house-pai.en-gb.html",
+  "ll": "19.36022799207565,98.44403386116028"
+ },
+ "פאי|Baan Pranai": {
+  "src": "https://www.booking.com/searchresults.html?ss=Baan%20Pranai%20Pai",
+  "hits": [
+   "Baan Pranai In Pai",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/baan-pranai-in-pai.en-gb.html",
+  "ll": "19.357330500325,98.443996639478"
+ },
+ "פאי|The Sylvana Pai": {
+  "src": "https://www.booking.com/searchresults.html?ss=The%20Sylvana%20Pai%20Pai",
+  "hits": [
+   "The Sylvana Pai",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/the-sylvana-pai.en-gb.html",
+  "ll": "19.35979780002357,98.44322383403778"
+ },
+ "פאי|Shaya Resort": {
+  "src": "https://www.booking.com/searchresults.html?ss=Shaya%20Resort%20Pai",
+  "hits": [
+   "Shaya Resort",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/shaya-suandoi-resort.en-gb.html",
+  "ll": "19.359768592875,98.450117655852"
+ },
+ "פאי|JJ and J Garden1 Pai": {
+  "src": "https://www.booking.com/searchresults.html?ss=JJ%20and%20J%20Garden1%20Pai%20Pai",
+  "hits": [
+   "JJ and J Garden1 Pai",
+   "Little Eden Guesthouse",
+   "Ban Kaew Mo Ra Glamping & Restaurant"
+  ],
+  "page": "https://www.booking.com/hotel/th/jj-and-j-garden1-pai.en-gb.html",
+  "ll": "19.3708297059425,98.4372757335118"
+ },
+ "פאי|Butterfly Pai": {
+  "src": "https://www.booking.com/searchresults.html?ss=Butterfly%20Pai%20Pai",
+  "hits": [
+   "Butterfly Pai",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/usabai-guesthouse.en-gb.html",
+  "ll": "19.35250458919,98.449467142781"
+ },
+ "פאי|17Stories 2": {
+  "src": "https://www.booking.com/searchresults.html?ss=17Stories%202%20Pai",
+  "hits": [
+   "17Stories 2",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/17stories-2.en-gb.html",
+  "ll": "19.352362979473,98.441600969768"
+ },
+ "פאי|Shaya Resort (שיייה)": {
+  "src": "https://www.booking.com/searchresults.html?ss=Shaya%20Resort%20Pai",
+  "hits": [
+   "Shaya Resort",
+   "FourTwoEight Pai Resort",
+   "Mind's Homestay มายด์โฮมสเตย์"
+  ],
+  "page": "https://www.booking.com/hotel/th/shaya-suandoi-resort.en-gb.html",
+  "ll": "19.359768592875,98.450117655852"
+ },
+ "פאי|XPai": {
+  "src": "https://www.booking.com/searchresults.html?ss=XPai%20Pai",
+  "hits": [
+   "XPai",
+   "Little Eden Guesthouse",
+   "Ban Kaew Mo Ra Glamping & Restaurant"
+  ],
+  "page": "https://www.booking.com/hotel/th/xpai.en-gb.html",
+  "ll": "19.382340864867377,98.4376648392871"
+ },
+ "לואנג פרבאנג|Namkhan Riverside Hotel": {
+  "src": "https://www.booking.com/hotel/la/namkhan-riverside.html",
+  "ll": "19.8894918456352,102.1390384970284"
+ },
+ "לואנג פרבאנג|Villa Khoum Xieng Thong": {
+  "src": "https://www.booking.com/searchresults.html?ss=Villa%20Khoum%20Xieng%20Thong%20Luang%20Prabang",
+  "hits": [
+   "Villa Khoum Xieng Thong Boutique",
+   "White Elephant Hostel",
+   "The Jam Hostel Luang Prabang"
+  ],
+  "page": "https://www.booking.com/hotel/la/khoum-xiengthong-guest-house.en-gb.html",
+  "ll": "19.896627377276715,102.1431273221973"
+ },
+ "לואנג פרבאנג|Luang Prabang Museum Inn Classic": {
+  "src": "https://www.booking.com/searchresults.html?ss=Luang%20Prabang%20Museum%20Inn%20Classic%20Luang%20Prabang",
+  "hits": [
+   "Luang Prabang Museum Inn Classic",
+   "White Elephant Hostel",
+   "The Jam Hostel Luang Prabang"
+  ],
+  "page": "https://www.booking.com/hotel/la/bualuang-museum-classic-luang-prabang.en-gb.html",
+  "ll": "19.884377002759056,102.13586011660215"
+ },
+ "לואנג פרבאנג|Casa Primera": {
+  "src": "https://www.booking.com/searchresults.html?ss=Casa%20Primera%20Luang%20Prabang",
+  "hits": [
+   "Casa Primera",
+   "White Elephant Hostel",
+   "The Jam Hostel Luang Prabang"
+  ],
+  "page": "https://www.booking.com/hotel/la/casa-primera-luang-prabang.en-gb.html",
+  "ll": "19.8827786809626,102.139883451803"
+ },
+ "ואנג ויינג|Maylay Guesthouse": {
+  "src": "https://www.booking.com/searchresults.html?ss=Maylay%20Guesthouse%20Vang%20Vieng",
+  "hits": [
+   "Maylay Guesthouse",
+   "Riverside Boutique Resort, Vang Vieng",
+   "west water hotel"
+  ],
+  "page": "https://www.booking.com/hotel/la/maylay-guesthouse.en-gb.html",
+  "ll": "18.92684408426112,102.44712084531784"
+ },
+ "ואנג ויינג|Dok Champa Vangvieng Resort": {
+  "src": "https://www.booking.com/searchresults.html?ss=Dok%20Champa%20Vangvieng%20Resort%20Vang%20Vieng",
+  "hits": [
+   "Dok Champa Vangvieng Resort",
+   "Riverside Boutique Resort, Vang Vieng",
+   "west water hotel"
+  ],
+  "page": "https://www.booking.com/hotel/la/dok-champa-vangvieng-resort.en-gb.html",
+  "ll": "18.930950995798728,102.45093004039768"
+ },
+ "נונג קיאו|Vinla Guesthouse & Backpackers Hostel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Vinla%20Guesthouse%20%26%20Backpackers%20Hostel%20Nong%20Khiaw",
+  "hits": [
+   "Vinla Guesthouse & Backpackers Hostel",
+   "Papaya Resort Nong Khiaw",
+   "Mandala Ou Resort"
+  ],
+  "page": "https://www.booking.com/hotel/la/vinla-guesthouse-amp-backpackers-hostel.en-gb.html",
+  "ll": "20.5702630735642,102.60810606305033"
+ },
+ "נונג קיאו|Valley Villa Hotel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Valley%20Villa%20Hotel%20Nong%20Khiaw",
+  "hits": [
+   "Valley Villa Hotel",
+   "Papaya Resort Nong Khiaw",
+   "Mandala Ou Resort"
+  ],
+  "page": "https://www.booking.com/hotel/la/rooftop-house.en-gb.html",
+  "ll": "20.5721318097771,102.606539344468"
+ },
+ "נונג קיאו|Meexok Guesthouse": {
+  "src": "https://www.booking.com/searchresults.html?ss=Meexok%20Guesthouse%20Nong%20Khiaw",
+  "hits": [
+   "Meexok guesthouse",
+   "Papaya Resort Nong Khiaw",
+   "Mandala Ou Resort"
+  ],
+  "page": "https://www.booking.com/hotel/la/meexok-river-view.en-gb.html",
+  "ll": "20.568909869108,102.60863871713"
+ },
+ "נונג קיאו|Mimosa Bungalow": {
+  "src": "https://www.booking.com/searchresults.html?ss=Mimosa%20Bungalow%20Nong%20Khiaw",
+  "hits": [],
+  "nomatch": 1
+ },
+ "ויינטיאן|דירת חדר שינה פרטית בוינטיאן": {
+  "skip": "https://www.airbnb.com/rooms/1386730985766678042"
+ },
+ "ויינטיאן|BlueHome Vientiane": {
+  "src": "https://www.booking.com/searchresults.html?ss=BlueHome%20Vientiane%20Vientiane",
+  "hits": [
+   "BlueHome Vientiane",
+   "LePont Riverfront Resort Nongkhai",
+   "Park & Pool Resort"
+  ],
+  "page": "https://www.booking.com/hotel/la/bluehome-vientiane-vientiane.en-gb.html",
+  "ll": "17.9648729,102.604195"
+ },
+ "ויינטיאן|New Champa Boutique Hotel 2": {
+  "src": "https://www.booking.com/searchresults.html?ss=New%20Champa%20Boutique%20Hotel%202%20Vientiane",
+  "hits": [
+   "New Champa Boutique Hotel 2",
+   "LePont Riverfront Resort Nongkhai",
+   "Park & Pool Resort"
+  ],
+  "page": "https://www.booking.com/hotel/la/new-champa-boutique-2.en-gb.html",
+  "ll": "17.963939192729306,102.60512962726048"
+ },
+ "האנוי|Olenji Homestay, King Room (נוף לגינה)": {
+  "src": "https://www.booking.com/searchresults.html?ss=Olenji%20Homestay%20Hanoi",
+  "hits": [
+   "Olenji Homestay",
+   "103 Hotel Hanoi",
+   "Royal Hotel - Vinhomes Ocean Park 3"
+  ],
+  "page": "https://www.booking.com/hotel/vn/olenji-homestay-hoan-kiem.en-gb.html",
+  "ll": "21.0313365,105.8476788"
+ },
+ "האנוי|Olenji Homestay, King Room with Balcony": {
+  "src": "https://www.booking.com/searchresults.html?ss=Olenji%20Homestay%20Hanoi",
+  "hits": [
+   "Olenji Homestay",
+   "103 Hotel Hanoi",
+   "Royal Hotel - Vinhomes Ocean Park 3"
+  ],
+  "page": "https://www.booking.com/hotel/vn/olenji-homestay-hoan-kiem.en-gb.html",
+  "ll": "21.0313365,105.8476788"
+ },
+ "האנוי|La Casa Di Dicembre": {
+  "src": "https://www.booking.com/searchresults.html?ss=La%20Casa%20Di%20Dicembre%20Hanoi",
+  "hits": [
+   "La Casa Di Dicembre",
+   "103 Hotel Hanoi",
+   "Royal Hotel - Vinhomes Ocean Park 3"
+  ],
+  "page": "https://www.booking.com/hotel/vn/la-casa-di-decembre-dong-da.en-gb.html",
+  "ll": "21.0283003,105.839098"
+ },
+ "האנוי|סטודיו בגודל 30 מ״ר, הרובע העתיק": {
+  "skip": "https://www.airbnb.com/rooms/1182264431521995760"
+ },
+ "נין בין|Tam Coc Elegance House": {
+  "src": "https://www.booking.com/searchresults.html?ss=Tam%20Coc%20Elegance%20House%20Ninh%20Binh",
+  "hits": [
+   "Tam Coc Elegance House",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/tam-coc-elegance-house-ninh-binh.en-gb.html",
+  "ll": "20.2159512101619,105.935733569202"
+ },
+ "נין בין|Tam Coc Catalina Hotel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Tam%20Coc%20Catalina%20Hotel%20Ninh%20Binh",
+  "hits": [
+   "Tam Coc Catalina Hotel By ANMS GROUP",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/tam-coc-natalina.en-gb.html",
+  "ll": "20.214699051190923,105.93724253257538"
+ },
+ "נין בין|Tam Coc Victoria Hotel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Tam%20Coc%20Victoria%20Hotel%20Ninh%20Binh",
+  "hits": [
+   "Tam Coc Victoria Hotel",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/tam-coc-victoria.en-gb.html",
+  "ll": "20.216743748650945,105.93767263962559"
+ },
+ "נין בין|Tam Coc Full House Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Tam%20Coc%20Full%20House%20Homestay%20Ninh%20Binh",
+  "hits": [
+   "Tam Coc Full House Homestay",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/tam-coc-full-house-homestay-ninh-binh.en-gb.html",
+  "ll": "20.21595502750485,105.9380673118477"
+ },
+ "נין בין|Tam Coc Sunrise Homestay, Deluxe Double Room 02": {
+  "src": "https://www.booking.com/searchresults.html?ss=Tam%20Coc%20Sunrise%20Homestay%20Ninh%20Binh",
+  "hits": [
+   "Tam Coc Sunrise Homestay",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/tam-coc-sunrise-homestay-ninh-binh.en-gb.html",
+  "ll": "20.2151480602022,105.939541768341"
+ },
+ "נין בין|Chilling Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Chilling%20Homestay%20Ninh%20Binh",
+  "hits": [
+   "Chilling Homestay - Hotel",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/chilling-homestay-hoa-lu.en-gb.html",
+  "ll": "20.21259960420113,105.93285977522011"
+ },
+ "נין בין|Mai Mountain Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Mai%20Mountain%20Homestay%20Ninh%20Binh",
+  "hits": [
+   "Mai Mountain Homestay",
+   "The Banana Tree Hostel",
+   "Tam Coc Green Vibes Retreat"
+  ],
+  "page": "https://www.booking.com/hotel/vn/mai-mountain-homestay.en-gb.html",
+  "ll": "20.2076887043874,105.940723653778"
+ },
+ "מאי צ׳או|Mai Chau Countryside Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Mai%20Chau%20Countryside%20Homestay%20Mai%20Chau",
+  "hits": [
+   "Mai Chau Countryside Homestay",
+   "Puluong Aroma",
+   "Pù Luông Happy Home"
+  ],
+  "page": "https://www.booking.com/hotel/vn/mai-chau-countryside-homestay.en-gb.html",
+  "ll": "20.653830465594964,105.07284589111805"
+ },
+ "מאי צ׳או|La Mai Chau Home": {
+  "src": "https://www.booking.com/searchresults.html?ss=La%20Mai%20Chau%20Home%20Mai%20Chau",
+  "hits": [
+   "La Mai Chau Home",
+   "Puluong Aroma",
+   "Pù Luông Happy Home"
+  ],
+  "page": "https://www.booking.com/hotel/vn/la-mai-chau-home.en-gb.html",
+  "ll": "20.6558050186317,105.071908365965"
+ },
+ "מאי צ׳או|Lim's House (Lim 39's House)": {
+  "src": "https://www.booking.com/searchresults.html?ss=Lim%20s%20House%20Mai%20Chau",
+  "hits": [
+   "Lim's house",
+   "Puluong Aroma",
+   "Pù Luông Happy Home"
+  ],
+  "page": "https://www.booking.com/hotel/vn/lim-39-s-house.en-gb.html",
+  "ll": "20.6472885585278,105.076925531029"
+ },
+ "סאפה|Sapa Indigo Inn": {
+  "src": "https://www.booking.com/searchresults.html?ss=Sapa%20Indigo%20Inn%20Sapa",
+  "hits": [
+   "Sapa indigo inn",
+   "Rock King Cat Cat Retreat & Café",
+   "The Trekker's SaPa Home"
+  ],
+  "page": "https://www.booking.com/hotel/vn/sapa-indigo-inn-sa-pa3.en-gb.html",
+  "ll": "22.3399711,103.8408636"
+ },
+ "סאפה|Sapa Jungle Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Sapa%20Jungle%20Homestay%20Sapa",
+  "hits": [
+   "Sapa Jungle Homestay",
+   "Rock King Cat Cat Retreat & Café",
+   "The Trekker's SaPa Home"
+  ],
+  "page": "https://www.booking.com/hotel/vn/sapa-jungle-homestay-private-bungalow-1.en-gb.html",
+  "ll": "22.34145640487,103.846895074869"
+ },
+ "סאפה|Sapa Fansipan View House": {
+  "src": "https://www.booking.com/searchresults.html?ss=Sapa%20Fansipan%20View%20House%20Sapa",
+  "hits": [
+   "Sapa Fansipan View House",
+   "Rock King Cat Cat Retreat & Café",
+   "The Trekker's SaPa Home"
+  ],
+  "page": "https://www.booking.com/hotel/vn/sapa-fansipan-view-homestay.en-gb.html",
+  "ll": "22.332516870336804,103.83904179426627"
+ },
+ "הא ג׳יאנג|Odyssey Hotel 2, Tours & Motorbikes Rental": {
+  "src": "https://www.booking.com/searchresults.html?ss=Odyssey%20Hotel%202%20Ha%20Giang",
+  "hits": [
+   "Odyssey Hotel 2, Tours & Motorbikes Rental",
+   "Little Tay Homestay & Hostel",
+   "Hotel Chien Hao"
+  ],
+  "page": "https://www.booking.com/hotel/vn/odyssey-2-tours-amp-motorbikes-rental.en-gb.html",
+  "ll": "22.8076649,104.9786138"
+ },
+ "הא ג׳יאנג|Ha Giang City Hostel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Ha%20Giang%20City%20Hostel%20Ha%20Giang",
+  "hits": [
+   "Ha Giang City Hostel And Tour",
+   "Little Tay Homestay & Hostel",
+   "Hotel Chien Hao"
+  ],
+  "page": "https://www.booking.com/hotel/vn/ha-giang-city-hostel-and-tour.en-gb.html",
+  "ll": "22.805416712497053,104.9760431867263"
+ },
+ "הואה|Lemi - Homestay in Hue": {
+  "src": "https://www.booking.com/searchresults.html?ss=Lemi%20-%20Homestay%20in%20Hue%20Hue",
+  "hits": [
+   "Lemi - Homestay in Hue",
+   "DAINOI Hue Homestay",
+   "Tổ Homestay"
+  ],
+  "page": "https://www.booking.com/hotel/vn/lemi-thanh-pho-hue1.en-gb.html",
+  "ll": "16.471981467045,107.595635258804"
+ },
+ "הוי אן|An Hoi Haven Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=An%20Hoi%20Haven%20Homestay%20Hoi%20An",
+  "hits": [
+   "An Hoi Haven Homestay",
+   "The Coral Homestay & Pub",
+   "Monkey Homestay & Bar"
+  ],
+  "page": "https://www.booking.com/hotel/vn/an-hoi-haven-homestay.en-gb.html",
+  "ll": "15.8758347,108.3263623"
+ },
+ "הוי אן|Nu Ni Homestay, ליד העיר העתיקה": {
+  "src": "https://www.booking.com/searchresults.html?ss=Nu%20Ni%20Homestay%20Hoi%20An",
+  "hits": [
+   "Nu Ni Homestay",
+   "The Coral Homestay & Pub",
+   "Monkey Homestay & Bar"
+  ],
+  "page": "https://www.booking.com/hotel/vn/nu-ni-homestay.en-gb.html",
+  "ll": "15.879931027430006,108.32559647038579"
+ },
+ "הוי אן|Buddy January Villa": {
+  "src": "https://www.booking.com/searchresults.html?ss=Buddy%20January%20Villa%20Hoi%20An",
+  "hits": [
+   "Buddy January Villa",
+   "The Coral Homestay & Pub",
+   "Monkey Homestay & Bar"
+  ],
+  "page": "https://www.booking.com/hotel/vn/buddy-january-villa.en-gb.html",
+  "ll": "15.8876242621451,108.329359365642"
+ },
+ "הו צ׳י מין|Memories Stay Ton That Dam": {
+  "src": "https://www.booking.com/searchresults.html?ss=Memories%20Stay%20Ton%20That%20Dam%20Ho%20Chi%20Minh%20City",
+  "hits": [
+   "Memories Stay Tôn Thất Đạm - 100m to Nguyen Hue Walking Street",
+   "An Tùng Retreat",
+   "Hotel Anh Đức"
+  ],
+  "page": "https://www.booking.com/hotel/vn/saigon-downtown-home.en-gb.html",
+  "ll": "10.7718,106.703405"
+ },
+ "הו צ׳י מין|סטודיו בסגנון צרפתי רטרו, רחוב Pasteur": {
+  "skip": "https://www.airbnb.com/rooms/579317947995799140"
+ },
+ "הו צ׳י מין|Jan Hostel Central Point, חדר זוגי פרטי": {
+  "src": "https://www.booking.com/searchresults.html?ss=Jan%20Hostel%20Central%20Point%20Ho%20Chi%20Minh%20City",
+  "hits": [
+   "Jan Hostel Central Point",
+   "An Tùng Retreat",
+   "Hotel Anh Đức"
+  ],
+  "page": "https://www.booking.com/hotel/vn/jan-hostel-central-point.en-gb.html",
+  "ll": "10.766453,106.692947"
+ },
+ "קאן תו|Midmost Casa, Ninh Kieu": {
+  "src": "https://www.booking.com/searchresults.html?ss=Midmost%20Casa%20Can%20Tho",
+  "hits": [
+   "MIDMOST CASA",
+   "Hotel Trung Đông 2",
+   "Homestay canthoriver"
+  ],
+  "page": "https://www.booking.com/hotel/vn/midmost-casa.en-gb.html",
+  "ll": "10.0373803,105.7859624"
+ },
+ "פו קווק|Sunlight Bungalow": {
+  "src": "https://www.booking.com/searchresults.html?ss=Sunlight%20Bungalow%20Phu%20Quoc",
+  "hits": [
+   "Sunlight Bungalow",
+   "Nhat Lan Resort",
+   "Ocean Hotel Phu Quoc"
+  ],
+  "page": "https://www.booking.com/hotel/vn/sunlight-bungalow.en-gb.html",
+  "ll": "10.200229768359955,103.96467128768563"
+ },
+ "פו קווק|Philip Bungalow, דואנג דונג": {
+  "src": "https://www.booking.com/searchresults.html?ss=Philip%20Bungalow%20Phu%20Quoc",
+  "hits": [
+   "Philip Bungalow",
+   "Nhat Lan Resort",
+   "Ocean Hotel Phu Quoc"
+  ],
+  "page": "https://www.booking.com/hotel/vn/philipbungalow.en-gb.html",
+  "ll": "10.197931,103.96849"
+ },
+ "פו קווק|Little Garden Bungalow": {
+  "src": "https://www.booking.com/searchresults.html?ss=Little%20Garden%20Bungalow%20Phu%20Quoc",
+  "hits": [
+   "Little Garden Bungalow",
+   "Nhat Lan Resort",
+   "Ocean Hotel Phu Quoc"
+  ],
+  "page": "https://www.booking.com/hotel/vn/little-garden-resort.en-gb.html",
+  "ll": "10.201422963149525,103.96587878465652"
+ },
+ "אל נידו|Bakoko Garden, קורונג קורונג": {
+  "src": "https://www.booking.com/searchresults.html?ss=Bakoko%20Garden%20El%20Nido",
+  "hits": [
+   "Bakoko Garden",
+   "Z Garden Hotel Managed by H Hospitality",
+   "Maremegmeg Beach Club"
+  ],
+  "page": "https://www.booking.com/hotel/ph/bakoko-garden.en-gb.html",
+  "ll": "11.1636016817446,119.397897467553"
+ },
+ "קורון|Blue Waters Inn": {
+  "src": "https://www.booking.com/searchresults.html?ss=Blue%20Waters%20Inn%20Coron",
+  "hits": [
+   "Blue Waters Inn Coron Palawan",
+   "The Ridge Coron",
+   "AL FARO Cosmio Hotel Palawan"
+  ],
+  "page": "https://www.booking.com/hotel/ph/blue-waters-inn-coron-palawan.en-gb.html",
+  "ll": "11.998415,120.20468"
+ },
+ "בורקאי|Lugar Bonito Hotel, סטיישן 1": {
+  "src": "https://www.booking.com/searchresults.html?ss=Lugar%20Bonito%20Hotel%20Boracay",
+  "hits": [
+   "Lugar Bonito Hotel",
+   "White Beach Front and Cottages",
+   "Tuburan Cove Beach Resort"
+  ],
+  "page": "https://www.booking.com/hotel/ph/lugar-bonito.en-gb.html",
+  "ll": "11.969179001079752,121.91963106393814"
+ },
+ "אלה|Freedom Guest Inn Ella": {
+  "src": "https://www.booking.com/searchresults.html?ss=Freedom%20Guest%20Inn%20Ella%20Ella",
+  "hits": [
+   "Freedom Guest Inn Ella",
+   "Winwood Ella",
+   "Hill Safari - Tea Estate Villa"
+  ],
+  "page": "https://www.booking.com/hotel/lk/freedom-guest-inn-ella.en-gb.html",
+  "ll": "6.87315519498323,81.05299964547157"
+ },
+ "אלה|Welcome Homestay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Welcome%20Homestay%20Ella",
+  "hits": [
+   "Welcome Homestay",
+   "Winwood Ella",
+   "Hill Safari - Tea Estate Villa"
+  ],
+  "page": "https://www.booking.com/hotel/lk/hill-view-home-stay.en-gb.html",
+  "ll": "6.873982490346408,81.05115938934091"
+ },
+ "מיריסה / גאל|Cara Galle Fort, Deluxe King Room": {
+  "src": "https://www.booking.com/searchresults.html?ss=Cara%20Galle%20Fort%20Sri%20Lanka",
+  "hits": [
+   "Cara Galle Fort",
+   "Ashen's Beach House",
+   "Villa Wonrich"
+  ],
+  "page": "https://www.booking.com/hotel/lk/cara-galle-fort-galle.en-gb.html",
+  "ll": "6.028296488678,80.215509807038"
+ },
+ "מיריסה / גאל|Mamma Mia Mirissa": {
+  "src": "https://www.booking.com/searchresults.html?ss=Mamma%20Mia%20Mirissa%20Sri%20Lanka",
+  "hits": [],
+  "nomatch": 1
+ },
+ "מיריסה / גאל|Jackie's Rooms & Yoga Shala, Peaceful Stay": {
+  "src": "https://www.booking.com/searchresults.html?ss=Jackie%20s%20Rooms%20%26%20Yoga%20Shala%20Sri%20Lanka",
+  "hits": [],
+  "nomatch": 1
+ },
+ "קולומבו|Alma Boutique Hostel, חדר פרטי": {
+  "src": "https://www.booking.com/searchresults.html?ss=Alma%20Boutique%20Hostel%20Colombo",
+  "hits": [
+   "Alma Boutique Hostel - Colombo",
+   "Villa Sarakkuwa",
+   "Sea La Vie! At De Saram Residencies- Mount Lavinia"
+  ],
+  "page": "https://www.booking.com/hotel/lk/alma-hostel-and-garden-cafe-colombo.en-gb.html",
+  "ll": "6.89740161852546,79.8583345531318"
+ },
+ "קולומבו|The Terrace, Bambalapitiya": {
+  "src": "https://www.booking.com/searchresults.html?ss=The%20Terrace%20Colombo",
+  "hits": [
+   "The Terrace",
+   "Sea La Vie! At De Saram Residencies- Mount Lavinia",
+   "Temple Pond Villa Colombo"
+  ],
+  "page": "https://www.booking.com/hotel/lk/the-terrace.en-gb.html",
+  "ll": "6.8875235,79.8584009"
+ },
+ "סיאם ריפ|Golden Banana Residence": {
+  "src": "https://www.booking.com/searchresults.html?ss=Golden%20Banana%20Residence%20Siem%20Reap",
+  "hits": [
+   "Golden Banana Residence",
+   "Villa Phum Khnar",
+   "The Sears Residence Siem Reap"
+  ],
+  "page": "https://www.booking.com/hotel/kh/golden-banana-residence.en-gb.html",
+  "ll": "13.350716358185434,103.85486509198012"
+ },
+ "סיאם ריפ|La Villa du Bonheur": {
+  "src": "https://www.booking.com/searchresults.html?ss=La%20Villa%20du%20Bonheur%20Siem%20Reap",
+  "hits": [
+   "La Villa du Bonheur",
+   "Villa Phum Khnar",
+   "The Sears Residence Siem Reap"
+  ],
+  "page": "https://www.booking.com/hotel/kh/la-villa-du-bonheur.en-gb.html",
+  "ll": "13.351082268699468,103.85204784572124"
+ },
+ "סיאם ריפ|SK Residence": {
+  "src": "https://www.booking.com/searchresults.html?ss=SK%20Residence%20Siem%20Reap",
+  "hits": [
+   "SK Residence",
+   "Villa Phum Khnar",
+   "The Sears Residence Siem Reap"
+  ],
+  "page": "https://www.booking.com/hotel/kh/bopha-residence-siem-reap.en-gb.html",
+  "ll": "13.35007704127693,103.85700792074203"
+ },
+ "פנום פן|דירה מרכזית על הנהר עם מרפסת גדולה": {
+  "skip": "https://www.airbnb.com/rooms/8283207"
+ },
+ "פנום פן|Botum Domrey Hotel": {
+  "src": "https://www.booking.com/searchresults.html?ss=Botum%20Domrey%20Hotel%20Phnom%20Penh",
+  "hits": [
+   "Botum Domrey Hotel",
+   "BCN Barna Hotel-Techo int-Airport",
+   "Onederz Phnom Penh"
+  ],
+  "page": "https://www.booking.com/hotel/kh/botum-domrey.en-gb.html",
+  "ll": "11.560186072527847,104.92836556657448"
+ },
+ "פנום פן|Little Mona, דירה ליד רחוב 240": {
+  "src": "https://www.booking.com/searchresults.html?ss=Little%20Mona%20Phnom%20Penh",
+  "hits": [
+   "Little Mona Phnom Penh",
+   "BCN Barna Hotel-Techo int-Airport",
+   "Onederz Phnom Penh"
+  ],
+  "page": "https://www.booking.com/hotel/kh/little-mona-phnom-penh.en-gb.html",
+  "ll": "11.5604606,104.9303834"
+ },
+ "פנום פן|Samaya Boutique & Cuisine": {
+  "src": "https://www.booking.com/searchresults.html?ss=Samaya%20Boutique%20%26%20Cuisine%20Phnom%20Penh",
+  "hits": [
+   "Samaya Boutique & Cuisine",
+   "BCN Barna Hotel-Techo int-Airport",
+   "Onederz Phnom Penh"
+  ],
+  "page": "https://www.booking.com/hotel/kh/samaya-boutique-cuisine.en-gb.html",
+  "ll": "11.5579518,104.9303332"
+ },
+ "קמפוט / קו רונג|KKP Hotel, קמפוט": {
+  "src": "https://www.booking.com/searchresults.html?ss=KKP%20Hotel%20Cambodia",
+  "hits": [
+   "KKP Hotel",
+   "Kampot Tropic Resort",
+   "Phkachan Kep Boutique"
+  ],
+  "page": "https://www.booking.com/hotel/kh/kkp.en-gb.html",
+  "ll": "10.61753561887574,104.18358574317095"
+ },
+ "קו פנגן|Shanti Boutique Hotel · סרי תאנו": {
+  "src": "https://www.booking.com/hotel/th/shanti-guesthouse.html",
+  "ll": null
+ },
+ "קו פנגן|The Ocean View · הין קונג": {
+  "src": "https://www.booking.com/searchresults.html?ss=The%20Ocean%20View%20Koh%20Phangan",
+  "hits": [
+   "Sarana Bungalows",
+   "Baan Manali Resort",
+   "Baan Jai Dee Beach Front Hotel"
+  ],
+  "nomatch": 1
+ },
+ "פאי|Sawasdee Pai River Resort": {
+  "src": "https://www.booking.com/hotel/th/sawasdeepai-river-resort.html",
+  "ll": "19.356215458164588,98.44429135322571"
+ },
+ "הוי אן|Xanh La Homestay Hoi An": {
+  "src": "https://www.booking.com/hotel/vn/xanh-la-homestay-hoi-an.html",
+  "ll": "15.8791509442191,108.338130782152"
+ },
+ "קאן תו|De Rive Homestay 2, Ninh Kieu": {
+  "src": "https://www.booking.com/hotel/vn/de-rive-homestay-3-ben-ninh-kieu.html",
+  "ll": "10.0344508,105.7880662"
+ },
+ "קאן תו|(203MSNK) Luxe Studio with Big Window & Kitchen": {
+  "src": "https://www.booking.com/searchresults.html?ss=Luxe%20Studio%20with%20Big%20Window%20%26%20Kitchen%20Can%20Tho",
+  "hits": [
+   "De Rivé Homestay 2 - Bến Ninh Kiều",
+   "Phi Yen Eco Resort Can Tho",
+   "MIDMOST CASA"
+  ],
+  "nomatch": 1
+ },
+ "אלה|Idyll Home Stay, חדר פרטי": {
+  "src": "https://www.booking.com/searchresults.html?ss=Idyll%20Home%20Stay%20Ella",
+  "hits": [
+   "Rock Paradise Homestay",
+   "Ella Breathing Space",
+   "Altura Family Loft"
+  ],
+  "nomatch": 1
+ },
+ "בנגקוק|Charming Resident, אקמאימחיר מצוין": {
+  "ll": "13.726262109355,100.587151279151"
+ },
+ "צ׳יאנג מאי|Yindee Stylish Guesthouse, העיר העתיקהשווה במיוחד": {
+  "ll": "18.791607957513005,98.99138420820236"
+ },
+ "צ׳יאנג מאי|Shan Boutique Hotel, העיר העתיקהמחיר מצוין": {
+  "ll": "18.79257184942242,98.99255633354187"
+ },
+ "סאפה|Botanic Sapa Hotel": {
+  "ll": "22.332425949359347,103.84302690625158"
+ },
+ "סאפה|Hôtel new day SaPa": {
+  "ll": "22.3372673,103.8484173"
+ },
+ "סאפה|Mây Núi Homestay": {
+  "ll": "22.335840326292,103.837027724888"
+ },
+ "קנדי|Urban Kandy City Hotel": {
+  "ll": "7.29679986827379,80.6357860767162"
+ },
+ "ויינטיאן|Lunar Hostel": {
+  "ll": "17.968874624288016,102.6024703702038"
+ },
+ "הואה|Hue Lovely Homestay": {
+  "ll": "16.4643523113263,107.589300457672"
+ },
+ "הואה|Vừng Hotel": {
+  "ll": "16.4624633432178,107.59185726634"
+ },
+ "פו קווק|Cỏ Hai Lá Homestay": {
+  "ll": "10.2164606,103.9609303"
+ },
+ "דלהי|Hotel Stay Well Dx": {
+  "ll": "28.644161692350487,77.21565440297127",
+  "page": "https://www.booking.com/hotel/in/stay-well-dx.en-gb.html"
+ },
+ "דלהי|Hotel Anu Plaza": {
+  "ll": "28.6455041,77.2109361",
+  "page": "https://www.booking.com/hotel/in/anupma-a-luxury.en-gb.html"
+ },
+ "דלהי|Hotel Maya Cottage": {
+  "ll": "28.6453423,77.2172312",
+  "page": "https://www.booking.com/hotel/in/maya-cottage-new-delhi.en-gb.html"
+ },
+ "רישיקש|Live Free Hostel Rishikesh": {
+  "ll": "30.127716095091,78.3254006249051",
+  "page": "https://www.booking.com/hotel/in/live-free-hostel.en-gb.html"
+ },
+ "רישיקש|Indian Culture": {
+  "ll": "30.126792919326935,78.32688809573551",
+  "page": "https://www.booking.com/hotel/in/beautiful-tree-house-cottage-in-rishikesh.en-gb.html"
+ },
+ "פושקר|Kanhaia Haveli": {
+  "ll": "26.489909014850088,74.55544352531433",
+  "page": "https://www.booking.com/hotel/in/kanhaia-haveli.en-gb.html"
+ },
+ "אודייפור|Hotel Ushaan Haveli": {
+  "ll": "24.58066069885421,73.67861878902616",
+  "page": "https://www.booking.com/hotel/in/ushaan-haveli.en-gb.html"
+ },
+ "אודייפור|Madpackers Udaipur": {
+  "ll": "24.579599714363,73.680114263585",
+  "page": "https://www.booking.com/hotel/in/madpackers-udaipur.en-gb.html"
+ },
+ "ג׳ייסלמר|The Wanderlust Guest House": {
+  "ll": "26.918540934763325,70.91125769926289",
+  "page": "https://www.booking.com/hotel/in/gaj-villas.en-gb.html"
+ },
+ "ורנאסי|Live Free Hostel Varanasi": {
+  "ll": "25.284672,83.007098",
+  "page": "https://www.booking.com/hotel/in/live-free-hostel-varanasi.en-gb.html"
+ },
+ "ורנאסי|Temple Town Homes": {
+  "ll": "25.288002067603955,83.00253185550308",
+  "page": "https://www.booking.com/hotel/in/temple-town-homes.en-gb.html"
+ },
+ "צפון גואה – ארמבול|Happy Panda Hostel": {
+  "ll": "15.685983103155438,73.71017619967465",
+  "page": "https://www.booking.com/hotel/in/happy-panda-hostel.en-gb.html"
+ },
+ "צפון גואה – ארמבול|Nature of Arambol": {
+  "ll": "15.692721562078182,73.70438083078331",
+  "page": "https://www.booking.com/hotel/in/nature-of-arambol.en-gb.html"
+ },
+ "דרום גואה – פלולם|Charlotte Homes by Nosso Amor": {
+  "ll": "15.0130301334043,74.0246782045722",
+  "page": "https://www.booking.com/hotel/in/charlotte-homes-by-nosso-amor.en-gb.html"
+ },
+ "דרום גואה – פלולם|Mitra Palolem": {
+  "ll": "15.009708228637441,74.02948705753003",
+  "page": "https://www.booking.com/hotel/in/mitra-palolem.en-gb.html"
+ },
+ "מנאלי העתיקה|Firefly Hostel": {
+  "ll": "32.257121732463645,77.17622392336897",
+  "page": "https://www.booking.com/hotel/in/firefly-hostel.en-gb.html"
+ },
+ "קסול ועמק פרווטי|The Hosteller Kasol": {
+  "ll": "32.0084287814092,77.3126707412303",
+  "page": "https://www.booking.com/hotel/in/the-hosteller-kasol.en-gb.html"
+ },
+ "דרמקוט ומקלאוד גאנג׳|Kailwood Guest House": {
+  "ll": "32.2395815,76.3248421",
+  "page": "https://www.booking.com/hotel/in/kailwood-guest-house-mcleodganj.en-gb.html"
+ },
+ "דרמקוט ומקלאוד גאנג׳|The Hostel Stories": {
+  "ll": "32.25236947121947,76.32906354382284",
+  "page": "https://www.booking.com/hotel/in/mitra-hostel-dharmshala.en-gb.html"
+ },
+ "דרמקוט ומקלאוד גאנג׳|Young Monk Hostel": {
+  "ll": "32.2507742681269,76.3299958590653",
+  "page": "https://www.booking.com/hotel/in/young-monk-hostel-amp-cafe-dharamkot-mcloadganj.en-gb.html"
+ },
+ "פאי|17Stories 1": {
+  "ll": "19.351510479239,98.431957159282",
+  "page": "https://www.booking.com/hotel/th/17stories-tambl-ewiiyngait.en-gb.html"
+ },
+ "פאי|Tropical Project in Pai": {
+  "ll": "19.3525908,98.4422288",
+  "page": "https://www.booking.com/hotel/th/tropical-project-in-pai.en-gb.html"
+ },
+ "פאי|Baankanoon Pai": {
+  "ll": "19.358232500992703,98.44285492665858",
+  "page": "https://www.booking.com/hotel/th/baankanoonpai-baankhnunpaay.en-gb.html"
+ },
+ "פאי|So Good Pai": {
+  "ll": "19.3636163499371,98.4332921844889",
+  "page": "https://www.booking.com/hotel/th/so-good.en-gb.html"
+ },
+ "ג׳ייסלמר|Golden Vista Guest House": {
+  "ll": "26.9135956288679,70.9121895342892",
+  "page": "https://www.booking.com/hotel/in/golden-vista-guest-house.html"
+ },
+ "רישיקש|Hotel Asha Delight": {
+  "ll": "30.129881014344,78.321834681838",
+  "page": "https://www.booking.com/hotel/in/asha-delight.html"
+ },
+ "רישיקש|Back Stayz Laxman Jhula": {
+  "ll": "30.1301121749955,78.3252390861301",
+  "page": "https://www.booking.com/hotel/in/back-stayz-laxman-jhula.html"
+ },
+ "מנאלי העתיקה|Joeys Hostel Manali": {
+  "ll": "32.2540303044072,77.1779447682312",
+  "page": "https://www.booking.com/hotel/in/joeys-hostel-manali.html"
+ },
+ "מנאלי העתיקה|Orchards House": {
+  "ll": "32.2552350516754,77.1793520450592",
+  "page": "https://www.booking.com/hotel/in/orchards-house.html"
+ },
+ "קסול ועמק פרווטי|Dhi Ananta Homestay": {
+  "ll": "32.009255,77.312828",
+  "page": "https://www.booking.com/searchresults.html?ss=Dhi+Ananta+Homestay+Kasol"
+ },
+ "ורנאסי|Banaras Old Homestay": {
+  "ll": "25.288408,83.004669",
+  "page": "https://www.booking.com/searchresults.html?ss=Banaras+Old+Homestay+Varanasi"
+ },
+ "ורקלה|Shamak Homestay": {
+  "ll": "8.740670641252628,76.70515933557505",
+  "page": "https://www.booking.com/hotel/in/shamak-homestay-varkala.html"
+ },
+ "ביר|Madpackers Bir": {
+  "ll": "32.03566,76.714607",
+  "page": "https://www.booking.com/searchresults.html?ss=Madpackers+Bir"
+ },
+ "ביר|Dorjee House & Rooftop Cafe": {
+  "ll": "32.034058,76.718193",
+  "page": "https://www.booking.com/searchresults.html?ss=Dorjee+House+Bir"
+ },
+ "קיוטו|Piece Hostel Sanjo": {
+  "ll": "35.008049839507564,135.7650580192593",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=877085&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קיוטו|Hotel Resol Kyoto Kawaramachi Sanjo": {
+  "ll": "35.00790097063326,135.76945600217186",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=4415553&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "נארה|Henn na Hotel Premier Nara": {
+  "ll": "34.68371209999999,135.8263464",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=19079588&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "פוג׳י – קוואגוצ׳יקו|Plaza Inn Kawaguchiko": {
+  "ll": "35.4989776611328,138.769653320312",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=296213&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "סאפורו|Hotel Resol Trinity Sapporo": {
+  "ll": "43.059656144437,141.350237131119",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=197837&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אוקינאווה – נאהה|Hotel Gracery Naha": {
+  "ll": "26.21422,127.68247",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1060482&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "טוקיו|Henn na Hotel Premier Tokyo Asakusa Tawaramachi": {
+  "ll": "35.7081358182717,139.791379220626",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=8262226&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אוסקה|Hotel Forza Osaka Namba Dotonbori": {
+  "ll": "34.6685974791896,135.5036249756813",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=20990836&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "טקאיאמה|Country Hotel Takayama": {
+  "ll": "36.141815185546875,137.25221252441406",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=272450&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קנדי|Viyana Boutique": {
+  "ll": "7.2897443771362305,80.64594268798828",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1279802&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קורון|Elisha's Guest House": {
+  "ll": "11.9981957,120.2064848",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=39535887&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קמפוט / קו רונג|Rikitikitavi": {
+  "ll": "10.606269836425781,104.17973327636719",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=7220241&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קמפוט / קו רונג|Saracen Bay Resort": {
+  "ll": "10.581633567810059,103.30634307861328",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=463225&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "ואנג ויינג|Vang Vieng Sky Mountain Hotel": {
+  "ll": "18.92856788635254,102.4477310180664",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=35713306&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "ורקלה|Kulture KonnectT North Cliff": {
+  "ll": "8.73872110199382,76.70372967297442",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=81612709&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "דרום גואה – פלולם|Palolem Guest House": {
+  "ll": "15.0097074508667,74.029052734375",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=816784&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "הקונה|Yumoto Station Hotel MIRAHAKONE": {
+  "ll": "35.232139587402344,139.10293579101562",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=5697364&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "טקאיאמה|Takayama City Hotel Four Seasons": {
+  "ll": "36.145225524902344,137.25599670410156",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1200019&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קיוטו|Hotel Gracery Kyoto Sanjo": {
+  "ll": "35.0075384744931,135.76722711324692",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1161592&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "סאפורו|La'gent Stay Sapporo Odori": {
+  "ll": "43.0577681822656,141.351030260521",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1179583&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אוקינאווה – נאהה|Daiwa Roynet Hotel Naha Kokusai-dori": {
+  "ll": "26.217981338501,127.693885803223",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=409196&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אל נידו|Bulskamp Inn": {
+  "ll": "11.18103313446045,119.39176940917969",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=2908046&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "בורקאי|Ferra Hotel and Garden Suites": {
+  "ll": "11.9655037178834,121.926682591438",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=3365231&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "בורקאי|The Tides Hotel": {
+  "ll": "11.9623339899418,121.925411224365",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=90349&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קולומבו|Mandarina Colombo": {
+  "ll": "6.89981889724732,79.853630065918",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1723776&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "הא ג׳יאנג|RAW Hostel": {
+  "ll": "22.811986923217773,104.97962951660156",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=76743732&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אודייפור|Kankarwa Haveli": {
+  "ll": "24.578659057617188,73.682373046875",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=6670763&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "גוקרנה|Kudle Beach View Resort": {
+  "ll": "14.533759117126465,74.3173599243164",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1193897&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "טוקיו|HOTEL MYSTAYS Asakusa-bashi": {
+  "ll": "35.69704818725586,139.7835693359375",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=165467&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "טוקיו|Hotel Gracery Asakusa": {
+  "ll": "35.70968964779505,139.79539409279823",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=4467505&checkin=2027-03-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "פושקר|The Brahma Space": {
+  "ll": "26.488229751586914,74.55740356445312",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=91952030&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אוסקה|Sotetsu Fresa Inn Osaka-Namba": {
+  "ll": "34.66485628833346,135.49921587349309",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=6944397&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "נארה|IROHA GRAND HOTEL Kintetsu-Nara Ekimae": {
+  "ll": "34.683021935687606,135.82744900422486",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=32691986&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "נארה|Onyado Nono Nara Natural Hot Springs": {
+  "ll": "34.68227005004883,135.8201904296875",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=2418889&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "המפי|Mahesh Guest House": {
+  "ll": "15.335456848144531,76.4602279663086",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=11141866&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "פושקר|Hotel Rising Star": {
+  "ll": "26.49234390258789,74.55455780029297",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1443689&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אוסקה|Shinsaibashi Grand Hotel Osaka": {
+  "ll": "34.67169901120569,135.505158180149",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1637195&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "המפי|Manasa Guest House": {
+  "ll": "15.336376190185547,76.4601821899414",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=2171818&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "דלהי|Hotel New King International": {
+  "ll": "28.640539169311523,77.21319580078125",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=79132598&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "ואנג ויינג|Vang Vieng Win Hotel": {
+  "ll": "18.924175,102.44916",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=68512807&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קאן תו|LION 11 Can Tho Hotel": {
+  "ll": "10.030865669250488,105.78640747070312",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=64082577&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "הו צ׳י מין|Park View Luxury Hotel": {
+  "ll": "10.768810272216797,106.69424438476562",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=47493539&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "הא ג׳יאנג|L'aumont Hotel Ha Giang": {
+  "ll": "22.827206,104.98401",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=81506911&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "מאי צ׳או|Meadow Mai Chau Homestay": {
+  "ll": "20.661436080932617,105.0682373046875",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=11145768&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "סיאם ריפ|Angkor Aurora": {
+  "ll": "13.352822303771973,103.85919189453125",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=10180740&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קיוטו|KIORI Hotel Teramachi": {
+  "ll": "34.999462,135.76704",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=87915146&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "מאי צ׳או|Mai Chau Valley View Hotel": {
+  "ll": "20.654645919799805,105.07901763916016",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=533076&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אל נידו|Barco El Nido Hotel": {
+  "ll": "11.1837845,119.39433",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=49351487&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "קולומבו|Memory Lane Colombo B&B (Airbnb)": {
+  "ll": "6.8966,79.8538",
+  "page": "https://www.airbnb.com/rooms/35594029"
+ },
+ "המפי|Rashmitha Homestay (Airbnb)": {
+  "ll": "15.3352,76.4592",
+  "page": "https://www.airbnb.com/rooms/1225114703950857645"
+ },
+ "אוסקה|VIA INN Shinsaibashi": {
+  "ll": "34.6737940241161,135.498770691411",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=4594727&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "סאפורו|VIA INN Prime Sapporo Odori": {
+  "ll": "43.0574340820312,141.355728149414",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=37272477&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "טקאיאמה|Guest house JINYA (Airbnb)": {
+  "ll": "36.1398,137.2591",
+  "page": "https://www.airbnb.com/rooms/33143696"
+ },
+ "אוקינאווה – נאהה|Com302 Naha (Airbnb)": {
+  "ll": "26.2172,127.6926",
+  "page": "https://www.airbnb.com/rooms/1482444485523389240"
+ },
+ "אוקינאווה – נאהה|Almont Hotel Naha Kenchomae": {
+  "ll": "26.213367462158203,127.67814636230469",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1095079&checkin=2027-02-10&los=2&adults=2&rooms=1&currency=ILS"
+ },
+ "אוסקה|A&C Stay Shinsaibashi (Airbnb)": {
+  "ll": "34.6738,135.4988",
+  "page": "https://www.airbnb.com/rooms/32703899"
+ },
+ "קנדי|Sevana City Hotel": {
+  "ll": "7.2920,80.6316",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=689881"
+ },
+ "קנדי|Ceyloni City Hotel": {
+  "ll": "7.2971,80.6367",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=2571940"
+ },
+ "ורקלה|Villa Varkala": {
+  "ll": "8.7402,76.7013",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=74755774"
+ },
+ "צפון גואה – ארמבול|Angelo's place": {
+  "ll": "15.6923,73.7034",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=6863717"
+ },
+ "קורון|Seascape lodging house": {
+  "ll": "11.9978,120.2041",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=5836062"
+ },
+ "קורון|Hop Hostel": {
+  "ll": "11.9999,120.2023",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=15947989"
+ },
+ "גוקרנה|Sunset Cafe Beach Stay": {
+  "ll": "14.5557,74.3096",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=60145674"
+ },
+ "פוג׳י – קוואגוצ׳יקו|Fuji scenic house 73": {
+  "ll": "35.4983,138.7701",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=31489001"
+ },
+ "פוג׳י – קוואגוצ׳יקו|Tsukimisou guest house": {
+  "ll": "35.4981,138.7702",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=80185952"
+ },
+ "הקונה|RoheN HAKONEYUMOTO": {
+  "ll": "35.2312,139.0992",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=52104051"
+ },
+ "קסול ועמק פרווטי|Zostel Kasol": {
+  "ll": "32.0110,77.3134",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=80234773"
+ },
+ "ביר|Manoj home stay (Airbnb)": {
+  "ll": "32.04119,76.71036",
+  "page": "https://www.airbnb.com/rooms/26113196"
+ },
+ "הלופ של פקסה / רמת בולאבן|Lankham Hotel": {
+  "ll": "15.121823,105.799431",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=344535"
+ },
+ "הלופ של פקסה / רמת בולאבן|Pakse Hotel & Restaurant": {
+  "ll": "15.120007,105.799004",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=84493"
+ },
+ "הלופ של טאקק|Le Bouton D'or Boutique Hotel": {
+  "ll": "17.395682,104.803058",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1059881"
+ },
+ "הלופ של טאקק|Inthira Thakhek": {
+  "ll": "17.396120,104.804337",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=241999"
+ },
+ "הלופ של טאקק|La Mella Hotel": {
+  "ll": "17.401426,104.808820",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=73964114"
+ },
+ "דון דט / 4000 האיים|Vixay Sunset and River View": {
+  "ll": "13.982878,105.915031",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=52243322"
+ },
+ "דון דט / 4000 האיים|Mama Leurth Sunset Guesthouse": {
+  "ll": "13.985393,105.914490",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=937202"
+ },
+ "לואנג נאמתה|Zuela Guesthouse": {
+  "ll": "21.002989,101.409620",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=647590"
+ },
+ "הלופ של טאקק|Bamboo Hostel": {
+  "ll": "17.399530,104.802384",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=45365960"
+ },
+ "דון דט / 4000 האיים|Khonesavath Guesthouse Lebijou": {
+  "ll": "13.986449,105.913824",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=648286"
+ },
+ "דון דט / 4000 האיים|Baba Guesthouse": {
+  "ll": "13.985794,105.915467",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=773320"
+ },
+ "דון דט / 4000 האיים|DODAND Studio & Sunset Riverside": {
+  "ll": "13.982306,105.914963",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=66721072"
+ },
+ "ואנג ויינג|Sisombat Plaza Hotel": {
+  "ll": "18.922409,102.447693",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=6879222"
+ },
+ "נונג קיאו|KHOUNVILAI Guesthouse": {
+  "ll": "20.571964,102.613731",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=66817356"
+ },
+ "ויינטיאן|Peaceful 2 Hotel": {
+  "ll": "17.968472,102.605720",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=78726068"
+ },
+ "נארה|Hotel Neiraku": {
+  "ll": "34.681910,135.832170",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=51754294"
+ },
+ "סאפורו|Sotetsu Fresa Inn Sapporo-Susukino": {
+  "ll": "43.055252,141.356480",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=33795846"
+ },
+ "קמפוט / קו רונג|The Hub Kampot": {
+  "ll": "10.605891,104.182785",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=47636550"
+ },
+ "פושקר|Jashoda Mystic Haveli": {
+  "ll": "26.490883,74.555367",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=11113607"
+ },
+ "צפון גואה – ארמבול|Galaxy Guest House": {
+  "ll": "15.689946,73.704224",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=84614845"
+ },
+ "דלהי|The Kuldeep Guest House": {
+  "ll": "28.640614,77.212708",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=79141943"
+ },
+ "המפי|Hampi WildStone": {
+  "ll": "15.349328,76.441826",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=44878749"
+ },
+ "המפי|Om Shanti Om Homestay & Cafe": {
+  "ll": "15.350122,76.44088",
+  "page": "https://www.airbnb.com/rooms/1246844146301957916"
+ },
+ "מיריסה / גאל|Dutch Wall Fort": {
+  "ll": "6.024526,80.218193",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=73191508"
+ },
+ "דאלאת|The Amigo – Near Dalat Night Market": {
+  "ll": "11.94133,108.43372",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=37826264"
+ },
+ "דאלאת|Sweet Lavender Hotel – Near Dalat Night Market": {
+  "ll": "11.94167,108.43182",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=9746196"
+ },
+ "שירגאו|Haven Suites Siargao": {
+  "ll": "9.78632,126.15707",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=47975231"
+ },
+ "שירגאו|Kapena Siargao": {
+  "ll": "9.78568,126.16144",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=80006548"
+ },
+ "שירגאו|Helmina's Villas": {
+  "ll": "9.80762,126.1673",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=52158387"
+ },
+ "דאלאת|Lightning House 2": {
+  "ll": "11.94858,108.441116",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=30190257"
+ },
+ "דאלאת|1994 House": {
+  "ll": "11.937497,108.445893",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=39626353"
+ },
+ "דאלאת|Lalisa Premium Hotel": {
+  "ll": "11.941422,108.43595",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=95864099"
+ },
+ "קו טאו|Koh Tao Heritage": {
+  "ll": "10.089417,99.826462",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=2259395"
+ },
+ "צ׳יאנג מאי|K Nimman": {
+  "ll": "18.79468,98.967178",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=25218491"
+ },
+ "צ׳יאנג מאי|iRoom": {
+  "ll": "18.7991,98.969261",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=1433970"
+ },
+ "ורנאסי|Zipcode Kashi": {
+  "ll": "25.30445,83.00767",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=92133023"
+ },
+ "אודייפור|Madan Mohan Villas (A Haritage Haveli Home Stay)": {
+  "ll": "24.58143,73.6838",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=98623000"
+ },
+ "הואה|Minh Tam Guest House": {
+  "ll": "16.47052,107.59503",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=885045"
+ },
+ "קמפוט / קו רונג|Suorsdei Boutique": {
+  "ll": "10.60928,104.1803",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=50043309"
+ },
+ "בורקאי|Blue Suites Boracay": {
+  "ll": "11.9626,121.92783",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=44853394"
+ },
+ "שירגאו|Your Next Home in Paradise!": {
+  "ll": "9.78586,126.15852",
+  "page": "https://www.agoda.com/partners/partnersearch.aspx?hid=35344248"
+ }
+}

@@ -1,0 +1,68 @@
+// usage: node kpg.js <src-of-truth bundle> <in bundle> <out bundle>
+const fs=require("fs");const [,,SRC,IN,OUT]=process.argv;
+const get=s=>{const m=s.match(/window\.__RECS=(\{.*\});?\n/);return [m,JSON.parse(m[1])];};
+const [,RS]=get(fs.readFileSync(SRC,"utf8"));let s=fs.readFileSync(IN,"utf8");const [m,R]=get(s);
+const K="קו פנגן", G="https://www.google.com/maps/search/?api=1&query=";
+const base=Object.fromEntries(RS[K].map(x=>[x.id,x]));
+const upd={
+ "kpg-kohma":{cat:"חוף",n:"Mae Haad ו־Ko Ma",u:G+"Mae+Haad+Beach&query_place_id=ChIJQ1GkP_0BVTAR2o9v8B-h7SY",cp:"כנראה זה החוף שהחברה דירגה ראשון ברשימה שלה."},
+ "kpg-secretbeach":{cat:"חוף",u:G+"Secret+Beach&query_place_id=ChIJwc5IFcQBVTARqLf0AxwI3WI",cp:"מקום שני ברשימה של החברה. חוף מבודד."},
+ "kpg-malibu":{cat:"חוף",u:G+"Malibu+Beach&query_place_id=ChIJM3mMtS8CVTAR2Elzq33R5-o",cp:"האהוב עלייך מהרשימה הראשונה."},
+ "kpg-zen-beach":{cat:"חוף",u:G+"Zen+Beach&query_place_id=ChIJp-V4zRMBVTARtyzAaO_p_4A",cp:"לשקיעה. ברשימה של החברה במקום החמישי (Malibu היה רביעי)."},
+ "kpg-mama-market":{cat:"שוק",u:G+"Mama+Market+Srithanu&query_place_id=ChIJp9ukU7YBVTARssJetbR4F_0",cp:"בצילום המליצו על הסושי, המבורגר הדג והוופל הבלגי."},
+ "kpg-mama-kop":{u:G+"MamaKOP+Restaurant&query_place_id=ChIJS19Q1d0BVTARW3_TyGhwAJk",c:"השירות קצת מבולגן. יש שני מקומות בשם הזה, ולא ברור לאיזה מהם התכוונו בהמלצה: הקישור הוא לזה שבסרי תאנו, והשני בהין קונג."},
+ "kpg-pum-pui":{u:G+"Pum+Pui+Restaurant&query_place_id=ChIJX7QeZEYBVTARiP_1EkT4c2E"},
+ "kpg-whats-cup":{u:G+"What%27s+cup%21&query_place_id=ChIJ_YBYXpMBVTAR2Uu0odsMso4"},
+ "kpg-puravida":{u:G+"Pura+vida+cafe&query_place_id=ChIJEeOrNcABVTAR_HVTgHXDCQs"},
+ "kpg-you-me":{u:G+"You+and+Me&query_place_id=ChIJM8YKYwABVTARVq6FCQ9FNXo"},
+ "kpg-common-grounds":{u:G+"Common+Grounds+Coffee&query_place_id=ChIJ05Vl6kv9VDAR6EQoL0pxAHo"},
+ "kpg-kaia":{d:"יוגה ופילאטיס. כנראה זה ה־Kaia House שברשימה שלך.",w:"https://www.kaiastudiokpg.com/",c:"השיעורים מתמלאים, כדאי להירשם מראש. את הכתובת המדויקת כדאי לבדוק באתר שלהם."},
+ "kpg-one-yoga":{u:G+"One+Yoga&query_place_id=ChIJWyvxysH_VDARQcqMdClCMKE"},
+ "kpg-evolve":{u:G+"Evolve&query_place_id=ChIJAQAAAMD9VDARhNA62Qm6c08"},
+ "kpg-yoga-house":{c:"ב־Google Maps מסומן כרגע כ״סגור זמנית״: לבדוק לפני שנוסעים. בעיקר ריטריטים, אז כדאי גם לבדוק אם יש שיעורים בודדים.",u:G+"The+Yoga+House&query_place_id=ChIJO6SgGMP9VDAR24Mt7Ay5QEM"},
+};
+const E={w:"",ig:"",ph:"",m:"",cp:"",far:false};
+const add=[
+ {id:"kpg-flamingo",cat:"חוף",n:"Flamingo Beach Bar & Restaurant",d:"בר ומסעדה על החוף, באזור סרי תאנו בחוף המערבי.",cp:"מקום שלישי ברשימה של החברה. הקישור הוא לבר על החוף.",c:"באתר אחד הוא מסומן כסגור, אבל ב־Google Maps הוא עדיין מופיע. לא הצלחנו לוודא שהוא פתוח, אז כדאי לבדוק את שעות הפתיחה במפה לפני הנסיעה.",p:"",u:G+"Flamingo+Beach+Bar%26Restaurant&query_place_id=ChIJC7pWWYYBVTARURNc41SGnZc",dist:"כ־15 ק״מ מ־Joy Houses, כ־40 דק׳ בקטנוע",far:true},
+ {id:"kpg-haadrin",cat:"חוף",n:"Haad Rin",d:"החוף של העיירה שבה אתם גרים. ביום הוא חוף רחב עם חול לבן, ובערב יש בו ברים. כאן נערכות מסיבות הירח המלא.",c:"בלילות של מסיבת ירח מלא החוף עמוס מאוד, והמחירים עולים בכל האזור.",p:"חינם",u:G+"Haad+Rin&query_place_id=ChIJBTY-7br8VDARpSjm6DFK6vA",dist:"בהאד רין, בדרום־מזרח האי"},
+ {id:"kpg-leela",cat:"חוף",n:"Leela Beach (Haad Leela)",d:"חוף קטן ושקט ליד האד רין, עם צמחייה עד המים. אפשר לברוח אליו מההמולה בלי לנסוע.",c:"",p:"חינם",u:G+"Leela+Beach&query_place_id=ChIJNS3O6KX8VDARqVGNh1C9-h4",dist:"כ־10–15 דק׳ הליכה מהעיירה האד רין"},
+ {id:"kpg-bottle",cat:"חוף",n:"Bottle Beach (Haad Khuat)",d:"חוף מבודד בצפון האי שאין אליו כביש של ממש. מגיעים בסירת זנב ארוך מצ׳אלוקלום (מחוף Malibu), או בשביל הליכה בג׳ונגל.",c:"מחיר הסירה שונה ממקור למקור: לסכם עם הסירן לפני שעולים, וגם לקבוע איתו שעת חזרה. השביל חם ותלול בחלקים.",p:"מדריך אחד מציין כ־400 באט לכיוון מצ׳אלוקלום (כ־40 ₪)",u:G+"Bottle+Beach&query_place_id=ChIJf7nT9VUCVTARahDzKODC10g",dist:"כ־40 דק׳ בקטנוע לצ׳אלוקלום, ומשם כ־30 דק׳ בסירה",far:true},
+ {id:"kpg-thansadet",cat:"חוף",n:"Than Sadet Beach",d:"מפרץ שקט בחוף המזרחי, שבו המפל הגדול באי, Than Sadet, נשפך לים.",c:"הכביש לשם משובש בחלקו (חצץ וירידות תלולות). מתאים רק למי שבטוח על קטנוע, ואפשר גם בסירה או בטנדר־מונית כשהדרך במצב טוב. המפל חזק יותר אחרי גשמים.",p:"חינם",u:G+"Than+Sadet+Beach+Koh+Phangan&query_place_id=ChIJ-wOh9Dz9VDARto_To7IGVJc",dist:"כ־30–40 דק׳ בקטנוע מבאן טאי, חלק מהדרך לא סלולה",far:true},
+ {id:"kpg-tomorrowx",cat:"חוף",n:"Tomorrow X",d:"מקום עם בריכת אינפיניטי ותצפית לשקיעה, ליד האד יאו. יש בו גם אוכל ובירות בלגיות.",c:"לפי אתרים שמרכזים מידע, לבריכה צריך להזמין מקום מראש ולהוציא לפחות כ־300 באט לאדם. לא מצאנו את זה באתר של המקום עצמו, אז כדאי לוודא איתם לפני שמגיעים. לפי אותם אתרים פתוח 8:00–21:00.",p:"כ־300 באט לאדם לבריכה (כ־30 ₪)",u:G+"Tomorrow+X&query_place_id=ChIJiR3q4-oBVTAR6WF_SIjU7Y8",dist:"כ־20 ק״מ מ־Joy Houses, כ־40 דק׳ בקטנוע",far:true},
+ {id:"kpg-khaora-fall",cat:"חוף",n:"Khao Ra Waterfall (המפל התחתון)",d:"המפל מהרשימה הראשונה, בתחילת השביל ל־Khao Ra.",c:"בעונה היבשה הוא יכול להיות כמעט בלי מים, והמים זורמים בחלקו דרך מבנה בטון. השביל חלקלק, אז כדאי נעליים סגורות. אפשר לשלב עם ההליכה לפסגה.",p:"דמי כניסה כ־40 באט לאדם, משותפים למפל ולפסגה (לפי מבקרים)",u:G+"Khao+Ra+Waterfall+%28lower%29&query_place_id=ChIJw7JG1Sf9VDARCc7-OyUQROs",dist:"כ־10 ק״מ מ־Joy Houses, כ־30 דק׳ בקטנוע",far:true},
+ {id:"kpg-walking-street",cat:"שוק",n:"Saturday Walking Street (טונג סאלה)",d:"שוק רחוב שמתקיים רק בשבת בערב, עם אוכל רחוב, בגדים ומזכרות.",c:"רק במזומן. השעות שונות ממקור למקור (16:00 או 17:00 עד 22:00), אז הכי בטוח להגיע ב־17:00.",p:"כניסה חינם",u:G+"Walking+Street+Koh+Phangan&query_place_id=ChIJQ9ws64D-VDAR3CnoxavtvVk",dist:"כ־11 ק״מ מ־Joy Houses, כ־30 דק׳ בקטנוע",far:true},
+ {id:"kpg-chaloklum-market",cat:"שוק",n:"Chaloklum Sunday Market",d:"שוק ערב שמתקיים רק ביום ראשון, בכפר הדייגים צ׳אלוקלום.",c:"השעות שונות ממקור למקור (בערך 16:00–17:00 עד 22:00), אז הכי בטוח להגיע ב־17:00. אפשר לשלב עם שקיעה בחוף Malibu הסמוך.",p:"כניסה חינם",u:G+"Sunday+Market+Chaloklum&query_place_id=ChIJd2AejgoDVTARcFYEE7c4GXk",dist:"כ־15 ק״מ מ־Joy Houses, כ־40 דק׳ בקטנוע",far:true},
+ {id:"kpg-umami",cat:"מסעדה",n:"Umami Ramen & Sushi",d:"ראמן וסושי, מההמלצות בסרטון.",p:"",u:G+"Umami+Ramen+%26+Sushi+Japanese&query_place_id=ChIJ1XMuHF79VDAR-clbCEswlno",dist:"",c:"לא הצלחנו לאמת באיזה אזור באי הוא נמצא: לבדוק בקישור למפה."},
+ {id:"kpg-zaks",cat:"מסעדה",n:"Zak's",d:"אוכל תאילנדי וזול.",p:"זול",u:G+"Zaks&query_place_id=ChIJI4dPOvcBVTARZs4Qdtee0Zo",dist:"",c:""},
+ {id:"kpg-yumyum",cat:"מסעדה",n:"Yum Yum Da & Ball",d:"אוכל תאילנדי פשוט וטרי, לפי הסרטון.",p:"",u:G+"Yum+Yum+Da+%26+Ball&query_place_id=ChIJc01CC98BVTARIB_Tk17rgsw",dist:"בסרי תאנו, בחוף המערבי",far:true,c:""},
+ {id:"kpg-wasabi",cat:"מסעדה",n:"Wasabi",d:"סושי ליד המזח בטונג סאלה.",p:"",u:G+"Wasabi&query_place_id=ChIJa3lWWbD_VDARQaiR6HjuTdI",dist:"בטונג סאלה, ליד המזח",far:true,c:"נוח לפני או אחרי מעבורת."},
+ {id:"kpg-sand-tan",cat:"מסעדה",n:"Sand & Tan",d:"ביץ׳ בר בהאד רין.",p:"",u:G+"Sand+%26+Tan&query_place_id=ChIJI8q3IWX9VDARv3z77MZRRlk",dist:"בהאד רין, בדרום־מזרח האי",c:""},
+ {id:"kpg-tipsy",cat:"מסעדה",n:"Tipsy Cocktail Bar & Restaurant",d:"בר קוקטיילים ומסעדה בסרי תאנו.",cp:"הזכרת אותו בנפרד מהרשימה.",p:"",u:G+"Tipsy+Cocktail+Bar+%26+restaurant&query_place_id=ChIJ2f-kKeYBVTARzF0nXTGLFiA",dist:"בסרי תאנו, בחוף המערבי",far:true,c:""},
+ {id:"kpg-arcana",cat:"בית קפה",n:"Arcana",d:"ארוחת בוקר בתוך הג׳ונגל. המקום הראשון בסרטון.",p:"",u:G+"Arcana+Restaurant&query_place_id=ChIJRWQyGkUBVTARanygSAWBEP8",dist:"בצפון סרי תאנו, בחוף המערבי",far:true,c:""},
+ {id:"kpg-seatara",cat:"בית קפה",n:"SeaTara Restaurant & Bar",d:"ארוחת בוקר ליד הים.",p:"",u:G+"SeaTara+Restaurant+%26+Bar&query_place_id=ChIJY4kUdFwBVTARkooDJXt545Y",dist:"בסרי תאנו, בחוף המערבי",far:true,c:"יש שני מקומות באותו שם בחוף המערבי. הקישור הוא לזה שבהמלצה."},
+ {id:"kpg-homes-plate",cat:"בית קפה",n:"Home's Plate",d:"בית קפה מהרשימה של החברה.",p:"",u:G+"Home%27s+Plate&query_place_id=ChIJvZlNyIcBVTARK33AM2j9oj4",dist:"בסרי תאנו, בחוף המערבי",far:true,c:""},
+ {id:"kpg-cookies",cat:"בית קפה",n:"Cookies Cafe",d:"קפה ואוכל. לפי הצילום אפשר לשבת בחוץ או בפנים במזגן.",p:"",u:G+"Cookies+Cafe&query_place_id=ChIJHyZMCt8BVTARIX1f6_g4Dy0",dist:"",c:""},
+ {id:"kpg-sun-chasers",cat:"בית קפה",n:"Sun Chasers' Cafe",d:"שייקים, מאפים ואוכל ליד הים, בהאד רין.",p:"",u:G+"Sun+Chasers%E2%80%99Cafe&query_place_id=ChIJBxb6ZwD9VDARV_mgV-AM2Tg",dist:"בהאד רין, בדרום־מזרח האי",c:""},
+ {id:"kpg-workshop-silver",cat:"סדנה",n:"Workshop Silver",d:"סדנת צורפות שבה מכינים בעצמכם תכשיט מכסף. נשארים עם מזכרת מהאי.",p:"",u:G+"workshopsilver&query_place_id=ChIJwYMHQQD_VDAR4uPFfAXmSjQ",dist:"בטונג סאלה",far:true,c:"כדאי לתאם מראש."},
+ {id:"kpg-pantip",cat:"שוק",n:"Pantip Market (טונג סאלה)",d:"שוק האוכל הקבוע של טונג סאלה, פתוח כל ערב. כנראה זה ה״טונג סלה מרקט״ שהזכרת.",p:"זול",u:G+"Pantip+Market&query_place_id=ChIJD5WTQX7-VDARPD-n3gEhHtE",dist:"בטונג סאלה, ליד המזח",far:true,c:""},
+ {id:"kpg-pure-relax",cat:"ספא",n:"Pure Relax Massage & Spa (סרי תאנו)",d:"עיסוי תאילנדי בסניף של רשת עיסויים מוכרת באי. יש חדרי טיפול פרטיים וגם חדרים לזוגות.",p:"",u:G+"Pure+Relax+Massage+Sri+Thanu+Koh+Phangan",w:"https://purerelaxspa.com/srithanu-branch/",dist:"בסרי תאנו, בחוף המערבי",far:true,c:"שעות פתיחה של הסניף הזה לא מצאנו: לבדוק לפני שמגיעים. לרשת יש גם סניף גדול בטונג סאלה."},
+];
+let L=R[K];
+for(const [id,u] of Object.entries(upd)){let x=L.find(y=>y.id===id);if(!x){x=JSON.parse(JSON.stringify(base[id]));L.push(x);}Object.assign(x,u);}
+for(const a of add){const o=Object.assign({},E,a);const i=L.findIndex(y=>y.id===a.id);if(i>=0)L[i]=o;else L.push(o);}
+// distances from the pier at Thong Sala (road network, scooter), not from any one lodging
+const DIST={"kpg-angthong": "רק בסירה: טיול יום מאורגן, בדרך כלל יוצא מהמזח בטונג סאלה (כ־55 ק״מ בים)", "kpg-secretbeach": "בהאד יאו, בחוף המערבי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-diamond": "בטונג סאלה, כ־5 דק׳ בקטנוע מהמזח", "kpg-bubbas": "בטונג סאלה, ליד המזח", "kpg-puravida": "בהאד יאו, בחוף המערבי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-fisherman": "בבאן טאי, בחוף הדרומי · כ־10 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-kohma": "במאה האד, בצפון־מערב האי · כ־30 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-malibu": "בצ׳אלוקלום, בצפון האי · כ־25 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-zen-beach": "בסרי תאנו, בחוף המערבי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-khao-ra": "בלב האי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה עד תחילת השביל", "kpg-khaora-fall": "בלב האי, בתחילת השביל ל־Khao Ra · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-mama-market": "בסרי תאנו, בחוף המערבי · כ־15 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-mama-kop": "בסרי תאנו, בחוף המערבי · כ־15 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-pum-pui": "בסרי תאנו, בחוף המערבי · כ־15 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-whats-cup": "בהאד יאו, בחוף המערבי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-you-me": "בסרי תאנו, בחוף המערבי · כ־15 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-common-grounds": "בווק טום, בין טונג סאלה להין קונג · כ־10 דק׳ בקטנוע מהמזח", "kpg-yoga-house": "בפנים האי, צפונית לבאן טאי · כ־10 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-one-yoga": "בסרי תאנו, בחוף המערבי · כ־15 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-evolve": "בסרי תאנו, בחוף המערבי · כ־15 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-farida": "בבאן טאי, בחוף הדרומי · כ־7 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-foodfactory": "בבאן טאי, בחוף הדרומי · כ־7 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-flamingo": "בסרי תאנו, בחוף המערבי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-tomorrowx": "בהאד סלאד, בחוף המערבי · כ־25 דק׳ בקטנוע מהמזח בטונג סאלה", "kpg-walking-street": "בטונג סאלה, ליד המזח", "kpg-chaloklum-market": "בצ׳אלוקלום, בצפון האי · כ־20 דק׳ בקטנוע מהמזח בטונג סאלה"};
+// general wording (she asked 2026-12-12): no "your list" / "where you live"
+const NEU={"kpg-secretbeach": {"cp": "חוף מבודד."}, "kpg-kohma": {"cp": ""}, "kpg-malibu": {"cp": "אחד החופים האהובים בצפון האי."}, "kpg-zen-beach": {"cp": "הכי יפה בשקיעה."}, "kpg-flamingo": {"cp": "הקישור הוא לבר על החוף."}, "kpg-kaia": {"d": "סטודיו ליוגה ולפילאטיס."}, "kpg-homes-plate": {"d": "בית קפה בסרי תאנו."}};
+for(const x of L){if(NEU[x.id])Object.assign(x,NEU[x.id]);if(x.id==="kpg-haadrin")x.d=x.d.replace("החוף של העיירה שבה אתם גרים.","החוף של העיירה האד רין.");}
+for(const x of L){if(DIST[x.id])x.dist=DIST[x.id];x.far=false;if(/Joy Houses/.test(x.dist||""))throw "joy left "+x.id;for(const f of ["d","c","cp","dist"])if(/אתם גרים|שלך|עלייך|של החברה|שהחברה/.test(x[f]||""))throw "personal left "+x.id+" "+f;}
+s=s.replace(m[0],"window.__RECS="+JSON.stringify(R)+";\n");
+const oc='const CATS = [["אטרקציה", "מה עושים"], ["מקום ליד"';
+if(!s.includes(oc))throw "no CATS";
+if(!s.includes('["חוף", "חופים, שקיעות וטבע"]'))s=s.replace(oc,'const CATS = [["חוף", "חופים, שקיעות וטבע"], ["אטרקציה", "מה עושים"], ["שוק", "שווקים"], ["סדנה", "סדנאות"], ["ספא", "עיסוי וספא"], ["מקום ליד"');
+const a1='return `<article class="rc-card">',a2='box.querySelector(".rc-body").innerHTML = `${cats.length > 1 ?';
+if(!s.includes(a1))throw "no article";s=s.replace(a1,'return `<article class="rc-card" data-id="${esc(x.id)}">');
+const f=s.indexOf(a2);if(f<0)throw "no fill";const e=s.indexOf("\n}\n",f);s=s.slice(0,e)+"\n  try { window.__rcMap && window.__rcMap(box, key, cur); } catch (e) {}"+s.slice(e);
+const ow="w: 'בצפון ובמערב (שריטאנו, האד יאו, האד סלאד) לשקט, לשחייה ולשקיעה. בחוף הדרומי המים רדודים בשפל. האד רין מתאים רק למי שבא למסיבות.'";
+if(s.includes(ow))s=s.replace(ow,"w: 'האזורים המומלצים ללינה הם Zen Beach בסרי תאנו והין קונג הסמוכה, בחוף המערבי: שקט, שקיעות, וקרוב לבתי קפה, למסעדות וליוגה. בחוף הדרומי המים רדודים בשפל, והאד רין מתאים רק למי שבא למסיבות.'");else console.log("WARN no w text");
+fs.writeFileSync(OUT,s);console.log(K,L.length,L.map(x=>x.cat).join(","));

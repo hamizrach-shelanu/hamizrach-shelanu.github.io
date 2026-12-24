@@ -1,0 +1,38 @@
+// Price comparison links on every lodging card (she approved 2026-12-12): each opens a search for the same place,
+// so the price shown is live, for the dates the traveller enters there. Google's hotel search also lists the
+// hotel own site when it has one. Cards whose name is only a Hebrew description (an Airbnb flat) have nothing to search, so they keep their own link.
+const EN = { "בנגקוק": "Bangkok", "קו פנגן": "Koh Phangan", "קו טאו": "Koh Tao", "צ׳יאנג מאי": "Chiang Mai", "פאי": "Pai", "אל נידו": "El Nido", "קורון": "Coron", "בורקאי": "Boracay", "ויינטיאן": "Vientiane", "ואנג ויינג": "Vang Vieng", "לואנג פרבאנג": "Luang Prabang", "נונג קיאו": "Nong Khiaw", "סיאם ריפ": "Siem Reap", "פנום פן": "Phnom Penh", "קמפוט": "Cambodia", "קנדי": "Kandy", "אלה": "Ella", "מיריסה": "Sri Lanka", "קולומבו": "Colombo", "האנוי": "Hanoi", "הא ג׳יאנג": "Ha Giang", "סאפה": "Sapa", "מאי צ׳או": "Mai Chau", "נין בין": "Ninh Binh", "הואה": "Hue", "הוי אן": "Hoi An", "הו צ׳י מין": "Ho Chi Minh City", "קאן תו": "Can Tho", "פו קווק": "Phu Quoc" };
+if (!document.getElementById("cmp-css")) { const s = document.createElement("style"); s.id = "cmp-css"; s.textContent = `
+.gd-cmp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 4px;font-size:13px;color:#5a4632}
+.gd-cmp>span{font-weight:600;margin-inline-end:2px}
+.gd-cmp a{display:inline-block;border:1px solid #d9b48a;background:#fff;color:#7a2a10;border-radius:99px;padding:4px 11px;font-weight:600;text-decoration:none;line-height:1.3}
+.gd-cmp a:active{background:#fbe3d6}
+.gd-cmp small{flex-basis:100%;font-size:11.5px;color:#8a7760}`; document.head.appendChild(s); }
+const nameOf = l => {
+  const h = l.querySelector("h4"); if (!h) return "";
+  const b = h.querySelector("bdi"); let t = b ? b.textContent : [...h.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(" ");
+  t = t.replace(/\(.*?\)/g, " ").split(/[,·]/)[0].replace(/[֐-׿״׳"']+/g, " ").replace(/\s+/g, " ").trim();
+  return /[A-Za-z]{3}/.test(t) ? t : "";
+};
+const apply = () => {
+  document.querySelectorAll(".gd-lodge").forEach(l => {
+    if (l.querySelector(".gd-cmp")) return;
+    const plat = (l.querySelector(".gd-plat")?.textContent || "").trim();
+    const n = nameOf(l); if (!n) return;
+    const d = l.closest(".gd-dest"), h = d?.querySelector("h3")?.textContent || "";
+    const k = Object.keys(EN).find(x => h.includes(x)); const city = k ? EN[k] : "";
+    const q = encodeURIComponent((n + " " + city).trim());
+    const box = document.createElement("div"); box.className = "gd-cmp";
+    box.innerHTML = `<span>השוואת מחירים:</span>`
+      + `<a target="_blank" rel="noopener noreferrer" href="https://www.booking.com/searchresults.html?ss=${q}">Booking</a>`
+      + `<a target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent("Agoda " + n + " " + city)}">Agoda</a>`
+      + `<a target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=${encodeURIComponent("Airbnb " + n + " " + city)}">Airbnb</a>`
+      + `<a target="_blank" rel="noopener noreferrer" href="https://www.google.com/travel/search?q=${q}">Google</a>`
+      + `<small>מכניסים שם את התאריכים ורואים מחיר עדכני. ב־Google מופיעים כמה אתרים זה לצד זה, ולפעמים גם האתר של המקום עצמו.</small>`;
+    const at = l.querySelector(".gd-lodge-meta") || l.querySelector(".gd-lodge-top");
+    at.after(box);
+  });
+};
+window.__cmpApply = apply; apply();
+if (!window.__cmpObs) { let t = 0; window.__cmpObs = new MutationObserver(() => { if (t) return; t = setTimeout(() => { t = 0; try { apply(); } catch (e) {} }, 200); }); window.__cmpObs.observe(document.body, { childList: true, subtree: true }); }
+return "cmp ok";

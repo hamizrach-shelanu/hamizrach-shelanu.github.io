@@ -1,0 +1,5 @@
+[{"k":"קנדי","q":"Kandy","max":140,"km":1.0,"n":10,"skip":["Eden","Misty","Heaven Breeze","Fairview","Mystique","Cielo","BPR","Villa Avora"]},
+ {"k":"ויינטיאן","q":"Vientiane","max":120,"km":1.2,"n":8,"skip":["BlueHome"]},
+ {"k":"הואה","q":"Hue","max":120,"km":1.5,"n":8},
+ {"k":"פו קווק","q":"Duong Dong","max":150,"km":2.0,"n":8,"skip":["Little Garden"]},
+ {"k":"קו טאו","q":"Koh Tao","max":170,"km":2.5,"n":12,"skip":["MAR24","AC 2","Khun Ying","Matina"]}]

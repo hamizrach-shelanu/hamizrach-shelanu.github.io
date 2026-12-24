@@ -1,0 +1,143 @@
+[
+ {
+  "file": "factaudit/visa.txt",
+  "where": "סרי לנקה – rule (ויזה)",
+  "old": "מאז 25.5.2026 הוא אמור להיות בחינם ל־40 מדינות, אבל לא מצאנו אישור רשמי שישראל ביניהן. אם לא, בערך 50 דולר.",
+  "verdict": "שגוי",
+  "why": "ישראל מופיעה ברשימה הרשמית של משרד ההגירה של סרי לנקה (מספר 16 מתוך 40 המדינות). מ־25.5.2026 ה־ETA התיירותי ל־30 יום בחינם לישראלים, אבל עדיין חייבים להוציא אותו מראש. מי ששילם לפני 25.5.2026 לא מקבל החזר.",
+  "new": "מאז 25.5.2026 הוא בחינם לישראלים (ישראל ברשימה הרשמית של 40 המדינות), אבל עדיין חייבים להוציא אותו מראש.",
+  "sources": [
+   "https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf",
+   "https://www.adaderana.lk/news.php?nid=122919",
+   "https://www.dailymirror.lk/breaking-news/Tourists-from-40-countries-can-now-obtain-free-Sri-Lanka-ETA/108-341128",
+   "https://www.euronews.com/travel/2026/05/26/sri-lanka-waives-visa-fees-for-tourists-from-more-than-40-countries"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "הודו – country.sim.plans (שם החבילה)",
+  "old": "Airtel, 28 יום, כ־1.5GB ליום ושיחות",
+  "verdict": "שגוי",
+  "why": "Airtel ביטלה ב־2026 את החבילות של 1.5GB ליום (כולל חבילת 299 ₹). החבילה הקרובה היום היא 349 ₹ ל־28 יום עם 2GB ליום.",
+  "new": "Airtel, 28 יום, כ־2GB ליום ושיחות",
+  "sources": [
+   "https://www.businesstoday.in/technology/news/story/airtel-discontinues-four-prepaid-plans-across-india-what-users-need-to-kno-548810-2026-08-12",
+   "https://www.outlookbusiness.com/corporate/airtel-prepaid-plans-get-costlier-299-pack-replaced-by-349-offering",
+   "https://theprint.in/economy/airtel-ends-all-prepaid-mobile-plans-offering-1-5-gb-data-per-day-with-unlimited-calls/3013183/"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "הודו – country.sim.plans (מחיר)",
+  "old": "כ־300–350 ₹",
+  "verdict": "שגוי",
+  "why": "חבילת 299 ₹ בוטלה. החבילה החלופית של 28 יום עם שיחות ו־2GB ליום עולה 349 ₹.",
+  "new": "כ־350 ₹",
+  "sources": [
+   "https://www.businesstoday.in/technology/news/story/airtel-discontinues-four-prepaid-plans-across-india-what-users-need-to-kno-548810-2026-08-12",
+   "https://www.outlookbusiness.com/corporate/airtel-prepaid-plans-get-costlier-299-pack-replaced-by-349-offering"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "גוקרנה – tips",
+  "old": "מחוץ לעונה (מרץ–אוקטובר) כמעט הכול על החוף סגור.",
+  "verdict": "שגוי",
+  "why": "הבקתות והשאקים נסגרים בעונת המונסון, בערך מיוני עד ספטמבר (חלק כבר במאי), ונפתחים שוב באוקטובר–נובמבר. במרץ ובאפריל רוב המקומות עדיין פתוחים.",
+  "new": "בעונת המונסון (בערך יוני–ספטמבר) כמעט הכול על החוף סגור.",
+  "sources": [
+   "https://www.roughguides.com/india/karnataka/gokarna/",
+   "https://www.stayvista.com/blog/gokarna-in-monsoon-2026-beaches-temples-why-the-off-season-is-underrated/",
+   "https://muddietrails.com/blog/a-complete-guide-on-om-beach-gokarna/"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "הודו – country.bike (קנס קסדה בגואה)",
+  "old": "ועל קסדה כ־500–1,000 ₹",
+  "verdict": "שגוי",
+  "why": "לפי חוק התעבורה הארצי (סעיף 194D) הקנס על נסיעה בלי קסדה, גם לנוסע מאחור, הוא 1,000 ₹ ועוד השעיית רישיון ל־3 חודשים. בגואה הקנסות המיידיים מ־1.7.2026 עומדים על 1,000 ₹. הסכום 500 ₹ מופיע רק במקורות ישנים.",
+  "new": "ועל קסדה כ־1,000 ₹",
+  "sources": [
+   "https://www.thegoan.net/goa-news/no-escape-instant-traffic-fines-up-to-rs-10000-from-july-1/149927.html",
+   "https://parkplus.io/blog/challan/without-helmet-challan-india",
+   "https://www.godigit.com/traffic-rules/goa-traffic-fines"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "רישיקש – prices (רפטינג 16 ק״מ)",
+  "old": "כ־650–1,100 ₹ לאדם",
+  "verdict": "שגוי",
+  "why": "מדריכים מ־2026 ומחירוני מפעילים נותנים כ־1,000–1,500 ₹ לאדם על מקטע שיבפורי (16 ק״מ), ועוד כ־20 ₹ דמי כניסה. 650 ₹ זה מחיר ישן.",
+  "new": "כ־1,000–1,500 ₹ לאדם",
+  "sources": [
+   "https://traveltriangle.com/uttarakhand-tourism/rishikesh/things-to-do/river-rafting/entry-fees",
+   "https://bookmyraft.com/cost-of-river-rafting-in-india.php",
+   "https://triptradition.com/?p=1703"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "ביר – prices (טיסת מצנח טנדם)",
+  "old": "כ־2,300–3,000 ₹",
+  "verdict": "לא ודאי",
+  "why": "המחירים שמפורסמים ב־2026 מתחילים בכ־2,500–3,000 ₹ לטיסה קצרה (כ־20 דקות), ומגיעים ל־3,500 ₹ ויותר לטיסה ארוכה או עם GoPro. 2,300 ₹ נמוך מכל מקור עדכני.",
+  "new": "כ־2,500–3,500 ₹",
+  "sources": [
+   "https://discoverwithdheeraj.com/bir-billing-more-than-paragliding/",
+   "https://www.thrillophilia.com/cities/bir-billing/tags/paragliding",
+   "https://trekgo.in/blog/bir-billing-paragliding-cost"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "דרום גואה – פלולם – tips",
+  "old": "בית חב״ד גואה נמצא בפלולם ופתוח כל השנה.",
+  "verdict": "לא ודאי",
+  "why": "יש מקורות לבית חב״ד בפלולם, אבל לא מצאנו מקור עדכני שמאשר שהוא פתוח כל השנה. בתי חב״ד בגואה פועלים בעיקר בעונת התיירות.",
+  "new": "בית חב״ד גואה נמצא בפלולם (כדאי לבדוק מראש מתי הוא פתוח).",
+  "sources": [
+   "https://www.thegoan.net/goa-news/satisfied-with-security-rabbi-at-chabad-house-in-palolem/104778.html",
+   "https://www.lubavitch.com/chabad-now-in-goa"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "הודו – country.money (עמלות כספומט)",
+  "old": "לפי מזרחניק, בכספומטים של Bank of India ו־Canara אין עמלת משיכה, וב־Bank of Baroda רק עם כרטיס ויזה; ב־SBI ובבנקים פרטיים כמו HDFC כ־200 ₹ – ותמיד לבחור ״Without Conversion״.",
+  "verdict": "לא ודאי",
+  "why": "לא מצאנו מקור שני (רשמי או עדכני) לעמלות של כרטיסים זרים בבנקים האלה. הבנקים לא מפרסמים עמלה לכרטיס זר, והעמלה מופיעה רק על המסך לפני המשיכה.",
+  "new": "העמלה משתנה בין בנקים (לפי מזרחניק, ב־Bank of India וב־Canara לפעמים אין עמלה), אז לבדוק על המסך לפני שמאשרים, ותמיד לבחור ״Without Conversion״.",
+  "sources": [
+   "https://mizrahnik.co.il/guide/india-money/",
+   "https://www.bankbazaar.com/debit-card/steps-to-keep-in-mind-when-using-your-international-debit-card-abroad.html"
+  ]
+ },
+ {
+  "file": "data/india.json",
+  "where": "אודייפור – prices (שייט באגם פיצ׳ולה)",
+  "old": "כ־700 ₹",
+  "verdict": "לא ודאי",
+  "why": "במחירון הרשמי האחרון של HRH (עד 31.3.2026) השייט לג׳ג מנדיר עלה 600 ₹ למבוגר, ושייט עירוני בלי ירידה לאי עולה כ־180 ₹. לא מצאנו מחירון 2026, אז אי אפשר לאשר 700 ₹ ו־1,000 ₹.",
+  "new": "בערך 600–700 ₹",
+  "sources": [
+   "https://hrhhotels.com/boat-charters.php",
+   "https://travelcoffee.in/blog/udaipur-boat-ride-guide",
+   "https://traveltriangle.com/rajasthan-tourism/udaipur/places-to-visit/lake-pichola/entry-fees"
+  ]
+ },
+ {
+  "file": "data/srilanka.json",
+  "where": "קנדי – tips (רכבת קנדי–אלה)",
+  "old": "הרכבת מקנדי לאלה עדיין לא נוסעת אחרי נזקי הסופה, אז נוסעים ברכב פרטי לנאנו אויה ומשם ברכבת הנופית לאלה.",
+  "verdict": "לא ודאי",
+  "why": "נכון לדיווח האחרון שמצאנו (ספטמבר 2026), הקטע רמבוקנה–קנדי–נאנו אויה עדיין היה סגור ונאנו אויה–אלה כבר פעל. הממשלה תכננה לפתוח את כל הקו עד סוף 2026, ולא מצאנו דיווח מאוחר יותר. ייתכן שהמצב השתנה.",
+  "new": "בסתיו 2026 הרכבת מקנדי לנאנו אויה עוד לא נסעה אחרי נזקי הסופה, אז לבדוק לפני. אם עדיין סגור, נוסעים ברכב פרטי לנאנו אויה ומשם ברכבת הנופית לאלה.",
+  "sources": [
+   "https://newsfirst.lk/2026/09/06/train-services-between-peradeniya-and-colombo-fort-to-resume-next-month",
+   "https://www.sundaytimes.lk/260621/news/podi-menike-hits-the-tracks-from-nanu-oya-to-badulla-marking-latest-phase-of-restoration-646913.html",
+   "https://newsfirst.lk/2026/06/20/badullananu-oya-train-services-resume-today"
+  ]
+ }
+]

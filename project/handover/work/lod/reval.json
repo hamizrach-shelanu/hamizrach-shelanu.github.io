@@ -1,0 +1,294 @@
+{
+ "https://www.booking.com/hotel/in/mango-villa-guesthouse-varkala-a-garden-home.en-gb.html": {
+  "k": "ורקלה",
+  "best": null,
+  "opts": [],
+  "fac": "",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/aloha-homestay.en-gb.html": {
+  "k": "ורקלה",
+  "best": null,
+  "opts": [
+   {
+    "name": "Standard Double Room with Fan We have",
+    "dbl": false,
+    "ac": false,
+    "pb": true,
+    "m2": 17.7,
+    "p": 65,
+    "ok": false
+   },
+   {
+    "name": "Deluxe Twin Room We have",
+    "dbl": false,
+    "ac": true,
+    "pb": true,
+    "m2": 17.7,
+    "p": 98,
+    "ok": false
+   }
+  ],
+  "fac": "Airport shuttle, Luggage storage, Bicycle rental, Garden, Tour desk, Private check-in/check-out, 24-hour front desk, Daily housekeeping, Soundproof rooms, Free WiFi, Airport shuttle, Luggage storage, Bicycle rental, Garden, Tour desk, Private check-in/check-out, 24-hour front desk, Daily housekeeping, Soundproof rooms, Free WiFi",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/villa-varkala-cliff.en-gb.html": {
+  "k": "ורקלה",
+  "best": {
+   "name": "Superior Double Room We have 2 left Sleeps: 2 adul",
+   "dbl": true,
+   "ac": true,
+   "pb": true,
+   "m2": 216.0,
+   "p": 130,
+   "ok": true
+  },
+  "opts": [
+   {
+    "name": "Standard Twin Room We have",
+    "dbl": false,
+    "ac": true,
+    "pb": true,
+    "m2": 170.0,
+    "p": 90,
+    "ok": false
+   },
+   {
+    "name": "Superior Double Room We have 2 left Sleeps: 2 adul",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 216.0,
+    "p": 130,
+    "ok": true
+   }
+  ],
+  "fac": "Room service, 24-hour front desk, Free WiFi, Non-smoking rooms, Free parking, Terrace, Family rooms, Room service, 24-hour front desk, Free WiFi, Non-smoking rooms, Free parking, Terrace, Family rooms",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/kulture-konnectt-north-cliff-varkala1.en-gb.html": {
+  "k": "ורקלה",
+  "best": {
+   "name": " Bed in 6-Bed Female Dormitory Room We have 6 left",
+   "dbl": true,
+   "ac": true,
+   "pb": true,
+   "m2": 140.0,
+   "p": 23,
+   "ok": true
+  },
+  "opts": [
+   {
+    "name": "Deluxe Double Room We have 2 left 2 double beds 17",
+    "dbl": true,
+    "ac": false,
+    "pb": true,
+    "m2": 160.0,
+    "p": 67,
+    "ok": false
+   },
+   {
+    "name": "Superior Double Room We have 3 left 3 double beds ",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 160.0,
+    "p": 83,
+    "ok": true
+   },
+   {
+    "name": " Bed in 6-Bed Mixed Dormitory Room",
+    "dbl": true,
+    "ac": false,
+    "pb": true,
+    "m2": 140.0,
+    "p": 17,
+    "ok": false
+   },
+   {
+    "name": " Bed in 4-Bed Mixed Dormitory Room We have 4 left",
+    "dbl": true,
+    "ac": false,
+    "pb": true,
+    "m2": 140.0,
+    "p": 20,
+    "ok": false
+   },
+   {
+    "name": " Bed in 6-Bed Female Dormitory Room We have 6 left",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 140.0,
+    "p": 23,
+    "ok": true
+   },
+   {
+    "name": " Bed in 6-Bed Mixed Dormitory Room",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 140.0,
+    "p": 23,
+    "ok": true
+   },
+   {
+    "name": " Bed in 4-Bed Mixed Dormitory Room We have 4 left",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 140.0,
+    "p": 27,
+    "ok": true
+   }
+  ],
+  "fac": "Room service, Adults only, Airport shuttle, Luggage storage, Bicycle rental, Garden, Tour desk, Express check-in/check-out, Fitness, Superb breakfast, Room service, Adults only, Airport shuttle, Luggage storage, Bicycle rental, Garden, Tour desk, Express check-in/check-out, Fitness, Superb breakfast",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/spirit-of-the-sea.en-gb.html": {
+  "k": "ורקלה",
+  "best": {
+   "name": "Family Room with Private Bathroom We have",
+   "dbl": true,
+   "ac": true,
+   "pb": true,
+   "m2": null,
+   "p": 90,
+   "ok": true
+  },
+  "opts": [
+   {
+    "name": "Family Room with Private Bathroom We have",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": null,
+    "p": 90,
+    "ok": true
+   },
+   {
+    "name": "Double Room We have",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": null,
+    "p": 90,
+    "ok": true
+   }
+  ],
+  "fac": "Airport shuttle, Garden, Good free WiFi (43 Mbps), Non-smoking rooms, Air conditioning, Free parking, Terrace, Family rooms, Airport shuttle, Garden, Good free WiFi (43 Mbps), Non-smoking rooms, Air conditioning, Free parking, Terrace, Family rooms",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/shamak-homestay-varkala.en-gb.html": {
+  "k": "ורקלה",
+  "best": null,
+  "opts": [
+   {
+    "name": "Double Room",
+    "dbl": true,
+    "ac": false,
+    "pb": true,
+    "m2": 130.0,
+    "p": 96,
+    "ok": false
+   },
+   {
+    "name": "Double or Twin Room with View 2 single beds 1399 f",
+    "dbl": false,
+    "ac": true,
+    "pb": true,
+    "m2": 130.0,
+    "p": 124,
+    "ok": false
+   },
+   {
+    "name": " Bed in 4-Bed Mixed Dormitory Room",
+    "dbl": false,
+    "ac": false,
+    "pb": false,
+    "m2": 130.0,
+    "p": 36,
+    "ok": false
+   },
+   {
+    "name": " Bed in 4-Bed Mixed Dormitory Room",
+    "dbl": false,
+    "ac": true,
+    "pb": false,
+    "m2": 130.0,
+    "p": 45,
+    "ok": false
+   }
+  ],
+  "fac": "Airport shuttle, Bicycle rental, Garden, Free WiFi, Non-smoking rooms, Air conditioning, Free parking, Terrace, Laundry, Family rooms, Airport shuttle, Bicycle rental, Garden, Free WiFi, Non-smoking rooms, Air conditioning, Free parking, Terrace, Laundry, Family rooms",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/baba-lurus-varkala.en-gb.html": {
+  "k": "ורקלה",
+  "best": {
+   "name": "Double or Twin Room with Private External Bathroom",
+   "dbl": true,
+   "ac": true,
+   "pb": true,
+   "m2": 18.0,
+   "p": 114,
+   "ok": true
+  },
+  "opts": [
+   {
+    "name": "Double or Twin Room with Private External Bathroom",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 18.0,
+    "p": 114,
+    "ok": true
+   },
+   {
+    "name": " Bed in 4-Bed Female Dormitory Room We have 4 left",
+    "dbl": false,
+    "ac": false,
+    "pb": false,
+    "m2": 15.0,
+    "p": 25,
+    "ok": false
+   }
+  ],
+  "fac": "Airport shuttle, Bicycle rental, Garden, Free WiFi, Non-smoking rooms, Air conditioning, Terrace, Laundry, Shared kitchen, Family rooms, Airport shuttle, Bicycle rental, Garden, Free WiFi, Non-smoking rooms, Air conditioning, Terrace, Laundry, Shared kitchen, Family rooms",
+  "err": null
+ },
+ "https://www.booking.com/hotel/in/babuloos-home-stay.en-gb.html": {
+  "k": "ורקלה",
+  "best": {
+   "name": "One-Bedroom Villa Sleeps: 2 adults",
+   "dbl": true,
+   "ac": true,
+   "pb": true,
+   "m2": 30.7,
+   "p": 39,
+   "ok": true
+  },
+  "opts": [
+   {
+    "name": "One-Bedroom Villa Sleeps: 2 adults",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 30.7,
+    "p": 39,
+    "ok": true
+   },
+   {
+    "name": "One-Bedroom Villa Sleeps: 2 adults",
+    "dbl": true,
+    "ac": true,
+    "pb": true,
+    "m2": 30.7,
+    "p": 54,
+    "ok": true
+   }
+  ],
+  "fac": "Garden, Free WiFi, Non-smoking rooms, Air conditioning, Free parking, Terrace, Pets allowed, Family rooms, Garden, Free WiFi, Non-smoking rooms, Air conditioning, Free parking, Terrace, Pets allowed, Family rooms",
+  "err": null
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "recs": {
+  "צ׳יאנג מאי": [
+   {
+    "id": "cm-changmoi-vintage",
+    "n": "סמטאות הווינטג׳ של צ׳אנג מוי",
+    "cat": "קניות",
+    "d": "רצף של חנויות יד שנייה ווינטג׳ בשכונת צ׳אנג מוי, ליד שוק ווארורוט: ⁨Kodang Ratchawong⁩, סמטה סגורה לתנועה במחסנים ישנים עם בתי קפה וגלריות; ⁨Lucgygirl’s House of Vintage⁩ בסגנון Y2K; ⁨Vintage Wings⁩; ו־⁨Famous Store⁩, עם ג׳ינסים של ליוויס ומותגים יד שנייה במחירים נגישים.",
+    "c": "השעות לפי ⁨Time Out⁩, כדאי לבדוק לפני. ב־⁨Lucgygirl’s⁩: כל יום 11:00–20:00. ב־⁨Vintage Wings⁩: 11:00–19:00, סגור בימי שלישי. ב־⁨Famous Store⁩, בתוך מלון ⁨Darley⁩: 11:00–20:00, סגור בימי ראשון. אפשר לשלב עם שוק ווארורוט, שנמצא ממש ליד.",
+    "p": "כניסה חינם",
+    "m": "Time Out Chiang Mai · Trvlogue · Le Petit Journal",
+    "u": "https://www.google.com/maps/search/?api=1&query=Kodang+Ratchawong+Chiang+Mai",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "צ׳אנג מוי, רחוב ⁨Ratchawong⁩, ליד שוק ווארורוט",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   },
+   {
+    "id": "cm-nimman-vintage",
+    "n": "וינטג׳ בנימן: Nostalgia ו־September Sunshine",
+    "cat": "קניות",
+    "d": "שתי חנויות וינטג׳ בסמטאות של נימן, כמה דקות הליכה מ־⁨One Nimman⁩: ⁨Nostalgia Vintage⁩ בסוי 7, ו־⁨September Sunshine⁩ בסוי 9.",
+    "c": "השעות לפי ⁨Time Out⁩, כדאי לבדוק לפני. ב־⁨Nostalgia Vintage⁩: 11:00–20:00. ב־⁨September Sunshine⁩: 9:00–21:00.",
+    "p": "כניסה חינם",
+    "m": "Time Out Chiang Mai",
+    "u": "https://www.google.com/maps/search/?api=1&query=Nostalgia+Vintage+Nimman+Soi+7+Chiang+Mai",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "נימן, סוי 7 וסוי 9",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   },
+   {
+    "id": "cm-love70s",
+    "n": "Love70s",
+    "cat": "קניות",
+    "d": "מחנויות הווינטג׳ המוכרות בעיר, בתוך העיר העתיקה.",
+    "c": "לפי ⁨Time Out⁩: כל יום 12:00–21:00 (מקור אחד, כדאי לבדוק לפני).",
+    "p": "כניסה חינם",
+    "m": "Time Out Chiang Mai · Culture Trip",
+    "u": "https://www.google.com/maps/search/?api=1&query=Love70s+Singharat+Road+Chiang+Mai",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "העיר העתיקה, רחוב סינגהראט 54",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   },
+   {
+    "id": "cm-jing-jai",
+    "n": "Jing Jai Market (JJ Market)",
+    "cat": "שוק",
+    "d": "שוק סוף השבוע המוכר של העיר: אוכל, חקלאות אורגנית, עיצוב ודוכני וינטג׳.",
+    "c": "השוק הגדול רק בשבת וראשון בבוקר, בערך 6:30 עד 14:00–15:00. בשאר הימים יש שם רק חנויות ומסעדות. המקורות לא מסכימים על השעות, אז כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "Time Out Chiang Mai · Trvlogue · Thai Holiday Guide",
+    "u": "https://www.google.com/maps/search/?api=1&query=Jing+Jai+Market+Chiang+Mai",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "צפונית־מזרחית לעיר העתיקה, כ־10 דקות נסיעה",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ],
+  "בנגקוק": [
+   {
+    "id": "bkk-vintage-srinakarin-train-market",
+    "n": "שוק הרכבת שריניקרין (⁨Talad Rot Fai Srinakarin⁩)",
+    "cat": "שוק",
+    "d": "שוק לילה ענק שכולו נוסטלגיה: דוכני בגדי וינטג׳ ויד שנייה, צעצועים ישנים, רהיטים רטרו ומכוניות קלאסיות, ובאמצע אוכל רחוב ובירה. יש גם דוכנים של בגדים חדשים, אז צריך לחפש את הווינטג׳.",
+    "c": "לפי המקורות פתוח חמישי–ראשון מ־17:00 בערך ועד חצות (יש מקורות שכתוב בהם עד 01:00). הכי שווה אחרי 19:00. שוק הרכבת ברצ׳דה הוא שוק אחר – לא להתבלבל. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "Time Out Bangkok · Thai Holiday Guide · Asia King Travel · Hotels.com",
+    "u": "https://www.google.com/maps/search/?api=1&query=Train+Night+Market+Srinakarin+Bangkok",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "שריניקרין סוי 51, מאחורי קניון ⁨Seacon Square⁩, במזרח בנגקוק (רחוק מהמרכז, כדאי מונית או ⁨Grab⁩)",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   },
+   {
+    "id": "bkk-vintage-bang-sue-junction",
+    "n": "⁨Bang Sue Junction⁩ (״הבניין האדום״)",
+    "cat": "קניות",
+    "d": "קניון וינטג׳ של שש קומות ממש מול צ׳טוצ׳אק: בקומות 1–2 רהיטים, עיצוב וחפצים ישנים, ובקומות 3–4 עשרות חנויות קטנות של בגדי וינטג׳, ג׳ינסים ואקססוריז יד שנייה. אפשר לשלב עם צ׳טוצ׳אק באותו יום.",
+    "c": "סגור בימי שני. השעות שונות בין המקורות: לפי ⁨Says⁩ שלישי–חמישי 10:00–20:00 ושישי–ראשון 10:00–22:00; לפי ⁨Asia King Travel⁩ שלישי–ראשון 10:00–22:00. רוב החנויות מקבלות רק מזומן. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "Says.com · City Unscripted · Asia King Travel",
+    "u": "https://www.google.com/maps/search/?api=1&query=Bang+Sue+Junction+Bangkok",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "מול שוק צ׳טוצ׳אק, ליד תחנת ה־⁨MRT⁩ קמפאנג פט",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ],
+  "טוקיו": [
+   {
+    "id": "r3-vintage-shimokitazawa",
+    "n": "וינטג׳ בשימוקיטאזאווה",
+    "cat": "קניות",
+    "d": "השכונה הכי מפורסמת בטוקיו לבגדי יד שנייה: כ־200 חנויות במרחק של עשר דקות הליכה מהתחנה. שווה להתחיל ב־⁨New York Joe Exchange⁩, חנות ענקית בבית מרחץ ישן, להמשיך ל־⁨Flamingo⁩, ולחפש מציאות זולות ב־⁨Treasure Factory Style⁩ וב־⁨2nd Street⁩.",
+    "c": "רוב החנויות נפתחות רק ב־11:00–12:00. לפי ⁨GLTJP⁩ (2025): ⁨New York Joe Exchange⁩ כל יום 12:00–20:00, ⁨Treasure Factory Style⁩ כל יום 10:00–21:00, ⁨2nd Street⁩ כל יום 11:00–21:00. השעות של ⁨Flamingo⁩ לא נמצאו. החנות ⁨Haight & Ashbury⁩ שמופיעה במדריכים ישנים נסגרה. בחנויות הקטנות לפעמים רק מזומן. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "GO TOKYO · Culture Trip · GLTJP · Tokyo Weekender",
+    "u": "https://www.google.com/maps/search/?api=1&query=Shimokitazawa+vintage+shops+Tokyo",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "שימוקיטאזאווה, ליד תחנת ⁨Shimokitazawa⁩ (קווי ⁨Odakyu⁩ ו־⁨Keio Inokashira⁩)",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   },
+   {
+    "id": "r3-vintage-koenji",
+    "n": "וינטג׳ בקואנג׳י",
+    "cat": "קניות",
+    "d": "שכונה אלטרנטיבית עם יותר משבעים חנויות יד שנייה, זולה ופחות תיירותית משימוקיטאזאווה. הלב שלה הוא ⁨Kita-Kore Building⁩, בניין קטן ומטורף מלא חנויות וינטג׳ ובגדים עם סטייל, ומסביבו עוד חנויות כמו ⁨Hayatochiri⁩.",
+    "c": "לפי ⁨Time Out⁩, ב־⁨Hayatochiri⁩: 15:00–21:00, סגור בימי חמישי (ייתכן שזה מידע ישן). רוב החנויות נפתחות רק בצהריים. ביציאה של תחנת קואנג׳י יש מפה באנגלית של חנויות הווינטג׳. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "Time Out Tokyo · Fathom · Nippon.com",
+    "u": "https://www.google.com/maps/search/?api=1&query=Kita-Kore+Building+Koenji+Tokyo",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "קואנג׳י, ליד היציאה הצפונית של תחנת ⁨JR Koenji⁩ (⁨Kita-Kore⁩: ⁨3-4-13 Koenji-Kita⁩)",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ],
+  "אוסקה": [
+   {
+    "id": "r3-vintage-amerikamura",
+    "n": "וינטג׳ באמריקה־מורה",
+    "cat": "קניות",
+    "d": "רובע הצעירים של אוסקה הוא גם רובע הווינטג׳ הכי גדול בעיר, עם הרבה בגדים אמריקאים משנות ה־80 וה־90. שווה לעבור ב־⁨JAM⁩, חנות ענקית ליד פארק המשולש, ב־⁨Pigsty⁩ לג׳ינסים ובגדי עבודה, וב־⁨Kinji⁩ בבניין ⁨Big Step⁩ למציאות זולות.",
+    "c": "רוב החנויות פתוחות בערך 11:00/12:00 עד 20:00–21:00. ב־⁨Kinji⁩ בבניין ⁨Big Step⁩: בערך 11:00–20:00. השעות של ⁨JAM⁩ ו־⁨Pigsty⁩ לא נמצאו. בחנויות הקטנות כדאי להחזיק מזומן. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "Osaka Tourism · Culture Trip · Magical Trip · Japan Nakama",
+    "u": "https://www.google.com/maps/search/?api=1&query=Amerikamura+vintage+shops+Osaka",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "אמריקה־מורה, ליד פארק המשולש (⁨Triangle Park⁩) · כ־10 דק׳ ברגל מדוטונבורי",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ],
+  "קיוטו": [
+   {
+    "id": "r3-vintage-tenjin-san",
+    "n": "שוק הפשפשים ״טנג׳ין־סאן״ במקדש קיטאנו טנמנגו",
+    "cat": "שוק",
+    "d": "שוק פשפשים ענק שמתקיים פעם בחודש בחצר של מקדש קיטאנו טנמנגו: קימונו ויוקטה יד שנייה, בדים ישנים, עתיקות, כלי קרמיקה ואוכל רחוב. אחד המקומות הכי טובים ביפן לקנות קימונו וינטג׳ בזול.",
+    "c": "רק ב־25 בכל חודש. לפי רוב המקורות 7:00–16:00, ויש מקורות שכתוב בהם מ־6:00. השוק של 25 בדצמבר (״שימאי טנג׳ין״) הוא הגדול בשנה. כדאי להגיע מוקדם. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "Kyoto City Official Travel Guide · Japan Experience · Japan Cheapo · All About Japan",
+    "u": "https://www.google.com/maps/search/?api=1&query=Kitano+Tenmangu+Kyoto",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "מקדש קיטאנו טנמנגו, צפון־מערב קיוטו · אוטובוס 50 או 101 מתחנת קיוטו לתחנת ⁨Kitano Tenmangu-mae⁩",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ],
+  "האנוי": [
+   {
+    "id": "han-vintage-secondhand-markets",
+    "n": "שווקי בגדי יד שנייה: ⁨Đồng Tác⁩ ו־⁨Hàng Da⁩",
+    "cat": "שוק",
+    "d": "שני שווקים של בגדים יד שנייה ועודפי מותגים, שצריך לחפור בהם כדי למצוא אוצרות: ⁨Đồng Tác⁩ הוא השוק הכי גדול בעיר, מבוך של ערימות עם פריטים מ־10,000 דונג; ובקומת המרתף של ⁨Hàng Da⁩ ברובע העתיק יש מתלים של בגדי יד שנייה.",
+    "c": "ב־⁨Đồng Tác⁩: לפי מדריך וייטנאמי כל יום 8:00–22:00, ויש מקורות שכתוב בהם רק עד אחר הצהריים; כדאי לבוא בבוקר של יום חול. ב־⁨Hàng Da⁩ השעות שונות מאוד בין המקורות (בערך 5:00/8:00 עד 17:00–20:00). מזומן בלבד. כדאי לבדוק לפני.",
+    "p": "כניסה חינם",
+    "m": "VnExpress International · LocalVietnam · Dan Tri (DTiNews)",
+    "u": "https://www.google.com/maps/search/?api=1&query=Ch%E1%BB%A3+%C4%90%C3%B4ng+T%C3%A1c+H%C3%A0+N%E1%BB%99i",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "⁨Đồng Tác⁩: סמטה 101 ברחוב ⁨Đông Tác⁩, רובע ⁨Đống Đa⁩ (כ־15 דק׳ במונית מהרובע העתיק) · ⁨Hàng Da⁩: ברובע העתיק",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ],
+  "דלהי": [
+   {
+    "id": "r3-vintage-hauz-khas-thrift",
+    "n": "ת׳ריפט בהאוז קאס וילג׳",
+    "cat": "קניות",
+    "d": "בין הברים של האוז קאס וילג׳ מסתתרות כמה מחנויות הווינטג׳ הכי טובות בדלהי: ⁨Huckleberry Hangers⁩, עם בגדי וינטג׳ נבחרים ועודפי ייצוא, ו־⁨Kawai Fuku⁩, בסגנון יפני ו־⁨Y2K⁩.",
+    "c": "לפי ⁨Time Out⁩ ו־⁨LBB⁩: ⁨Huckleberry Hangers⁩ כל יום 12:00–21:30, ⁨Kawai Fuku⁩ כל יום 12:30–24:00. כדאי לבדוק לפני. אפשר לשלב עם הערב בכפר.",
+    "p": "כניסה חינם",
+    "m": "Time Out Delhi · LBB · Cosmopolitan India",
+    "u": "https://www.google.com/maps/search/?api=1&query=Huckleberry+Hangers+Hauz+Khas+Village+New+Delhi",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "האוז קאס וילג׳, דרום דלהי (⁨Huckleberry Hangers⁩: ⁨50 E⁩; ⁨Kawai Fuku⁩: מספר 16, ליד ⁨Rang Art Gallery⁩)",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   },
+   {
+    "id": "r3-vintage-sarojini-nagar",
+    "n": "שוק סרוג׳יני נגר (⁨Sarojini Nagar⁩)",
+    "cat": "שוק",
+    "d": "השוק שכל צעיר בדלהי מכיר: סמטאות צפופות עם בגדי עודפי ייצוא ופריטים שנפסלו לייצוא, במחירים מצחיקים. זה לא וינטג׳ אמיתי אלא בעיקר בגדים חדשים של מותגים, אבל חוויית החיפוש והמציאות דומה מאוד.",
+    "c": "לפי ⁨Time Out⁩ ו־⁨LBB⁩: שלישי–ראשון 10:00–21:00, סגור בימי שני (יש מקורות שכתוב בהם שנסגר כבר ב־20:00–20:30). מתמקחים על הכול. צפוף מאוד, שומרים על התיק. כדאי לבדוק לפני.",
+    "p": "כניסה חינם; לפי ⁨Time Out⁩ במכירות החיסול השבועיות פריטים מ־₹30",
+    "m": "Time Out Delhi · Delhi Tourism · LBB",
+    "u": "https://www.google.com/maps/search/?api=1&query=Sarojini+Nagar+Market+New+Delhi",
+    "w": "",
+    "ig": "",
+    "ph": "",
+    "dist": "סרוג׳יני נגר, דרום דלהי, ליד תחנת המטרו ⁨Sarojini Nagar⁩ (הקו הוורוד)",
+    "far": false,
+    "cp": "",
+    "src": "user"
+   }
+  ]
+ },
+ "xy": {
+  "cm-changmoi-vintage": [
+   18.79328,
+   98.99714
+  ],
+  "cm-nimman-vintage": [
+   18.7983,
+   98.9682
+  ],
+  "cm-love70s": [
+   18.7913,
+   98.98219
+  ],
+  "cm-jing-jai": [
+   18.8081,
+   98.9949
+  ],
+  "bkk-vintage-srinakarin-train-market": [
+   13.69413,
+   100.64816
+  ],
+  "bkk-vintage-bang-sue-junction": [
+   13.80412,
+   100.54003
+  ],
+  "r3-vintage-shimokitazawa": [
+   35.66157,
+   139.66706
+  ],
+  "r3-vintage-koenji": [
+   35.70533,
+   139.64995
+  ],
+  "r3-vintage-amerikamura": [
+   34.67209,
+   135.49795
+  ],
+  "r3-vintage-tenjin-san": [
+   35.02779,
+   135.73501
+  ],
+  "han-vintage-secondhand-markets": [
+   21.00214,
+   105.83366
+  ],
+  "r3-vintage-hauz-khas-thrift": [
+   28.55337,
+   77.19485
+  ],
+  "r3-vintage-sarojini-nagar": [
+   28.57692,
+   77.19626
+  ]
+ }
+}

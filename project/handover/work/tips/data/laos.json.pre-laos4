@@ -1,0 +1,367 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "LOCA",
+    "d": "אפליקציית ההסעות הראשית בלאוס: מוניות וטוקטוקים במחיר קבוע, עובדת בעיקר בוויינטיאן ובלואנג פרבאנג.",
+    "u": "https://apps.apple.com/app/id1374380531"
+   },
+   {
+    "n": "inDrive",
+    "d": "לרוב הזולה ביותר (מציעים מחיר), אבל עם מעט נהגים ועובדת בעיקר בוויינטיאן.",
+    "u": "https://indrive.com"
+   },
+   {
+    "n": "Kokkok Move",
+    "d": "חלופה מקומית וזולה להסעות, כולל טוקטוקים חשמליים, בעיקר בוויינטיאן.",
+    "u": "https://apps.apple.com/app/id6444350846"
+   },
+   {
+    "n": "LCR Ticket",
+    "d": "האפליקציה הרשמית של רכבת לאוס–סין; ייתכן שתדרוש מספר טלפון לאוסי, אז אפשר גם לקנות בתחנה.",
+    "u": "https://apps.apple.com/app/id6444795307"
+   },
+   {
+    "n": "12Go",
+    "d": "הזמנת מיניוואנים, אוטובוסים וכרטיסי רכבת בין הערים (עם עמלת סוכן).",
+    "u": "https://12go.asia"
+   }
+  ],
+  "money": "המטבע הוא קיפ (LAK), כ־22,500 קיפ לדולר (דצמבר 2026) וכ־680 קיפ לבאט; האינפלציה ירדה מכ־23% ב־2024 לכ־5% בסוף 2025 ועלתה שוב לכ־8–10% ב־2026, אז מחירים זזים מהר. מלונות, סוכני טיולים ופעילויות נוקבים הרבה בדולרים (ולפעמים בבאט), אבל בשטח משלמים במזומן בקיפ – תשוו לפי השער לפני שמשלמים במטבע זר. כספומטים מוגבלים לכ־2,000,000 קיפ למשיכה ועמלה של כ־20,000–40,000 קיפ (BCEL כ־30,000), אז מושכים את המקסימום בכל פעם; טיפ לא מקובל, מעגלים למעלה.",
+  "bike": "לפי שגרירות יפן בלאוס, זר רשאי לרכוב על קטנוע רק עם רישיון נהיגה בינלאומי שיש בו חותמת בדרגה A (אופנוע), כלומר צריך רישיון אופנוע ישראלי ורישיון בינלאומי מתאים. בוויינטיאן יש מחסומי משטרה (בעיקר ביציאה מהעיר, בכביש 13 ובחגים), והקנס הנפוץ על קסדה או רישיון הוא בערך 100,000–200,000 קיפ – לבקש קבלה. בלי רישיון אופנוע תקף, ביטוח הנסיעות בדרך כלל לא ישלם על תאונה, ובלאוס ייתכן שתצטרכו לפצות צד שלישי גם אם לא אשמתכם. חנויות רבות מבקשות דרכון כפיקדון – עדיף להשאיר מזומן (כ־100$) או תעודה אחרת ולצלם את הקטנוע לפני היציאה.",
+  "src": [
+   "https://www.la.emb-japan.go.jp/files/000407800.pdf",
+   "https://www.internetlaos.com/2023/08/how-to-rent-a-car-or-a-bike-in-laos.html",
+   "https://bananarchy.in/guide/renting-buying-a-used-motorbike-in-vientiane-as-a-foreigner-price-guide/",
+   "https://scootscoot.app/blog/guides/scooter-rental-vientiane",
+   "https://www.imf.org/en/news/articles/2025/12/19/cs-lao-pdr-2025-article-iv-consultation-imf-staff-concluding-statement",
+   "https://asianews.network/?p=306838",
+   "https://www.theglobaleconomy.com/Laos/Dollar_exchange_rate/",
+   "https://explore.atmfeesaver.com/community/money-travel-in-south-east-asia-atms/best-atms-in-laos-for-foreign-card-holders-what-are-the-fees-limits",
+   "https://www.you.co/sg/blog/laos-atm-withdrawal-guide/",
+   "https://bento.travel/laos/ride-hailing",
+   "https://southeastasiabackpacker.com/uber-in-laos/",
+   "https://www.rfa.org/english/laos/2025/04/23/laos-rideshare-app-safety/",
+   "https://apps.apple.com/us/app/lcr-ticket/id6444795307"
+  ],
+  "sim": {
+   "best": "Unitel: הכיסוי הכי טוב בלאוס, וזול מאוד. קונים בדוכן בשדה, אחרי המזוודות, או בחנות של Unitel בעיר. המוכרים מפעילים את הסים בשבילכם. חבילה של 10GB עולה בערך 45,000–85,000 קיפ, לפי החברה והתוקף.",
+   "plans": [
+    {
+     "i": "Unitel, 7 ימים, 10GB",
+     "p": "85,000 LAK",
+     "n": ""
+    },
+    {
+     "i": "Unitel, חבילה קצרה: 3 ימים, 4GB",
+     "p": "10,000 LAK",
+     "n": "מפעילים בקוד, המוכר יעזור"
+    }
+   ],
+   "need": "דרכון מקורי; צילום לא מתקבל. בכפרים קטנים ובדרכים בהרים הקליטה חלשה, אז כדאי להוריד מפות מראש.",
+   "esim": "אם הטלפון תומך ב־eSIM, אפשר לקנות חבילה לפני הטיסה (למשל Airalo או Saily) ולהיות מחוברים מהרגע שנוחתים, בלי דרכון ובלי תור. זה בדרך כלל יקר יותר מסים מקומי ובלי מספר מקומי. בכל מקרה: לכבות נדידה בסים הישראלי, כדי לא לקבל חשבון.",
+   "src": [
+    "https://shop.internetlaos.com/blog/unitel-laos-data-package-prices-2026",
+    "https://shop.internetlaos.com/travel/laos/sim-card-on-arrival"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "לואנג פרבאנג",
+   "apps": [],
+   "prices": [
+    {
+     "i": "שדה התעופה לעיר העתיקה ב־LOCA",
+     "p": "כ־100,000 קיפ לרכב",
+     "n": "טוקטוק עולה בערך אותו דבר או יותר"
+    },
+    {
+     "i": "מונית מהדלפק בשדה",
+     "p": "כ־320,000 קיפ לרכב",
+     "n": "מחיר קבוע לפי אזור המלון, נקוב גם כ־14$"
+    },
+    {
+     "i": "מיניוואן משותף מהשדה",
+     "p": "כ־100,000 קיפ לאדם"
+    },
+    {
+     "i": "מיניוואן משותף מתחנת הרכבת לעיר (כ־12 ק\"מ)",
+     "p": "כ־40,000 קיפ לאדם",
+     "n": "עומדים ממש ביציאה מהתחנה"
+    },
+    {
+     "i": "כניסה למפלי קואנג סי",
+     "p": "כ־60,000 קיפ לאדם",
+     "n": "מקורות ישנים כותבים 20,000 – בדקו בקופה"
+    },
+    {
+     "i": "טוקטוק פרטי לקואנג סי הלוך־חזור",
+     "p": "כ־20–30$ לרכב (בערך)",
+     "n": "נקוב לרוב בדולרים, הנהג מחכה; מתמקחים ומסכמים מראש"
+    },
+    {
+     "i": "מיניוואן משותף לקואנג סי",
+     "p": "בערך 50,000–60,000 קיפ לאדם",
+     "n": "לא אומת ל־2026"
+    },
+    {
+     "i": "כניסה להר פוסי",
+     "p": "כ־60,000 קיפ (מ־15.11.2026)"
+    },
+    {
+     "i": "קערת מרק נודלס (חאו פיאק)",
+     "p": "כ־30,000–40,000 קיפ"
+    },
+    {
+     "i": "בירלאו",
+     "p": "כ־15,000–25,000 קיפ בחנות, כ־25,000–35,000 בבר"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Sky Motorbike for Rent",
+     "d": "4.6 מ־146 ביקורות ב־Wanderlog; Honda Click 125 במצב טוב ואפשר להחזיר לאחסון בלילה. מחיר ופיקדון לא אומתו – לשאול מראש.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Sky+Motorbike+for+Rent+Luang+Prabang",
+     "src": "https://wanderlog.com/place/details/8291963/sky-motorbike-for-rent-company-coltd"
+    },
+    {
+     "n": "Bamboo Motorbike Rental",
+     "d": "4.9 מ־כ־100 ביקורות (Mindtrip); צוות דובר אנגלית וקטנועים מתוחזקים, ביקורת אחת על בלם אחורי חלש. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Bamboo+Motorbike+Rental+Luang+Prabang",
+     "src": "https://mindtrip.ai/attraction/luang-prabang/bamboo-motorbike-rental/at-6SHA0zVU"
+    }
+   ],
+   "scams": [
+    "טוקטוקים בשדה ובעיר נוקבים מחיר כפול מ־LOCA – תבדקו באפליקציה לפני שמתמקחים.",
+    "בהשכרת קטנועים יש דיווחים על דרישות תשלום על נזק קודם ועל קטנוע \"שנגנב\" עם מפתח רזרבי – לצלם הכול ולנעול היטב.",
+    "בקואנג סי מוכרים טיולים מאורגנים ביוקר במלון; מיניוואן משותף מהעיר זול בהרבה."
+   ],
+   "tips": [
+    "אל תתכננו להגיע לבריכות \"הסוד\" בראש מפלי קואנג סי: לפי מדריכים הן לא פתוחות למבקרים, ובחלק העליון אסור לשחות.",
+    "בטקס נתינת הנדבות בבוקר לא לצלם בפלאש ולא לקנות אורז דביק מרוכלים ברחוב; צופים בשקט ממרחק.",
+    "את כרטיסי הרכבת עדיף לקנות כמה ימים מראש, הם נגמרים בעונה."
+   ],
+   "src": [
+    "https://madmonkeyhostels.com/post/luang-prabang-airport/",
+    "https://www.geckoroutes.com/laos/laos/luang-prabang-airport/",
+    "https://www.geckoroutes.com/laos/vientiane-to-luang-prabang/",
+    "https://12go.asia/en/travel/vientiane/luang-prabang",
+    "https://dailytravelpill.com/how-to-get-to-kuang-si-falls-transport",
+    "https://www.backpackerswanderlust.com/visit-kuang-si-falls-luang-prabang/",
+    "https://alittleadrift.com/kuang-si-laos-waterfalls/",
+    "https://www.bestpricetravel.com/travel-guide/mount-phousi.html",
+    "https://www.golaos.tours/laos-travel-budget-guide-2025-how-much-does-a-trip-to-laos-cost/",
+    "https://wanderlog.com/place/details/8291963/sky-motorbike-for-rent-company-coltd",
+    "https://mindtrip.ai/attraction/luang-prabang/bamboo-motorbike-rental/at-6SHA0zVU",
+    "https://www.osac.gov/Content/Report/6d11eab8-0122-48a5-b61e-1e1d7f0770c1"
+   ]
+  },
+  {
+   "dest": "ואנג ויינג",
+   "apps": [],
+   "prices": [
+    {
+     "i": "טוקטוק משותף מתחנת הרכבת לעיר (כ־3–4 ק\"מ)",
+     "p": "כ־30,000–50,000 קיפ לאדם",
+     "n": "פרטי: כ־100,000–150,000 קיפ לרכב"
+    },
+    {
+     "i": "טיובינג על הנהר",
+     "p": "כ־60,000–150,000 קיפ",
+     "n": "תלוי אם כולל הסעה לנקודת ההתחלה"
+    },
+    {
+     "i": "קיאקים חצי יום (כ־10 ק\"מ)",
+     "p": "כ־12–20$ לאדם",
+     "n": "נקוב בדולרים; יום מלא עם מערות כ־25–55$"
+    },
+    {
+     "i": "כדור פורח",
+     "p": "כ־110–170$ לאדם",
+     "n": "נקוב בדולרים; זריחה/שקיעה כ־145$ ומעלה"
+    },
+    {
+     "i": "כניסה לבלו לגון",
+     "p": "כ־20,000–30,000 קיפ",
+     "n": "לפעמים עוד כ־20,000 על גשר אגרה"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־150,000–300,000 קיפ",
+     "n": "באתרים מקוונים כ־17–18 אירו"
+    },
+    {
+     "i": "נסיעה קצרה בטוקטוק בעיר",
+     "p": "כ־10,000–20,000 קיפ לאדם"
+    },
+    {
+     "i": "רכבת לוויינטיאן, מחלקה 2",
+     "p": "כ־190,000–200,000 קיפ (בערך)",
+     "n": "המחירים עלו בכ־9% באפריל 2026"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Mr Kham Motorbike & Buggy Rental",
+     "d": "כ־475 ביקורות ב־Wanderlog, ומתוארת כאמינה והוגנת בלי עקיצות בהחזרה; דווח שמקבלים תעודה במקום דרכון. מחיר לא אומת – לשאול מראש.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Mr+Kham+Motorbike+Rental+Vang+Vieng",
+     "src": "https://wanderlog.com/place/details/12781211/mr-kham-motorbike--buggy-rental"
+    }
+   ],
+   "scams": [
+    "בוואנג ויינג נפוצות במיוחד תביעות נזק מופרזות בהחזרת קטנוע ואחיזת דרכון כבן ערובה – לא להשאיר דרכון ולצלם את הקטנוע.",
+    "חברות כדור פורח נוקבות מחירים שונים מאוד לאותה טיסה; משווים בין כמה משרדים ברחוב.",
+    "תשלום בדולרים או בבאט כאן לרוב בשער גרוע – עדיף לשלם בקיפ."
+   ],
+   "tips": [
+    "אם אין רכב באפליקציה בתחנת הרכבת, בקשו מהגסטהאוס לסדר איסוף מראש.",
+    "בטיובינג לא לשתות הרבה – הנהר זורם מהר בחלקים מסוימים."
+   ],
+   "src": [
+    "https://geckoroutes.com/laos/vang-vieng/",
+    "https://laostrain.pages.dev/guide/vang-vieng-railway-station",
+    "https://www.nomadicmatt.com/travel-guides/laos-travel-guide/vang-vieng/",
+    "https://roammate.com/guides/river-tubing/",
+    "https://discoverlaos.today/vang-vieng/thing-to-do/hot-air-balloon-ride-in-vang-vieng",
+    "https://www.viator.com/en-MY/tours/Vang-Vieng/Hot-air-balloon-over-Vang-Vieng/d24349-140898P117",
+    "https://www.journeyera.com/blue-lagoon-vang-vieng/",
+    "https://southeastasiabackpacker.com/cost-of-travel/laos/",
+    "https://riderly.com/rental-locations/laos/vang-vieng/",
+    "https://wanderlog.com/place/details/12781211/mr-kham-motorbike--buggy-rental",
+    "https://www.tripadvisor.co.uk/ShowTopic-g612363-i13873-k11699292-WARNING_Motorbike_rental_scam-Vang_Vieng_Vientiane_Province.html",
+    "https://www.seat61.com/Laos.htm"
+   ]
+  },
+  {
+   "dest": "נונג קיאו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מיניוואן מלואנג פרבאנג (כ־3.5–4 שעות)",
+     "p": "כ־150,000–200,000 קיפ לאדם (בערך)",
+     "n": "המקורות סותרים; יוצא מתחנת האוטובוס הצפונית"
+    },
+    {
+     "i": "סירה ציבורית למואנג נגוי",
+     "p": "כ־25,000–70,000 קיפ לאדם (בערך)",
+     "n": "כשעה וחצי, יציאות בסביבות 10:30–11:30 ו־14:30"
+    },
+    {
+     "i": "סירה פרטית למואנג נגוי",
+     "p": "כ־300,000–400,000 קיפ לסירה",
+     "n": "מתחלקים עם עוד מטיילים"
+    },
+    {
+     "i": "כניסה לתצפית פה דאנג",
+     "p": "כ־40,000 קיפ"
+    },
+    {
+     "i": "כניסה לתצפית Sleeping Lady",
+     "p": "כ־30,000 קיפ"
+    },
+    {
+     "i": "מונית משותפת מלואנג פרבאנג",
+     "p": "כ־120,000 קיפ לאדם"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "על הסירה למואנג נגוי ממשיכים לגבות מחיר תיירים כשאין מספיק נוסעים; תשאלו בגסטהאוס כמה המחיר היום לפני שעולים.",
+    "בכפר מואנג נגוי אין כספומט – אם נגמר המזומן תשלמו בדולרים או בבאט בשער רע."
+   ],
+   "tips": [
+    "לא מצאנו חנות קטנועים מדורגת היטב בנונג קיאו; אם רוצים לרכוב, עדיף לשכור בלואנג פרבאנג או בגסטהאוס ולבדוק את הקטנוע היטב.",
+    "להביא מספיק קיפ במזומן מלואנג פרבאנג – הכספומטים בכפר מעטים ולא תמיד עובדים.",
+    "לתצפית פה דאנג עולים לזריחה עם פנס; העלייה תלולה וכשעה וחצי."
+   ],
+   "src": [
+    "https://southeastasiabackpacker.com/destinations/laos-2/nong-khiaw/",
+    "https://vanderlustjourney.com/2025/10/05/nong-khiaw/",
+    "https://lillagreen.com/nong-khiaw-travel-guide/",
+    "https://goasia.cc/en/article/nong-khiaw-viewpoint",
+    "https://avagabondlife.com/10-days-in-laos-northern-deep-dive-itinerary/",
+    "https://www.adventuresofjellie.com/laos/muang-ngoi-guide",
+    "https://jonistravelling.com/nong-khiaw-muang-ngoi-laos-boat-ride/"
+   ]
+  },
+  {
+   "dest": "ויינטיאן",
+   "apps": [],
+   "prices": [
+    {
+     "i": "שדה התעופה למרכז ב־LOCA",
+     "p": "כ־90,000–100,000 קיפ לרכב"
+    },
+    {
+     "i": "מונית מהדלפק בשדה",
+     "p": "כ־7–8$ לרכב",
+     "n": "נקוב בדולרים"
+    },
+    {
+     "i": "שאטל מהשדה למרכז",
+     "p": "כ־40,000 קיפ לאדם",
+     "n": "לא תמיד פועל"
+    },
+    {
+     "i": "תחנת הרכבת (Khamsavath) למרכז ב־LOCA או מונית",
+     "p": "כ־80,000–100,000 קיפ לרכב",
+     "n": "התחנה רחוקה מהמרכז"
+    },
+    {
+     "i": "אוטובוס שאטל מתחנת הרכבת לתחנה המרכזית",
+     "p": "כ־20,000–30,000 קיפ לאדם"
+    },
+    {
+     "i": "רכבת לוואנג ויינג, מחלקה 2",
+     "p": "כ־190,000–200,000 קיפ (בערך)"
+    },
+    {
+     "i": "רכבת ללואנג פרבאנג, מחלקה 2",
+     "p": "כ־360,000 קיפ (בערך, לבדוק באפליקציה) (בערך, לבדוק באפליקציה)",
+     "n": "מחלקה 1 כ־569,000; אחרי עליית מחירים באפריל 2026"
+    },
+    {
+     "i": "סים תיירים (Unitel/Lao Telecom)",
+     "p": "כ־25,000–85,000 קיפ",
+     "n": "בעיר זול יותר מבשדה"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־110,000–200,000 קיפ",
+     "n": "באתרים מקוונים כ־10–13 אירו"
+    },
+    {
+     "i": "בירלאו",
+     "p": "כ־15,000–25,000 קיפ בחנות, כ־25,000–35,000 בבר"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "שוטרי תנועה עוצרים זרים על קטנועים ודורשים קנס במקום; הקנס הרשמי משולם בתחנה עם קבלה.",
+    "נהגי טוקטוק במרכז נוקבים לתיירים מחיר גבוה בהרבה – תבדקו קודם ב־LOCA או ב־inDrive.",
+    "בכספומטים מסוימים העמלה לא מוצגת על המסך – תעדיפו BCEL ותבדקו את הקבלה."
+   ],
+   "tips": [
+    "לא מצאנו חנות קטנועים בוויינטיאן עם מספיק ביקורות מאומתות; העיר קטנה ונוח להסתובב ב־LOCA, ובוודאי בלי רישיון אופנוע.",
+    "את כרטיסי הרכבת אפשר לקנות בתחנה או בסוכנויות בעיר עם דרכון; האפליקציה LCR Ticket לפעמים דורשת מספר לאוסי.",
+    "inDrive עובד כאן הכי טוב ובזול, אבל ב־2025 היו דיווחים על בעיות בטיחות – בלילה עדיף LOCA."
+   ],
+   "src": [
+    "https://www.vientianeairport.com/transportation/",
+    "https://www.geckoroutes.com/laos/vientiane-airport/",
+    "https://wanderlog.com/place/details/15756565/wattay-international-airport",
+    "https://www.nomadicnotes.com/vientiane-khamsavath-railway-station/",
+    "https://www.tripadvisor.com/ShowTopic-g293950-i11502-k15315853-Loca_from_Vientiane_train_station_to_city_centre-Vientiane_Vientiane_Prefecture.html",
+    "https://www.seat61.com/Laos.htm",
+    "https://travelcoolplaces.com/vientiane-to-luang-prabang/",
+    "https://yesmytrips.com/en/train-travel-laos",
+    "https://shop.internetlaos.com/blog/where-to-buy-a-local-sim-card-in-vientiane",
+    "https://www.wehatethecold.com/sim-card-laos/",
+    "https://bikesbooking.com/en/rent-a-scooter-in-Vientiane/",
+    "https://bananarchy.in/guide/renting-buying-a-used-motorbike-in-vientiane-as-a-foreigner-price-guide/",
+    "https://www.rfa.org/english/laos/2025/04/23/laos-rideshare-app-safety/"
+   ]
+  }
+ ]
+}

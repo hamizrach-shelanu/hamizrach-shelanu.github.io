@@ -1,0 +1,623 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "Google Maps",
+    "d": "הכי טוב לרכבות ולמטרו: רציף, קו, מחיר ויציאה מהתחנה.",
+    "u": "https://maps.google.com"
+   },
+   {
+    "n": "Suica בארנק של אפל / Welcome Suica Mobile",
+    "d": "כרטיס רב־קו בטלפון לרכבות, אוטובוסים וקונביני; כרגע רק באייפון – באנדרואיד זר רק בחלק מדגמי Galaxy, ורק מ־2027.",
+    "u": "https://www.jreast.co.jp/multi/wsmlp/"
+   },
+   {
+    "n": "GO",
+    "d": "אפליקציית המוניות הנפוצה ביפן, באנגלית ועם אשראי זר; לפעמים כרטיס זר נדחה, אז כדאי לשמור מזומן.",
+    "u": "https://apps.apple.com/app/id1254341709"
+   },
+   {
+    "n": "Uber",
+    "d": "מזמינה מוניות רגילות בערים הגדולות; נוח, אבל לרוב יקר יותר מ־GO.",
+    "u": "https://www.uber.com/jp/en/"
+   },
+   {
+    "n": "Tabelog",
+    "d": "ביקורות מסעדות של יפנים; ציון 3.5 ומעלה נחשב טוב מאוד.",
+    "u": "https://tabelog.com/en/"
+   },
+   {
+    "n": "Safety tips",
+    "d": "אפליקציה רשמית של סוכנות התיירות: התרעות רעידת אדמה, צונאמי וחום באנגלית.",
+    "u": "https://apps.apple.com/app/id858357174"
+   },
+   {
+    "n": "Japan Official Travel App",
+    "d": "האפליקציה של JNTO: חיפוש מסלולים, WiFi חינם, מידע חירום וחיפוש בתי חולים.",
+    "u": "https://www.japan.travel/en/plan/app/"
+   },
+   {
+    "n": "Visit Japan Web",
+    "d": "טופס כניסה ומכס בקוד QR לפני הנחיתה – חינם, לא דרך אתרים שגובים כסף.",
+    "u": "https://www.vjw.digital.go.jp"
+   }
+  ],
+  "money": "ין יפני (¥), 1 ₪ ≈ 48 ¥ (דצמבר 2026). אשראי עובד ברוב המקומות, אבל מקדשים, דוכנים ומסעדות קטנות עדיין רק במזומן; כספומטים של 7‑Eleven (Seven Bank) ודואר יפן מקבלים כרטיסים זרים, בעמלה של כ־0–220 ¥ למשיכה (המקורות חלוקים) ועוד עמלת הבנק הישראלי – ותמיד לבחור חיוב בין. אין טיפים ביפן. מ־1.11.2026 קניות Tax-free עובדות בהחזר: משלמים מחיר מלא (מינימום 5,000 ¥ בחנות), והמס מוחזר רק אחרי אישור המכס בשדה ביציאה – לשמור את המוצרים ולהגיע מוקדם.",
+  "bike": "לרכב צריך רישיון ישראלי בתוקף ורישיון בינלאומי של אמנת ז׳נבה 1949 (זה מה שישראל מנפיקה); ביפן הוא תקף רק שנה מיום ההנפקה, ובלעדיו לא ישכירו. לקטנוע צריך רישיון אופנוע ודרגת A ברישיון הבינלאומי – משטרת טוקיו דורשת A גם ל־50 סמ״ק (חלק מאתרי ההשכרה אומרים אחרת), קסדה חובה, על 50 סמ״ק אסור נוסע, ועד 125 סמ״ק אסור בכבישים המהירים. בלי רישיון אופנוע תקף, ביטוח הנסיעות בדרך כלל לא יכסה תאונה. רכב שווה רק באוקינאווה ובהוקאידו; בטוקיו, קיוטו ואוסקה לא – הרכבות טובות יותר והחניה יקרה. מ־1.4.2026 גם תיירים מגיל 16 מקבלים קנס על אופניים: כ־12,000 ¥ על טלפון ביד, 6,000 ¥ על אור אדום ו־5,000 ¥ על מטרייה.",
+  "src": [
+   "https://mizrahnik.co.il/guide/japan-money/",
+   "https://mizrahnik.co.il/guide/japan-car-rental/",
+   "https://mizrahnik.co.il/guide/japan-sim/",
+   "https://new.embassies.gov.il/japan/en/node/5991",
+   "https://www.japan-guide.com/e/e2022.html",
+   "https://rental819.com/doc/license",
+   "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/drivers_license/drivers_license04.html",
+   "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html",
+   "https://www.narita-airport.jp/en/news/refund/",
+   "https://www.japan-guide.com/news/tax-free-shopping.html",
+   "https://wise.com/us/blog/atms-in-japan",
+   "https://www.expatden.com/japan/the-complete-guide-to-atms-in-japan/",
+   "https://www.jrpass.com/blog/welcome-suica-mobile-comes-to-android",
+   "https://saily.com/blog/japan-taxi-app/",
+   "https://www.timeout.com/tokyo/blog/the-jnto-has-released-a-new-travel-app-to-guide-you-around-the-country-092517",
+   "https://momiji.hiroshima-u.ac.jp/momiji-top/en/international/bicycle_violation_fine_system_impremented_april_2026.html",
+   "https://www.nippon.com/en/japan-data/h02655/"
+  ],
+  "sim": {
+   "best": "eSIM לגלישה בלבד הוא הכי פשוט – מתקינים בבית ועובד מהנחיתה. עדיף חבילה על רשת NTT Docomo (הקליטה הכי טובה מחוץ לערים). סים פיזי זול יותר ב־Bic Camera וב־Yodobashi בעיר מאשר בשדה. חבילת גלישה ישראלית יקרה מאוד.",
+   "plans": [
+    {
+     "i": "Ubigi eSIM, 7 ימים ללא הגבלה",
+     "p": "כ־25 $",
+     "n": "30 יום ללא הגבלה כ־65 $, מאט אחרי 60GB"
+    },
+    {
+     "i": "Airalo eSIM, 20GB ל־30 יום",
+     "p": "כ־26 $",
+     "n": "7 ימים ללא הגבלה כ־27 $"
+    },
+    {
+     "i": "Sakura Mobile eSIM, 7 ימים ללא הגבלה",
+     "p": "כ־5,775 ¥",
+     "n": "כולל מבצע, ספטמבר 2026"
+    },
+    {
+     "i": "Sakura Mobile סים פיזי בשדה",
+     "p": "כ־3,850 ¥",
+     "n": "יקר יותר מה־eSIM שלהם"
+    },
+    {
+     "i": "Pocket WiFi ללא הגבלה (Sakura), 7 ימים",
+     "p": "כ־9,900 ¥",
+     "n": "נתב אחד לשניים, אבל צריך לטעון ולהחזיר"
+    }
+   ],
+   "need": "טלפון פתוח שתומך ב־eSIM. בסים לתיירים לרוב אין מספר יפני – רק גלישה, והוואטסאפ נשאר על המספר הישראלי. בתחנות רכבת רבות יש WiFi חינם.",
+   "esim": "לזוג: שני eSIM של כ־25 $ לשבוע זולים ונוחים יותר מנתב Pocket WiFi. לכבות נדידה בסים הישראלי. מחירי IIJmio לא אומתו.",
+   "src": [
+    "https://mizrahnik.co.il/guide/japan-sim/",
+    "https://www.japan-wireless.com/column/best-esim-japan/",
+    "https://www.sakuramobile.jp/blog/japan-sim/sakura-mobile-vs-ubigi-which-japan-esim-should-you-trust-in-2026/",
+    "https://www.japan-travel-kit.com/guides/esim/japan-esim-price-tracker"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "טוקיו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "נריטה ל־Ueno/Nippori ב־Keisei Skyliner",
+     "p": "כ־2,500 ¥",
+     "n": "כ־40 דק׳; המחיר עולה במרץ 2027"
+    },
+    {
+     "i": "נריטה לטוקיו/שינג׳וקו ב־Narita Express",
+     "p": "כ־3,100–3,300 ¥",
+     "n": "מושב שמור כלול"
+    },
+    {
+     "i": "נריטה לשינג׳וקו באוטובוס Limousine",
+     "p": "כ־3,200–3,600 ¥",
+     "n": "הכי זול: Keisei Access Express כ־1,270 ¥ או אוטובוס TYO‑NRT כ־1,500 ¥"
+    },
+    {
+     "i": "הנדה ל־Hamamatsucho במונורייל",
+     "p": "כ־500–520 ¥"
+    },
+    {
+     "i": "מונית: התחלה",
+     "p": "כ־500 ¥",
+     "n": "תוספת כ־20% בין 22:00 ל־5:00"
+    },
+    {
+     "i": "קערת ראמן",
+     "p": "כ־1,000–1,600 ¥",
+     "n": "ברשתות כמו Ichiran יקר יותר"
+    },
+    {
+     "i": "אוניגירי בקונביני",
+     "p": "כ־170–230 ¥"
+    },
+    {
+     "i": "בירה מהחבית באיזקאיה",
+     "p": "כ־500–900 ¥"
+    },
+    {
+     "i": "לוקר מטבעות בתחנה, ליום",
+     "p": "כ־300–800 ¥",
+     "n": "לפי גודל"
+    },
+    {
+     "i": "מכבסה אוטומטית, כביסה וייבוש",
+     "p": "כ־600–1,000 ¥",
+     "n": "מכונות במטבעות של 100 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "״מכירים״ ברחוב בקאבוקיצ׳ו, רופונגי ושיבויה שמזמינים לבר – החשבון מגיע לעשרות אלפי ין ויש מקרים של משקה מסומם; משטרת שינג׳וקו קיבלה כ־340 תלונות ב־2026.",
+    "״נזירים״ שמוכרים קמע או מבקשים תרומה (דווח באואנו) – נזירים אמיתיים לא מוכרים ולא מבקשים ברחוב.",
+    "בכספומט ובחנות מציעים חיוב בשקלים (DCC) – תמיד לבחור ין."
+   ],
+   "tips": [
+    "לא שוכרים רכב או קטנוע בטוקיו – הרכבות והמטרו מהירים, והחניה יקרה.",
+    "שולחים מזוודות בין מלונות ב־Yamato (takkyubin) מהקונביני או מהקבלה, כ־2,500–3,200 ¥ למזוודה – מגיע למחרת, ואז נוסעים בשינקנסן בלי סחיבה.",
+    "לא לשלם מראש על פס כללי – Suica בטלפון מחשב לבד את המחיר הנכון בכל נסיעה."
+   ],
+   "src": [
+    "https://tokyocheapo.com/travel/transport/cheapest-transport-to-and-from-narita-airport/",
+    "https://thejapanode.com/guides/narita-airport-transport-guide",
+    "https://www.japantripcost.com/blog/narita-haneda-to-tokyo-cheapest",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/scams-surge-in-tokyos-kabukicho-district-as-touts-target-foreign-tourists-say-police",
+    "https://japan.embassy.gov.au/tkyo/drinkspiking.html",
+    "https://soranews24.com/2023/10/03/fake-monk-scams-foreign-tourists-out-of-their-cash-in-tokyo/",
+    "https://www.japan-travel-kit.com/guides/money/japan-travel-budget",
+    "https://real-japan-guide.com/?p=2312",
+    "https://www.triptojapan.com/guides/luggage-forwarding-japan-takkyubin/b3dELvhgQzmFKODy1WOWwg",
+    "https://saily.com/blog/japan-taxi-app/"
+   ]
+  },
+  {
+   "dest": "הקונה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "Hakone Freepass ל־2 ימים משינג׳וקו",
+     "p": "7,100 ¥",
+     "n": "כולל הלולאה כולה; 3 ימים 7,500 ¥"
+    },
+    {
+     "i": "תוספת רומנסקאר לבעלי הפס",
+     "p": "כ־1,200 ¥",
+     "n": "בלי פס: כ־2,470 ¥ משינג׳וקו"
+    },
+    {
+     "i": "רכבל לאוואקודני, כיוון אחד",
+     "p": "כ־2,000 ¥",
+     "n": "מחיר אחיד גם לקטע קצר; נכלל ב־Freepass"
+    },
+    {
+     "i": "אונסן לביקור יומי",
+     "p": "כ־1,500–1,800 ¥",
+     "n": "בערך, משתנה בין מקומות"
+    },
+    {
+     "i": "סובה או ראמן במסעדה פשוטה",
+     "p": "כ־1,000–1,500 ¥",
+     "n": "בערך"
+    },
+    {
+     "i": "ארוחה בקונביני",
+     "p": "כ־400–700 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "אין תרמיות ידועות בהאקונה; הטעות הנפוצה היא לקנות Freepass של יומיים רק לאונסן ביומוטו – אז כרטיסים בודדים זולים יותר.",
+    "במסלולי פס של צד שלישי (Klook ודומיו) לבדוק מה כלול לפני שמשלמים מעבר למחיר הרשמי."
+   ],
+   "tips": [
+    "בדצמבר ובינואר–פברואר קטע ברכבל מוחלף לפעמים באוטובוס – לבדוק לפני היציאה.",
+    "הרכבל נסגר בסביבות 17:00 – להתחיל את הלולאה בבוקר, אז גם יש יותר סיכוי לראות את פוג׳י.",
+    "לא שוכרים רכב – ה־Freepass מכסה רכבת, רכבל, ספינה ואוטובוסים."
+   ],
+   "src": [
+    "https://www.hakonenavi.jp/international/en/discount_passes/free_pass",
+    "https://tokyocheapo.com/travel/transport/hakone-freepass/",
+    "https://www.japan-travel-kit.com/guides/attractions/hakone-free-pass",
+    "https://onedayawaytravel.com/hakone-ropeway-guide/",
+    "https://www.magical-trip.com/media/complete-guide-to-gora-onsen-area/",
+    "https://mizrahnik.co.il/destination/hakone/"
+   ]
+  },
+  {
+   "dest": "פוג׳י – קוואגוצ׳יקו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס מהיר מ־Busta שינג׳וקו",
+     "p": "כ־2,000–2,200 ¥",
+     "n": "כ־2 ש׳; להזמין מראש"
+    },
+    {
+     "i": "פס יומי לאוטובוסים סביב האגם (Retro/Omni)",
+     "p": "1,500 ¥",
+     "n": "יומיים: 2,000 ¥"
+    },
+    {
+     "i": "פס רכבת ואוטובוס Fujikyu ליומיים",
+     "p": "כ־4,700 ¥",
+     "n": "רק אם נוסעים גם ברכבת"
+    },
+    {
+     "i": "קערת ראמן או הוטו (מנה מקומית)",
+     "p": "כ־1,000–1,600 ¥",
+     "n": "בערך"
+    },
+    {
+     "i": "ארוחה בקונביני",
+     "p": "כ־400–700 ¥"
+    },
+    {
+     "i": "מכבסה אוטומטית, כביסה וייבוש",
+     "p": "כ־600–1,000 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "אין תרמיות ידועות; הסכנה היא לשלם על סיור מאורגן ״עם נוף לפוג׳י״ ביום מעונן – ההר פשוט לא נראה.",
+    "ליד ה־Lawson המפורסם בקוואגוצ׳יקו הציבו ב־2024 מחסום בגלל תיירים שעמדו בכביש – לצלם רק מהמדרכה."
+   ],
+   "tips": [
+    "פוג׳י נראה הכי טוב בבוקר מוקדם ובחורף; עד הצהריים העננים בדרך כלל מכסים אותו.",
+    "בעונות עמוסות להזמין אוטובוס משינג׳וקו כמה ימים מראש."
+   ],
+   "src": [
+    "https://www.japan-travel-kit.com/guides/attractions/kawaguchiko-day-trip-from-tokyo",
+    "https://hiddenjapan-gems.com/fujikyu-railway-pass/",
+    "https://mizrahnik.co.il/destination/fuji/",
+    "https://mizrahnik.co.il/guide/japan-weather/"
+   ]
+  },
+  {
+   "dest": "טקאיאמה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס Nohi לשיראקאווה־גו, כיוון אחד",
+     "p": "כ־2,800 ¥",
+     "n": "בערך; להזמין מקום מראש"
+    },
+    {
+     "i": "כניסה ל־Takayama Jinya",
+     "p": "כ־440–500 ¥"
+    },
+    {
+     "i": "סיור ערב לתאורת השלג בשיראקאווה־גו",
+     "p": "כ־13,000 ¥",
+     "n": "ינואר–פברואר, הזמנה אונליין בלבד"
+    },
+    {
+     "i": "קערת ראמן טקאיאמה",
+     "p": "כ־1,000–1,500 ¥",
+     "n": "בערך"
+    },
+    {
+     "i": "ארוחה בקונביני",
+     "p": "כ־400–700 ¥"
+    },
+    {
+     "i": "מכבסה אוטומטית, כביסה וייבוש",
+     "p": "כ־600–1,000 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "אין תרמיות ידועות; לקנות כרטיסי אוטובוס לשיראקאווה־גו רק מ־Nohi או מאתר מוכר – חלק מהמוכרים מצד שלישי לא מחזירים כסף בביטול.",
+    "אין עוד תרמיות ידועות; את סיור התאורה בשיראקאווה־גו מזמינים רק אונליין ומראש – לא לקנות ״כרטיס״ ממקור אחר."
+   ],
+   "tips": [
+    "בחורף יש שלג כבד – נעליים עם סוליה טובה, ולא לנהוג בלי ניסיון בשלג.",
+    "לשיראקאווה־גו מגיעים באוטובוס; בעונה המקומות נגמרים, להזמין מראש.",
+    "השווקים של הבוקר בעיר העתיקה פתוחים בערך עד הצהריים – לבוא מוקדם."
+   ],
+   "src": [
+    "https://japanbusonline.com/en/CourseDetail/index/12102010219",
+    "https://www.klook.com/activity/187732-one-way-highway-bus-ticket-takayama-shirakawa-go",
+    "https://jinya.gifu.jp/en/guide/info",
+    "https://mizrahnik.co.il/destination/japanese-alps/"
+   ]
+  },
+  {
+   "dest": "קיוטו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס עירוני, נסיעה",
+     "p": "230 ¥",
+     "n": "פס יומי לאוטובוס כבר לא נמכר"
+    },
+    {
+     "i": "פס יומי למטרו ולאוטובוסים",
+     "p": "1,100 ¥"
+    },
+    {
+     "i": "פושימי אינארי",
+     "p": "חינם",
+     "n": "מגיעים מוקדם בבוקר לפני ההמונים"
+    },
+    {
+     "i": "כניסה לקינקאקו־ג׳י",
+     "p": "500 ¥"
+    },
+    {
+     "i": "כניסה לקיומיזו־דרה",
+     "p": "500–1,000 ¥",
+     "n": "מקור אחד אומר שעלה ל־1,000 ¥ באפריל 2026"
+    },
+    {
+     "i": "השכרת אופניים ליום",
+     "p": "כ־1,100–1,700 ¥",
+     "n": "חשמליים כ־2,000–3,000 ¥"
+    },
+    {
+     "i": "רכבת JR לנארה",
+     "p": "720 ¥",
+     "n": "כ־45 דק׳"
+    },
+    {
+     "i": "מס לינה בעיר, ללילה לאדם",
+     "p": "200 ¥",
+     "n": "בחדר מתחת ל־6,000 ¥; יותר בחדרים יקרים"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "בגיון: צילום בסמטאות הפרטיות סביב Hanamikoji אסור, וקנס של עד 10,000 ¥ על כניסה – מצלמים רק ברחוב הראשי.",
+    "״נזירים״ שמבקשים תרומה או מוכרים קמע ליד אתרים תיירותיים דווחו גם בקיוטו – לסרב ולהמשיך.",
+    "גייקו ומאיקו הן לא אטרקציה – לא לרדוף אחריהן לצילום."
+   ],
+   "tips": [
+    "לא שוכרים רכב או קטנוע בקיוטו – אופניים, ובמיוחד חשמליים, הם הדרך הכי טובה.",
+    "על אופניים רוכבים בכביש בצד שמאל, חונים רק בחניוני אופניים – יש קנסות לתיירים מאפריל 2026.",
+    "האוטובוסים לאתרים צפופים מאוד; לקיומיזו־דרה יש קו מהיר מהתחנה (Kiyomizu-dera Line, 500 ¥).",
+    "אופניים שוכרים בחנויות ליד התחנה (כ־1,000–2,000 ¥ ליום). עוד לא מצאנו חנות עם מספיק ביקורות כדי להמליץ עליה בשם."
+   ],
+   "src": [
+    "https://www.kyotostation.com/bicycle-rental-in-kyoto/",
+    "https://www.jal.co.jp/id/en/guide-to-japan/destinations/articles/kyoto/Ride-a-Bike-to-See-Kyoto/",
+    "https://en.jal.japantravel.com/kyoto/bicycle-rental-at-j-cycle/12880",
+    "https://veltra.com/en/asia/japan/ctg/181242:bike_rental/reviews",
+    "https://www.japan-experience.com/plan-your-trip/to-know/traveling-japan/public-transportation-fares-in-kyoto",
+    "https://onedayawaytravel.com/kiyomizudera-tickets/",
+    "https://kyoto.travel/en/travel-inspiration/kiyomizu-dera-line/",
+    "https://www.timeout.com/tokyo/news/kyoto-to-limit-tourist-access-in-the-historical-gion-geisha-district-031224",
+    "https://soranews24.com/2024/03/20/kyoto-bans-tourists-from-geisha-alleys-in-gion-with-fines-for-those-who-dont-follow-rules/",
+    "https://japantoday.com/category/features/lifestyle/fake-monks-targeting-foreign-visitors-to-japan",
+    "https://mizrahnik.co.il/destination/kyoto/"
+   ]
+  },
+  {
+   "dest": "נארה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "רכבת מקיוטו: JR / Kintetsu",
+     "p": "720 ¥ / 760 ¥",
+     "n": "Kintetsu מגיעה 5 דק׳ הליכה מהפארק"
+    },
+    {
+     "i": "Kintetsu אקספרס מוגבל מקיוטו",
+     "p": "1,280 ¥",
+     "n": "מהיר יותר, מושב שמור"
+    },
+    {
+     "i": "כניסה לטודאי־ג׳י (הבודהה הגדול)",
+     "p": "800 ¥"
+    },
+    {
+     "i": "קרקרים לאיילים (שיקה סנבֵּיי)",
+     "p": "200 ¥",
+     "n": "חבילה של כ־10"
+    },
+    {
+     "i": "אופניים ליום",
+     "p": "כ־1,000 ¥",
+     "n": "חשמליים כ־1,500–2,000 ¥"
+    },
+    {
+     "i": "ארוחה בקונביני",
+     "p": "כ־400–700 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "אין כמעט תרמיות בנארה; האיילים כן נושכים ונוגחים כשמחזיקים קרקרים – לא להציק ולהראות ידיים ריקות כשנגמר.",
+    "לקנות קרקרים רק מהדוכנים המורשים בפארק, ולא להאכיל את האיילים באוכל אחר."
+   ],
+   "tips": [
+    "בלב הפארק ובשבילים למקדשים אסור לרכוב – חונים בחניון ומטיילים ברגל; העיר קומפקטית וקל ללכת.",
+    "חנויות ההשכרה מרוכזות ליד יציאות 6–7 של תחנת Kintetsu Nara.",
+    "מגיעים לפני 9:00 – אחר כך האוטובוסים מקיוטו ואוסקה ממלאים את טודאי־ג׳י.",
+    "אופניים שוכרים בחנויות ליד התחנה (כ־1,000–2,000 ¥ ליום). עוד לא מצאנו חנות עם מספיק ביקורות כדי להמליץ עליה בשם."
+   ],
+   "src": [
+    "https://www.todaiji.or.jp/en/?p=8117",
+    "https://watabi.org/en/articles/nara-park-todaiji-guide",
+    "https://www.agatetravel.com/japan/nara/bike-rental.html",
+    "https://wanderlog.com/place/details/4823322",
+    "https://onedayawaytravel.com/cycling-in-nara-renting-a-bike/",
+    "https://mizrahnik.co.il/destination/kyoto/"
+   ]
+  },
+  {
+   "dest": "אוסקה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "KIX לנאמבה ב־Nankai Rapi:t",
+     "p": "כ־1,490–1,560 ¥",
+     "n": "מושב שמור; Suica/ICOCA לא תקפים ב־Rapi:t"
+    },
+    {
+     "i": "KIX לנאמבה ב־Nankai Airport Express",
+     "p": "כ־970 ¥",
+     "n": "בערך; איטי יותר, עובד עם כרטיס IC"
+    },
+    {
+     "i": "Osaka Amazing Pass ליום / ליומיים",
+     "p": "3,500 ¥ / 5,000 ¥",
+     "n": "משתלם רק עם הרבה אטרקציות ביום"
+    },
+    {
+     "i": "קערת ראמן",
+     "p": "כ־900–1,500 ¥"
+    },
+    {
+     "i": "בירה מהחבית באיזקאיה",
+     "p": "כ־500–900 ¥"
+    },
+    {
+     "i": "מכבסה אוטומטית, כביסה וייבוש",
+     "p": "כ־600–1,000 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "״מכירים״ שמזמינים לבר בלילה – אותה שיטה כמו בטוקיו; לא להיכנס איתם לשום מקום.",
+    "מונית אחרי 22:00 יקרה בכ־20% – לבדוק מחיר מראש ב־GO.",
+    "מי שמציע לקנות דרככם מוצרים ״פטורים ממס״ ולמכור אותם בהמשך – זה אסור, ומנובמבר 2026 ההחזר ניתן רק אחרי בדיקת המכס בשדה."
+   ],
+   "tips": [
+    "לא שוכרים רכב או קטנוע באוסקה – המטרו מכסה הכל.",
+    "רוב הכרטיסים המוזלים (Amazing Pass, Rapi:t) נמכרים היום רק כקוד QR בטלפון."
+   ],
+   "src": [
+    "https://ekitan.com/en/article/rapit-beta-jikoku-ryoukin",
+    "https://www.trvlogue.com/en/kansai-airport-to-osaka-transport",
+    "https://osaka-amazing-pass.com/en/info.html",
+    "https://saily.com/blog/japan-taxi-app/",
+    "https://tokyocheapo.com/shopping-2/japan-tax-free-shopping-change/",
+    "https://mizrahnik.co.il/destination/osaka/"
+   ]
+  },
+  {
+   "dest": "סאפורו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "רכבת JR Rapid Airport מניו צ׳יטוסה",
+     "p": "1,230 ¥",
+     "n": "כ־37 דק׳; מושב שמור u‑seat בתוספת 800–1,000 ¥"
+    },
+    {
+     "i": "מטרו, נסיעה",
+     "p": "210–380 ¥"
+    },
+    {
+     "i": "פס יומי למטרו",
+     "p": "830 ¥",
+     "n": "בסופ״ש 520 ¥; עם כרטיס IC יש תקרה יומית אוטומטית"
+    },
+    {
+     "i": "פסטיבל השלג (4–11.2.2027)",
+     "p": "חינם"
+    },
+    {
+     "i": "קערת ראמן מיסו",
+     "p": "כ־1,000–1,500 ¥",
+     "n": "בערך"
+    },
+    {
+     "i": "ארוחה בקונביני",
+     "p": "כ־400–700 ¥"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "בסוסוקינו (רובע הלילה) לא ללכת אחרי מכירים לברים – אותה שיטה של חשבון מנופח כמו בטוקיו.",
+    "בפסטיבל השלג מחירי הלינה קופצים – להזמין מוקדם ולבדוק ביטול חינם."
+   ],
+   "tips": [
+    "בחורף המדרכות קפואות – נעליים עם סוליה נגד החלקה או ספייקים מהחנויות בעיר.",
+    "רכב בהוקאידו שווה בעיקר בקיץ; בחורף רק עם ניסיון בשלג. יש Hokkaido Expressway Pass לתיירים דרך חברת ההשכרה.",
+    "בתוך סאפורו לא צריך רכב – המטרו והחשמלית מספיקים."
+   ],
+   "src": [
+    "https://www.japan-travel-kit.com/guides/transport/new-chitose-airport-to-sapporo",
+    "https://www.jrhokkaido.co.jp/global/english/travel/airport.html",
+    "https://www.city.sapporo.jp/st/english/fareandticket.html",
+    "https://www.trvlogue.com/en/sapporo-subway-guide-2026",
+    "https://blog.wego.com/sapporo-snow-festival/",
+    "https://mizrahnik.co.il/guide/japan-car-rental/",
+    "https://mizrahnik.co.il/destination/hokkaido/"
+   ]
+  },
+  {
+   "dest": "אוקינאווה – נאהה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "Yui Rail מהשדה ל־Kencho-mae",
+     "p": "כ־290 ¥",
+     "n": "כ־11 דק׳; עד Makishi כ־320 ¥"
+    },
+    {
+     "i": "רכב קטן להשכרה ליום",
+     "p": "כ־4,000–8,000 ¥",
+     "n": "בערך, לפי אתרי השוואה; ביטוח NOC בנפרד"
+    },
+    {
+     "i": "קטנוע 125 סמ״ק ליום",
+     "p": "כ־3,900–6,600 ¥",
+     "n": "ב־Klook; צריך דרגת A ברישיון הבינלאומי"
+    },
+    {
+     "i": "כניסה לאקווריום צ׳וראומי",
+     "p": "2,180 ¥"
+    },
+    {
+     "i": "כניסה לטירת שורי",
+     "p": "כ־1,000 ¥",
+     "n": "עלה מ־400 ¥ בפתיחה המחודשת ב־23.11.2026 (מקור אחד)"
+    },
+    {
+     "i": "ארוחה בקונביני",
+     "p": "כ־400–700 ¥"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Toyota Rent a Car (שדה נאהה)",
+     "d": "מהרשתות הגדולות ביפן לפי מזרחניק; שאטל מתחנה 11 בשדה. דירוג גוגל לא נבדק. לבקש כרטיס ETC וביטוח שמכסה NOC.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Toyota+Rent+a+Car+Naha+Airport",
+     "src": "mizrahnik.co.il, trip.com"
+    }
+   ],
+   "scams": [
+    "חיוב ״דמי השבתה״ (NOC) של כ־20,000–50,000 ¥ אחרי שריטה ברכב שכור – לשאול בדלפק אם הביטוח מכסה, ולצלם את הרכב.",
+    "השכרת קטנוע בלי רישיון אופנוע – ההשכרה אולי תסכים, אבל המשטרה והביטוח לא."
+   ],
+   "tips": [
+    "לצפון האי (צ׳וראומי) הכי נוח ברכב; בנאהה עצמה מספיקים Yui Rail ורגליים.",
+    "נוהגים בצד שמאל, והרישיון הבינלאומי חייב להיות פחות משנה מיום ההנפקה.",
+    "השכרות הקטנועים בנאהה שמצאתי ב־Klook עם מעט ביקורות – לבדוק בגוגל לפני שמזמינים."
+   ],
+   "src": [
+    "https://www.yui-rail.co.jp/en/routemap/oroku",
+    "https://todolist-japan.com/en/naha-airport-to-kokusai-dori/",
+    "https://www.discovercars.com/japan/naha/oka",
+    "https://www.kayak.com/Okinawa-Naha-Airport-Car-Rentals.OKA.cap.ksp",
+    "https://www.klook.com/activity/160365-naha-okinawa-scooter-rental",
+    "https://churaumi.okinawa/en/guide/info/",
+    "https://deeparrival.com/news/shuri-castle-main-hall-reopens-november-23-2026-new-fees/",
+    "https://www.trip.com/carhire/to-japan-78/okinawa-207/naha-airport-oka/",
+    "https://www.otsinternational.jp/otsrentacar/en/guide/license",
+    "https://mizrahnik.co.il/guide/japan-car-rental/",
+    "https://mizrahnik.co.il/destination/okinawa/"
+   ]
+  }
+ ]
+}

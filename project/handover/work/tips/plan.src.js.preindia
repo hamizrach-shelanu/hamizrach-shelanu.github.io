@@ -1,0 +1,453 @@
+// "בונים מסלול" (route builder). First version 2026-12-12 (countries, days, pace); rebuilt 2026-12-13 at her request as the per-destination picker:
+// photo, season for the month you are there, why/what to skip, ❤️/👍/✖️, dated route with transfers. Nights come from each destination's range on the site.
+(() => {
+  if (window.__planOn) return; window.__planOn = 1;
+  const KEY = "gdPlan";
+  const C = {
+    "תאילנד": { start: f => f === "בנגקוק" ? "נוחתים בבנגקוק." : "נוחתים בבנגקוק, וממשיכים ל" + f + ".", stops: [["בנגקוק", 1], ["צ׳יאנג מאי", 3], ["פאי", 5], ["קו פנגן", 2], ["קו טאו", 4]],
+      end: { from: ["קו פנגן", "קו טאו"], t: "חזרה לבנגקוק לטיסה הביתה: מעבורת ואז טיסה מסורת טאני או מקו סמוי", d: 1 } },
+    "לאוס": { start: f => "טסים ל" + f + " (יש טיסות לויינטיאן וללואנג פרבאנג).", stops: [["ויינטיאן", 4, [1, 2]], ["ואנג ויינג", 2], ["לואנג פרבאנג", 1], ["נונג קיאו", 3]],
+      end: { from: ["נונג קיאו"], t: "חזרה ללואנג פרבאנג לטיסה: מיניוואן כ־3–4 שעות", d: 0.5 } },
+    "וייטנאם": { start: f => "נוחתים ב" + f + ". בסוף טסים הביתה מהשדה הקרוב לתחנה האחרונה (האנוי, דה נאנג, הו צ׳י מין או פו קווק).", stops: [["האנוי", 1], ["הא ג׳יאנג", 4], ["סאפה", 7], ["מאי צ׳או", 9], ["נין בין", 3], ["הואה", 8], ["הוי אן", 2], ["הו צ׳י מין", 5], ["קאן תו", 10], ["פו קווק", 6]] },
+    "הפיליפינים": { start: f => "טסים למנילה, ומשם טיסה פנימית ל" + f + (f === "קורון" ? " (שדה בוסואנגה)." : f === "בורקאי" ? " (שדה קטיקלן)." : "."), stops: [["קורון", 2], ["אל נידו", 1], ["בורקאי", 3]] },
+    "סרי לנקה": { start: f => f === "קולומבו" ? "נוחתים בקולומבו (שדה התעופה ליד נגומבו)." : "נוחתים בקולומבו (שדה התעופה ליד נגומבו), וממשיכים ברכב ל" + f + ".", stops: [["קנדי", 3], ["אלה", 1], ["מיריסה / גאל", 2], ["קולומבו", 4, [1, 1]]] },
+    "קמבודיה": { start: f => "טסים ל" + (f === "קמפוט / קו רונג" ? "פנום פן, וממשיכים לקמפוט" : f) + ".", stops: [["סיאם ריפ", 1], ["פנום פן", 3], ["קמפוט / קו רונג", 2]] },
+  };
+  const L = {
+    "בנגקוק>צ׳יאנג מאי": ["טיסה כשעה, או רכבת לילה כ־12 שעות", 0.5],
+    "בנגקוק>פאי": ["טיסה לצ׳יאנג מאי ומשם מיניוואן כ־3 שעות", 1],
+    "בנגקוק>קו פנגן": ["טיסה לסורת טאני או לקו סמוי, ומשם מעבורת", 1],
+    "בנגקוק>קו טאו": ["טיסה לצ׳ומפון או לסורת טאני, ומשם מעבורת", 1],
+    "צ׳יאנג מאי>פאי": ["מיניוואן כ־3 שעות בכביש מפותל", 0.5],
+    "צ׳יאנג מאי>קו פנגן": ["טיסה לסורת טאני או לקו סמוי (לרוב דרך בנגקוק), ומשם מעבורת", 1],
+    "צ׳יאנג מאי>קו טאו": ["טיסה לסורת טאני או לקו סמוי, ומשם מעבורת", 1],
+    "פאי>קו פנגן": ["מיניוואן לצ׳יאנג מאי, טיסה לסורת טאני או לקו סמוי ומעבורת: יום שלם", 1],
+    "פאי>קו טאו": ["מיניוואן לצ׳יאנג מאי, טיסה ומעבורת: יום שלם", 1],
+    "קו פנגן>קו טאו": ["מעבורת כשעה–שעתיים", 0.5],
+    "ויינטיאן>ואנג ויינג": ["רכבת מהירה כשעה", 0.5],
+    "ויינטיאן>לואנג פרבאנג": ["רכבת מהירה כשעתיים", 0.5],
+    "ויינטיאן>נונג קיאו": ["רכבת ללואנג פרבאנג ומשם מיניוואן כ־3–4 שעות", 1],
+    "ואנג ויינג>לואנג פרבאנג": ["רכבת מהירה כשעה", 0.5],
+    "ואנג ויינג>נונג קיאו": ["רכבת ללואנג פרבאנג ומשם מיניוואן כ־3–4 שעות", 1],
+    "לואנג פרבאנג>נונג קיאו": ["מיניוואן כ־3–4 שעות בכביש משובש", 0.5],
+    "האנוי>הא ג׳יאנג": ["אוטובוס כ־6–7 שעות", 1],
+    "האנוי>סאפה": ["אוטובוס כ־5–6 שעות", 1],
+    "האנוי>מאי צ׳או": ["רכב או אוטובוס כ־3.5–4 שעות", 0.5],
+    "האנוי>נין בין": ["אוטובוס או רכבת כשעתיים", 0.5],
+    "האנוי>הואה": ["טיסה כשעה, או רכבת לילה כ־13 שעות", 0.5],
+    "האנוי>הוי אן": ["טיסה לדה נאנג כשעה וחצי, ומשם כ־45 דק׳", 0.5],
+    "האנוי>הו צ׳י מין": ["טיסה כשעתיים", 0.5],
+    "האנוי>פו קווק": ["טיסה כשעתיים", 0.5],
+    "הא ג׳יאנג>סאפה": ["אוטובוס ישיר כ־7 שעות", 1],
+    "הא ג׳יאנג>מאי צ׳או": ["אוטובוס להאנוי (כ־6–7 שעות) ומשם כ־4 שעות: עדיף לישון לילה בהאנוי", 1],
+    "הא ג׳יאנג>נין בין": ["אוטובוס כ־7–8 שעות, לרוב דרך האנוי", 1],
+    "סאפה>מאי צ׳או": ["אוטובוס להאנוי (כ־5–6 שעות) ומשם כ־4 שעות: עדיף לישון לילה בהאנוי", 1],
+    "סאפה>נין בין": ["אוטובוס כ־7–8 שעות, לרוב דרך האנוי", 1],
+    "מאי צ׳או>נין בין": ["רכב כ־3 שעות", 0.5],
+    "נין בין>הואה": ["רכבת לילה כ־10–11 שעות, או טיסה מהאנוי כשעה", 1],
+    "נין בין>הוי אן": ["רכבת לילה לדה נאנג, או טיסה מהאנוי", 1],
+    "הואה>הוי אן": ["רכב דרך מעבר האי ואן, כ־3 שעות", 0.5],
+    "הוי אן>הו צ׳י מין": ["טיסה מדה נאנג כשעה וחצי", 0.5],
+    "הוי אן>פו קווק": ["טיסה מדה נאנג כשעה וחצי", 0.5],
+    "הוי אן>קאן תו": ["טיסה לקאן תו או להו צ׳י מין, ומשם אוטובוס", 1],
+    "הואה>הו צ׳י מין": ["טיסה כשעה וחצי", 0.5],
+    "הו צ׳י מין>קאן תו": ["אוטובוס כ־3.5–4 שעות", 0.5],
+    "הו צ׳י מין>פו קווק": ["טיסה כשעה", 0.5],
+    "קאן תו>פו קווק": ["טיסה קצרה (לא בכל יום), או אוטובוס ומעבורת דרך ראך ג׳יה, כ־5–6 שעות", 1],
+    "קורון>אל נידו": ["מעבורת כ־4 שעות (יש עיכובים)", 0.5],
+    "קורון>בורקאי": ["אין טיסה ישירה: דרך מנילה או סבו, רוב היום", 1],
+    "אל נידו>בורקאי": ["טיסה ישירה לקטיקלן כשעה, ומשם סירה קצרה", 0.5],
+    "קנדי>אלה": ["רכב לנאנו אויה (כ־3 שעות) ומשם רכבת הנוף (כ־3 שעות). כרגע אין רכבת מקנדי", 1],
+    "קנדי>מיריסה / גאל": ["רכב כ־4.5–5 שעות", 1],
+    "קנדי>קולומבו": ["רכבת או רכב כ־3 שעות", 0.5],
+    "אלה>מיריסה / גאל": ["רכב כ־3.5–4 שעות", 0.5],
+    "אלה>קולומבו": ["רכב כ־5–6 שעות", 1],
+    "מיריסה / גאל>קולומבו": ["רכב כ־2.5–3 שעות בכביש המהיר", 0.5],
+    "סיאם ריפ>פנום פן": ["אוטובוס כ־6 שעות, או טיסה כ־45 דק׳", 1],
+    "סיאם ריפ>קמפוט / קו רונג": ["טיסה לפנום פן או לסיאנוקוויל, ומשם רכב או מעבורת", 1],
+    "פנום פן>קמפוט / קו רונג": ["אוטובוס כ־3 שעות לקמפוט; לקו רונג: לסיאנוקוויל ומשם מעבורת", 0.5],
+  };
+  const leg = (a, b) => L[a + ">" + b] || L[b + ">" + a] || ["טיסה פנימית או נסיעה ארוכה, חצי יום עד יום", 1];
+  // ---- per-destination content for the route builder (she asked 2026-12-13: the Vietnam/Laos picker, for everyone, in the site's look) ----
+  // sz: season per month Jan..Dec: G good, O so-so, B not the season. Notes: [months, text]. Approximate climate, not a forecast.
+  const M = {
+    "בנגקוק": { i: "bkk", cap: "וואט ארון על נהר צ׳או פראיה, בנגקוק", t: ["אוכל ועיר", "תרבות", "חיי לילה"], why: "מקדשים, שווקים, אוכל רחוב, ברים על הגגות וחיי לילה. ברוב הטיולים זו נקודת הכניסה.", cut: "<b>אפשר לקצר:</b> אם ערים גדולות מעייפות אתכם, 2 לילות מספיקים.", sz: "GGOOOOOOOOGG", n: [["3-5", "חם מאוד, לפעמים מעל 35 מעלות"], ["6-10", "עונת הגשמים: בדרך כלל מטח קצר אחר הצהריים"]] },
+    "קו פנגן": { i: "kpg", cap: "חוף בקו פנגן", t: ["חופים", "רגוע", "חיי לילה"], why: "חופים שקטים בצפון ובמערב האי, ג׳ונגל ומפלים, ומסיבת הירח המלא למי שרוצה.", cut: "<b>חשוב לבחור אזור:</b> האזור קובע את החוויה. מי שמחפש שקט ישן בצפון או במערב.", sz: "GGGGOOGGOOBO", n: [["11", "מונסון: גשם כבד וים סוער"], ["10,12", "תחילת המונסון וסופו: ימים גשומים"]] },
+    "קו טאו": { i: "kt", cap: "קו נאנג יואן, ליד קו טאו", t: ["חופים", "הרפתקה"], why: "קורס צלילה מהזולים בעולם, שנורקלינג, תצפיות ומפרצים קטנים.", cut: "<b>אם לא צוללים:</b> אפשר לקצר ל־3 לילות.", sz: "GGGGOOGGOOBO", n: [["11", "מונסון: גשם כבד וים סוער"], ["10,12", "תחילת המונסון וסופו: ימים גשומים"]] },
+    "צ׳יאנג מאי": { i: "cm", cap: "מקדש בעיר העתיקה, צ׳יאנג מאי", t: ["תרבות", "אוכל ועיר", "טבע ונוף"], why: "העיר העתיקה, מקדשים, שווקי לילה, בתי קפה, וטיולי יום להרים.", cut: "<b>לא כדאי לוותר:</b> זה הבסיס לצפון תאילנד.", sz: "GGBBOOOOOOGG", n: [["3,4", "עונת השריפות: עשן והאוויר מזוהם"], ["5-10", "עונת הגשמים, הכל ירוק"], ["12,1", "בבקרים ובלילות קריר"]] },
+    "פאי": { i: "pai", cap: "הבודהה הלבן, פאי", t: ["רגוע", "טבע ונוף", "חיי לילה"], why: "עיירת הרים רגועה: קניון, מעיינות חמים, מפלים, שוק לילה ואווירה של מטיילים.", cut: "<b>אפשר לוותר:</b> אם הזמן קצר, או שלא בא לכם 3 שעות של כביש מפותל.", sz: "GGBBOOOOOOGG", n: [["3,4", "עונת השריפות: עשן כבד"], ["5-10", "עונת הגשמים"], ["12,1", "לילות קרים וערפל בבוקר"]] },
+    "ויינטיאן": { i: "vte", cap: "שער פטוסאי, ויינטיאן", t: ["תרבות", "רגוע"], why: "בירה רגועה: שוק לילה על המקונג, מקדשים, ומרכז COPE.", cut: "<b>אפשר לקצר ללילה אחד:</b> זו בעיקר תחנת כניסה.", sz: "GGOOOOOOOOGG", n: [["3,4", "חם מאוד ואובך"], ["5-10", "עונת הגשמים"]] },
+    "ואנג ויינג": { i: "vv", cap: "צוקי גיר מעל נהר נאם סונג, ואנג ויינג", t: ["טבע ונוף", "הרפתקה", "חיי לילה"], why: "צוקי גיר מעל שדות ונהר: טיובינג, קיאקים, לגונות כחולות, תצפיות וכדור פורח.", cut: "<b>לא כדאי לוותר:</b> הנוף הירוק והדרמטי ביותר בדרך.", sz: "GGBBOOOOOGGG", n: [["3,4", "עונת השריפות: עשן ואובך"], ["6-9", "גשמים והנהר גבוה; הטיובינג נסגר לפעמים"]] },
+    "לואנג פרבאנג": { i: "lp", cap: "מפלי קואנג סי, ליד לואנג פרבאנג", t: ["תרבות", "טבע ונוף", "רגוע"], why: "עיירה מוגנת של אונסק״ו: מקדשים, שוק הלילה, טקס הנזירים בזריחה, ומפלי קואנג סי.", cut: "<b>לא מוותרים:</b> זה הלב של לאוס.", sz: "GGBBOOOOOGGG", n: [["3,4", "עונת השריפות: עשן כבד בצפון"], ["5-9", "עונת הגשמים"], ["12,1", "בקרים קרים וערפל"]] },
+    "נונג קיאו": { i: "nk", cap: "עמק נהר נאם או, נונג קיאו", t: ["טבע ונוף", "רגוע", "הרפתקה"], why: "עמק נהר בין הרים ירוקים: תצפית, שייט למואנג נגוי וטרקים בין כפרים.", cut: "<b>לא כדאי לוותר:</b> אם אוהבים טבע, זה אחד המקומות היפים בלאוס.", sz: "GGBBOOOOOGGG", n: [["3,4", "עונת השריפות: עשן כבד בצפון"], ["5-9", "עונת הגשמים"], ["12,1", "בקרים קרים וערפל בעמק"]] },
+    "האנוי": { i: "hn", cap: "רחוב הרכבת, האנוי", t: ["אוכל ועיר", "תרבות", "חיי לילה"], why: "הרובע העתיק, אוכל רחוב, קפה ביצה ורחוב הרכבת. הבסיס לצפון.", cut: "<b>לא מוותרים:</b> דרך האנוי עוברים לכל הצפון.", sz: "OOGGOOOOOGGO", n: [["12,1,2", "קריר ואפור, בערך 14 עד 20 מעלות"], ["5-9", "חם, לח וגשום"]] },
+    "הא ג׳יאנג": { i: "hg", cap: "נהר נו קואה בין ההרים, הא ג׳יאנג", t: ["הרפתקה", "טבע ונוף"], why: "לופ של 3–4 ימים על אופנוע עם נהג: מעברי הרים, נהר נו קואה וכפרים. החוויה בצפון שישראלים הכי ממליצים עליה.", cut: "<b>לוותר רק אם:</b> קר לכם מאוד, או שכמה ימים על אופנוע זה לא בשבילכם.", sz: "OOGGOOOOGGGO", n: [["12,1,2", "קר (בערך 5 עד 15 מעלות) וערפל במעברים"], ["6-8", "גשמים, לפעמים מפולות"], ["9-11", "שדות זהובים ופריחת כוסמת"]] },
+    "סאפה": { i: "sa", cap: "מקדש בפסגת הר פאנסיפן, סאפה", t: ["טבע ונוף", "הרפתקה"], why: "טרקים בין טרסות אורז וכפרים של מיעוטים.", cut: "<b>אפשר לוותר:</b> אם כבר עושים את הא ג׳יאנג. בחורף קר ומעורפל.", sz: "BOGGGOOOGGOB", n: [["12,1", "קר מאוד, ערפל כבד מסתיר את הנוף"], ["6-8", "גשמים ושבילים בוציים, הטרסות ירוקות"], ["9", "הטרסות זהובות לפני הקציר"]] },
+    "מאי צ׳או": { i: "", cap: "איור: עמק מאי צ׳או", t: ["רגוע", "טבע ונוף"], why: "עמק כפרי שקט: אופניים בין כפרים ולינה בבית כפרי.", cut: "<b>קל לוותר:</b> החוויה דומה לנין בין.", sz: "OOGGGOOOGGGO", n: [["12,1,2", "קריר ואפור"], ["6-8", "חם וגשום"]] },
+    "נין בין": { i: "nb", cap: "שייט בין צוקי הגיר, נין בין", t: ["טבע ונוף", "רגוע"], why: "צוקי גיר מעל שדות אורז, שייט בטאם קוק, תצפית האנג מואה ואופניים.", cut: "<b>לא כדאי לוותר:</b> מהמקומות היפים בווייטנאם, וקרוב להאנוי.", sz: "OOGGGGOOOGGO", n: [["12,1,2", "אפור וקריר, והשדות לא ירוקים"], ["5,6", "שדות האורז זהובים לפני הקציר"], ["7-9", "חם וגשום"]] },
+    "הואה": { i: "hu", cap: "שער נגו מון של העיר הקיסרית, הואה", t: ["תרבות"], why: "העיר הקיסרית והקברים המלכותיים. בדרך להוי אן עוברים במעבר היי ואן.", cut: "<b>אפשר לוותר:</b> אם היסטוריה ומקדשים פחות מעניינים אתכם.", sz: "OOGGGOOOOBBO", n: [["10,11", "עונת הגשמים והשיטפונות"], ["9,12,1", "הרבה ימים גשומים"], ["6-8", "חם מאוד"]] },
+    "הוי אן": { i: "ha", cap: "העיר העתיקה לאורך הנהר, הוי אן", t: ["תרבות", "אוכל ועיר", "רגוע"], why: "העיר העתיקה עם הפנסים, תופרים, סדנת בישול ואופניים בין שדות האורז.", cut: "<b>לא כדאי לוותר.</b> אם חייבים לקצר, 3 לילות.", sz: "OGGGGOOOOBBO", n: [["10,11", "עונת הגשמים והשיטפונות"], ["9,12,1", "לפעמים גשם, והים גלי"], ["6-8", "חם מאוד"]] },
+    "הו צ׳י מין": { i: "sg", cap: "מקדש עם פנסים אדומים, הו צ׳י מין", t: ["אוכל ועיר", "חיי לילה", "תרבות"], why: "אוכל רחוב, מוזיאון המלחמה, מנהרות קו צ׳י וחיי לילה.", cut: "<b>אפשר לקצר:</b> 2 לילות מספיקים.", sz: "GGGGOOOOOOOG", n: [["5-11", "עונת הגשמים: בדרך כלל מטח קצר אחר הצהריים"], ["3,4", "חם מאוד"]] },
+    "קאן תו": { i: "ct", cap: "סירות על נהר המקונג, קאן תו", t: ["תרבות", "רגוע"], why: "השוק הצף בזריחה ושייט בתעלות המקונג.", cut: "<b>הכי קל לוותר:</b> כשהזמן לחוץ.", sz: "GGGGOOOOOOOG", n: [["5-11", "עונת הגשמים"]] },
+    "פו קווק": { i: "pq", cap: "חוף בפו קווק", t: ["חופים", "רגוע"], why: "חופים, שקיעות בחוף המערבי ושנורקלינג באיים שבדרום.", cut: "<b>אפשר לוותר:</b> אם כבר היו לכם הרבה חופים בטיול.", sz: "GGGGOBBBBBGG", n: [["6-10", "עונת הגשמים, ים סוער בחוף המערבי"], ["5", "תחילת הגשמים"]] },
+    "אל נידו": { i: "en", cap: "האי קדלאו מול אל נידו", t: ["חופים", "טבע ונוף", "הרפתקה"], why: "לגונות וצוקים: שייטי איים, חופים וקיאקים.", cut: "<b>לא כדאי לוותר.</b>", sz: "GGGGGOBBBBOG", n: [["7-10", "עונת הטייפונים והגשמים: שייטים מתבטלים"], ["6,11", "חלק מהימים גשומים"]] },
+    "קורון": { i: "co", cap: "לגונה בין צוקי גיר, קורון", t: ["חופים", "טבע ונוף", "הרפתקה"], why: "אגמים ולגונות בין צוקי גיר, אוניות טבועות לצלילה, ושייטי איים.", cut: "<b>אפשר לוותר</b> אם כבר עושים את אל נידו, אבל הנוף שונה.", sz: "GGGGGOBBBBOG", n: [["7-10", "עונת הטייפונים והגשמים: שייטים מתבטלים"], ["6,11", "חלק מהימים גשומים"]] },
+    "בורקאי": { i: "bo", cap: "חוף בבורקאי", t: ["חופים", "חיי לילה", "רגוע"], why: "חוף לבן וארוך, שקיעות, ספורט ימי וחיי לילה.", cut: "<b>אפשר לוותר:</b> אם אתם מחפשים טבע פראי. זה חוף מפותח ותיירותי.", sz: "GGGGGOOOOOOG", n: [["6-10", "רוחות וגשם, לפעמים טייפונים"], ["11", "חלק מהימים גשומים"]] },
+    "קנדי": { i: "ka", cap: "אגם קנדי", t: ["תרבות", "טבע ונוף"], why: "מקדש השן, האגם, הגן הבוטני, ונקודת יציאה לרכבת הנוף.", cut: "<b>אפשר לקצר:</b> לילה או שניים מספיקים.", sz: "GGGGOOOOOOOO", n: [["10-12", "גשמים בין המונסונים"]] },
+    "אלה": { i: "el", cap: "גשר תשע הקשתות, אלה", t: ["טבע ונוף", "הרפתקה", "רגוע"], why: "מטעי תה ירוקים, גשר תשע הקשתות, ותצפיות מאדמס פיק הקטן ומאלה רוק.", cut: "<b>לא כדאי לוותר.</b>", sz: "GGGGOOGGOOOO", n: [["10-12", "גשמים וערפל"], ["5,6", "לפעמים גשם"]] },
+    "מיריסה / גאל": { i: "mi", cap: "גבעת הקוקוס, מיריסה", t: ["חופים", "רגוע", "תרבות"], why: "חופים, יציאה לצפייה בלווייתנים (נובמבר עד אפריל), והמבצר ההולנדי בגאל.", cut: "<b>לוותר בעונת המונסון</b> (מאי עד ספטמבר). אז עדיף לעבור לחוף המזרחי.", sz: "GGGGBBBBBOOG", n: [["5-9", "מונסון דרום־מערבי: ים סוער וגשם"], ["10,11", "גשמים בין המונסונים"]] },
+    "קולומבו": { i: "cb", cap: "המסגד האדום, קולומבו", t: ["אוכל ועיר", "תרבות"], why: "עיר הבירה: שוק פטה, המסגד האדום והטיילת. בדרך כלל לילה אחד לפני הטיסה.", cut: "<b>אפשר לוותר:</b> ולישון ליד שדה התעופה בנגומבו.", sz: "GGGGOOOOOOOG", n: [["5-9", "מונסון: גשם"], ["10,11", "גשמים"]] },
+    "סיאם ריפ": { i: "sr", cap: "אנגקור וואט בזריחה, סיאם ריפ", t: ["תרבות", "אוכל ועיר", "חיי לילה"], why: "מקדשי אנגקור, פאב סטריט, וכפרים צפים באגם טונלה סאפ.", cut: "<b>לא מוותרים:</b> בשביל אנגקור באים.", sz: "GGOOOOOOOOGG", n: [["3-5", "חם מאוד"], ["6-10", "עונת הגשמים: ירוק ופחות תיירים"]] },
+    "פנום פן": { i: "pp", cap: "הארמון המלכותי, פנום פן", t: ["תרבות", "אוכל ועיר"], why: "הארמון המלכותי, טואול סלנג ושדות ההרג, ושווקים.", cut: "<b>אפשר לקצר:</b> לילה או שניים מספיקים.", sz: "GGOOOOOOOOGG", n: [["3-5", "חם מאוד"], ["6-10", "עונת הגשמים"]] },
+    "קמפוט / קו רונג": { i: "kp", cap: "חוף בקו רונג", t: ["חופים", "רגוע", "טבע ונוף"], why: "קמפוט: נהר, חוות פלפל ורכיבה לבוקור. קו רונג: חופים לבנים ומים צלולים.", cut: "<b>אפשר לוותר בעונת הגשמים</b> (מאי עד אוקטובר): הים סוער.", sz: "GGGGOBBBBBGG", n: [["6-10", "עונת הגשמים: ים סוער ומעבורות מתבטלות"], ["5", "תחילת הגשמים"]] },
+  };
+  const STY = ["חופים", "טבע ונוף", "הרפתקה", "אוכל ועיר", "תרבות", "רגוע", "חיי לילה"];
+  const MON = ["ינואר", "פברואר", "מרץ", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"];
+  // Tet (Vietnamese new year) public holiday: travel is packed and many places close
+  const TET = [["2027-02-04", "2027-02-10"], ["2028-01-24", "2028-01-30"]];
+  const inMonths = (spec, m) => spec.split(",").some(p => { const [a, b] = p.split("-").map(Number); return b ? (a <= b ? m >= a && m <= b : m >= a || m <= b) : m === a; });
+  const season = (n, m) => { const x = M[n]; if (!x) return { s: "O", note: "" }; const s = x.sz[m - 1]; const nt = (x.n.find(([sp]) => inMonths(sp, m)) || [])[1] || ""; return { s, note: nt }; };
+  const SL = { G: "✅ עונה טובה", O: "⚠️ בסדר, עם הסתייגות", B: "❌ לא העונה" };
+  const ILL = '<svg class="rb-ph" viewBox="0 0 320 180" role="img" aria-label="איור של עמק עם שדות ובית על כלונסאות"><rect width="320" height="180" fill="#f3e3d3"/><path d="M0 95 L60 45 L110 85 L170 30 L240 90 L290 55 L320 75 V180 H0Z" fill="#b98a6a"/><path d="M0 125 Q160 100 320 125 V180 H0Z" fill="#9cb86f"/><path d="M0 150 Q160 128 320 150 V180H0Z" fill="#7f9f52"/><g fill="#7a2a10"><rect x="200" y="104" width="54" height="18"/><path d="M194 106 L227 86 L260 106Z"/><rect x="204" y="122" width="4" height="14"/><rect x="246" y="122" width="4" height="14"/></g></svg>';
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { return null; } };
+  const save = o => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
+  const NIGHTS = {
+    "בנגקוק": [2, 4], "קו פנגן": [3, 6], "קו טאו": [3, 6], "צ׳יאנג מאי": [3, 5], "פאי": [2, 5],
+    "לואנג פרבאנג": [3, 5], "ואנג ויינג": [2, 4], "נונג קיאו": [2, 4], "ויינטיאן": [1, 2],
+    "האנוי": [2, 4], "נין בין": [2, 4], "מאי צ׳או": [1, 3], "סאפה": [2, 4], "הא ג׳יאנג": [3, 5], "הואה": [1, 3], "הוי אן": [3, 6], "הו צ׳י מין": [2, 4], "קאן תו": [1, 3], "פו קווק": [3, 7],
+    "אל נידו": [3, 6], "קורון": [3, 5], "בורקאי": [3, 6],
+    "קנדי": [1, 3], "אלה": [2, 4], "מיריסה / גאל": [3, 6], "קולומבו": [1, 1],
+    "סיאם ריפ": [2, 4], "פנום פן": [1, 3], "קמפוט / קו רונג": [4, 7],
+  };
+  const readSite = () => document.querySelectorAll(".gd-dest").forEach(d => {
+    const n = d.querySelector("h3")?.textContent, t = d.querySelector(".gd-nights")?.textContent || "";
+    const m = t.match(/(\d+)\s*עד\s*(\d+)/); if (n && m && NIGHTS[n]) NIGHTS[n] = [+m[1], +m[2]];
+  });
+  const pd = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
+  const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const fd = d => d.getDate() + "." + (d.getMonth() + 1);
+  // English names for the Booking.com search (Hebrew names find little there)
+  const EN = { "בנגקוק": "Bangkok", "קו פנגן": "Koh Phangan", "קו טאו": "Koh Tao", "צ׳יאנג מאי": "Chiang Mai", "פאי": "Pai",
+    "לואנג פרבאנג": "Luang Prabang", "ואנג ויינג": "Vang Vieng", "נונג קיאו": "Nong Khiaw", "ויינטיאן": "Vientiane",
+    "האנוי": "Hanoi Old Quarter", "נין בין": "Tam Coc, Ninh Binh", "מאי צ׳או": "Mai Chau", "סאפה": "Sapa", "הא ג׳יאנג": "Ha Giang", "הואה": "Hue", "הוי אן": "Hoi An", "הו צ׳י מין": "District 1, Ho Chi Minh City", "קאן תו": "Can Tho", "פו קווק": "Phu Quoc",
+    "אל נידו": "El Nido", "קורון": "Coron", "בורקאי": "Boracay", "קנדי": "Kandy", "אלה": "Ella", "מיריסה / גאל": "Mirissa", "קולומבו": "Colombo",
+    "סיאם ריפ": "Siem Reap", "פנום פן": "Phnom Penh", "קמפוט / קו רונג": "Kampot" };
+  // on a full travel day you arrive that evening and sleep at the new place, so the bed starts on the travel day
+  const bIn = o => o.legFull && o.legDay ? o.legDay : o.in;
+  const bkUrl = o => "https://www.booking.com/searchresults.he.html?ss=" + encodeURIComponent(EN[o.n] || o.n) + "&checkin=" + iso(bIn(o)) + "&checkout=" + iso(o.out) + "&group_adults=2&no_rooms=1&group_children=0";
+  // the route in a link: only a plain #name passes through the artifact's address, so the choices are packed into letters, digits and hyphens
+  const SITE = "https://claude.ai/artifact/Fr6jGMT7bLCiN6AcJKjBbo";
+  const CK = Object.keys(C), DL = CK.flatMap(c => C[c].stops.map(x => x[0])), PV = { love: "l", ok: "o", skip: "s" }, VP = { l: "love", o: "ok", s: "skip" };
+  const enc = st => {
+    const p = DL.map(n => PV[st.v[n]] || "0").join("").replace(/0+$/, "") || "n";
+    const r = st.c.map(c => c in st.rev ? (st.rev[c] ? "1" : "0") : "x").join("") || "n";
+    return ["r1", st.c.map(c => CK.indexOf(c).toString(36)).join("") || "n", st.d, st.s.replace(/-/g, ""), p, r, st.y.map(y => STY.indexOf(y).toString(36)).join("") || "n"].join("-");
+  };
+  const dec = h => {
+    const m = /^#?r1-([0-9a-z]+)-(\d{1,3})-(\d{8})-([los0n]+)-([01xn]+)-([0-9a-zn]+)$/.exec(h || ""); if (!m) return null;
+    const c = m[1] === "n" ? [] : [...m[1]].map(x => CK[parseInt(x, 36)]).filter(Boolean), s = m[3].slice(0, 4) + "-" + m[3].slice(4, 6) + "-" + m[3].slice(6);
+    if (!c.length || !pd(s)) return null;
+    const v = {}; if (m[4] !== "n") [...m[4]].forEach((x, i) => { if (VP[x] && DL[i]) v[DL[i]] = VP[x]; });
+    const rev = {}; if (m[5] !== "n") [...m[5]].forEach((x, i) => { if (c[i] && x !== "x") rev[c[i]] = x === "1"; });
+    const y = m[6] === "n" ? [] : [...m[6]].map(x => STY[parseInt(x, 36)]).filter(Boolean);
+    return { c: [...new Set(c)], d: +m[2], s, v, y, rev };
+  };
+  const add = (d, k) => { const x = new Date(d); x.setDate(x.getDate() + k); return x; };
+  const defStart = () => { const t = new Date(); return iso(add(new Date(t.getFullYear(), t.getMonth(), t.getDate()), 14)); };
+
+  // route order: Vietnam goes south to north when starting Nov-Feb (south is dry then, the north gets warmer later); the user can flip any country
+  const autoRev = (c, m) => c === "וייטנאם" && [11, 12, 1, 2].includes(m);
+  const stopsOf = (c, st, m) => { const s = C[c].stops.slice(); const r = st.rev && c in st.rev ? st.rev[c] : autoRev(c, m); return r ? s.reverse() : s; };
+  const pickOf = (st, n, m) => st.v && st.v[n] ? st.v[n] : (season(n, m).s === "B" ? "skip" : "ok");
+
+  function plan(st) {
+    readSite();
+    const S = pd(st.s) || pd(defStart()), m0 = S.getMonth() + 1, days = st.d;
+    const all = [];
+    st.c.forEach((c, ci) => stopsOf(c, st, m0).forEach(([n, pr, fb], i) => {
+      const [lo, hi] = NIGHTS[n] || fb || [2, 4], v = pickOf(st, n, m0);
+      all.push({ n, c, ci, i, pr, lo, hi, mid: Math.round((lo + hi) / 2), v });
+    }));
+    const legsOf = sel => {
+      const out = [];
+      for (let k = 1; k < sel.length; k++) { const a = sel[k - 1], b = sel[k]; out.push(a.c === b.c ? leg(a.n, b.n) : ["טיסה בין המדינות, חצי יום עד יום", 1]); }
+      const last = sel[sel.length - 1], e = last && C[last.c].end;
+      if (e && e.from.includes(last.n)) out.push([e.t, e.d, 1]);
+      return out;
+    };
+    const travelOf = sel => Math.ceil(legsOf(sel).reduce((x, l) => x + l[1], 0));
+    let sel = all.filter(o => o.v !== "skip");
+    sel.forEach(o => { o.nights = o.v === "love" ? o.mid : o.lo; });
+    const cost = () => sel.reduce((x, o) => x + o.nights, 0) + travelOf(sel);
+    const dropped = [];
+    // too long: drop the least important "yes" stops, then shorten the hearts, then drop hearts
+    const dropOne = grp => { const g = sel.filter(o => o.v === grp).sort((a, b) => b.pr - a.pr); if (!g.length || sel.length <= 1) return false; sel = sel.filter(o => o !== g[0]); dropped.push(g[0]); return true; };
+    while (cost() > days && dropOne("ok"));
+    for (const o of sel.filter(o => o.v === "love").sort((a, b) => b.pr - a.pr)) { while (cost() > days && o.nights > o.lo) o.nights--; }
+    while (cost() > days && dropOne("love"));
+    // time left: hearts first up to the top of their range, then the rest up to the middle, then to the top
+    let left = days - cost();
+    const grow = (grp, cap) => { let moved = true; while (left > 0 && moved) { moved = false; for (const o of sel.filter(o => o.v === grp).sort((a, b) => a.pr - b.pr)) if (left > 0 && o.nights < o[cap]) { o.nights++; left--; moved = true; } } };
+    grow("love", "hi"); grow("ok", "mid"); grow("ok", "hi");
+    // dates
+    const legs = legsOf(sel); let cur = new Date(S);
+    sel.forEach((o, k) => {
+      if (k > 0) { const l = legs[k - 1]; o.legT = l[0]; o.legFull = l[1] >= 1; if (o.legFull) { o.legDay = new Date(cur); cur = add(cur, 1); } }
+      o.in = new Date(cur); o.out = add(cur, o.nights); cur = o.out;
+      o.mon = o.in.getMonth() + 1;
+    });
+    const tail = legs[sel.length - 1] && legs[sel.length - 1][2] ? legs[sel.length - 1] : null;
+    if (tail && tail[1] >= 1) cur = add(cur, 1);
+    return { S, sel, dropped, left: Math.max(0, left), over: Math.max(0, -left), tail, end: cur, skipped: all.filter(o => o.v === "skip"), all };
+  }
+
+  function go(c, n) {
+    const tab = [...document.querySelectorAll(".gd-tab")].find(t => t.textContent.trim() === c);
+    if (tab && !tab.classList.contains("is-on")) tab.click();
+    let tries = 0;
+    const step = () => {
+      const d = [...document.querySelectorAll(".gd-dest")].find(x => x.offsetParent && x.querySelector("h3")?.textContent === n);
+      if (!d) { if (++tries < 20) setTimeout(step, 100); return; }
+      if (!d.classList.contains("open")) { d.querySelector("h3").click(); if (++tries < 20) { setTimeout(step, 150); return; } }
+      const sc = () => d.scrollIntoView({ block: "start" });
+      sc(); setTimeout(sc, 400);
+      d.classList.add("pl-flash"); setTimeout(() => d.classList.remove("pl-flash"), 1800);
+    };
+    setTimeout(step, 150);
+  }
+
+  function render(box) {
+    let old = load() || {}, shared = false;
+    // a shared route opens once: after that (a reload with the same link) the visitor's own changes to it are kept
+    const hc = location.hash.replace(/^#/, ""), sh = dec(hc);
+    let seen = ""; try { seen = localStorage.getItem(KEY + "From") || ""; } catch (e) {}
+    if (sh && seen !== hc) { try { const cur = localStorage.getItem(KEY); if (cur && !seen) localStorage.setItem(KEY + "Prev", cur); localStorage.setItem(KEY + "From", hc); } catch (e) {} old = sh; }
+    // the banner stays while the address holds someone else's route (not one this visitor shared)
+    let own = ""; try { own = localStorage.getItem(KEY + "Own") || ""; } catch (e) {}
+    if (sh && own !== hc) shared = true;
+    const st = { c: Array.isArray(old.c) && old.c.length ? old.c.filter(c => C[c]) : ["תאילנד"], d: +old.d || 21, s: pd(old.s) ? old.s : defStart(), v: old.v || {}, y: old.y || [], rev: old.rev || {} };
+    const keep = () => save(st);
+    box.innerHTML = `<h2>בונים מסלול</h2>
+<p class="lead">בוחרים מדינות, תאריך וכמה ימים. לכל יעד רואים תמונה, איך מזג האוויר בחודש שלכם, ועל מה אפשר לוותר. מסמנים ❤️ חובה, 👍 כן או ✖️ מוותרים, והמסלול והתאריכים מסתדרים לבד.</p>
+<div class="pl-form">
+ <fieldset class="pl-cs"><legend>מדינות <small>(לפי סדר הבחירה)</small></legend>${Object.keys(C).map(c => `<label><input type="checkbox" value="${esc(c)}"${st.c.includes(c) ? " checked" : ""}><span>${esc(c)}</span></label>`).join("")}</fieldset>
+ <div class="pl-row"><label class="pl-days">יוצאים ב־<input type="date" class="rb-start" value="${esc(st.s)}"></label><label class="pl-days">כמה ימים<input type="number" class="rb-days" inputmode="numeric" min="3" max="120" value="${st.d}"></label></div>
+ <fieldset class="pl-cs rb-sty"><legend>מה הסגנון שלכם? <small>(היעדים שמתאימים יסומנו)</small></legend>${STY.map(s => `<label><input type="checkbox" value="${esc(s)}"${st.y.includes(s) ? " checked" : ""}><span>${esc(s)}</span></label>`).join("")}</fieldset>
+</div>
+${shared ? `<div class="rb-shared"><p>פתחתם מסלול ששיתפו איתכם. אפשר לשנות אותו כאן כמו כל מסלול.</p>${(() => { try { return localStorage.getItem(KEY + "Prev") ? `<button type="button" class="rb-back">חזרה למסלול שלי</button>` : ""; } catch (e) { return ""; } })()}</div>` : ""}
+<div class="rb-cards"></div>
+<div class="pl-out" aria-live="polite"></div>`;
+    const cards = box.querySelector(".rb-cards"), out = box.querySelector(".pl-out");
+    let shown = "", last = null, armed = 0;
+    const card = (o, c) => {
+      const x = M[o.n] || {}, img = x.i ? `<img src="img/rb/${x.i}.jpg" alt="${esc(x.cap)}" loading="lazy" decoding="async">` : ILL;
+      return `<article class="rb-card" data-n="${esc(o.n)}"><figure>${img}<figcaption>${esc(x.cap || o.n)}</figcaption><span class="rb-fit">מתאים לסגנון שלכם</span></figure>
+<div class="rb-b"><h4>${esc(o.n)}</h4><div class="rb-tags">${(x.t || []).map(t => `<span>${esc(t)}</span>`).join("")}</div>
+<p class="rb-sz"></p><p>${esc(x.why || "")}</p><p class="rb-cut">${x.cut || ""}</p>${x.i ? "" : `<p class="rb-small">לא מצאנו תמונה אמינה, לכן איור.</p>`}
+<div class="rb-pick" role="group" aria-label="בחירה עבור ${esc(o.n)}"><button type="button" data-v="love">❤️ חובה</button><button type="button" data-v="ok">👍 כן</button><button type="button" data-v="skip">✖️ מוותרים</button></div>
+<button type="button" class="rb-more pl-go" data-c="${esc(c)}" data-n="${esc(o.n)}">כל המידע על ${esc(o.n)} ←</button></div></article>`;
+    };
+    const draw = () => {
+      st.d = Math.max(3, Math.min(120, parseInt(box.querySelector(".rb-days").value, 10) || 0));
+      const sv = box.querySelector(".rb-start").value; if (pd(sv)) st.s = sv;
+      keep();
+      if (!st.c.length) { cards.innerHTML = ""; shown = ""; out.innerHTML = `<p class="pl-note">בחרו לפחות מדינה אחת.</p>`; return; }
+      const r = plan(st), m0 = r.S.getMonth() + 1; last = r;
+      // cards: rebuild only when the countries or their direction change, so a tap keeps its place
+      const sig = st.c.map(c => c + (stopsOf(c, st, m0)[0] || [""])[0]).join("|");
+      if (sig !== shown) {
+        shown = sig;
+        cards.innerHTML = st.c.map(c => { const s = stopsOf(c, st, m0); return `<div class="rb-ch"><h3>${esc(c)}</h3>${s.length > 1 ? `<button type="button" class="rb-rev" data-c="${esc(c)}">↕ להפוך את הכיוון</button>` : ""}</div><div class="rb-grid">${s.map(([n]) => card({ n }, c)).join("")}</div>`; }).join("");
+      }
+      const at = {}; r.sel.forEach(o => at[o.n] = o);
+      cards.querySelectorAll(".rb-card").forEach(el => {
+        const n = el.dataset.n, o = at[n], v = pickOf(st, n, m0), m = o ? o.mon : m0, se = season(n, m);
+        el.classList.toggle("is-skip", v === "skip");
+        el.classList.toggle("is-fit", st.y.length > 0 && (M[n]?.t || []).some(t => st.y.includes(t)));
+        el.querySelectorAll(".rb-pick button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === v)));
+        const p = el.querySelector(".rb-sz"); p.className = "rb-sz s-" + se.s;
+        p.textContent = `ב${MON[m - 1]}: ${SL[se.s]}${se.note ? " · " + se.note : ""}`;
+      });
+      // the route
+      const num = (k, one, many) => k === 1 ? one : k + " " + many;
+      let h = "";
+      if (!r.sel.length) { out.innerHTML = `<p class="pl-note">סימנתם שמוותרים על הכל. בחרו לפחות יעד אחד.</p>`; return; }
+      const nights = r.sel.reduce((x, o) => x + o.nights, 0), travel = r.sel.filter(o => o.legFull).length + (r.tail && r.tail[1] >= 1 ? 1 : 0);
+      h += `<h3 class="rb-h">המסלול שלכם</h3><p class="pl-sum"><b>${num(r.sel.length, "יעד אחד", "יעדים")}</b> · ${num(nights, "לילה אחד", "לילות")}${travel ? ` · ${num(travel, "יום מעבר אחד", "ימי מעבר")}` : ""} · ${fd(r.S)} עד ${fd(r.end)}</p>`;
+      const warn = [];
+      if (r.left > 0) warn.push(r.left === 1 ? "נשאר יום אחד פנוי: אפשר לסמן ❤️ על מקום שרוצים להאריך בו, או להוסיף יעד." : `נשארו ${r.left} ימים פנויים: אפשר לסמן ❤️ על מקומות שרוצים להאריך בהם, או להוסיף יעד או מדינה.`);
+      if (r.dropped.length) warn.push(`לא נכנסו בזמן הזה: ${r.dropped.map(o => esc(o.n)).join(", ")}. אפשר להוסיף ימים, או לוותר על יעד אחר.`);
+      if (r.over > 0) warn.push(`גם ככה חסרים ${num(r.over, "יום אחד", "ימים")}. כדאי להוסיף ימים או לוותר על יעד.`);
+      const bad = r.sel.filter(o => season(o.n, o.mon).s === "B");
+      if (bad.length) warn.push(`לא העונה: ${bad.map(o => `${esc(o.n)} ב${MON[o.mon - 1]} (${esc(season(o.n, o.mon).note)})`).join("; ")}.`);
+      const tet = r.sel.filter(o => o.c === "וייטנאם" && TET.some(([a, b]) => o.in <= pd(b) && o.out >= pd(a)));
+      if (tet.length) warn.push(`טט, השנה החדשה הווייטנאמית, נופלת בזמן ${tet.map(o => esc(o.n)).join(", ")}: התחבורה מלאה והרבה מקומות סגורים. כדאי לשבת במקום אחד ולהזמין מראש.`);
+      if (warn.length) h += `<div class="rb-warn">${warn.map(w => `<p>${w}</p>`).join("")}</div>`;
+      h += `<p class="pl-start">✈️ ${esc(C[r.sel[0].c].start(r.sel[0].n))}</p><ol class="pl-list">`;
+      const txt = []; let costH = "";
+      r.sel.forEach((o, k) => {
+        if (k > 0) {
+          h += `<li class="pl-leg"><span>${o.legFull ? "🚌" : "🚐"}</span>${esc(o.legT)} <small>(${o.legFull ? "יום מעבר, " + fd(o.legDay) : "חצי יום"})</small></li>`;
+          if (o.c !== r.sel[k - 1].c) h += `<li class="pl-start">✈️ ${esc(C[o.c].start(o.n))}</li>`;
+        }
+        const se = season(o.n, o.mon);
+        h += `<li class="pl-stop"><div><b>${esc(o.n)}${o.v === "love" ? " ❤️" : ""}</b><small>${esc(o.c)} · ${num(o.nights, "לילה אחד", "לילות")} · ${fd(o.in)} עד ${fd(o.out)} · ${se.s === "G" ? "עונה טובה" : se.s === "B" ? "לא העונה" : "עונה בסדר"}</small></div><span class="rb-sa"><a class="rb-bk" href="${esc(bkUrl(o))}" target="_blank" rel="noopener noreferrer">לינות פנויות ב־Booking ↗</a><button type="button" class="pl-go" data-c="${esc(o.c)}" data-n="${esc(o.n)}">לפרק ←</button></span></li>`;
+        txt.push(`${fd(o.in)} עד ${fd(o.out)}: ${o.n} (${num(o.nights, "לילה אחד", "לילות")})${o.v === "love" ? " ❤️" : ""}`);
+      });
+      if (r.tail) h += `<li class="pl-leg"><span>✈️</span>${esc(r.tail[0])} <small>(${r.tail[1] >= 1 ? "יום מעבר" : "חצי יום"})</small></li>`;
+      { // lodging cost estimate from the site's lodgings (approximate prices)
+        const LG = window.__LODGE || {}, pn = p => { const m = String(p || "").replace(/,/g, "").match(/\d+/); return m ? +m[0] : null; };
+        let lo = 0, mid = 0, miss = [];
+        for (const o of r.sel) { const nn = Math.max(1, Math.round((o.out - bIn(o)) / 864e5)); const ps = (LG[o.n] || []).map(l => pn(l.p)).filter(x => x).sort((a, b) => a - b);
+          if (!ps.length) { miss.push(o.n); continue; } lo += ps[0] * nn; mid += ps[Math.floor((ps.length - 1) / 2)] * nn; }
+        if (lo) { const rd = x => Math.round(x / 50) * 50; costH = `<p class="rb-cost">🛏️ <b>לינה לכל המסלול: כ־${rd(lo).toLocaleString("he-IL")}–${rd(mid).toLocaleString("he-IL")} ₪ לזוג</b><small>מהלינה הכי זולה באתר בכל יעד, עד לינה במחיר האמצעי. מחירים משוערים, בלי טיסות, אוכל ותחבורה${miss.length ? `. אין מחירים ל: ${miss.map(esc).join(", ")}` : ""}.</small></p>`; }
+      }
+      h += `</ol>${costH}<div class="rb-act"><button type="button" class="rb-copy">העתקת המסלול</button><button type="button" class="rb-share">קישור לשיתוף</button><button type="button" class="rb-dates">📅 להעביר את התאריכים ליעדים</button><button type="button" class="rb-draft">שמירה כטיוטות בהזמנות שלי</button><button type="button" class="rb-reset">איפוס הבחירות</button><span class="rb-ok" aria-live="polite"></span></div>`;
+      h += `<p class="pl-note">הקישורים ל־Booking פותחים חיפוש בתאריכים של כל יעד, לשני אנשים. אחרי יום מעבר מגיעים בערב, לכן הלינה מתחילה כבר ביום המעבר. מי שנוסע ברכבת או באוטובוס לילה מזיז את הצ׳ק־אין ביום. ״שמירה כטיוטות״ מוסיפה לכל יעד כרטיס ״עוד לא הוזמן״ בהזמנות ובציר הזמן. כשמזמינים, עורכים את הכרטיס ומוסיפים את הפרטים. הזמנות שכבר יש לא משתנות.</p><p class="pl-note">הערכה בלבד. מספר הלילות לפי ההמלצה של כל יעד באתר, ומזג האוויר לפי ממוצעים ולא תחזית. זמני הנסיעה הם מה שמקובל. בודקים לוחות זמנים ומחירים לפני שמזמינים (למשל ב־12Go), ומשאירים מקום לעיכובים. לא כולל ימי הטיסה מישראל.</p>`;
+      out.innerHTML = h;
+      st.txt = `המסלול שלי (${fd(r.S)} עד ${fd(r.end)}):\n` + txt.join("\n") + (r.skipped.length ? `\nמוותרים על: ${r.skipped.map(o => o.n).join(", ")}` : "");
+    };
+    box.addEventListener("change", e => {
+      const t = e.target;
+      if (t.matches(".pl-cs:not(.rb-sty) input")) { const i = st.c.indexOf(t.value); if (t.checked && i < 0) st.c.push(t.value); if (!t.checked && i >= 0) st.c.splice(i, 1); }
+      if (t.matches(".rb-sty input")) st.y = [...box.querySelectorAll(".rb-sty input:checked")].map(x => x.value);
+      if (t.matches(".rb-start")) shown = "";
+      draw();
+    });
+    box.addEventListener("input", e => { if (e.target.matches(".rb-days")) draw(); });
+    box.addEventListener("click", async e => {
+      const pk = e.target.closest(".rb-pick button");
+      if (pk) { st.v[pk.closest(".rb-card").dataset.n] = pk.dataset.v; draw(); return; }
+      const rv = e.target.closest(".rb-rev");
+      if (rv) { const c = rv.dataset.c, m0 = (pd(st.s) || new Date()).getMonth() + 1; st.rev[c] = !(c in st.rev ? st.rev[c] : autoRev(c, m0)); shown = ""; draw(); return; }
+      const g = e.target.closest(".pl-go"); if (g) { go(g.dataset.c, g.dataset.n); return; }
+      if (e.target.closest(".rb-reset")) { st.v = {}; st.rev = {}; st.y = []; box.querySelectorAll(".rb-sty input").forEach(x => x.checked = false); shown = ""; draw(); return; }
+      if (e.target.closest(".rb-back")) { try { const p = localStorage.getItem(KEY + "Prev"); if (p) { localStorage.setItem(KEY, p); localStorage.removeItem(KEY + "Prev"); } localStorage.removeItem(KEY + "From"); } catch (er) {} if (location.hash) history.replaceState(null, "", location.pathname + location.search); render(box); return; }
+      if (e.target.closest(".rb-share")) { const ok = box.querySelector(".rb-ok"), code = enc(st); try { localStorage.setItem(KEY + "From", code); localStorage.setItem(KEY + "Own", code); history.replaceState(null, "", "#" + code); } catch (er) {} const url = (window.top === window.self && /^https?:/.test(location.protocol) ? location.href.split("#")[0] : SITE) + "#" + code;
+        try { await navigator.clipboard.writeText(url); ok.textContent = "הקישור הועתק. מי שיפתח אותו יראה את המסלול הזה."; } catch (er) { ok.textContent = "לא הצלחנו להעתיק. זה הקישור: " + url; } return; }
+      if (e.target.closest(".rb-draft")) { const ok = box.querySelector(".rb-ok"), b = e.target.closest(".rb-draft");
+        if (!last || !last.sel.length) return;
+        if (armed < Date.now() - 6000) { armed = Date.now(); b.textContent = "לאשר? לחצו שוב"; ok.textContent = `יתווספו עד ${last.sel.length} כרטיסי ״עוד לא הוזמן״. יעד שכבר יש בו לינה בתאריכים האלה יידלג.`; return; }
+        armed = 0; let all = []; try { all = JSON.parse(localStorage.getItem("gdMyBook")) || []; } catch (er) { all = []; }
+        const live = all.filter(x => !x.del && x.type === "לינה"), now = Date.now(); let n = 0, skip = 0;
+        last.sel.forEach((o, i) => { const from = iso(bIn(o)), to = iso(o.out), nn = Math.round((o.out - bIn(o)) / 864e5); if (to <= from) return;
+          if (live.some(x => (x.dest || "").trim() === o.n && x.from && x.to && x.from < to && x.to > from)) { skip++; return; }
+          const title = "טיוטה: לינה ב" + o.n, note = "נוצר מ״בונים מסלול״ ועוד לא הוזמן. כשמזמינים, עורכים את הכרטיס ומוסיפים את פרטי ההזמנה. חיפוש לינה בתאריכים: " + bkUrl(o), k = "u" + now.toString(36) + i;
+          all.push({ k, user: true, draft: true, u: now, type: "לינה", dest: o.n, country: o.c, from, to, title, plat: "", link: "", sub: ["עוד לא הוזמן", nn === 1 ? "לילה אחד" : nn + " לילות", o.n, o.c].join(" · "), rows: [], note, docs: [], f: { type: "לינה", dest: o.n, country: o.c, from, to, title, note } }); n++; });
+        if (!n) { b.textContent = "שמירה כטיוטות בהזמנות שלי"; ok.textContent = skip ? "לכל היעדים כבר יש לינה בתאריכים האלה. לא הוספנו כלום." : "אין מה להוסיף."; return; }
+        try { localStorage.setItem("gdMyBook", JSON.stringify(all)); } catch (er) { ok.textContent = "לא הצלחנו לשמור. ייתכן שהזיכרון בדפדפן מלא."; return; }
+        ok.textContent = "שומרים…";
+        try { await (window.__trip && window.__trip.pushNow ? window.__trip.pushNow("gdMyBook") : null); } catch (er) {}
+        try { sessionStorage.setItem("myBkDone", `נוספו ${n === 1 ? "כרטיס טיוטה אחד" : n + " כרטיסי טיוטה"} מהמסלול ✓${skip ? ` (${skip} יעדים כבר הוזמנו)` : ""}`); } catch (er) {}
+        location.reload(); return; }
+      if (e.target.closest(".rb-dates")) { const ok = box.querySelector(".rb-ok"); if (!last || !last.sel.length || !window.__hm2 || !window.__hm2.setDates) return;
+        const o2 = {}; for (const o of last.sel) { const a = bIn(o), nn = Math.round((o.out - a) / 864e5); if (nn > 0) o2[o.n] = { in: iso(a), n: nn }; }
+        window.__hm2.setDates(o2); ok.textContent = `התאריכים הועברו ל־${Object.keys(o2).length} יעדים ✓ בכל יעד, ב״📅 מתי אנחנו כאן״, הקישורים ללינות כבר נפתחים בתאריכים האלה.`; return; }
+      if (e.target.closest(".rb-copy")) { const ok = box.querySelector(".rb-ok"); try { await navigator.clipboard.writeText(st.txt || ""); ok.textContent = "הועתק"; } catch (er) { ok.textContent = "לא הצלחנו להעתיק. אפשר לצלם מסך."; } }
+    });
+    draw();
+  }
+
+  const css = document.createElement("style");
+  css.textContent = `.rb-cost{margin:12px 0;padding:10px 12px;border-radius:12px;background:#fff7ec;border:1px solid #ecd9c2;display:flex;flex-direction:column;gap:3px}.rb-cost small{color:#5f544b;font-size:13px}
+
+#plan{max-width:1100px;margin:0 auto;padding:28px 16px 8px}
+#plan h2{margin:0 0 6px}
+#plan .lead{margin:0 0 14px;max-width:70ch}
+.pl-form{display:grid;gap:14px;background:#fffdf8;border:1px solid #ecd9c2;border-radius:16px;padding:14px}
+.pl-form fieldset{border:0;margin:0;padding:0;min-width:0}
+.pl-form legend{font-weight:700;color:#7a2a10;margin-bottom:6px;padding:0}
+.pl-form legend small{font-weight:400;color:#8a6a55}
+.pl-cs{display:flex;flex-wrap:wrap;gap:8px}
+.pl-cs legend{width:100%}
+.pl-cs label{position:relative}
+.pl-cs input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.pl-cs span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #e2c6a8;border-radius:999px;background:#fff;color:#5a3a26;font-size:15px}
+.pl-cs input:checked+span{background:#a5431a;border-color:#a5431a;color:#fff}
+.rb-sty input:checked+span{background:#f4c95d;border-color:#e0a92b;color:#3a2618}
+.pl-cs input:focus-visible+span{outline:2px solid #a5431a;outline-offset:2px}
+.pl-row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end}
+.pl-days{display:grid;gap:6px;font-weight:700;color:#7a2a10}
+.pl-days input{font:inherit;font-size:16px;min-width:0;width:170px;min-height:44px;padding:0 12px;border:1px solid #e2c6a8;border-radius:12px;background:#fff;color:#3a2618}
+.pl-days .rb-days{width:110px}
+.rb-ch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:22px 0 10px}
+.rb-ch h3{margin:0;color:#7a2a10}
+.rb-rev{min-height:40px;padding:0 12px;border:1px solid #e2c6a8;border-radius:10px;background:#fff;color:#7a2a10;font:inherit;font-size:14px;cursor:pointer}
+.rb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.rb-card{background:#fff;border:1px solid #ecd9c2;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.rb-card.is-skip{opacity:.55}
+.rb-card.is-fit{box-shadow:0 0 0 3px #f4c95d}
+.rb-card figure{position:relative;margin:0}
+.rb-card img,.rb-ph{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#f3e3d3}
+.rb-card figcaption{position:absolute;inset-inline:0;bottom:0;padding:20px 12px 7px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,rgba(40,20,10,.75))}
+.rb-fit{position:absolute;top:8px;inset-inline-end:8px;background:#f4c95d;color:#3a2618;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:99px;display:none}
+.rb-card.is-fit .rb-fit{display:block}
+.rb-b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.rb-b h4{margin:0;font-size:20px;color:#3a2618}
+.rb-b p{margin:0;font-size:15px;color:#3a2618}
+.rb-tags{display:flex;flex-wrap:wrap;gap:5px}
+.rb-tags span{font-size:12.5px;background:#f8eee2;color:#7a2a10;border-radius:99px;padding:2px 9px}
+.rb-b .rb-sz{font-size:14px;border-radius:8px;padding:6px 9px;background:#f8eee2}
+.rb-b .rb-sz.s-G{background:#e8f3e4;color:#245c2a}
+.rb-b .rb-sz.s-B{background:#fbe3dc;color:#8f2a12}
+.rb-b .rb-cut{color:#6b5444}
+.rb-b .rb-cut b{color:#a5431a}
+.rb-small{font-size:12.5px!important;color:#8a6a55!important}
+.rb-pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto;padding-top:4px}
+.rb-pick button{min-height:44px;border:1px solid #e2c6a8;border-radius:10px;background:#fff;color:#5a3a26;font:inherit;font-size:14px;cursor:pointer;padding:0 4px}
+.rb-pick button[aria-pressed=true][data-v=love]{background:#c0392b;border-color:#c0392b;color:#fff}
+.rb-pick button[aria-pressed=true][data-v=ok]{background:#a5431a;border-color:#a5431a;color:#fff}
+.rb-pick button[aria-pressed=true][data-v=skip]{background:#8a7d72;border-color:#8a7d72;color:#fff}
+.rb-pick button:focus-visible,.rb-rev:focus-visible,.pl-go:focus-visible,.rb-act button:focus-visible{outline:2px solid #a5431a;outline-offset:2px}
+.rb-more{align-self:flex-start;min-height:40px!important;font-size:13.5px!important}
+.pl-out{margin-top:20px;background:#fffdf8;border:1px solid #ecd9c2;border-radius:16px;padding:14px}
+.rb-h{margin:0 0 4px;color:#7a2a10}
+.pl-sum{font-size:17px;margin:0 0 8px}
+.rb-warn{background:#fff3d6;border:1px solid #f0d08a;border-radius:12px;padding:8px 12px;margin:0 0 10px;display:grid;gap:4px}
+.rb-warn p{margin:0;font-size:14.5px;color:#5a3a26}
+.pl-start{color:#7a2a10;margin:6px 0;list-style:none}
+.pl-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.pl-stop{display:flex;gap:10px;align-items:center;justify-content:space-between;background:#fff;border:1px solid #ecd9c2;border-inline-start:5px solid #a5431a;border-radius:12px;padding:10px 12px}
+.pl-stop b{display:block;font-size:17px}
+.pl-stop small{color:#8a6a55}
+.pl-go{flex:none;min-height:44px;padding:0 12px;border:1px solid #a5431a;border-radius:10px;background:#fff;color:#a5431a;font:inherit;font-size:14px;cursor:pointer}
+.pl-leg{display:flex;gap:8px;align-items:baseline;padding:2px 14px;color:#5a3a26;font-size:14px}
+.pl-leg small{color:#8a6a55}
+.rb-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.rb-act button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #a5431a;font:inherit;font-size:15px;cursor:pointer;background:#fff;color:#a5431a}
+.rb-act .rb-copy{background:#a5431a;color:#fff}
+.rb-sa{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;align-items:center}
+.rb-bk{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;border:1px solid #003580;color:#003580;background:#fff;font-weight:700;font-size:14px;text-decoration:none}
+.rb-bk,.rb-sa .pl-go{white-space:nowrap}
+@media (max-width:640px){.pl-stop{flex-wrap:wrap}.pl-stop>div{flex:1 1 100%}.rb-sa{flex:1 1 100%;justify-content:flex-start}}
+.rb-bk:focus-visible{outline:3px solid #a5431a;outline-offset:2px}
+.rb-shared{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#fff6e0;border:1px solid #f4c95d;border-radius:12px;padding:10px 14px;margin:0 0 14px}
+.rb-shared p{margin:0}
+.rb-shared button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #a5431a;background:#fff;color:#a5431a;font:inherit;cursor:pointer}
+.rb-ok{font-size:14px;color:#245c2a;flex-basis:100%;overflow-wrap:anywhere}
+.pl-note{margin:12px 0 0;font-size:13px;color:#8a6a55}
+.gd-dest.pl-flash{outline:3px solid #a5431a;outline-offset:4px;border-radius:12px;transition:outline-color 1.2s}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]) .pl-form,:root:not([data-theme=light]) .pl-stop,:root:not([data-theme=light]) .pl-out{background:transparent}}`;
+  document.head.appendChild(css);
+
+  function mount() {
+    if (document.getElementById("plan")) return;
+    const ref = document.getElementById("gd-countries");
+    if (!ref) return;
+    const sec = document.createElement("section");
+    sec.id = "plan"; sec.className = "pl";
+    ref.parentNode.insertBefore(sec, ref);
+    try { render(sec); } catch (e) { console.warn("plan", e); }
+    if (sec.querySelector(".rb-shared")) setTimeout(() => sec.scrollIntoView({ block: "start" }), 400);
+  }
+  mount();
+  addEventListener("hashchange", () => { const sec = document.getElementById("plan"), h = location.hash.replace(/^#/, ""); if (!sec || !dec(h)) return; let seen = ""; try { seen = localStorage.getItem(KEY + "From") || ""; } catch (e) {} if (seen === h) return; try { render(sec); sec.scrollIntoView({ block: "start" }); } catch (e) { console.warn("plan", e); } });
+  let t = 0;
+  window.__planObs = new MutationObserver(() => { if (t) return; t = setTimeout(() => { t = 0; mount(); }, 300); });
+  window.__planObs.observe(document.body, { childList: true, subtree: true });
+  // used by the assistant's "תבנה לי מסלול" (Talia 18.12.2026): same planner, same dates
+  const openWith = st => { save(st); const sec = document.getElementById("plan"); if (!sec) return; try { render(sec); sec.scrollIntoView({ block: "start" }); } catch (e) { console.warn("plan", e); } };
+  window.__PLAN = { C, L, M, NIGHTS, MON, season, SL, plan, iso, fd, bIn, bkUrl, defStart, pd, openWith };
+})();

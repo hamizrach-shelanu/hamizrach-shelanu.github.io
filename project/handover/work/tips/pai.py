@@ -1,0 +1,65 @@
+import json,re,math,sys
+src,dst=sys.argv[1],sys.argv[2]
+s=open(src,encoding='utf-8').read()
+i=s.index('window.__RECS=');j=s.index('\n',i);raw=s[i+len('window.__RECS='):j];semi=raw.endswith(';')
+R=json.loads(raw.rstrip(';'))
+K='פאי';L=(19.3589,98.4410)
+G='https://www.google.com/maps/search/?api=1&query='
+NOR='לא מצאנו ציון ביקורות. כדאי להציץ בגוגל לפני שהולכים'
+CP='המלצה של מטיילים שהיו שם.'
+def hv(a,b):
+  p1,p2=map(math.radians,(a[0],b[0]));dl=math.radians(b[1]-a[1]);dp=p2-p1
+  return 2*6371*math.asin(math.sqrt(math.sin(dp/2)**2+math.cos(p1)*math.cos(p2)*math.sin(dl/2)**2))
+def r5(m):return max(5,int(round(m/5.0))*5)
+def dist(p):
+  k=hv(L,p);road=k*1.3
+  if k<0.15:return 'ממש ליד רחוב ההליכה'
+  if road<=1.8:return 'בעיירה פאי · כ־%d דק׳ ברגל מרחוב ההליכה'%r5(road/4.5*60)
+  km=('%.1f'%road).replace('.0','') if road<3 else str(int(round(road)))
+  return 'כ־%s ק״מ מרחוב ההליכה, כ־%d דק׳ בקטנוע'%(km,r5(road/28*60+3))
+def q(n):return G+re.sub(r'\s+','+',n.strip()).replace('&','%26')
+N=[
+# id, cat, name, d, c, p, pin or manual dist, maps query, m
+("pai-morpaeng","אטרקציה","Mor Paeng Waterfall","מפל מדורג בין סלעים חלקים, עם בריכות קטנות לטבול בהן ביום חם.","הסלעים חלקלקים. בעונה היבשה יש פחות מים.","לפי רוב המקורות כ־100 באט לזרים (כ־10 ₪), ועוד תשלום קטן על חניה","כ־9 ק״מ מרחוב ההליכה, כ־20 דק׳ בקטנוע","Mor Paeng Waterfall Pai","Google 4.1 · כ־1,900"),
+("pai-huachang","אטרקציה","Hua Chang Waterfall","מפל משולש בתוך הג׳ונגל, בסוף מסלול הליכה עם חציות נחל. כמעט אין שם אנשים.","לפי מדריכי טיולים זו הליכה ארוכה של כמה שעות, והכניסה לשביל קלה לפספס. יוצאים מוקדם, עם מים ונעליים שמתאימות למים.","חינם","כ־7 ק״מ בקטנוע עד תחילת השביל, ומשם ברגל","Hua Chang Waterfall Pai",NOR),
+("pai-hotsprings-resort","ספא","Pai Hotsprings Spa Resort","ריזורט עם בריכות של מים חמים ממעיין. אפשר להיכנס לבריכות גם בלי ללון שם, בתשלום.","את מחיר הכניסה למי שלא לן במקום כדאי לבדוק מראש.","",(19.30881,98.46188),"Pai Hotsprings Spa Resort",NOR),
+("pai-saingam","אטרקציה","Sai Ngam Hot Spring","בריכה טבעית של מים חמימים בתוך יער, מהמעיינות החמים שמטיילים הכי ממליצים עליהם סביב פאי. הכי נעים להגיע מוקדם בבוקר, לפני שמתמלא.","יש כמה מעיינות חמים סביב פאי. החלופה הקרובה יותר היא Tha Pai Hot Springs בפארק הלאומי, כ־8 ק״מ דרומה. דמי הכניסה מופיעים במקורות שונים בסכומים שונים.","","כ־20 ק״מ מרחוב ההליכה, כ־35 דק׳ בקטנוע","Sai Ngam Hot Spring Pai",NOR),
+("pai-twohuts","אטרקציה","Two Huts Pai","נקודת תצפית על גבעה עם שתי בקתות ונוף לעמק. יושבים לשקיעה עם קפה או משקה פשוט.","פתוח בערך 11:00–21:00. האוכל והקפה בסיסיים, באים בשביל הנוף.","",(19.322,98.45527),"Two Huts Pai","Google 4.7 · 1,358"),
+("pai-nilin","בית קפה","NiliN Cafe at Pai","עגלת קפה קטנה.","","",(19.35558,98.44531),"NiliN Cafe at pai",NOR),
+("pai-ganita","בית קפה","Ganita Cafe","בית קפה במרכז העיירה.","","",(19.35777,98.44097),"Ganita Cafe Pai",NOR),
+("pai-nigiri","מסעדה","Nigiri House","מסעדת סושי.","","",(19.3576,98.4394),"Nigiri house restaurant Pai",NOR),
+("pai-limoncello","מסעדה","Limoncello Italian Restaurant & Wine Bar","מסעדה איטלקית ובר יין.","","",(19.35833,98.44462),"Limoncello Italian Restaurant & Wine Bar Pai",NOR),
+("pai-siam","מסעדה","Pai Siam Bar & Bistro","אוכל תאילנדי.","","",(19.35894,98.44483),"Pai Siam Bar & Bistro",NOR),
+("pai-time","בית קפה","Time Cafe and Bistro","בית קפה וביסטרו.","","",(19.35884,98.44422),"Time Cafe and Bistro Pai",NOR),
+("pai-nordic","בית קפה","Nordic","בית קפה.","לא מצאנו אותו במפות או באתרים, אז הקישור הוא חיפוש בגוגל מפות. כדאי לבדוק שהוא פתוח לפני שהולכים.","","בפאי","Nordic cafe Pai",NOR),
+("pai-crispy","שוק","עוף קריספי וייטנאמי בשוק","דוכן עוף קריספי בסגנון וייטנאמי בשוק הלילה של רחוב ההליכה.","זה דוכן ואין לו עמוד משלו. מחפשים אותו בשוק בערב.","",(19.35889,98.44375),"Pai Walking Street",""),
+("pai-nongbeer","מסעדה","Nong Beer Restaurant","מסעדה תאילנדית.","","",(19.36086,98.43985),"Nong Beer Restaurant Pai",NOR),
+("pai-dearyourmind","בית קפה","Dear Your Mind","בית קפה עם נוף לשדות.","","",(19.3624,98.44788),"Dear Your Mind Pai",NOR),
+("pai-truffles","מסעדה","Truffles","ברחוב ההליכה.","לא מצאנו אותו במפות או באתרים, אז הקישור הוא חיפוש בגוגל מפות. כדאי לבדוק לפני שהולכים.","","ברחוב ההליכה","Truffles Pai Walking Street",NOR),
+("pai-spirit","מסעדה","Spirit Bar & Jewelry","בר ברחוב ההליכה, ובצמוד אליו חנות תכשיטים.","","",(19.35931,98.44248),"Spirit Bar & Jewelry Pai","ציון 4.7 · 248 ביקורות (לפי Wanderlog)"),
+("pai-hommy","כושר","Hommy Pai Fitness Club","חדר כושר.","","",(19.357,98.4432),"Hommy Pai Fitness Club",NOR),
+("pai-joy","כושר","יוגה בערסלים אצל ג׳וי","שיעורי יוגה בערסלים.","מצאנו סטודיו בשם Joy Yoga Studio, כ־2 ק״מ ממרכז העיירה, אבל לא הצלחנו לוודא שזה המקום עם הערסלים. כדאי לבדוק לפני שהולכים.","","בפאי","Joy Yoga Studio Pai",NOR),
+("pai-bodhi","כושר","Bodhi Tree Yoga","סטודיו ליוגה.","","",(19.35707,98.44103),"Bodhi Tree Yoga Pai",NOR),
+("pai-mua","קניות","Mua Pai","חנות תכשיטים ברחוב ההליכה.","לא מצאנו אותה במפות או באתרים, אז הקישור הוא חיפוש בגוגל מפות.","","ברחוב ההליכה","Mua Pai jewelry Pai Walking Street",NOR),
+("pai-naskitchen","מסעדה","Na's Kitchen","מסעדה משפחתית קטנה ופשוטה, באים בשביל הקארי. מטיילים ממליצים על קארי מסמן, קארי פננג ושייק קוקוס.","לפי הדף שלה בגוגל פתוחה בעיקר שישי עד ראשון בערב, 17:00–22:00, ויש מטיילים שהגיעו ומצאו סגור. כדאי לבדוק בגוגל מפות לפני שהולכים. בלי מזגן.","זול",(19.35762,98.441378),"Na's Kitchen Pai","Google 4.6 · 1,095"),
+("pai-twosisters","מסעדה","Two Sisters Restaurant","מסעדה בורמזית ותאילנדית קטנה, מחוץ לעיירה. ממליצים על תבשיל הבקר הבורמזי, סלט עלי תה וקאו סוי.","פתוח כל יום 09:00–18:30, אז מתאים לצהריים ולא לארוחת ערב. נוח להגיע בקטנוע.","זול",(19.362993,98.451635),"Two Sisters Restaurant Pai","Google 4.8 · 1,363"),
+("pai-mayaburger","מסעדה","Maya Burger Queen","המבורגרים ביתיים במרכז, עם הרבה אפשרויות צמחוניות וצ׳יפס עם מיונז שום.","פתוח כל יום 13:00–22:00. יש שכותבים שהמנות לא גדולות.","",(19.357594,98.444403),"Maya Burger Queen Pai","Google 4.3 · 1,087"),
+("pai-khaosoipai","מסעדה","Khao Soi Pai","מקום קטן לקאו סוי, מרק הקארי והאטריות של צפון תאילנד. יש עם בקר, עוף או צמחוני.","פתוח כל יום 09:00–20:00. יש בפאי כמה מקומות עם שם דומה, אז כדאי להיכנס דרך הקישור.","כ־60–80 באט לקערה",(19.357316,98.439164),"Khao Soi Pai restaurant","Google 4.9 · 391"),
+]
+lst=R[K];have={x['id'] for x in lst}
+for x in lst:
+  if x['id'] in ('pai-bamboo','pai-canyon','pai-omgarden'):x['cp']=CP
+M=json.load(open('out/maps.json',encoding='utf-8'));pins=M[K]['pins']
+for (id,cat,n,d,c,p,loc,mq,m) in N:
+  assert id not in have,id
+  if isinstance(loc,tuple):ds=dist(loc) if id!='pai-crispy' else 'בשוק הלילה של רחוב ההליכה';pins[id]=[loc[0],loc[1]]
+  else:ds=loc
+  far=bool(re.search(r'(\d+) ק״מ',ds) and int(re.search(r'(\d+) ק״מ',ds).group(1))>=10)
+  lst.append({"id":id,"n":n,"cat":cat,"d":d,"c":c,"p":p,"m":m,"u":q(mq),"w":"","ig":"","ph":"","dist":ds,"far":far,"cp":CP})
+  print(n,'|',ds)
+json.dump(M,open('out/maps.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+s=s[:i]+'window.__RECS='+json.dumps(R,ensure_ascii=False,separators=(',',':'))+(';' if semi else '')+s[j:]
+o='["כושר", "כושר ויוגה"]]'
+if '["קניות", "קניות"]]' not in s:
+  assert s.count(o)==1;s=s.replace(o,'["כושר", "כושר ויוגה"], ["קניות", "קניות"]]')
+open(dst,'w',encoding='utf-8').write(s);print('pai total',len(lst))

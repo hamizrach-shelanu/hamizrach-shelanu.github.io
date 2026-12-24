@@ -1,0 +1,638 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "Grab",
+    "d": "מוניות, טרמפ על אופנוע ומשלוחי אוכל, עם מחיר קבוע מראש.",
+    "u": "https://www.grab.com/vn/en/"
+   },
+   {
+    "n": "Xanh SM",
+    "d": "מוניות ואופנועים חשמליים של VinFast, לרוב זול מ־Grab, והכי נפוץ בערים הגדולות.",
+    "u": "https://www.xanhsm.com/"
+   },
+   {
+    "n": "Be",
+    "d": "אפליקציית נסיעות וייטנאמית עם ממשק באנגלית, טובה להשוואת מחיר מול Grab.",
+    "u": "https://be.com.vn/"
+   },
+   {
+    "n": "Vexere",
+    "d": "הזמנת אוטובוסי לילה, לימוזינות ורכבות בין ערים, יש אנגלית.",
+    "u": "https://vexere.com/"
+   },
+   {
+    "n": "ShopeeFood",
+    "d": "משלוחי אוכל עם הרבה קופונים, אבל צריך מספר טלפון וייטנאמי.",
+    "u": "https://shopeefood.vn/"
+   }
+  ],
+  "money": "המטבע הוא דונג (VND), ובאוכל רחוב ובשווקים משלמים במזומן. בכספומטים של VPBank מדווחים שאין עמלה לכרטיס זר, אבל TPBank כבר לא בחינם מאז יוני 2025 (כ־50,000 VND או כ־3%) ו־Vietcombank כ־50,000 VND למשיכה. טיפ לא חובה: במסעדה בינונית כ־5–10%, ובודקים קודם שאין כבר service charge בחשבון.",
+  "bike": "וייטנאם מכירה רק ברישיון בינלאומי לפי אמנת וינה 1968, וצריך גם רישיון ישראלי עם דרגת אופנוע (A), ורישיון B לבד לא מספיק. בדקו שבחוברת הישראלית כתוב 1968: לפי gov.il הרישיון ניתן לפי אמנת וינה, אבל לא הצלחנו לאמת את זה, ורישיון לפי ז׳נבה 1949 לא מוכר בווייטנאם. לפי צו 168 (מ־2025) הקנס על נהיגה בלי רישיון הוא כ־2–4 מיליון VND עד 125 סמ״ק וכ־6–8 מיליון VND מעל, וקסדה חובה. בלי רישיון אופנוע תקף, ביטוח הנסיעות בדרך כלל לא משלם, ועדיף להשאיר פיקדון במזומן וצילום דרכון ולא את הדרכון עצמו.",
+  "src": [
+   "https://vietcetera.com/en/why-many-foreigners-ride-illegally-in-vietnam-without-realizing-it",
+   "https://www.vietnamtourism.com/en/driving-in-vietnam-international-permits-rules-and-renting-a-motorbike-legally",
+   "https://english.luatvietnam.vn/an-ninh-trat-tu/decree-168-2024-nd-cp-penalties-for-violations-related-to-road-traffic-order-and-safety-382883-d1.html",
+   "https://www.gov.il/he/service/license-international",
+   "https://idaoffice.org/he/countries/israel/",
+   "https://www.vietnamtourism.com/en/using-atms-in-vietnam-fees-withdrawal-limits-and-the-banks",
+   "https://www.vietnamtourism.com/en/tipping-in-vietnam-2026-when-it-s-insulting-when-it-s-expected",
+   "https://news.tuoitre.vn/vietnamese-ride-hailing-app-xanh-sm-turns-the-tables-overtakes-grab-to-dominate-market-103250812172910459.htm",
+   "https://www.vietnamtourism.com/en/vexere-vietnam-bus-the-complete-guide-to-booking-and-riding-in-2026"
+  ],
+  "sim": {
+   "best": "Viettel: הכיסוי הכי טוב, גם בהרים בסאפה ובהא ג׳יאנג. כדאי לקנות בחנות רשמית של Viettel בעיר ולא בדוכנים בשדה, שם מבקשים לפעמים פי 2 עד 3. בחנות, חבילה ל־30 יום עם הרבה גלישה עולה כ־150,000–210,000 דונג.",
+   "plans": [
+    {
+     "i": "Viettel בחנות בעיר, 30 יום",
+     "p": "150k–210k VND",
+     "n": "כולל כמה GB ביום"
+    },
+    {
+     "i": "בדוכנים בשדה התעופה",
+     "p": "250k–630k VND",
+     "n": "רק אם חייבים אינטרנט מיד בנחיתה"
+    }
+   ],
+   "need": "דרכון מקורי. רושמים את הסים בחנות עם הדרכון; צילום של הדרכון לא מספיק.",
+   "esim": "אם הטלפון תומך ב־eSIM, אפשר לקנות חבילה לפני הטיסה (למשל Airalo או Saily) ולהיות מחוברים מהרגע שנוחתים, בלי דרכון ובלי תור. זה בדרך כלל יקר יותר מסים מקומי ובלי מספר מקומי. בכל מקרה: לכבות נדידה בסים הישראלי, כדי לא לקבל חשבון.",
+   "src": [
+    "https://www.theonlyvietnamguide.com/vietnam-travel-information/vietnam-sim-card-and-esim/",
+    "https://megaesim.com/blog/vietnam-sim-card-airport-registration-guide/",
+    "https://vietnam-guides.com/travel-tips/best-sim-cards-in-vietnam-for-tourists/"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "האנוי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס 86 משדה התעופה לעיר העתיקה",
+     "p": "כ־45,000 VND",
+     "n": "משלמים לכרטיסן באוטובוס"
+    },
+    {
+     "i": "Grab רכב משדה התעופה לעיר העתיקה",
+     "p": "כ־210,000–350,000 VND",
+     "n": "GrabBike כ־120,000–150,000"
+    },
+    {
+     "i": "פו ברחוב",
+     "p": "כ־30,000–60,000 VND"
+    },
+    {
+     "i": "בירה ביה הוי (כוס)",
+     "p": "כ־10,000–15,000 VND"
+    },
+    {
+     "i": "סיבוב קצר בריקשה (cyclo)",
+     "p": "כ־100,000 VND",
+     "n": "בערך, לסגור מחיר כולל מראש"
+    },
+    {
+     "i": "סים Viettel ל־30 יום",
+     "p": "כ־150,000–200,000 VND",
+     "n": "בשדה התעופה כ־250,000–300,000"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "13535 Motorbike Rental",
+     "d": "4.8 מ־2,070 ביקורות (סקר vietnamtourism.com, אוקטובר 2026), פתוח 09:00–19:30. מחיר ופיקדון לברר במקום.",
+     "u": "https://www.google.com/maps/search/?api=1&query=13535+Motorbike+Rental+Hanoi",
+     "src": "https://www.vietnamtourism.com/en/rent/hanoi"
+    },
+    {
+     "n": "Vivumotor Motorbike Rental Hanoi",
+     "d": "4.9 מ־1,244 ביקורות (אותו סקר), בבה דין. מחיר ופיקדון לברר במקום.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Vivumotor+Motorbike+Rental+Hanoi",
+     "src": "https://www.vietnamtourism.com/en/rent/hanoi"
+    },
+    {
+     "n": "Rental Motorbike Vietnam",
+     "d": "5.0 מ־1,128 ביקורות (אותו סקר), בהואן קיאם. מחיר ופיקדון לברר במקום.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Rental+Motorbike+Vietnam+Hoan+Kiem+Hanoi",
+     "src": "https://www.vietnamtourism.com/en/rent/hanoi"
+    }
+   ],
+   "scams": [
+    "נהגי ריקשה בעיר העתיקה גבו ממשפחה מאוסטרליה כ־1.2 מיליון VND, פי 3 מהמחיר, אז סוגרים מחיר כולל מראש.",
+    "מצחצחי נעליים ליד אגם הואן קיאם, הקתדרלה ורחוב הרכבת מתחילים לעבוד בלי לשאול ואז דורשים הרבה כסף.",
+    "מוניות מהרחוב גבו מתיירים פי 3 על נסיעה ארוכה, אז עדיף להזמין Grab או Xanh SM.",
+    "רוכלים מבקשים מתיירים פי 4 על כובע קש וייטנאמי, אז שואלים מחיר לפני שלוקחים."
+   ],
+   "tips": [
+    "העיר העתיקה ידועה בכייסות, אז מחזיקים את הטלפון רחוק מהכביש.",
+    "כדאי לנסוע לעיר באוטובוס 86 או ב־Grab ולוותר על הסדרנים בטרמינל."
+   ],
+   "src": [
+    "https://localvietnam.com/hanoi/from-hanoi-airport-to-old-quarter/",
+    "https://www.vietnamairlines.com/en/useful-information/travel-guide/vietnam-meal-cost",
+    "https://e.vnexpress.net/news/travel/australian-tourist-overcharged-46-for-cyclo-ride-in-hanoi-4942464.html",
+    "https://e.vnexpress.net/news/news/traffic/taiwanese-tourist-charged-3-times-normal-fare-for-25-km-hanoi-taxi-ride-4905703.html",
+    "https://e.vnexpress.net/news/travel/hanoi-street-vendor-questioned-for-trying-to-gouge-foreign-tourists-5005054.html",
+    "https://tabiji.ai/scams/hanoi/",
+    "https://www.vietnamtourism.com/en/rent/hanoi",
+    "https://www.vietnamtourism.com/en/esim/viettel"
+   ]
+  },
+  {
+   "dest": "נין בין",
+   "apps": [],
+   "prices": [
+    {
+     "i": "שייט טאם קוק",
+     "p": "כ־250,000 VND לאדם",
+     "n": "המקורות סותרים, לבדוק בקופה הרשמית"
+    },
+    {
+     "i": "שייט טראנג אן",
+     "p": "כ־250,000–300,000 VND לאדם"
+    },
+    {
+     "i": "כניסה להאנג מואה (500 מדרגות)",
+     "p": "כ־100,000–150,000 VND"
+    },
+    {
+     "i": "טיפ לחותר בסוף השייט",
+     "p": "כ־50,000–100,000 VND",
+     "n": "מקובל, לא חובה"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־100,000–160,000 VND",
+     "n": "ידני זול מאוטומטי"
+    },
+    {
+     "i": "אופניים ליום",
+     "p": "כ־30,000–50,000 VND"
+    },
+    {
+     "i": "Grab מטאם קוק לטראנג אן",
+     "p": "כ־40,000–60,000 VND"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Motorbike Rental Center Tam Coc",
+     "d": "5.0 מ־906 ביקורות (סקר vietnamtourism.com, אוקטובר 2026), ידני ואוטומטי, פתוח 24 שעות. פיקדון לברר.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Motorbike+Rental+Center+Tam+Coc",
+     "src": "https://www.vietnamtourism.com/en/rent/ninh-binh"
+    },
+    {
+     "n": "Tam Coc Motorbike Rental Service",
+     "d": "5.0 מ־367 ביקורות (אותו סקר). פיקדון לברר, ועדיף מזומן עם קבלה במקום הדרכון.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Tam+Coc+Motorbike+Rental+Service",
+     "src": "https://www.vietnamtourism.com/en/rent/ninh-binh"
+    }
+   ],
+   "scams": [
+    "חותרים בטאם קוק עוצרים באמצע הנהר ולוחצים לטיפ גדול או לקנות מהם שתייה ומזכרות, אפשר לסרב בנימוס.",
+    "סירות שמוכרות שתייה באמצע השייט גובות עד פי 5 על משקה קר."
+   ],
+   "tips": [
+    "קונים כרטיס לשייט רק בקופה הרשמית, ולא ממי שמציע ברציף.",
+    "משלמים את הטיפ לחותר רק בסוף, כשחוזרים לרציף."
+   ],
+   "src": [
+    "https://www.vietnamtourism.com/en/tam-coc-bich-ong-entrance-fees-boat-ride-best-season",
+    "https://dulichninhbinh.com.vn/en/cat/0502",
+    "https://www.motoworldexplorer.com/2026/11/ninh-binh-motorbike-rental-2026-prices.html",
+    "https://www.vietnamtourism.com/en/rent/ninh-binh",
+    "https://tabiji.ai/scams/ninh-binh/",
+    "https://dtinews.dantri.com.vn/print/20181002114439610.htm"
+   ]
+  },
+  {
+   "dest": "מאי צ׳או",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס מהאנוי (תחנת My Dinh)",
+     "p": "כ־100,000–150,000 VND",
+     "n": "לימוזינה עולה יותר, עד כ־350,000"
+    },
+    {
+     "i": "לילה בהומסטיי בכפר לאק",
+     "p": "כ־150,000–400,000 VND",
+     "n": "בפום קונג כ־200,000–500,000"
+    },
+    {
+     "i": "אופניים ליום",
+     "p": "כ־50,000–100,000 VND"
+    },
+    {
+     "i": "אופנוע ליום",
+     "p": "כ־150,000–250,000 VND",
+     "n": "לרוכבים מנוסים בלבד"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "הזמנה ישירה בוואטסאפ או בפייסבוק זולה ב־20–30% מאשר באתרי ההזמנות, אז שווה לשאול את ההומסטיי."
+   ],
+   "tips": [
+    "האוטובוס עוצר בתחנה כ־2 ק״מ מהכפר, אז מבקשים מההומסטיי לאסוף אתכם.",
+    "באמצע העמק הכי נוח לנסוע באופניים מההומסטיי, ולא צריך לשכור קטנוע.",
+    "מיולי 2025 העמק נקרא Mai Chau commune, ובאפליקציות הכתובת יכולה להופיע בשם הזה."
+   ],
+   "src": [
+    "https://www.vietnamtourism.com/en/how-to-get-to-mai-chau-from-hanoi-and-is-the-road-safe",
+    "https://www.vietnamtourism.com/en/what-to-do-in-mai-chau-the-complete-2026-travel-guide",
+    "https://www.vietnamtourism.com/en/the-ultimate-mai-chau-itinerary-how-to-plan-the-perfect-trip-2026"
+   ]
+  },
+  {
+   "dest": "סאפה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס לילה מהאנוי",
+     "p": "כ־180,000–420,000 VND",
+     "n": "בערך, 7–16 דולר ב־12Go"
+    },
+    {
+     "i": "רכבל לפאנסיפאן",
+     "p": "כ־750,000–1,000,000 VND",
+     "n": "בערך, 29–39 דולר אצל משווקים"
+    },
+    {
+     "i": "אופנוע ליום",
+     "p": "כ־130,000–180,000 VND",
+     "n": "בערך, 5–7 דולר"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Motorbike rental cheap Mr Mừng",
+     "d": "5.0 מ־1,856 ביקורות (סקר vietnamtourism.com, אוקטובר 2026), יש לו גם מסעדה. מחיר ופיקדון לברר במקום.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Motorbike+rental+cheap+Mr+Mung+Sapa",
+     "src": "https://www.vietnamtourism.com/en/rent/sapa"
+    },
+    {
+     "n": "Mr Tiến Motorbike Rental",
+     "d": "4.8 מ־1,151 ביקורות (אותו סקר). מחיר ופיקדון לברר במקום.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Mr+Tien+Motorbike+Rental+Sapa",
+     "src": "https://www.vietnamtourism.com/en/rent/sapa"
+    }
+   ],
+   "scams": [
+    "נשים מקומיות מצטרפות בלי שהזמנתם לטרק ובסוף מבקשות כ־200,000–500,000 VND, אז אומרים מראש שאתם הולכים לבד.",
+    "בטרק שכולל ארוחה, אצל המשפחה בכפר צץ פתאום ״דמי משפחה״ של כ־200,000 VND ומעלה, אז שואלים מראש מה כלול."
+   ],
+   "tips": [
+    "הדרכים בהרים תלולות ורטובות, ובהרבה חוזי השכרה אסור לרכוב במעברי ההרים, אז קוראים את החוזה.",
+    "רכבת מואנג הואה והרכבל נסגרים לפעמים לתחזוקה בדצמבר, אז בודקים לפני שמגיעים."
+   ],
+   "src": [
+    "https://12go.asia/en/travel/hanoi/sapa",
+    "https://www.bestpricetravel.com/sapa-tours/sapa-fansipan-legend-cable-car-ticket.html",
+    "https://www.vietnamtourism.com/en/rent/sapa",
+    "https://www.vietnamtourism.com/en/visiting-sapa-complete-travel-guide-to-vietnam-s-mountain-paradise",
+    "https://tabiji.ai/scams/sapa/"
+   ],
+   "sim": "בהרים Viettel קולט הכי טוב. בכפרים בעמק הקליטה משתנה, אז כדאי להוריד מפות מראש."
+  },
+  {
+   "dest": "הא ג׳יאנג",
+   "apps": [],
+   "prices": [
+    {
+     "i": "לופ של 3 ימים עם איזי ריידר (נהג)",
+     "p": "כ־4,000,000–5,500,000 VND לאדם",
+     "n": "בערך, כולל אופנוע ודלק, ולרוב גם לינה ואוכל לנהג"
+    },
+    {
+     "i": "לופ של 3 ימים בנהיגה עצמית (סה״כ)",
+     "p": "כ־2,200,000–3,200,000 VND לאדם",
+     "n": "רק עם רישיון אופנוע ורישיון בינלאומי לפי 1968"
+    },
+    {
+     "i": "QT, 4 ימים עם איזי ריידר",
+     "p": "כ־6,300,000 VND",
+     "n": "240 דולר לאדם ב־Expedia"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־200,000–350,000 VND",
+     "n": "אופנוע שטח ידני כ־400,000–600,000"
+    },
+    {
+     "i": "היתר אזור הגבול",
+     "p": "כ־200,000–250,000 VND"
+    },
+    {
+     "i": "אוטובוס מהאנוי (6–7 שעות)",
+     "p": "כ־250,000 VND"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "QT Motorbikes and Tours",
+     "d": "4.9 מ־4,906 ביקורות (סקר vietnamtourism.com) ו־10/10 ב־Expedia, טורים עם איזי ריידר והשכרה. יש ביקורת על קבוצה גדולה מדי ועל תאונה בלי ליווי אחריה.",
+     "u": "https://www.google.com/maps/search/?api=1&query=QT+Motorbikes+and+Tours+Ha+Giang",
+     "src": "https://www.vietnamtourism.com/en/rent/ha-giang; expedia.com a5126529"
+    },
+    {
+     "n": "Yen Linh Motorbike Rental & Hostel",
+     "d": "5.0 מ־1,229 ביקורות (סקר vietnamtourism.com, אוקטובר 2026). מחיר ופיקדון לברר.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Yen+Linh+Motorbike+Rental+Hostel+Ha+Giang",
+     "src": "https://www.vietnamtourism.com/en/rent/ha-giang"
+    },
+    {
+     "n": "Bong Backpackers & Bikes (Bong Hostel)",
+     "d": "ב־Hostelworld משבחים את הנהגים על בטיחות וידידות, עם ביקורת מנובמבר 2025. לא ראינו כמה ביקורות יש לו בגוגל.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Bong+Hostel+Ha+Giang+Loop",
+     "src": "https://www.hostelworld.com/hostels/p/302241/bong-backpackers-and-bikes/"
+    }
+   ],
+   "scams": [
+    "טורים זולים מאחדים קבוצות גדולות ומחליפים נהגים, ומאז אפריל 2026 זה אסור בלי אישור, אז שואלים כמה אנשים יהיו בקבוצה.",
+    "בערבים לוחצים לשתות ״happy water״ (יין תירס), ויש נהגים ששותים איתכם ורוכבים למחרת. בוחרים חברה שלא מאפשרת לנהגים לשתות."
+   ],
+   "tips": [
+    "בנהיגה עצמית בלי רישיון אופנוע הביטוח לא משלם, ולכן רוב הישראלים נוסעים עם איזי ריידר.",
+    "אחרי תאונה קטלנית של תיירת בריטית צעירה באפריל 2026 הרשויות מחמירות, אז בוחרים מפעיל עם ביקורות טריות.",
+    "לא לבלבל את Jasmine Tours עם Jasmine Hostel, אלה עסקים שונים, ועל הטורים שלה מצאנו מעט ביקורות."
+   ],
+   "src": [
+    "https://www.motoworldexplorer.com/2026/11/ha-giang-loop-cost-2026-real-budget-for.html",
+    "https://localvietnam.com/ha-giang/ha-giang-motorbike-rental/",
+    "https://vietnamtourism.com/en/ha-giang-loop-the-honest-2026-guide",
+    "https://www.vietnamtourism.com/en/rent/ha-giang",
+    "https://www.expedia.com/things-to-do/motorcycle-tour-of-ha-giang-loop-4d-3n-all-inclusive.a5126529.activity-details",
+    "https://motorcycle-rental-world.pages.dev/asia/vietnam/ha-giang/qt-motorbikes-and-tours",
+    "https://www.hostelworld.com/hostels/p/302241/bong-backpackers-and-bikes/",
+    "https://news.tuoitre.vn/vietnam-tightens-safety-rules-on-ha-giang-loop-motorbike-tours-103260415184453028.htm",
+    "https://vietnamnews.vn/society/1779460/ha-giang-loop-motorbike-tours-face-tightened-management-following-british-teenager-s-deadly-accident.html",
+    "https://vietcetera.com/en/extreme-travel-or-genuine-danger-the-fine-line-on-ha-giang-loop"
+   ],
+   "sim": "על הלופ יש קטעים בלי קליטה. Viettel קולט הכי טוב; להוריד מפות של כל הלופ לפני היציאה."
+  },
+  {
+   "dest": "הואה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "כניסה לעיר הקיסרית",
+     "p": "כ־200,000 VND"
+    },
+    {
+     "i": "כרטיס משולב: העיר הקיסרית ו־3 קברים",
+     "p": "כ־530,000 VND"
+    },
+    {
+     "i": "מונית או Xanh SM משדה התעופה פו באי",
+     "p": "כ־150,000–300,000 VND",
+     "n": "כ־15 ק״מ"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־100,000–150,000 VND",
+     "n": "בלי דלק"
+    },
+    {
+     "i": "סירת דרקון בנהר הבושם (לסירה)",
+     "p": "כ־125,000–250,000 VND",
+     "n": "בערך, לסגור מחיר מראש"
+    },
+    {
+     "i": "ריקשה 15–30 דקות",
+     "p": "כ־50,000–100,000 VND"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "נהגי ריקשה עצרו בפגודת ת׳יין מו בלי לשאול ובסוף דרשו 350,000 VND לאדם.",
+    "בסירות דרקון ליד רציף טואה קהאם מציעים מחיר נמוך ובסוף דורשים פי 3 ומעלה, אז סוגרים מחיר כולל מראש."
+   ],
+   "tips": [
+    "בקופות הכרטיסים משלמים רק במזומן, אז מביאים שטרות קטנים.",
+    "לא מצאנו חנות השכרה מאומתת עם הרבה ביקורות, אז שוכרים דרך ההומסטיי ומצלמים את הקטנוע לפני שיוצאים.",
+    "יש חנויות שמאפשרות להחזיר את הקטנוע בהוי אן, טוב לרכיבה במעבר האי ואן."
+   ],
+   "src": [
+    "https://goodmorning-hoian.com/en/hue-entrance-fees/",
+    "https://www.trvlogue.com/en/hue-imperial-city-guide",
+    "https://www.legendtravelgroup.com/a/transportation-in-hue-city-essential-guide-sustainable-tours",
+    "https://www.legendtravelgroup.com/a/hue-scam-prevention-tips-secure-guide-to-hue-city-eco-friendly-tours",
+    "https://e.vnexpress.net/news/travel/hue-cyclo-drivers-overcharge-australian-tourists-4606912.html",
+    "https://tabiji.ai/scams/hue/",
+    "https://riderly.com/rentals/details/honda-wave-hue-city-vietnam-m3afm9izde/"
+   ]
+  },
+  {
+   "dest": "הוי אן",
+   "apps": [],
+   "prices": [
+    {
+     "i": "כרטיס לעיר העתיקה",
+     "p": "כ־120,000 VND",
+     "n": "כולל כמה אתרים (בדרך כלל 3–5, לפי הקופה), קונים רק בקופה רשמית"
+    },
+    {
+     "i": "Grab משדה התעופה של דה נאנג",
+     "p": "כ־250,000–450,000 VND",
+     "n": "כ־40–50 דקות"
+    },
+    {
+     "i": "סירת פנסים בנהר (לסירה)",
+     "p": "כ־150,000 VND",
+     "n": "לסגור מחיר כולל מראש"
+    },
+    {
+     "i": "ריקשה 30 דקות",
+     "p": "כ־150,000–200,000 VND"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־120,000–150,000 VND"
+    },
+    {
+     "i": "נסיעת Grab בעיר",
+     "p": "כ־20,000–100,000 VND"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "בסירות פנסים מבקשים 50,000 VND ברציף ובסוף דורשים 300,000 ומעלה, ועוד 100,000 על כל פנס.",
+    "ליד הקופות מוכרים כרטיסים לא רשמיים או ״קומבו״, והכרטיס הרשמי לא זול יותר אצל משווקים.",
+    "בשדה התעופה סדרנים מבקשים 500,000 VND ומעלה על הנסיעה, אז מזמינים Grab."
+   ],
+   "tips": [
+    "אצל חייט משלמים מקדמה חלקית ואת השאר רק אחרי המדידה האחרונה, ולא הולכים לחייט שהמלון ממליץ עליו.",
+    "בין 10:00 ל־16:00 העיר העתיקה רגועה יותר, עם פחות לחץ מרוכלים מאשר בערב.",
+    "לא אימתנו חנות השכרה מסוימת, ורבות מביאות את הקטנוע למלון, אז בודקים בגוגל שיש מאות ביקורות."
+   ],
+   "src": [
+    "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it",
+    "https://www.vietnamtourism.com/en/airports/da-nang/transfer",
+    "https://junglebosstours.com/explorer/tourism-blog/da-nang-to-hoi-an",
+    "https://goodmorning-hoian.com/en/hoi-an-price-guide/",
+    "https://tabiji.ai/scams/hoi-an/",
+    "https://www.vietnamtourism.com/en/hoi-an-daily-budget-what-a-realistic-2026-trip-actually-costs"
+   ]
+  },
+  {
+   "dest": "הו צ׳י מין",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס 109 משדה התעופה למחוז 1",
+     "p": "כ־15,000–20,000 VND",
+     "n": "כל כ־20 דקות"
+    },
+    {
+     "i": "Grab רכב משדה התעופה למחוז 1",
+     "p": "כ־120,000–180,000 VND",
+     "n": "למחוז 3 כ־130,000–190,000"
+    },
+    {
+     "i": "מוזיאון שרידי המלחמה",
+     "p": "כ־60,000 VND",
+     "n": "מאוקטובר 2026, קודם 40,000"
+    },
+    {
+     "i": "סים Viettel ל־30 יום",
+     "p": "כ־150,000–200,000 VND",
+     "n": "בשדה התעופה כ־250,000–300,000"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Jackey Scooter Rental D1",
+     "d": "4.9 מ־860 ביקורות (סקר vietnamtourism.com, אוקטובר 2026), במחוז 1. מחיר ופיקדון לברר.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Jackey+Scooter+Rental+D1+Ho+Chi+Minh",
+     "src": "https://www.vietnamtourism.com/en/rent/ho-chi-minh-city"
+    },
+    {
+     "n": "13535 Motorbike Rental",
+     "d": "4.9 מ־1,588 ביקורות (אותו סקר), במחוז 1. מחיר ופיקדון לברר.",
+     "u": "https://www.google.com/maps/search/?api=1&query=13535+Motorbike+Rental+Ho+Chi+Minh+City",
+     "src": "https://www.vietnamtourism.com/en/rent/ho-chi-minh-city"
+    }
+   ],
+   "scams": [
+    "בשדה התעופה טאן סון נהאט יש נהגים שמתחזים לנהגי Grab, אז בודקים שמספר הרכב תואם לאפליקציה.",
+    "מוניות שמתחזות ל־Vinasun או ל־Mai Linh עם מונה מכוון, ובבדיקה אחת מצאו מונה שהראה פי 10.",
+    "ברחוב בוי ויין יש עקיצות בברים, אז בודקים מחירים בתפריט לפני שמזמינים.",
+    "חוטפים טלפונים ותיקים מאופנוע חולף, אז לא מחזיקים את הטלפון קרוב לכביש."
+   ],
+   "tips": [
+    "בעיר עמוסה כזאת Grab או Xanh SM נוחים ובטוחים יותר מלשכור קטנוע.",
+    "בשוק בן טאן מוכרים הרבה מוצרי אלקטרוניקה מזויפים."
+   ],
+   "src": [
+    "https://my.trip.com/guide/transport/how-to-get-from-tan-son-nhat-airport-to-ho-chi-minh-city.html",
+    "https://gotripzi.com/destinations/ho-chi-minh-city-vn/cost",
+    "https://www.vietnamtourism.com/en/ho-chi-minh-city-travel-costs-what-to-budget-per-day-in-2026",
+    "https://www.vietnamtourism.com/en/rent/ho-chi-minh-city",
+    "https://tabiji.ai/scams/ho-chi-minh-city/",
+    "https://localvietnam.com/ho-chi-minh-city/is-ho-chi-minh-city-safe-common-scams/",
+    "https://www.vietnamtourism.com/en/esim/viettel"
+   ]
+  },
+  {
+   "dest": "קאן תו",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס Futa (Phuong Trang) מסייגון",
+     "p": "כ־165,000–240,000 VND",
+     "n": "תלוי בסוג האוטובוס"
+    },
+    {
+     "i": "סירה פרטית לשוק הצף מהרציף בנין קיאו (2–4 שעות)",
+     "p": "כ־200,000–600,000 VND לסירה",
+     "n": "המקורות סותרים, לסגור מראש"
+    },
+    {
+     "i": "מחיר מפורסם לביקור בשוק קאי ראנג",
+     "p": "כ־100,000 VND לאדם",
+     "n": "לפי Tuoi Tre, 2026"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־150,000–200,000 VND",
+     "n": "אוטומטי כ־250,000–350,000"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "סירה שמזמינים דרך המלון יכולה לעלות 50–100% יותר מאשר ישירות מהסירן ברציף.",
+    "סוגרים עם הסירן מחיר, מסלול ושעת חזרה לפני שעולים, כי אחרת המחיר עולה בסוף."
+   ],
+   "tips": [
+    "יוצאים בסביבות 5:00 בבוקר, השוק פעיל מוקדם והנסיעה אליו לוקחת 30–40 דקות.",
+    "אם עוד מטיילים מצטרפים לסירה, מבקשים להוריד את המחיר."
+   ],
+   "src": [
+    "https://vinwonders.com/en/wonderpedia/news/ho-chi-minh-to-can-tho-bus/",
+    "https://12go.asia/en/travel/ho-chi-minh-city/can-tho",
+    "https://www.hostelworld.com/blog/?p=1328226",
+    "https://www.vietnamtourism.com/en/can-tho-and-the-floating-markets-a-complete-guide-to-cai-rang-and-phong-dien",
+    "https://news.tuoitre.vn/southern-vietnams-iconic-floating-market-posts-public-prices-to-give-tourists-peace-of-mind-103260830123537121.htm",
+    "https://backpackmoments.com/cai-rang-floating-market/",
+    "https://www.legendtravelgroup.com/guide/exploring-can-tho-city-by-motorbike-rental-costs-routes-eco-friendly-tours"
+   ]
+  },
+  {
+   "dest": "פו קווק",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מונית משדה התעופה לדואונג דונג",
+     "p": "כ־150,000 VND",
+     "n": "כ־20 דקות"
+    },
+    {
+     "i": "מונית לפי ק״מ",
+     "p": "כ־12,000–20,000 VND"
+    },
+    {
+     "i": "רכבל הון תום (הלוך־חזור)",
+     "p": "כ־850,000 VND",
+     "n": "מינואר 2026, לא כולל את מופע Kiss of the Sea"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־150,000–250,000 VND",
+     "n": "בלי דלק"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Scooter And Motorbike Rental Airport Phu Quoc - Tĩnh Nguyễn",
+     "d": "5.0 מ־757 ביקורות (סקר vietnamtourism.com, אוקטובר 2026). Vision, Air Blade, PCX ו־NVX, משלוח לפי בקשה, פתוח 06:00–22:00. פיקדון לברר.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Scooter+And+Motorbike+Rental+Airport+Phu+Quoc+Tinh+Nguyen",
+     "src": "https://www.vietnamtourism.com/en/rent/phu-quoc"
+    },
+    {
+     "n": "Motorbike Rental Phu Quoc 24/7",
+     "d": "5.0 מ־480 ביקורות (אותו סקר), משלוח חינם לשדה התעופה ולמלונות. פיקדון לברר.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Motorbike+Rental+Phu+Quoc+24/7",
+     "src": "https://www.vietnamtourism.com/en/rent/phu-quoc"
+    }
+   ],
+   "scams": [
+    "יש חנויות השכרה שטוענות אחר כך שנזק ישן נגרם על ידיכם, אז מצלמים את כל הקטנוע לפני הרכיבה ואחריה.",
+    "בחנויות של אופנועי ים ומצנחי רחיפה מעלילים נזק כדי לא להחזיר פיקדון.",
+    "לא מקבלים הצעות מזרים ליד אתרי תיירות."
+   ],
+   "tips": [
+    "על החצץ בדרכי הקיצור בפנים האי ובעיקולים הרטובים ליד החוף מתרסקים הרבה רוכבים חדשים.",
+    "יש כרטיס לרכבל עם ארוחת צהריים, וזה משתלם כי האוכל באי יקר."
+   ],
+   "src": [
+    "https://blog.premierresidencesphuquoc.com/?p=10645",
+    "https://sunworld.vn/en/hon-thom/travel-news/tat-tan-tat-how-to-buy-and-ticket-prices-Hon-Thom-Tet-Nguyen-Dan-2026-16223",
+    "https://www.vietnamtourism.com/en/hon-thom-cable-car-in-phu-quoc-tickets-prices",
+    "https://www.vietnamtourism.com/en/rent/phu-quoc",
+    "https://phuquocislandguide.com/plan/scams-safety/",
+    "https://tabiji.ai/scams/phu-quoc/"
+   ]
+  }
+ ]
+}

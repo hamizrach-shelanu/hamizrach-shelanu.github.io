@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>אישורים · המזרח שלנו</title>
+<meta name="claude:search" content="עמוד אישורים בסגנון החלקה: כרטיס עם תמונה, כותרת והסבר קצר. מחליקים ימינה כדי לאשר ושמאלה כדי לדחות, ואפשר להוסיף הערה. כרטיסים גדולים על רקע ים כהה, עם כפתורי אישור ודחייה ורשימת סיכום בסוף.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0f5e5c,#08302f);--card:light-dark(#fff,#132423);--ink:light-dark(#10201f,#eaf3f2);--mut:light-dark(#4d6260,#9fb6b3);--yes:#1fa463;--no:#e5484d;--acc:#ffd166}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:#fff;font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column;align-items:center}
+header{width:100%;max-width:520px;padding:16px 16px 8px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font-size:28px;line-height:1.05;margin:0;font-weight:800}
+#deck{color:var(--acc);font-weight:500}
+#prog{margin-inline-start:auto;font-size:14px;opacity:.85}
+#bar{width:calc(100% - 32px);max-width:488px;height:6px;background:#ffffff33;border-radius:3px;overflow:hidden}
+#bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+#warn{display:none;max-width:488px;margin:8px 16px 0;background:#fff;color:#7a2d00;border-radius:10px;padding:8px 12px;font-size:14px}
+main{position:relative;width:calc(100% - 32px);max-width:488px;flex:1;min-height:440px;margin:14px 0}
+.c{position:absolute;inset:0;background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px #0006;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;will-change:transform}
+.ph{position:relative;height:46%;flex:none}.ph img{width:100%;height:100%;object-fit:cover;pointer-events:none;display:block}.dots{position:absolute;top:8px;left:10px;right:10px;display:flex;gap:4px}.dots i{flex:1;height:3px;border-radius:2px;background:#fff8}.dots i.on{background:#fff}
+.c .noimg{height:64px;background:linear-gradient(135deg,#0f5e5c,#1c8c88);flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px}
+.b{padding:14px 18px 18px;overflow:auto;flex:1}
+.tag{display:inline-block;font-size:13px;font-weight:500;background:light-dark(#e6f2f1,#1d3a38);color:light-dark(#0f5e5c,#9fe0da);border-radius:99px;padding:2px 10px}
+.c h2{font-size:30px;line-height:1.05;margin:8px 0 2px;font-weight:800}
+.en{font-size:13px;color:var(--mut);direction:ltr;text-align:end;letter-spacing:.02em}
+.c p{margin:8px 0 10px;font-size:16px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}
+dt{color:var(--mut)}dd{margin:0;font-weight:500}
+.c a{color:light-dark(#0f5e5c,#9fe0da);font-weight:500}
+.st{position:absolute;top:22px;font-size:30px;font-weight:800;border:4px solid;border-radius:10px;padding:0 12px;opacity:0;transform:rotate(-12deg);background:#fffd}
+.st.y{left:20px;color:var(--yes)}.st.n{right:20px;color:var(--no);transform:rotate(12deg)}
+nav{display:flex;gap:18px;align-items:center;padding:0 0 22px}
+nav button{border:0;border-radius:50%;width:68px;height:68px;font:700 30px Rubik,sans-serif;cursor:pointer;box-shadow:0 6px 18px #0005;background:#fff}
+#no{color:var(--no)}#yes{color:var(--yes)}
+#undo,#note{width:50px;height:50px;font-size:15px;color:#0f5e5c}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#end{display:none;width:calc(100% - 32px);max-width:488px;background:var(--card);color:var(--ink);border-radius:22px;padding:18px;margin:14px 0 24px}
+#end h2{margin:0 0 6px;font-size:26px}
+#end ul{list-style:none;padding:0;margin:8px 0}
+#end li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid light-dark(#e3ecea,#24403d)}
+#end li b{flex:1}
+#end li button{border:0;background:none;font:500 14px Rubik;color:var(--mut);cursor:pointer;min-height:44px}
+.v{font-weight:700}.v.yes{color:var(--yes)}.v.no{color:var(--no)}
+#dlg{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;padding:16px}
+#dlg div{background:var(--card);color:var(--ink);border-radius:16px;padding:16px;width:100%;max-width:440px}
+#dlg textarea{width:100%;min-height:110px;font:16px Rubik,sans-serif;border-radius:10px;padding:10px;border:1px solid #9bb}
+#dlg button{margin-top:10px;border:0;border-radius:10px;padding:10px 18px;font:500 16px Rubik;background:#0f5e5c;color:#fff;cursor:pointer}
+.hint{font-size:13px;opacity:.8;padding:0 16px 8px;text-align:center}
+@media (prefers-reduced-motion:reduce){.c{transition:none!important}}
+.sls{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.sl{display:inline-block;padding:6px 12px;border-radius:999px;background:#111;color:#fff!important;text-decoration:none;font-size:14px}.cr{font-size:11px;opacity:.6;margin-top:6px}
+</style>
+</head>
+<body>
+<header><h1>אישורים</h1><span id="deck"></span><span id="prog"></span></header>
+<div id="bar"><i></i></div>
+<div id="warn"></div>
+<main id="stack"></main>
+<section id="end"><h2>סיימת את הסבב</h2><div id="sum" class="hint" style="color:inherit;text-align:start;padding:0"></div><ul id="list"></ul></section>
+<nav id="ctl"><button id="undo" aria-label="חזרה לכרטיס הקודם">חזור</button><button id="no" aria-label="לא">✕</button><button id="yes" aria-label="מאשרת">✓</button><button id="note" aria-label="הוספת הערה">הערה</button></nav>
+<div class="hint">נגיעה בצד התמונה = עוד תמונות · ימינה = מאשרת · שמאלה = לא · חיצים במקלדת עובדים</div>
+<div id="dlg" role="dialog" aria-modal="true"><div><label for="nt"><b id="ntt">הערה</b></label><textarea id="nt" placeholder="למשל: רק אם יש זמן, או לשים כתוספת"></textarea><button id="nts">שמירה</button></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cards=[],dec={},i=0,db=null,hist=[];
+try{dec=JSON.parse(localStorage.getItem('swp')||'{}')}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem('swp',JSON.stringify(dec))}catch(e){}};
+async function put(id){
+  saveLocal();
+  if(!db)return;
+  try{await db.doc('swipes/'+id).set({...dec[id],t:Date.now()})}catch(e){warn('ההחלטה נשמרה רק במכשיר הזה. נסי לרענן.')}
+}
+function warn(t){const w=$('#warn');w.textContent=t;w.style.display='block'}
+function cardHTML(c){
+  const f=(c.f||[]).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+  const link=c.u&&/^https:\/\//.test(c.u)?`<p><a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.ul||'לפרטים')}</a></p>`:'';
+  const ims=c.imgs||(c.img?[c.img]:[]);
+  const sl=(c.tt||[]).filter(x=>/^https:\/\/(www\.)?(tiktok|instagram)\.com\//.test(x.url)).slice(0,3).map(x=>`<a class="sl" href="${esc(x.url)}" target="_blank" rel="noopener">${/tiktok/.test(x.url)?'▶ סרטון בטיקטוק':'📸 באינסטגרם'}</a>`).join('');
+  const cr=c.cr?`<div class="cr">צילום: ${esc(c.cr)}</div>`:'';
+  return `${ims.length?`<div class="ph"><img src="${esc(ims[0])}" alt="">${ims.length>1?`<div class="dots">${ims.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div>`:''}</div>`:'<div class="noimg">📍</div>'}<div class="b">${c.tag?`<span class="tag">${esc(c.tag)}</span>`:''}<h2>${esc(c.t)}</h2>${c.en?`<div class="en">${esc(c.en)}</div>`:''}<p>${esc(c.s)}</p><dl>${f}</dl>${sl?`<p class="sls">${sl}</p>`:''}${link}${cr}</div><span class="st y">כן</span><span class="st n">לא</span>`;
+}
+function render(){
+  const st=$('#stack');st.innerHTML='';
+  const done=cards.filter(c=>dec[c.id]).length;
+  $('#prog').textContent=`${Math.min(done,cards.length)} מתוך ${cards.length}`;
+  $('#bar i').style.width=(cards.length?done/cards.length*100:0)+'%';
+  while(i<cards.length&&dec[cards[i].id])i++;
+  if(i>=cards.length){showEnd();return}
+  $('#end').style.display='none';$('#ctl').style.display='flex';st.style.display='block';
+  for(let k=Math.min(i+1,cards.length-1);k>=i;k--){
+    const el=document.createElement('article');el.className='c';el.innerHTML=cardHTML(cards[k]);
+    if(k>i){el.style.transform='scale(.95) translateY(10px)';el.style.filter='brightness(.92)'}
+    st.appendChild(el);if(k===i)drag(el,cards[k]);
+  }
+  $('#deck').textContent=cards[i].deck||'';
+}
+function decide(v){
+  const c=cards[i];if(!c)return;
+  const el=$('#stack .c:last-child');
+  dec[c.id]={v,note:(dec[c.id]||{}).note||'',title:c.t,deck:c.deck||''};
+  put(c.id);hist.push(i);
+  if(el){el.style.transition='transform .28s ease, opacity .28s';el.style.transform=`translateX(${v==='yes'?140:-140}%) rotate(${v==='yes'?18:-18}deg)`;el.style.opacity='0'}
+  i++;setTimeout(render,matchMedia('(prefers-reduced-motion:reduce)').matches?0:260);
+}
+function drag(el,c){
+  let x0=null,dx=0;const y=el.querySelector('.st.y'),n=el.querySelector('.st.n');
+  el.addEventListener('pointerdown',e=>{x0=e.clientX;dx=0;el.setPointerCapture(e.pointerId);el.style.transition='none'});
+  el.addEventListener('pointermove',e=>{if(x0===null)return;dx=e.clientX-x0;el.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`;y.style.opacity=Math.max(0,dx/120);n.style.opacity=Math.max(0,-dx/120)});
+  const ims=c.imgs||[];let pi=0;
+  const up=e=>{if(x0===null)return;const sx=x0;x0=null;
+    const ph=el.querySelector('.ph'),pr=ph&&ph.getBoundingClientRect();if(Math.abs(dx)<8&&ims.length>1&&e&&pr&&e.clientY<pr.bottom){const r=pr;pi=(pi+(e.clientX>r.left+r.width/2?1:ims.length-1))%ims.length;el.querySelector('.ph img').src=ims[pi];el.querySelectorAll('.dots i').forEach((d,k)=>d.className=k===pi?'on':'');el.style.transform='';return}
+    if(Math.abs(dx)>100)decide(dx>0?'yes':'no');else{el.style.transition='transform .2s';el.style.transform='';y.style.opacity=n.style.opacity=0}};
+  el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
+}
+function showEnd(){
+  $('#stack').style.display='none';$('#ctl').style.display='none';$('#end').style.display='block';
+  $('#deck').textContent='';
+  const y=cards.filter(c=>dec[c.id]?.v==='yes').length;
+  $('#sum').textContent=`${y} אושרו, ${cards.length-y} לא. ${db?'ההחלטות נשמרו ואני רואה אותן.':'שימי לב: ההחלטות נשמרו רק במכשיר הזה.'} אפשר לשנות כל החלטה כאן:`;
+  $('#list').innerHTML=cards.map((c,k)=>{const d=dec[c.id]||{};return `<li><b>${esc(c.t)}</b><span class="v ${d.v==='yes'?'yes':'no'}">${d.v==='yes'?'כן':'לא'}</span><button data-k="${k}" data-a="flip">שינוי</button><button data-k="${k}" data-a="note">${d.note?'הערה ✓':'הערה'}</button></li>`}).join('');
+}
+$('#list').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=cards[+b.dataset.k];
+  if(b.dataset.a==='flip'){dec[c.id].v=dec[c.id].v==='yes'?'no':'yes';put(c.id);showEnd()}else openNote(c)});
+let noteFor=null;
+function openNote(c){noteFor=c;$('#ntt').textContent='הערה על '+c.t;$('#nt').value=(dec[c.id]||{}).note||'';$('#dlg').style.display='flex';$('#nt').focus()}
+$('#nts').onclick=()=>{const c=noteFor;dec[c.id]={v:(dec[c.id]||{}).v||'',title:c.t,deck:c.deck||'',...dec[c.id],note:$('#nt').value.trim()};if(dec[c.id].v)put(c.id);else saveLocal();$('#dlg').style.display='none';if($('#end').style.display==='block')showEnd()};
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').style.display='none'});
+$('#yes').onclick=()=>decide('yes');$('#no').onclick=()=>decide('no');
+$('#note').onclick=()=>cards[i]&&openNote(cards[i]);
+$('#undo').onclick=()=>{if(!hist.length)return;i=hist.pop();const c=cards[i];delete dec[c.id];saveLocal();if(db)db.doc('swipes/'+c.id).delete().catch(()=>{});render()};
+addEventListener('keydown',e=>{if($('#dlg').style.display==='flex')return;if(e.key==='ArrowRight')decide('yes');if(e.key==='ArrowLeft')decide('no')});
+fetch('cards.json').then(r=>r.json()).then(c=>{cards=c;render()}).catch(()=>warn('הכרטיסים לא נטענו. נסי לרענן.'));
+const t=setTimeout(()=>warn('אין חיבור לשמירה, ולכן ההחלטות יישמרו רק במכשיר הזה. כדאי להיכנס לחשבון claude.ai.'),12000);
+(async()=>{try{db=await window.claude?.use('db')}catch(e){}clearTimeout(t);
+  if(!db){warn('אין חיבור לשמירה, ולכן ההחלטות יישמרו רק במכשיר הזה. כדאי להיכנס לחשבון claude.ai.');return}
+  $('#warn').style.display='none';
+  try{const s=await db.collection('swipes').get();let ch=false;s.docs.forEach(d=>{const x=d.data();if(x&&x.v){dec[d.id]={...x};ch=true}});
+    for(const id in dec)if(!s.docs.find(d=>d.id===id)&&dec[id].v)put(id);
+    if(ch){saveLocal();i=0;if(cards.length)render()}}catch(e){}
+})();
+}
+</script>
+</body>
+</html>

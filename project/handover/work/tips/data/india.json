@@ -1,0 +1,881 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "Uber",
+    "d": "מוניות וריקשות במחיר קבוע בערים הגדולות; לא פועלת בגואה.",
+    "u": "https://www.uber.com"
+   },
+   {
+    "n": "Ola",
+    "d": "מתחרה של Uber, גם ריקשות; לא פועלת בגואה.",
+    "u": "https://www.olacabs.com"
+   },
+   {
+    "n": "Rapido",
+    "d": "טרמפ על קטנוע וריקשות, לרוב הכי זול בעיר.",
+    "u": "https://www.rapido.bike"
+   },
+   {
+    "n": "IRCTC Rail Connect",
+    "d": "הזמנת רכבות רשמית; זרים נרשמים עם מספר טלפון ומייל זרים (קוד אימות), ויש מכסת תיירים זרים.",
+    "u": "https://www.irctc.co.in"
+   },
+   {
+    "n": "ConfirmTkt",
+    "d": "חיפוש רכבות, סיכויי אישור מרשימת המתנה ומיקום הרכבת בזמן אמת.",
+    "u": "https://www.confirmtkt.com"
+   },
+   {
+    "n": "redBus",
+    "d": "אוטובוסי לילה וסליפרים בין הערים, כולל אוטובוסים ממשלתיים.",
+    "u": "https://www.redbus.in"
+   },
+   {
+    "n": "Zomato",
+    "d": "משלוחי אוכל וביקורות כתובות על מסעדות.",
+    "u": "https://www.zomato.com"
+   },
+   {
+    "n": "Swiggy",
+    "d": "משלוחי אוכל ומכולת מהירה בערים.",
+    "u": "https://www.swiggy.com"
+   }
+  ],
+  "money": "רופי הודי (₹), 1 ₪ ≈ 27.6 ₹ (דצמבר 2026), ורוב התשלומים במזומן. העמלה משתנה בין בנקים (לפי מזרחניק, ב־Bank of India וב־Canara לפעמים אין עמלה), אז לבדוק על המסך לפני שמאשרים, ותמיד לבחור ״Without Conversion״. ארנקי UPI לתיירים (UPI One World) דורשים אימות דרכון ועמלת טעינה, וטיפ מקובל כ־10% במסעדות ישיבה.",
+  "bike": "צריך רישיון נהיגה בינלאומי (IDP) יחד עם רישיון ישראלי בתוקף שכולל אופנוע; בגואה הקנס על נהיגה בלי רישיון כ־5,000 ₹, ועל קסדה כ־1,000 ₹, וקסדה חובה גם לנוסע מאחור. בעונה יש מחסומי משטרה ביציאות מארמבול ובדרך לאנג׳ונה. בלי רישיון אופנוע תקף, ביטוח הנסיעות בדרך כלל לא יכסה תאונה. ההשכרות לוקחות צילום דרכון ופיקדון במזומן – לא להשאיר דרכון מקורי, ולצלם את הקטנוע לפני היציאה.",
+  "src": [
+   "https://mizrahnik.co.il/guide/india-money/",
+   "https://mizrahnik.co.il/guide/india-transportation/",
+   "https://www.outlooktraveller.com/destinations/india/explained-why-goa-has-banned-ola-and-uberand-what-it-means-for-tourists-and-locals",
+   "https://telanganatoday.com/can-foreign-tourists-book-train-tickets-online-in-india",
+   "https://erail.in/info/ticket-booking-foreign-tourist/207",
+   "https://www.npci.org.in/what-we-do/upi-one-world",
+   "https://chequpi.com/blog/travel-in-india/india-e-visa-guide/",
+   "https://www.business-standard.com/amp/finance/personal-finance/sbi-raises-atm-transaction-fees-after-a-year-what-changes-for-customers-126011300510_1.html",
+   "https://ecozaar.in/blog/goa-traffic-fines",
+   "https://zeenews.india.com/auto/renting-a-vehicle-in-goa-has-new-rule-read-here-2730446.html",
+   "https://www.transrentals.in/blog/goa-bike-rental-complete-guide"
+  ],
+  "sim": {
+   "best": "Airtel – הכי מומלצת לתיירים. מזרחניק ממליצים לקנות בחנות או אצל סוכן ביעד הראשון שבו נשארים כמה ימים, ולא בשדה בדלהי (שם יותר תקלות). ההפעלה לזרים יכולה לקחת כמה שעות עד יום.",
+   "plans": [
+    {
+     "i": "Airtel, 28 יום, כ־2GB ליום ושיחות",
+     "p": "כ־350 ₹",
+     "n": "מחירים משתנים, לבדוק בחנות"
+    }
+   ],
+   "need": "דרכון, ויזה, תמונת פספורט וכתובת בהודו (הגסטהאוס). בהימלאיה ובכפרים הקליטה חלשה – להוריד מפות מראש.",
+   "esim": "eSIM לתיירים (למשל Airalo או Saily) עובד מהנחיתה בלי ניירת, אבל רק גלישה ובלי מספר הודי, וחלק מהאפליקציות שולחות קוד רק למספר הודי. כדאי eSIM לימים הראשונים ואז Airtel, ולכבות נדידה בסים הישראלי.",
+   "src": [
+    "https://mizrahnik.co.il/guide/india-sim/",
+    "https://www.airtel.in/blog/postpaid/best-sim-card-for-tourist-international-travelers/",
+    "https://saily.com/blog/india-sim-card/"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "דלהי",
+   "apps": [
+    {
+     "n": "DMRC Momentum 2.0",
+     "d": "כרטיסי מטרו דלהי בקוד QR, בלי תור בקופה.",
+     "u": "https://www.delhimetrorail.com"
+    }
+   ],
+   "prices": [
+    {
+     "i": "מטרו אקספרס מהשדה (T3) לניו דלהי",
+     "p": "כ־64 ₹",
+     "n": "הדרך הכי זולה ומהירה לפהרגאנג׳"
+    },
+    {
+     "i": "נסיעה במטרו בעיר",
+     "p": "כ־11–64 ₹"
+    },
+    {
+     "i": "ריקשה קצרה ב־Uber או Rapido",
+     "p": "כ־50–150 ₹"
+    },
+    {
+     "i": "חדר זוגי בגסטהאוס בפהרגאנג׳",
+     "p": "כ־800–1,500 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "תאלי במסעדה מקומית",
+     "p": "כ־100–200 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "צ׳אי ברחוב",
+     "p": "כ־10–20 ₹"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "״משרד התיירות הממשלתי״ ליד תחנת ניו דלהי מוביל לסוכנות פרטית שמוכרת חבילות יקרות.",
+    "״הכרטיסייה סגורה״ מחוץ לתחנה – לא נכון; יש משרד לתיירים זרים בקומה הראשונה של התחנה.",
+    "נהג שמספר ש״המלון שלכם נשרף או מלא״ ולוקח למלון שמשלם לו עמלה."
+   ],
+   "tips": [
+    "לא שוכרים קטנוע בדלהי – התנועה כאוטית, והמטרו והאפליקציות עדיפים.",
+    "בנובמבר–ינואר לבדוק את מדד זיהום האוויר ולהביא מסכת N95."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/delhi/",
+    "https://housing.com/news/delhi-airport-metro-line/",
+    "https://www.laurewanders.com/scams-in-delhi/"
+   ]
+  },
+  {
+   "dest": "רישיקש",
+   "apps": [],
+   "prices": [
+    {
+     "i": "רפטינג 16 ק״מ",
+     "p": "כ־1,000–1,500 ₹ לאדם",
+     "n": "תלוי בעונה ובחברה"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "מכ־500 ₹"
+    },
+    {
+     "i": "שיעור יוגה פתוח",
+     "p": "בערך 300–500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ריקשה משותפת בעיר",
+     "p": "כ־20–50 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "חדר זוגי בגסטהאוס בטפובן",
+     "p": "כ־800–1,500 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "תאלי",
+     "p": "כ־100–200 ₹",
+     "n": "בערך"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Scooty Rent Wala",
+     "d": "4.8 מ־351 ביקורות ב־Justdial, בטפובן; קטנועים מכ־500 ₹ ליום. פיקדון לא אומת – לשאול.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Scooty+Rent+Wala+Tapovan+Rishikesh",
+     "src": "https://www.justdial.com/Rishikesh/Scooty-Rent-Wala-Rishikesh-Bhandaari-Swiss-Cottage-Tapovan/9999PX135-X135-221225204517-E8H4_BZDET"
+    }
+   ],
+   "scams": [
+    "״סדהו״ שמציעים ברכה על הגנגס ואז דורשים ״תרומה״ גבוהה.",
+    "חברות רפטינג שמוכרות ״16 ק״מ״ ונותנות מקטע קצר יותר – לבדוק נקודת יציאה."
+   ],
+   "tips": [
+    "העיר צמחונית ובלי אלכוהול, גם בגסטהאוסים.",
+    "הקופים בגשרים חוטפים אוכל ותיקים – לא להחזיק אוכל ביד.",
+    "מזרחניק ממליצים לא לעשות רפטינג – הבטיחות משתנה מאוד בין חברות."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/rishikesh/",
+    "https://www.justdial.com/Rishikesh/Scooty-Rent-Wala-Rishikesh-Bhandaari-Swiss-Cottage-Tapovan/9999PX135-X135-221225204517-E8H4_BZDET"
+   ]
+  },
+  {
+   "dest": "פושקר",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מונית מאג׳מר (תחנת רכבת) לפושקר",
+     "p": "בערך 400–600 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "אוטובוס מקומי מאג׳מר",
+     "p": "בערך 20–30 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "חדר זוגי עם בריכה ליד העין השלישית",
+     "p": "בערך 800–2,000 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "תאלי",
+     "p": "כ־100–200 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "לסי",
+     "p": "כ־50–100 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "סליפר לאודייפור",
+     "p": "כ־450–750 ₹"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "ברהמינים שנותנים פרח ליד האגם, עושים ״פוג׳ה״ ואז דורשים מאות רופי – לא לקחת פרח.",
+    "״כרטיס פושקר״ (חוט אדום) שנמכר כ״חובה״ לגהאטים – לא חובה."
+   ],
+   "tips": [
+    "פושקר קטנה ונוח ללכת בה ברגל, ולא מצאנו השכרת קטנועים עם הרבה ביקורות – לא צריך קטנוע.",
+    "בהולי העיר מתפוצצת: לסגור לינה הרבה מראש ולשמור על הטלפון בשקית."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/pushkar/",
+    "https://www.tripadvisor.in/ShowTopic-g319729-i9869-k10768154-Beware_of_motor_rental_scam_Pushka-Pushkar_Ajmer_District_Rajasthan.html"
+   ]
+  },
+  {
+   "dest": "אודייפור",
+   "apps": [],
+   "prices": [
+    {
+     "i": "כניסה לארמון העיר (זרים)",
+     "p": "בערך 600–700 ₹",
+     "n": "מקורות סותרים"
+    },
+    {
+     "i": "שייט באגם פיצ׳ולה ביום (זרים)",
+     "p": "בערך 600–700 ₹",
+     "n": "בשקיעה כ־1,000 ₹"
+    },
+    {
+     "i": "ריקשה קצרה באפליקציה",
+     "p": "כ־50–150 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "בערך 400–600 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ארוחה על גג עם נוף",
+     "p": "כ־400–800 ₹ לאדם",
+     "n": "בערך"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Krishna Bike Rental",
+     "d": "5.0 מ־404 ביקורות ב־Wanderlog, ביקורות מתארות בעלים אדיב ועוזר. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Krishna+Bike+Rental+Udaipur",
+     "src": "https://wanderlog.com/place/details/15209323/krishna-bike-rental--bike-on-rent-udaipur--scooty--bike-rental"
+    }
+   ],
+   "scams": [
+    "״בית ספר לציור״ או ״תערוכת סטודנטים״ שמסתיימים בלחץ לקנות מיניאטורות ביוקר.",
+    "ריקשות בתחנת האוטובוס נוקבות פי כמה – להזמין באפליקציה."
+   ],
+   "tips": [
+    "מזרחניק ממליצים על אפליקציות נסיעה בעיר.",
+    "לא לנסוע בקטנוע בסמטאות הצרות של העיר העתיקה ליד לאל גהאט – להחנות ולהמשיך ברגל."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/udaipur/",
+    "https://wanderlog.com/place/details/15209323/krishna-bike-rental--bike-on-rent-udaipur--scooty--bike-rental"
+   ]
+  },
+  {
+   "dest": "ורנאסי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "סירה פרטית בזריחה",
+     "p": "בערך 1,000–2,000 ₹ לסירה",
+     "n": "להתמקח, לסגור זמן ומסלול"
+    },
+    {
+     "i": "מקום בסירה משותפת",
+     "p": "בערך 80–150 ₹",
+     "n": "מקור חלש"
+    },
+    {
+     "i": "ריקשה מתחנת הרכבת לגהאטים",
+     "p": "בערך 150–300 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "לסי בבלו לסי",
+     "p": "כ־100–200 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "חדר זוגי בגסטהאוס על הגהאטים",
+     "p": "בערך 800–1,500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ונדה בהרט לדלהי (כיסא)",
+     "p": "כ־1,600–1,800 ₹"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "״מדריך״ בגהאטי השריפה שמבקש ״תרומה לעצים״ במאות או אלפי רופי.",
+    "חנויות משי ש״מבקרים במפעל״ וגובות פי כמה."
+   ],
+   "tips": [
+    "הסמטאות צפופות מדי לקטנוע – הולכים ברגל ובסירה.",
+    "טקס הארטי בדשאשוומדה מתחיל בחורף בערך ב־18:00 – להגיע מוקדם או לצפות מסירה."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/varanasi/"
+   ]
+  },
+  {
+   "dest": "צפון גואה – ארמבול",
+   "apps": [
+    {
+     "n": "GoaMiles",
+     "d": "מוניות במחיר קבוע של גואה (Uber ו־Ola לא פועלים שם); ביקורות מעורבות.",
+     "u": "https://www.goamiles.com"
+    },
+    {
+     "n": "Party Hunt",
+     "d": "מה קורה הערב במסיבות בצפון גואה.",
+     "u": "https://www.partyhunt.com"
+    }
+   ],
+   "prices": [
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־300–600 ₹",
+     "n": "בשיא העונה יותר"
+    },
+    {
+     "i": "דלק לליטר",
+     "p": "כ־95–100 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "מונית משדה מופה (GOX) לארמבול",
+     "p": "כ־1,800–3,500 ₹ לרכב"
+    },
+    {
+     "i": "כרטיס למסיבה בוואגטור",
+     "p": "כ־1,000–3,000 ₹"
+    },
+    {
+     "i": "מונית לפלולם",
+     "p": "כ־2,500–3,500 ₹ לרכב",
+     "n": "בערך"
+    },
+    {
+     "i": "קינגפישר בשאק",
+     "p": "בערך 150–250 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Dhruvi Bike & Car Rental",
+     "d": "4.9 מ־כ־329 ביקורות גוגל (לפי Wanderlog); מהללים את מצב הקטנועים ותהליך פשוט. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Dhruvi+Bike+Car+Rental+Arambol",
+     "src": "https://wanderlog.com/place/details/15929496/dhruvi-bike--car-rental"
+    },
+    {
+     "n": "Adarsh Car & Bike Rental",
+     "d": "4.9 מ־71+ ביקורות גוגל לפי האתר של העסק עצמו (מדלוואדה, ארמבול). מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Adarsh+Car+Bike+Rental+Arambol",
+     "src": "https://adarsh-car-bike-rental.grexa.site/"
+    }
+   ],
+   "scams": [
+    "מודעות לינה מזויפות באתרי הזמנות – לשלם רק דרך האתר ולא בהעברה ישירה.",
+    "בלילות מסיבות יש פריצות לחדרים ולבקתות – לא להשאיר דרכון וכסף בחדר."
+   ],
+   "tips": [
+    "במחסומים ביציאה מארמבול בודקים קסדה ורישיון – לרכוב עם קסדה גם לנוסע מאחור.",
+    "הכספומט בארמבול מתרוקן הרבה – למשוך מראש במאפוסה או בפרנם.",
+    "רוב הדוכנים מקבלים תשלום ב־QR, אבל צריך מזומן לשאקים קטנים."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/north-goa/",
+    "https://www.outlooktraveller.com/destinations/india/explained-why-goa-has-banned-ola-and-uberand-what-it-means-for-tourists-and-locals",
+    "https://daytrip.com/en/transfers/goa-international-airport-in/arambol-in",
+    "https://wanderlog.com/place/details/15929496/dhruvi-bike--car-rental",
+    "https://adarsh-car-bike-rental.grexa.site/"
+   ]
+  },
+  {
+   "dest": "דרום גואה – פלולם",
+   "apps": [
+    {
+     "n": "GoaMiles",
+     "d": "מוניות במחיר קבוע בגואה, גם משדה דבולים.",
+     "u": "https://www.goamiles.com"
+    }
+   ],
+   "prices": [
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־300–600 ₹",
+     "n": "בערך"
+    },
+    {
+     "i": "מונית משדה דבולים (GOI) לפלולם",
+     "p": "בערך 2,000–2,500 ₹ לרכב",
+     "n": "כשעתיים; לא אומת"
+    },
+    {
+     "i": "רכבת מקנקונה לגוקרנה רואד (סליפר)",
+     "p": "כ־130–160 ₹"
+    },
+    {
+     "i": "השכרת קיאק לשעה",
+     "p": "בערך 300–500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "חדר או בקתה בטמבוואדה",
+     "p": "בערך 1,000–2,000 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ארוחת דגים בשאק",
+     "p": "בערך 400–800 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Speed Scooter Rental",
+     "d": "5.0 מ־80–93 ביקורות ב־Justdial, בפלולם. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Speed+Scooter+Rental+Palolem",
+     "src": "https://www.justdial.com/Goa/Speed-Scooter-Rental-Palolem/0832PX832-X832-240606160211-S7F9_BZDET"
+    },
+    {
+     "n": "Shubham Bike Rental & Taxi Service",
+     "d": "5.0 מ־59 ביקורות ב־Justdial, פועל מ־2008; גם מוניות. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Shubham+Bike+Rental+Palolem",
+     "src": "https://www.justdial.com/Goa/Shubham-Bike-Rental-Taxi-Service-Near-Mohan-Bagh-Canacona-Palolem/0832PX832-X832-221120003618-K9Q2_BZDET"
+    }
+   ],
+   "scams": [
+    "״שייט דולפינים״ במחיר מנופח – להשוות כמה דוכנים על החוף.",
+    "מאמצע דצמבר עד אמצע ינואר מחירי הבקתות קופצים – לסגור מראש."
+   ],
+   "tips": [
+    "טמבוואדה, בין פלולם לפטנם, זולה ושקטה יותר מהחוף עצמו.",
+    "בית חב״ד גואה נמצא בפלולם (כדאי לבדוק מראש מתי הוא פתוח)."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/palolem/",
+    "https://mizrahnik.co.il/israeli-houses/chabad-goa/",
+    "https://www.justdial.com/Goa/Speed-Scooter-Rental-Palolem/0832PX832-X832-240606160211-S7F9_BZDET",
+    "https://www.justdial.com/Goa/Shubham-Bike-Rental-Taxi-Service-Near-Mohan-Bagh-Canacona-Palolem/0832PX832-X832-221120003618-K9Q2_BZDET"
+   ]
+  },
+  {
+   "dest": "גוקרנה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "ריקשה מתחנת גוקרנה רואד לעיר",
+     "p": "בערך 300–500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ריקשה מהעיר לאום ביץ׳",
+     "p": "בערך 200–300 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "סליפר לילה להמפי",
+     "p": "כ־800–1,500 ₹"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "בערך 400–500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "בקתה על החוף",
+     "p": "בערך 800–1,500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ארוחה במסעדת חוף",
+     "p": "בערך 200–400 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "We Gokarna Bike Rental",
+     "d": "כ־4.6 מ־955–1,055 ביקורות (Wanderlog); ביקורת מ־2025 מתארת תקלה שתוקנה מהר בהחלפת קטנוע. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=We+Gokarna+Bike+Rental",
+     "src": "https://wanderlog.com/place/details/9097134/we-gokarna-bike-rental"
+    }
+   ],
+   "scams": [
+    "ריקשות בתחנה נוקבות מחיר כפול לחופים – לסגור מחיר לפני שעולים.",
+    "״מדריכים״ שמציעים להוביל לחופים ״סודיים״ בתשלום – השבילים מסומנים."
+   ],
+   "tips": [
+    "בין החופים הולכים בשביל על הצוקים – לא בחושך.",
+    "בעונת המונסון (בערך יוני–ספטמבר) כמעט הכול על החוף סגור."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/gokarna/",
+    "https://mizrahnik.co.il/israeli-houses/beit-yehudi-om-beach/",
+    "https://www.abhibus.com/buses/27278/Gokarna-Hospet",
+    "https://wanderlog.com/place/details/9097134/we-gokarna-bike-rental"
+   ]
+  },
+  {
+   "dest": "המפי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "כרטיס משולב לאתרים (זרים)",
+     "p": "כ־600 ₹",
+     "n": "לפי מקור אחד ויטאלה נפרד כ־500 ₹ – מקורות סותרים"
+    },
+    {
+     "i": "ריקשה מהוספט להמפי",
+     "p": "בערך 200–300 ₹",
+     "n": "כ־30 דק׳; לא אומת"
+    },
+    {
+     "i": "סירה לחצות את הנהר לסנאפור",
+     "p": "בערך 50–100 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "בערך 300–500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "חדר בגסטהאוס בסנאפור",
+     "p": "בערך 800–1,500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "סליפר לילה לגואה",
+     "p": "כ־1,000–2,000 ₹"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Ravi Bike Rental",
+     "d": "4.9 מ־237 ביקורות (Mindtrip), בסנאפור; רוב השבחים מאתרים שבשליטת העסק. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Ravi+Bike+Rental+Sanapur+Hampi",
+     "src": "https://mindtrip.ai/attraction/hampi-karnataka/ravi-bike-rental-hampi-drive-anywhere-hampi/at-7xENfEsu"
+    },
+    {
+     "n": "Blue Bikes",
+     "d": "5.0 מ־86 ביקורות ב־Justdial, בסנאפור. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Blue+Bikes+Sanapur+Hampi",
+     "src": "https://www.justdial.com/Hospet/Bike-On-Rent-in-Hampi/nct-10045668"
+    }
+   ],
+   "scams": [
+    "״מדריכים״ שמתלווים במקדשים ואז דורשים תשלום – לסכם מראש או לסרב.",
+    "ריקשות שמציעות ״סיור במחיר מיוחד״ ומדלגות על אתרים."
+   ],
+   "tips": [
+    "חלק מההשכרות לא מרשות לחצות עם הקטנוע מצד לצד של הנהר – לשאול לפני.",
+    "לא להסתובב לבד בלילה ליד אגם סנאפור (במרץ 2025 הותקפה שם תיירת ישראלית)."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/hampi/",
+    "https://mizrahnik.co.il/israeli-houses/chabad-hampi/",
+    "https://mindtrip.ai/attraction/hampi-karnataka/ravi-bike-rental-hampi-drive-anywhere-hampi/at-7xENfEsu",
+    "https://businesstoday.in/india/story/hampi-horror-27-year-old-israeli-tourist-gang-raped-while-stargazing-in-karnataka-manhunt-underway-467216-2025-03-08"
+   ]
+  },
+  {
+   "dest": "ורקלה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מונית משדה טריבנדרום לורקלה",
+     "p": "בערך 2,000–3,500 ₹ לרכב",
+     "n": "כשעה; Uber בשדה מוגבל"
+    },
+    {
+     "i": "רכבת מטריבנדרום לורקלה",
+     "p": "בערך 30–100 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "בערך 400–600 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "מסאז׳ איורוודה שעה",
+     "p": "בערך 1,000–1,500 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ארוחת דגים על הצוק",
+     "p": "בערך 400–800 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "חדר זוגי על הצוק",
+     "p": "בערך 1,000–2,500 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "LocoRides",
+     "d": "4.8 מ־421 ביקורות גוגל לפי האתר שלהם (458 ב־Mindtrip). מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=LocoRides+Varkala",
+     "src": "https://locorides.com/"
+    },
+    {
+     "n": "Unnikannan",
+     "d": "4.6 מ־535 דירוגים ב־Justdial, ליד הצוק. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Unnikannan+bike+rental+Varkala",
+     "src": "https://bharatbz.com/kerala/unnikannan-289970"
+    }
+   ],
+   "scams": [
+    "״איורוודה אמיתית״ ביוקר במקומות בלי הכשרה – לבחור מקום עם ביקורות כתובות.",
+    "דגים ״טריים״ במחיר לפי משקל שלא נשקל מולכם – לבקש לשקול."
+   ],
+   "tips": [
+    "ביוני–אוגוסט הזרמים בים מסוכנים – לשחות רק ליד מצילים.",
+    "חוף אודיאם מצפון שקט יותר, וחמש דקות נסיעה מהצוק."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/varkala/",
+    "https://mizrahnik.co.il/israeli-houses/beit-halev-varkala/",
+    "https://locorides.com/",
+    "https://mindtrip.ai/attraction/varkala-kerala/locorides-bike-rentals-varkala/at-aC8q7YrO",
+    "https://bharatbz.com/kerala/unnikannan-289970"
+   ]
+  },
+  {
+   "dest": "מנאלי העתיקה",
+   "apps": [],
+   "prices": [
+    {
+     "i": "וולוו לילה מדלהי",
+     "p": "כ־950–1,700 ₹"
+    },
+    {
+     "i": "ריקשה מתחנת ניו מנאלי לאולד מנאלי",
+     "p": "בערך 100–200 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "בערך 500–800 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "אוטובוס HRTC ללה",
+     "p": "כ־850–1,250 ₹"
+    },
+    {
+     "i": "אוטובוס HRTC לקאזה",
+     "p": "כ־400–600 ₹"
+    },
+    {
+     "i": "חדר זוגי בגסטהאוס",
+     "p": "בערך 800–1,500 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Scooter Rentals Manali (Tenzin)",
+     "d": "5.0 מ־כ־100 ביקורות ב־Tripadvisor, בקניון Mall Road. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Scooter+Rentals+Manali+Mall+Road",
+     "src": "https://www.tripadvisor.com/Attraction_Review-g297618-d13392624-Reviews-Scooter_Rentals_Manali-Manali_Kullu_District_Himachal_Pradesh.html"
+    },
+    {
+     "n": "Hills Bike Adventure",
+     "d": "4.9 מ־180 דירוגים ב־Justdial, באולד מנאלי; גם רויאל אנפילד. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Hills+Bike+Adventure+Old+Manali",
+     "src": "https://www.justdial.com/Manali/Scooters-On-Rent-in-Old-Manali/nct-11164521"
+    }
+   ],
+   "scams": [
+    "סוכנים שמוכרים ״טיול לרוטנג״ בלי לומר שצריך היתר נפרד – לבדוק מה כלול."
+   ],
+   "tips": [
+    "ביולי–אוגוסט יש מפולות – להשאיר יום מרווח לפני טיסה מדלהי."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/manali/",
+    "https://discoverwithdheeraj.com/how-to-hire-or-rent-a-bike-or-motorcycle-in-manali/",
+    "https://www.redbus.in/bus-tickets/Delhi-to-Manali",
+    "https://discoverwithdheeraj.com/manali-leh-bus-service/",
+    "https://trekgo.in/blog/how-to-reach-kaza-spiti-from-manali-kunzum-la-route",
+    "https://www.tribuneindia.com/news/himachal/leh-union-not-to-allow-hp-bikes-beyond-sarchu-410420/amp"
+   ]
+  },
+  {
+   "dest": "קסול ועמק פרווטי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מונית ממנאלי",
+     "p": "כ־1,900–2,300 ₹ לרכב"
+    },
+    {
+     "i": "אוטובוס מקומי מבהונטאר לקסול",
+     "p": "בערך 50–100 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "אוטובוס מקסול לברשני (לטוש ולקירגנגה)",
+     "p": "בערך 30–60 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "חדר בגסטהאוס בקסול",
+     "p": "בערך 600–1,200 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "ארוחה במסעדה ישראלית",
+     "p": "בערך 250–450 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "לינה באוהל בקירגנגה",
+     "p": "בערך 400–800 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "״שומרי שדות״ שדורשים כסף ממי שנכנס לשטחי קנאביס – לא להיכנס לשדות.",
+    "גסטהאוסים שמסתירים שהחשמל והמים החמים זמינים רק כמה שעות."
+   ],
+   "tips": [
+    "בעמק מסתובבים ברגל ובאוטובוסים, ואם רוצים קטנוע – שוכרים במנאלי.",
+    "יש מחסומי סמים של המשטרה בכביש – לא לשאת כלום.",
+    "לא ללכת לבד בטרקים, היו כאן היעלמויות של מטיילים."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/parvati-valley-kasol/",
+    "https://mizrahnik.co.il/israeli-houses/chabad-kasol/",
+    "https://www.rome2rio.com/s/Manali/Kasol",
+    "https://www.outlooktraveller.com/News/kasols-mini-israel-identity-faces-a-quiet-season-as-israeli-backpackers-stay-away"
+   ]
+  },
+  {
+   "dest": "דרמקוט ומקלאוד גאנג׳",
+   "apps": [],
+   "prices": [
+    {
+     "i": "וולוו לילה מדלהי",
+     "p": "כ־720–1,050 ₹"
+    },
+    {
+     "i": "מונית ממקלאוד לביר",
+     "p": "כ־1,500–1,800 ₹ לרכב",
+     "n": "מקור ישן"
+    },
+    {
+     "i": "ריקשה או מונית ממקלאוד לדרמקוט",
+     "p": "בערך 100–200 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "שיעור יוגה או סדנה",
+     "p": "בערך 300–600 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "מומו",
+     "p": "בערך 80–150 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "חדר זוגי בדרמקוט",
+     "p": "בערך 600–1,200 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "נזירים ״מזויפים״ במקלאוד שמבקשים תרומות – לתת רק במנזר או בארגון מוכר.",
+    "מוכרים בטריונד שגובים פי כמה על לינה ואוהל – לבדוק מראש."
+   ],
+   "tips": [
+    "דרמקוט בלי כבישים – הולכים ברגל, ואין טעם לקטנוע.",
+    "לא לעלות לטריונד כשרטוב או בגשם, השביל חלקלק ומסוכן."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/dharamsala/",
+    "https://www.makemytrip.com/bus-tickets/hrtc-himachal-road-transport-corporation-from-mcleod_ganj-to-mandi_himachal_pradesh-online-bus-tickets.html"
+   ]
+  },
+  {
+   "dest": "ביר",
+   "apps": [],
+   "prices": [
+    {
+     "i": "טיסת מצנח טנדם עם GoPro",
+     "p": "כ־2,500–3,500 ₹"
+    },
+    {
+     "i": "אוטובוס מבייג׳נאת׳ לביר",
+     "p": "כ־25 ₹"
+    },
+    {
+     "i": "אוטובוס פרטי למנאלי",
+     "p": "כ־700–800 ₹"
+    },
+    {
+     "i": "מונית לדרמסלה",
+     "p": "כ־1,500–1,800 ₹ לרכב",
+     "n": "מקור ישן"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "בערך 500–700 ₹",
+     "n": "לא אומת"
+    },
+    {
+     "i": "מיטה בהוסטל",
+     "p": "בערך 400–700 ₹",
+     "n": "לא אומת"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Bir On Wheels",
+     "d": "4.8 מ־54 דירוגים ב־Justdial; מבקר ציין מחיר טוב וקטנועים במצב טוב. מחיר ופיקדון לא אומתו.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Bir+On+Wheels+Bir",
+     "src": "https://www.justdial.com/Kangra/Bir-On-Wheels-Bike-Scooty-Rental-In-Bir-Billing-Near-Vivek-Homestay-Bir/9999P1892-1892-230425174754-M7S2_BZDET"
+    }
+   ],
+   "scams": [
+    "מפעילי טנדם בלי רישיון שמוכרים בזול – לבקש לראות רישיון טייס וביטוח.",
+    "״טיסה של 30 דקות״ שנגמרת אחרי 10 – לסכם זמן באוויר."
+   ],
+   "tips": [
+    "הטיסות סגורות כל שנה בין 15 ביולי ל־15 בספטמבר.",
+    "כספומטים בביר מתקלקלים הרבה – להגיע עם מזומן.",
+    "לינה במושבה הטיבטית דורשת לזרים היתר מראש."
+   ],
+   "src": [
+    "https://mizrahnik.co.il/destination/bir/",
+    "https://www.easemytrip.com/bus/bir-to-manali-bus-tickets",
+    "https://www.justdial.com/Kangra/Bir-On-Wheels-Bike-Scooty-Rental-In-Bir-Billing-Near-Vivek-Homestay-Bir/9999P1892-1892-230425174754-M7S2_BZDET",
+    "https://www.tribuneindia.com/news/features/paragliding-in-bir-billing-the-challenges-mid-air-452767"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W=1080,H=1920,FPS=30;const cv=document.getElementById('c'),x=cv.getContext('2d');
+const C={acc:'#bb4f1d',deep:'#a5431a',text:'#3b2716',cream:'#fbf1e4',sand:'#f3dcc0',teal:'#1f5f55'};
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),eo=t=>1-Math.pow(1-t,3),seg=(t,a,b)=>cl((t-a)/(b-a));
+const back=t=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+let V,IM={},icon,S=[];
+const img=s=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>j(s);i.src=s});
+async function load(id){
+ for(const [n,u] of [['fb','fonts/fb.woff2'],['fh','fonts/fh.woff2']]){const f=new FontFace(n,`url(${u})`);await f.load();document.fonts.add(f)}
+ V=(await (await fetch('videos.json')).json())[id];
+ const ks=new Set([V.hookPh,...V.cards.map(c=>c.ph)]);for(const k of ks)IM[k]=await img('ph/'+k+'.jpg');icon=await img('icon-512.png');
+ let f=0;S.push({k:'hook',a:f,b:f+=78});for(const c of V.cards)S.push({k:'card',c,a:f,b:f+=80});S.push({k:'end',a:f,b:f+=96});
+ return {frames:f};
+}
+function cover(im,t,dir){const s=Math.max(W/im.width,H/im.height)*(1.06+0.07*t);const w=im.width*s,h=im.height*s;
+ const ox=(W-w)/2+(dir?1:-1)*(w-W)*0.35*(t-.5),oy=(H-h)/2;x.drawImage(im,ox,oy,w,h)}
+function shade(){let g=x.createLinearGradient(0,H*.35,0,H);g.addColorStop(0,'rgba(20,12,6,0)');g.addColorStop(.55,'rgba(20,12,6,.55)');g.addColorStop(1,'rgba(20,12,6,.85)');x.fillStyle=g;x.fillRect(0,0,W,H);
+ g=x.createLinearGradient(0,0,0,300);g.addColorStop(0,'rgba(20,12,6,.45)');g.addColorStop(1,'rgba(20,12,6,0)');x.fillStyle=g;x.fillRect(0,0,W,300)}
+function txt(s,X,Y,size,font,col,al,a=1,dy=0,shadow=true){x.save();x.globalAlpha=a;x.font=`${font} ${size}px fh`;while(x.measureText(s).width>880&&size>30){size-=2;x.font=`${font} ${size}px fh`}x.direction='rtl';x.textAlign=al;x.fillStyle=col;
+ if(shadow){x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=18;x.shadowOffsetY=4}x.fillText(s,X,Y+dy);x.restore()}
+function chip(s,X,Y,a,sc){x.save();x.globalAlpha=a;x.font='800 64px fh';x.direction='rtl';const w=x.measureText(s).width+70,h=104;x.translate(X,Y);x.scale(sc,sc);
+ x.fillStyle=C.acc;x.beginPath();x.roundRect(-w/2,-h/2,w,h,52);x.fill();x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.fillText(s,0,4);x.restore()}
+function brand(a=1){x.save();x.globalAlpha=a*.95;x.drawImage(icon,W-150,250,64,64);txt('המזרח שלנו',W-170,297,40,'700','#fff','right',a)}
+function dots(i,n){for(let k=0;k<n;k++){x.fillStyle=k<=i?'#fff':'rgba(255,255,255,.35)';x.beginPath();x.roundRect(W-110-k*(W-220)/n-((W-220)/n-12),215,(W-220)/n-12,8,4);x.fill()}}
+function frame(f){x.clearRect(0,0,W,H);const sc=S.find(s=>f>=s.a&&f<s.b)||S[S.length-1];const t=(f-sc.a)/(sc.b-sc.a),lf=f-sc.a;
+ const R=W/2-20;
+ if(sc.k==='hook'){cover(IM[V.hookPh],t,1);x.fillStyle='rgba(20,12,6,.45)';x.fillRect(0,0,W,H);
+  const a1=eo(seg(lf,2,16)),a2=eo(seg(lf,14,30));
+  txt(V.hook[0],W/2,860,84,'800','#fff','center',a1,(1-a1)*40);
+  txt(V.hook[1],W/2,1010,118,'900',C.sand,'center',a2,(1-a2)*40);brand(eo(seg(lf,0,10)))}
+ else if(sc.k==='card'){const c=sc.c,i=V.cards.indexOf(c);cover(IM[c.ph],t,i%2);shade();brand();dots(i,V.cards.length);
+  const a0=eo(seg(lf,3,14)),a1=eo(seg(lf,7,20)),a2=back(seg(lf,14,30)),a3=eo(seg(lf,22,36));
+  txt(c.ctry,R,1080,52,'700',C.sand,'center',a0,(1-a0)*30);
+  txt(c.place,R,1200,118,'900','#fff','center',a1,(1-a1)*40);
+  if(c.price!=null){const n=Math.round(c.price*cl(seg(lf,14,34)));chip(`מ־${n} ₪ ללילה`,R,1310,cl(seg(lf,14,20)),cl(a2,0,1.2))}
+  txt(c.sub,R,c.price!=null?1440:1300,50,'500','#fff','center',a3,(1-a3)*20);
+  if(c.shot)txt(c.shot,R,c.price!=null?1505:1365,32,'400','rgba(255,255,255,.75)','center',a3)}
+ else{const a=eo(seg(lf,0,14));x.fillStyle=C.cream;x.fillRect(0,0,W,H);
+  x.save();x.globalAlpha=a;const s=200+20*(1-a);x.drawImage(icon,W/2-s/2,560,s,s);x.restore();
+  txt('המזרח שלנו',W/2,900,110,'900',C.deep,'center',a,0,false);
+  const b=eo(seg(lf,10,26)),c2=eo(seg(lf,18,34));
+  txt(V.end[0],W/2,1040,56,'600',C.text,'center',b,(1-b)*20,false);
+  x.save();x.globalAlpha=c2;x.font='800 60px fh';const s2=V.end[1],w=x.measureText(s2).width+90;x.fillStyle=C.acc;x.beginPath();x.roundRect(W/2-w/2,1110,w,110,55);x.fill();x.restore();
+  txt(s2,W/2,1186,60,'800','#fff','center',c2,0,false)}
+ return cv.toDataURL('image/jpeg',.92).split(',')[1]}
+</script></body></html>

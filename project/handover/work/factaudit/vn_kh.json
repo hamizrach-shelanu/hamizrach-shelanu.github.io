@@ -1,0 +1,180 @@
+[
+ {
+  "file": "factaudit/visa.txt",
+  "where": "borders: תאילנד ↔ קמבודיה (thkh), how",
+  "old": "ובסוף אוקטובר 2026 ראש ממשלת תאילנד אמר שאין תוכנית לפתוח אותם",
+  "verdict": "שגוי",
+  "why": "ההצהרה של ראש הממשלה אנוטין שאין תוכנית לפתוח הייתה באוקטובר 2025, לא 2026. ההצהרה העדכנית היא מ־12.12.2026: המעברים יישארו סגורים עד שתהיה התקדמות בסימון הגבול. זה שהמעברים סגורים נכון.",
+  "new": "ובדצמבר 2026 ראש ממשלת תאילנד אמר שהם יישארו סגורים עד שתהיה התקדמות בסימון הגבול",
+  "sources": [
+   "https://khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks",
+   "https://www.nationthailand.com/news/politics/40074551",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/24/thai-pm-anutin-reaffirms-thai-cambodian-border-crossings-remain-closed",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/10/27/thai-pm-anutin-denies-plan-to-reopen-thai-cambodian-border-next-month"
+  ]
+ },
+ {
+  "file": "factaudit/visa.txt",
+  "where": "borders: הו צ׳י מין ↔ פנום פן (vnkh), warn",
+  "old": "מי שנכנס לוייטנאם במעבר הזה צריך שמוק באי יופיע בוויזה.",
+  "verdict": "לא ודאי",
+  "why": "המקורות סותרים. מדריכים ישנים אומרים שחייבים להיכנס במעבר שנבחר בוויזה. מדריך אחד אומר שמסוף 2025 המעבר כבר לא כתוב בוויזה, ואפשר להיכנס בכל אחד מ־83 המעברים המאושרים. מוק באי נמצא ברשימה בכל מקרה.",
+  "new": "מי שנכנס לוייטנאם במעבר הזה: לבחור בטופס הוויזה את מוק באי כמעבר כניסה, ליתר ביטחון.",
+  "sources": [
+   "https://www.myvietnamvisa.com/why-is-the-port-of-entry-not-specified-on-my-vietnam-e-visa.html",
+   "https://www.vietnam-briefing.com/news/vietnam-visa-application.html",
+   "https://www.vietnam.travel/things-to-do/government-adds-41-new-border-gates-e-visa-entries-and-exits"
+  ]
+ },
+ {
+  "file": "tips/data/cambodia.json",
+  "where": "country, bike (קנס על קסדה)",
+  "old": "והקנס בבדיקות משטרה הוא בערך כ־15,000 ריאל (כ־4$)",
+  "verdict": "שגוי",
+  "why": "15,000 ריאל היה הקנס לפי תקנה מ־2015. בתקנה שנכנסה לתוקף ב־1.5.2020 הקנס על נסיעה בלי קסדה עלה ל־60,000 ריאל (כ־15$). לא מצאנו שינוי מאז.",
+  "new": "והקנס בבדיקות משטרה הוא בערך 60,000 ריאל (כ־15$)",
+  "sources": [
+   "https://www.aip-foundation.org/news/the-cambodian-government-recently-amended-its-road-traffic-law-to-increase-fines-for-all-traffic-offenses",
+   "https://phnompenhpost.com/national/bigger-traffic-fines-may-1",
+   "https://en.vietnamplus.vn/cambodia-raises-fines-for-traffic-violations-five-times/170562.vnp"
+  ]
+ },
+ {
+  "file": "tips/data/cambodia.json",
+  "where": "סיאם ריפ, prices: מונית מהשדה לעיר (p)",
+  "old": "בערך כ־15–25$",
+  "verdict": "שגוי",
+  "why": "לפי מדריכים מ־2026 המחיר הקבוע בדלפק המוניות בשדה SAI הוא בערך 25–35$ לרכב, ויש מקורות שאומרים 35$. 15–25$ זה מחיר המונית בפנום פן, לא בסיאם ריפ (שם השדה רחוק יותר, כ־50 ק״מ).",
+  "new": "בערך כ־25–35$",
+  "sources": [
+   "https://www.thetraveler.org/siem-reap-angkor-airport-transportation-guide-2026/",
+   "https://southeastasiabackpacker.com/airport-siem-reap/",
+   "https://appsavvytraveller.com/siem-reap-angkor-airport-transfers-guide/"
+  ]
+ },
+ {
+  "file": "tips/data/cambodia.json",
+  "where": "סיאם ריפ, prices: מונית מהשדה לעיר (n)",
+  "old": "מחיר קבוע בדלפק בטרמינל; מעל 30$ זה יקר",
+  "verdict": "שגוי",
+  "why": "המחיר הרשמי בדלפק עצמו מגיע ל־30–35$, אז \"מעל 30$ זה יקר\" מטעה.",
+  "new": "מחיר קבוע בדלפק בטרמינל; השאטל (כ־8$) זול בהרבה",
+  "sources": [
+   "https://www.thetraveler.org/siem-reap-angkor-airport-transportation-guide-2026/",
+   "https://southeastasiabackpacker.com/airport-siem-reap/"
+  ]
+ },
+ {
+  "file": "tips/data/cambodia.json",
+  "where": "סיאם ריפ, scams: נהגים בשדה",
+  "old": "בשדה התעופה החדש יש נהגים שמבקשים מעל 30$ לעיר; המחיר ההוגן הוא בדלפק הרשמי או בשאטל.",
+  "verdict": "שגוי",
+  "why": "המחיר הרשמי בדלפק עצמו הוא בערך 25–35$, אז מחיר מעל 30$ הוא לא בהכרח עוקץ.",
+  "new": "בשדה התעופה החדש יש נהגים מחוץ לדלפק שמבקשים יותר; המחיר הקבוע הוא בדלפק הרשמי, והשאטל זול בהרבה.",
+  "sources": [
+   "https://www.thetraveler.org/siem-reap-angkor-airport-transportation-guide-2026/",
+   "https://southeastasiabackpacker.com/airport-siem-reap/"
+  ]
+ },
+ {
+  "file": "tips/data/cambodia.json",
+  "where": "סיאם ריפ, prices: כרטיס אנגקור (n)",
+  "old": "3 ימים תוך שבוע, 7 ימים תוך חודש; רק באתר הרשמי או בקופה",
+  "verdict": "לא ודאי",
+  "why": "המחירים (37$/62$/72$) מאומתים. לגבי תוקף כרטיס 3 הימים המקורות סותרים: רובם אומרים 3 ימים בתוך 10 ימים, ומדריך אחד אומר 7 ימים. 7 ימים תוך חודש מאומת.",
+  "new": "3 ימים תוך 10 ימים (יש מקור שאומר 7), 7 ימים תוך חודש; לבדוק בכרטיס. רק באתר הרשמי או בקופה",
+  "sources": [
+   "https://travelguidestip.com/angkor-wat-ticket-guide/",
+   "https://www.visit-angkor.org/?p=3935",
+   "https://adventurescambodia.com/blog/angkor-wat-tickets/"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "הו צ׳י מין, prices: מוזיאון שרידי המלחמה (p)",
+  "old": "כ־40,000 VND",
+  "verdict": "שגוי",
+  "why": "לפי כמה מדריכים מעודכנים, מ־1.10.2026 הכניסה עלתה מ־40,000 ל־60,000 VND. אין עמוד רשמי של המוזיאון שמאשר את זה.",
+  "new": "כ־60,000 VND",
+  "sources": [
+   "https://junglebosstours.com/explorer/tourism-blog/war-remnants-museum",
+   "https://vietnamspot.ru/en/blog/vietnam-war-museums"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "הו צ׳י מין, prices: מוזיאון שרידי המלחמה (n)",
+  "old": "ייתכן שהתייקר",
+  "verdict": "שגוי",
+  "why": "ההתייקרות כבר קרתה (מ־1.10.2026, לפי מדריכים).",
+  "new": "מאוקטובר 2026, קודם 40,000",
+  "sources": [
+   "https://junglebosstours.com/explorer/tourism-blog/war-remnants-museum",
+   "https://vietnamspot.ru/en/blog/vietnam-war-museums"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "נין בין, prices: שייט טראנג אן (p)",
+  "old": "\"i\": \"שייט טראנג אן\",\n     \"p\": \"כ־250,000 VND לאדם\"",
+  "verdict": "לא ודאי",
+  "why": "המקורות סותרים: לפי חלק מהמקורות המחיר מ־1.1.2026 הוא 300,000 VND (כולל סירה), ולפי אחרים עדיין 250,000. גם עיתון וייטנאמי מדווח על העלאת מחירים בנין בין ב־2026, עד 300,000. (הטקסט הישן והחדש כוללים את שורת שם הפריט, כדי שההחלפה תהיה ייחודית בקובץ)",
+  "new": "\"i\": \"שייט טראנג אן\",\n     \"p\": \"כ־250,000–300,000 VND לאדם\"",
+  "sources": [
+   "https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/cap-nhat-gia-ve-trang-an-2026-va-thong-tin-tham-quan-moi-nhat-37312",
+   "https://baovanhoa.vn/du-lich/gia-ve-tham-quan-ninh-binh-dieu-chinh-cao-nhat-toi-300000-dong-215805.html",
+   "https://www.motoworldexplorer.com/2026/11/ninh-binh-by-motorbike-2026-routes.html"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "נין בין, prices: כניסה להאנג מואה (p)",
+  "old": "\"i\": \"כניסה להאנג מואה (500 מדרגות)\",\n     \"p\": \"כ־100,000 VND\"",
+  "verdict": "לא ודאי",
+  "why": "רוב המקורות אומרים 100,000, אבל מדריך מנובמבר 2026 אומר שמאפריל 2026 המחיר 150,000. (הטקסט הישן והחדש כוללים את שורת שם הפריט, כדי שההחלפה תהיה ייחודית בקובץ)",
+  "new": "\"i\": \"כניסה להאנג מואה (500 מדרגות)\",\n     \"p\": \"כ־100,000–150,000 VND\"",
+  "sources": [
+   "https://www.motoworldexplorer.com/2026/11/ninh-binh-by-motorbike-2026-routes.html",
+   "https://vietnamvacation.com.vn/ninh-binh-entrance-fee/"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "הוי אן, prices: כרטיס לעיר העתיקה (n)",
+  "old": "כולל 5 אתרים, קונים רק בקופה רשמית",
+  "verdict": "לא ודאי",
+  "why": "המחיר 120,000 מאומת. אבל לפי הודעה רשמית מינואר 2026 הכרטיס כולל את העיר, את הגשר היפני או מקדש קוואן קונג, ועוד אתר אחד ממערך המוזיאונים, ותקף עד 3 ימים. מדריכים אחרים עדיין כותבים 5 אתרים.",
+  "new": "כולל כמה אתרים (בדרך כלל 3–5, לפי הקופה), קונים רק בקופה רשמית",
+  "sources": [
+   "https://hoianheritage.danang.gov.vn/en/news/news-events/announcement-of-the-visiting-in-hoi-an-ancient-town-125.html",
+   "https://danangfantasticity.com/en/discovery/hoi-an-ancient-town-entrance-tickets-2026",
+   "https://www.vietnamtourism.com/en/hoi-an-ancient-town-ticket-price-where-to-buy-it-what-it"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "country, money (TPBank)",
+  "old": "אבל TPBank גובה מאז יוני 2025 כ־3%",
+  "verdict": "לא ודאי",
+  "why": "מאומת ש־TPBank כבר לא בחינם לכרטיס זר מאז יוני 2025, אבל המקורות סותרים לגבי הגובה: כ־50,000 VND למשיכה או כ־3.3%.",
+  "new": "אבל TPBank כבר לא בחינם מאז יוני 2025 (כ־50,000 VND או כ־3%)",
+  "sources": [
+   "https://www.you.co/sg/?p=75253",
+   "https://atmfeesaver.com/cash-atms-in-vietnam/",
+   "https://www.vietnamtourism.com/en/using-atms-in-vietnam-fees-withdrawal-limits-and-the-banks"
+  ]
+ },
+ {
+  "file": "tips/data/vietnam.json",
+  "where": "הא ג׳יאנג, tips: תאונה קטלנית",
+  "old": "אחרי תאונה קטלנית של תייר בריטי באפריל 2026",
+  "verdict": "שגוי",
+  "why": "זו הייתה תיירת בריטית בת 19, שנפצעה בסוף מרץ 2026 ומתה ב־2 באפריל. ההחמרה של הרשויות (מ־13–14.4.2026) מאומתת.",
+  "new": "אחרי תאונה קטלנית של תיירת בריטית צעירה באפריל 2026",
+  "sources": [
+   "https://vietnamnews.vn/society/1779460/ha-giang-loop-motorbike-tours-face-tightened-management-following-british-teenager-s-deadly-accident.html",
+   "https://news.tuoitre.vn/vietnam-tightens-safety-rules-on-ha-giang-loop-motorbike-tours-103260415184453028.htm",
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/08/british-teen-dies-after-road-trip-accident-in-vietnam-parents-donate-her-organs-to-help-save-others"
+  ]
+ }
+]

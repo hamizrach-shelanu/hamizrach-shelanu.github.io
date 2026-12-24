@@ -1,0 +1,94 @@
+[
+ {
+  "file": "japan/draft.json",
+  "where": "יפן – transport, אוסקה|אוקינאווה – נאהה, מחיר (p)",
+  "old": "מ־6,490 ¥ (כ־135 ₪)",
+  "verdict": "שגוי",
+  "why": "לפי הודעת העיתונות של Peach מ־21.8.2026, המחיר ההתחלתי בקו קנסאי–נאהה הוא 5,890 ¥. המחיר 6,490 ¥ שייך לקו נריטה–נאהה.",
+  "new": "מ־5,890 ¥ (כ־123 ₪)",
+  "sources": [
+   "https://www.flypeach.com/application/files/5417/8729/6406/20260821_Press-Release-E.pdf"
+  ]
+ },
+ {
+  "file": "japan/draft.json",
+  "where": "יפן – transport, פוג׳י – קוואגוצ׳יקו|טקאיאמה, אוטובוס ישיר, הערה (note)",
+  "old": "יוצא ב־8:11 מתחנת קוואגוצ׳יקו – לבדוק שפועל בתאריך שלכם",
+  "verdict": "לא ודאי",
+  "why": "לא מצאנו לוח זמנים רשמי של Fujikyu או Nohi לקו הישיר ב־2026. יש רק כתבה מ־2016 ורישום חלקי באתר תחבורה יפני, בלי שעה ובלי מפעיל.",
+  "new": "קו עונתי, ולא מצאנו לו לוח זמנים עדכני – לבדוק באתר Fujikyu או Nohi אם הוא פועל בתאריך שלכם",
+  "sources": [
+   "https://www.japan.travel/en/au/news-blog/expressway-bus-from-takayama-to-kawaguchiko",
+   "https://mb.jorudan.co.jp/os/bexp/stop/2616/",
+   "https://www.bushikaku.net/article/207670/"
+  ]
+ },
+ {
+  "file": "tips/data/philippines.json",
+  "where": "הפיליפינים – country.apps, GCash (GTourist), d",
+  "old": "חשבון תייר זמני הושק בדצמבר 2026, לבדוק באפליקציה אם מספר ישראלי נתמך.",
+  "verdict": "לא ודאי",
+  "why": "ההשקה ב־2.12.2026 נכונה. אבל לפי מרכז העזרה של GCash, כרגע זה עובד רק עם מספר טלפון מארה״ב (‎+1), ויתרחב בהדרגה. בהודעה לעיתונות כתוב '110 לאומים'. כנראה שעם מספר ישראלי זה עדיין לא עובד.",
+  "new": "חשבון תייר ל־30 יום הושק בדצמבר 2026, אבל כרגע רק למספרים מארה״ב. כנראה עוד לא עובד עם מספר ישראלי.",
+  "sources": [
+   "https://help.gcash.com/hc/en-us/articles/53417668053273-What-is-GTourist",
+   "https://kyodonewsprwire.jp/release/202612021489",
+   "https://www.gizguide.com/2026/12/gcash-gtourist-foreign-visitors.html"
+  ]
+ },
+ {
+  "file": "tips/data/philippines.json",
+  "where": "הפיליפינים – אל נידו, tips",
+  "old": "הסיורים המשולבים ושיט המסיבות אסורים, אז לא לשלם על סיור כזה.",
+  "verdict": "לא ודאי",
+  "why": "רק אתר של מפעיל אחד, בלי תאריך, כותב שסיורים משולבים כבר לא מותרים. אתרי הזמנות אחרים עוד מוכרים סיורים משולבים פרטיים. לא מצאנו אף מקור לאיסור על שיט מסיבות.",
+  "new": "לפי חלק מהמפעילים, סיורים משולבים (כמה סיורים ביום) כבר לא מותרים. לשאול את המפעיל לפני שמשלמים.",
+  "sources": [
+   "https://philippinestravelpackage.com/all-tours/el-nido-island-hopping",
+   "https://www.waug.com/en/activities/166545"
+  ]
+ },
+ {
+  "file": "tips/data/philippines.json",
+  "where": "הפיליפינים – קורון, tips",
+  "old": "מ־1 בדצמבר 2025 השוק המרכזי של קורון עבר כ־4 ק\"מ מפארק Lualhati, שממנו יוצאות הסירות.",
+  "verdict": "לא ודאי",
+  "why": "לא מצאנו אף מקור, חדשותי או רשמי, למעבר של השוק בקורון. החיפושים העלו רק מעבר של שוק Carbon בסבו.",
+  "new": "להוריד את הטענה, או: 'לשאול במלון איפה השוק המרכזי היום ואיך מגיעים אליו מהנמל.'",
+  "sources": []
+ },
+ {
+  "file": "tips/data/philippines.json",
+  "where": "הפיליפינים – בורקאי, tips",
+  "old": "לפי צו עירוני 415 (2020), רק הקואופרטיב MASCO רשאי להשכיר קטנועים בבורקאי; כ־1,800 PHP ל־24 שעות, עם רישיון וחתימה על ויתור.",
+  "verdict": "לא ודאי",
+  "why": "לא מצאנו צו מספר 415 משנת 2020 בנושא השכרת קטנועים. צו 414/2020 עוסק באגרה הסביבתית. MASCO אכן משכירה קטנועים עם נהיגה עצמית למי שיש רישיון, אבל לא מצאנו מקור לבלעדיות שלה.",
+  "new": "הקואופרטיב MASCO משכיר קטנועים בבורקאי, בערך 1,800 PHP ל־24 שעות, רק עם רישיון וחתימה על ויתור. כדאי לשכור ממנו ולא מאנשים פרטיים.",
+  "sources": [
+   "https://www.pelago.com/en/activity/psvanpw41-boracay-motorbike-rental-self-drive-service-philippines-boracay/",
+   "https://www.dailyguardian.com.ph/blog/malay-official-bent-on-imposing-p50-environmental-fee-on-aklanons"
+  ]
+ },
+ {
+  "file": "tips/data/philippines.json",
+  "where": "הפיליפינים – בורקאי, scams",
+  "old": "השכרת קטנוע 'פרטית' אסורה בבורקאי, ומי שנתפס משלם קנס גם אם המשכיר אמר לו להגיד שהאופנוע שאול.",
+  "verdict": "לא ודאי",
+  "why": "לא מצאנו מקור רשמי או חדשותי לאיסור ולקנס. זה תלוי בטענת הבלעדיות של MASCO, שגם אותה לא אימתנו.",
+  "new": "יש משכירים פרטיים שמבקשים להגיד שהאופנוע 'שאול'. עדיף לשכור רק ממשכיר מסודר עם חוזה וביטוח.",
+  "sources": []
+ },
+ {
+  "file": "tips/data/philippines.json",
+  "where": "הפיליפינים – שירגאו, tips",
+  "old": "אין טיסה ישירה ממנילה (Cebu Pacific העבירה את הקו לקלארק במרץ 2025).",
+  "verdict": "לא ודאי",
+  "why": "המעבר של Cebu Pacific לקלארק במרץ 2025 מאומת. אבל ב־PAL יש סתירה: מדריך מ־2026 (Suroy) כותב שאין קו ישיר ממנילה, ואתר לוחות טיסות מציג טיסה ישירה של PAL (PR 2973) מסוף מרץ 2026.",
+  "new": "כנראה שאין היום טיסה ישירה ממנילה (Cebu Pacific העבירה את הקו לקלארק במרץ 2025), אבל לבדוק באתר של PAL.",
+  "sources": [
+   "https://abs-cbn.com/news/business/2025/1/23/cebu-pacific-to-move-masbate-siargao-flights-from-manila-to-clark-by-march-1135",
+   "https://suroy.ph/how-to-get-to-siargao/",
+   "https://info.flightmapper.net/route/YY_MNL_IAO"
+  ]
+ }
+]

@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();await p.goto('http://localhost:8792/');await p.waitForTimeout(4000);
+const r=await p.evaluate(()=>{const g=(s,ps)=>{const e=document.querySelector(s);if(!e)return null;const c=getComputedStyle(e);return Object.fromEntries(ps.map(x=>[x,c[x]]))};
+return {body:g('body',['fontFamily','backgroundColor','color','fontSize']),h1:g('h1',['fontFamily','color','fontSize']),h3:g('.gd-dest-head h3',['fontFamily','color']),lodge:g('.gd-lodge',['backgroundColor','border','borderRadius']),pill:g('.gd-price-pill',['backgroundColor','color','borderRadius']),dest:g('.gd-dest',['backgroundColor','border','borderRadius']),
+fonts:[...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family+' '+f.weight),ff:[...document.styleSheets].flatMap(s=>{try{return [...s.cssRules]}catch(e){return []}}).filter(r=>r.type===5).map(r=>r.cssText.slice(0,200))}});
+console.log(JSON.stringify(r,null,1));await b.close();})();

@@ -1,0 +1,284 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "PassApp",
+    "d": "אפליקציית ההסעות המקומית לטוק־טוק ולמונית, לרוב הזולה ביותר.",
+    "u": "https://play.google.com/store/search?q=PassApp&c=apps"
+   },
+   {
+    "n": "Grab",
+    "d": "טוק־טוק, מונית ומשלוחי אוכל במחיר קבוע, עובדת בערים הגדולות.",
+    "u": "https://www.grab.com/kh/en/"
+   },
+   {
+    "n": "TADA",
+    "d": "אפליקציית הסעות בלי עמלה לנהג, עובדת גם בסיאם ריפ, קמפוט וסיהנוקוויל.",
+    "u": "https://apps.apple.com/app/id1412329684"
+   },
+   {
+    "n": "foodpanda",
+    "d": "משלוחי אוכל ומכולת בפנום פן ובסיאם ריפ.",
+    "u": "https://www.foodpanda.com.kh/"
+   },
+   {
+    "n": "E-GetS",
+    "d": "אפליקציית משלוחים מקומית גדולה, חלופה ל־foodpanda.",
+    "u": "https://play.google.com/store/search?q=E-GetS&c=apps"
+   },
+   {
+    "n": "12Go",
+    "d": "כרטיסים לאוטובוסים, מיניוואנים ומעבורות בין הערים והאיים.",
+    "u": "https://12go.asia/"
+   }
+  ],
+  "money": "בקמבודיה משלמים בדולר אמריקאי כמעט בכל מקום, והעודף מתחת ל־1$ ניתן בריאל (כ־4,000 ריאל = 1$). שטרות דולר חייבים להיות נקיים ושלמים: שטר קרוע או מוכתם עלול להידחות, אז בודקים גם את העודף. כספומט גובה מכרטיס זר בערך 5–10$ למשיכה (ACLEDA ו־Canadia בדרך כלל בצד הזול; ABA לפי אחוזים), אז מושכים סכום גדול בבת אחת; טיפ לא חובה, ועיגול הסכום או 1–2$ לנהג או למדריך מתקבלים בשמחה.",
+  "bike": "לפי חוק התנועה בקמבודיה אין צורך ברישיון לאופנוע עד 125 סמ\"ק, אבל מ־125 סמ\"ק ומעלה צריך רישיון, ורישיון בינלאומי לא תמיד מוכר. קסדה חובה לנהג ולנוסע, והקנס בבדיקות משטרה הוא בערך 60,000 ריאל (כ־15$). רוב ביטוחי הנסיעות לא ישלמו על תאונת אופנוע בלי רישיון אופנוע תקף מהבית, אז כדאי לבדוק את הפוליסה. חנויות רבות מבקשות דרכון כפיקדון: עדיף להשאיר פיקדון במזומן (כ־50–100$) וצילום דרכון.",
+  "src": [
+   "https://cambodia.embassy.gov.au/penh/international_driver.html",
+   "https://phnompenhpost.com/national/licences-waived-125cc-motos",
+   "https://worldnomads.com/travel-safety/southeast-asia/cambodia/everything-to-know-about-motorbiking-in-cambodia",
+   "https://movetocambodia.com/expat-life/road-rules-in-cambodia/",
+   "https://movetocambodia.com/expat-life/cambodia-scams-us-dollar-and-currency-scams/",
+   "https://explore.atmfeesaver.com/community/money-travel-in-south-east-asia-atms/which-are-the-best-atms-in-cambodia-for-foreigners-free-high-limits",
+   "https://www.ababank.com/index.php?id=670",
+   "https://canadiabank.com.kh/news/canadia-bank-partners-with-tada-cambodia-to-uplift-drivers-livelihoods-and-promote-cashless-transactions",
+   "https://www.techoairport.com.kh/transportation/public",
+   "https://m.phnompenhpost.com/gallery/foodpanda-cambodia-celebrates-five-years-of-success-with-pau-paupandaverse-vendor-appreciation-event"
+  ],
+  "sim": {
+   "best": "Smart Traveller SIM, בדוכן של Smart בשדה בפנום פן או בסיאם ריפ. לפי מדריך מ־2025 זה כ־5 דולר ל־15 יום עם 30GB. בשדה המחיר יכול להיות קצת גבוה יותר.",
+   "plans": [
+    {
+     "i": "Smart, 15 יום, 30GB",
+     "p": "$5",
+     "n": "מחיר לפי מדריך מ־2025"
+    },
+    {
+     "i": "Cellcard, חבילת תיירים",
+     "p": "$6–12",
+     "n": "לפי אורך החבילה"
+    }
+   ],
+   "need": "דרכון מקורי עם הוויזה. רושמים את הסים בדוכן לפני ההפעלה.",
+   "esim": "אם הטלפון תומך ב־eSIM, אפשר לקנות חבילה לפני הטיסה (למשל Airalo או Saily) ולהיות מחוברים מהרגע שנוחתים, בלי דרכון ובלי תור. זה בדרך כלל יקר יותר מסים מקומי ובלי מספר מקומי. בכל מקרה: לכבות נדידה בסים הישראלי, כדי לא לקבל חשבון.",
+   "src": [
+    "https://www.smart.com.kh/get-smart/plans/traveller-sim/",
+    "https://kampatour.com/cambodia-sim-card"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "סיאם ריפ",
+   "apps": [
+    {
+     "n": "Angkor Enterprise",
+     "d": "האתר הרשמי היחיד לקניית כרטיס אנגקור אונליין.",
+     "u": "https://www.angkorenterprise.gov.kh/"
+    }
+   ],
+   "prices": [
+    {
+     "i": "כרטיס אנגקור ליום / 3 ימים / 7 ימים",
+     "p": "37$ / 62$ / 72$",
+     "n": "3 ימים תוך 10 ימים (יש מקור שאומר 7), 7 ימים תוך חודש; לבדוק בכרטיס. רק באתר הרשמי או בקופה"
+    },
+    {
+     "i": "שאטל מהשדה החדש (SAI) לעיר",
+     "p": "כ־8$ לאדם",
+     "n": "השדה כ־45–50 ק\"מ מהעיר, כשעה נסיעה"
+    },
+    {
+     "i": "מונית מהשדה לעיר",
+     "p": "בערך כ־25–35$",
+     "n": "מחיר קבוע בדלפק בטרמינל; השאטל (כ־8$) זול בהרבה"
+    },
+    {
+     "i": "טוק־טוק ליום, המעגל הקטן",
+     "p": "כ־20–25$"
+    },
+    {
+     "i": "טוק־טוק ליום, המעגל הגדול",
+     "p": "כ־25–35$"
+    },
+    {
+     "i": "תוספת זריחה (איסוף ב־04:30)",
+     "p": "בערך כ־3–5$",
+     "n": "לסגור מראש עם הנהג"
+    },
+    {
+     "i": "השכרת אופניים חשמליים ליום",
+     "p": "כ־10–13$"
+    },
+    {
+     "i": "ארוחה חמרית ברחוב / במסעדה פשוטה",
+     "p": "כ־1.5–3$"
+    },
+    {
+     "i": "בירה מהחבית בפאב סטריט",
+     "p": "כ־0.5–2$",
+     "n": "0.5$ בהאפי האוור"
+    },
+    {
+     "i": "עיסוי שעה",
+     "p": "כ־5–8$",
+     "n": "בספא טוב כ־15–25$"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "אל תקנו כרטיס אנגקור ממוכרים או מאתרים אחרים: המחיר הרשמי קבוע ונמכר רק ב־Angkor Enterprise.",
+    "נהגי טוק־טוק מוסיפים לפעמים תשלום על זריחה או על מקדש נוסף באמצע היום, אז סוגרים מסלול ומחיר מראש.",
+    "בשדה התעופה החדש יש נהגים מחוץ לדלפק שמבקשים יותר; המחיר הקבוע הוא בדלפק הרשמי, והשאטל זול בהרבה."
+   ],
+   "tips": [
+    "חוקי העירייה אוסרים להשכיר אופנועים לתיירים בסיאם ריפ, ולזרים אסור לנהוג באופנוע בתוך פארק אנגקור; מותר אופניים ואופניים חשמליים.",
+    "לכן לא מומלצת כאן חנות קטנועים: שוכרים אופניים חשמליים (כ־10$ ליום) או לוקחים טוק־טוק עם נהג.",
+    "השאטל מהשדה מוריד ברחוב 7 Makara, ומשם PassApp או Grab למלון ב־1–2$.",
+    "מאז ספטמבר 2025 אסור לרכבים ולאופנועים להגיע לכניסה הראשית של אנגקור וואט, וממשיכים קצת ברגל."
+   ],
+   "src": [
+    "https://adventurescambodia.com/blog/angkor-wat-tickets/",
+    "https://www.angkorphotographytours.com/blog/angkor-wat-tickets/",
+    "https://www.thetraveler.org/siem-reap-angkor-airport-transportation-guide-2026/",
+    "https://www.geckoroutes.com/cambodia/siem-reap-airport/",
+    "https://southeastasiabackpacker.com/airport-siem-reap/",
+    "https://travelguidestip.com/getting-around-siem-reap/",
+    "https://cambodianess.com/article/as-motorcycle-rentals-grow-siem-reap-tourist-drivers-feel-the-pinch",
+    "https://m.phnompenhpost.com/national/siem-reap-reminded-tourist-moto-car-rental-ban",
+    "https://www.nationthailand.com/news/asean/40055657",
+    "https://greenebike.pages.dev/",
+    "https://trevallog.com/?p=16989",
+    "https://travelguidestip.com/siem-reap-travel-cost/"
+   ]
+  },
+  {
+   "dest": "פנום פן",
+   "apps": [],
+   "prices": [
+    {
+     "i": "אוטובוס אקספרס משדה טצ'ו (KTI) לעיר",
+     "p": "כ־1,500 ריאל (כ־0.4$)",
+     "n": "רץ מספטמבר 2025, כשעה ויותר; צריך שטרות קטנים"
+    },
+    {
+     "i": "מונית או Grab מטצ'ו לריברסייד",
+     "p": "כ־15–25$",
+     "n": "השדה כ־20–25 ק\"מ מהעיר, 30–90 דקות"
+    },
+    {
+     "i": "נסיעה קצרה בטוק־טוק באפליקציה",
+     "p": "כ־7,000–14,000 ריאל (כ־2–3.5$)",
+     "n": "מהריברסייד לארמון או לשוק המרכזי"
+    },
+    {
+     "i": "טואול סלנג (S-21), כניסה",
+     "p": "5$",
+     "n": "מדריך שמע עוד כ־5$"
+    },
+    {
+     "i": "צ'ואונג אק (שדות ההרג), כניסה",
+     "p": "בערך כ־6$",
+     "n": "לפי רוב המקורות כולל מדריך שמע"
+    },
+    {
+     "i": "טוק־טוק הלוך־חזור לצ'ואונג אק",
+     "p": "כ־12–18$",
+     "n": "כולל המתנה"
+    },
+    {
+     "i": "ארוחה חמרית פשוטה",
+     "p": "כ־1.5–3$"
+    },
+    {
+     "i": "בירה",
+     "p": "כ־1–2$"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "בריברסייד ובאזור רחוב 240 יש חטיפות טלפונים ותיקים מאופנוע חולף, אז מחזיקים את הטלפון רחוק מהכביש.",
+    "נהגי טוק־טוק ברחוב מבקשים לא פעם כפול ממחיר האפליקציה, אז בודקים קודם ב־PassApp.",
+    "חנויות השכרה שמחזיקות דרכון גבו לפעמים סכומים מופרזים על נזק או גניבה, אז עדיף פיקדון במזומן."
+   ],
+   "tips": [
+    "התנועה בפנום פן כבדה, אז לא מומלץ לשכור כאן קטנוע: PassApp ו־Grab זולים מאוד.",
+    "את טואול סלנג וצ'ואונג אק עושים באותו בוקר; כדאי להביא מזומן, כי אשראי לא תמיד מתקבל."
+   ],
+   "src": [
+    "https://www.techoairport.com.kh/transportation/public",
+    "https://geckoroutes.com/cambodia/phnom-penh-airport/",
+    "https://nomadlawyer.org/cambodia-techo-airport-express-bus-phnom-penh-transit-guide-2026",
+    "https://my.trip.com/guide/transport/phnom-penh-transportation.html",
+    "https://tuolsleng.gov.kh/en/?p=18",
+    "https://www.trvlogue.com/en/phnom-penh-tuol-sleng-guide",
+    "https://travelcostcalculator.org/blog/phnom-penh-travel-cost-guide-daily-budgets-hidden-fees-planning-strategy",
+    "https://www.horizonsunlimited.com/hubb/se-asia/motorcycle-rental-in-phnom-penh-103309"
+   ]
+  },
+  {
+   "dest": "קמפוט / קו רונג",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מעבורת מהירה מסיהנוקוויל לקו רונג סמלואם",
+     "p": "כ־12–17$ לכיוון",
+     "n": "Buva Sea ו־GTVC, כ־45 דקות; לוודא שהסירה עוצרת במפאי ביי"
+    },
+    {
+     "i": "סירה בין מפאי ביי לסרסן ביי",
+     "p": "כ־6$ לכיוון"
+    },
+    {
+     "i": "מיניוואן קמפוט–סיהנוקוויל",
+     "p": "כ־8–12$",
+     "n": "כ־2.5 שעות"
+    },
+    {
+     "i": "סיור קבוצתי לבוקור, חצי יום",
+     "p": "כ־30–33$"
+    },
+    {
+     "i": "סיור יום: בוקור + חוות פלפל",
+     "p": "כ־55–60$"
+    },
+    {
+     "i": "סיור כפרי בטוק־טוק עם חוות פלפל",
+     "p": "כ־18–27$"
+    },
+    {
+     "i": "ביקור בחוות הפלפל La Plantation",
+     "p": "חינם בסיור עצמי",
+     "n": "סיור מודרך בערך כ־5$"
+    },
+    {
+     "i": "קטנוע ליום בקמפוט",
+     "p": "כ־5–8$"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "באי קו רונג סמלואם אין כספומט וכמעט לא מקבלים אשראי, אז מושכים מספיק מזומן בקמפוט או בסיהנוקוויל.",
+    "יש בקמפוט חנויות שמחזיקות את הדרכון עד שמשלמים על כל נזק, אז מצלמים את הקטנוע לפני ומעדיפים פיקדון במזומן.",
+    "באתרי הזמנת מעבורות מופיעים מחירים של 35–70$; המחיר הרגיל לכיוון הוא כ־12–17$."
+   ],
+   "tips": [
+    "בקמפוט קטנוע הוא הדרך הכי נוחה להגיע לחוות הפלפל ולבוקור; בקו רונג סמלואם אין כבישים ולא שוכרים בכלל.",
+    "לא מצאנו חנות קטנועים בקמפוט עם ביקורות מאומתות, אז שווה לשאול במלון KKP ולבדוק דירוג בגוגל מפות לפני.",
+    "בעונה המעבורות מתמלאות, אז קונים כרטיס יום לפני ב־12Go."
+   ],
+   "src": [
+    "https://12go.asia/en/ferry/sihanoukville/koh-rong-samloem/?z=9024372",
+    "https://www.redbus.com.kh/ferry-tickets/sihanouk-ville-to-koh-rong-sanloem",
+    "https://www.directferries.com/sihanoukville_koh_rong_samloem_ferry.htm",
+    "https://www.geckoroutes.com/?p=10283",
+    "https://www.geckoroutes.com/cambodia/kampot-to-sihanoukville/",
+    "https://www.expedia.com/things-to-do/discover-kampot-countryside-pepper-farm-bokor-mountain.a51043648.activity-details",
+    "https://www.lonelyplanet.com/points-of-interest/la-plantation/1580639",
+    "https://movetocambodia.com/?p=428448",
+    "https://ecolotus.pages.dev/vehicle-rentals"
+   ]
+  }
+ ]
+}

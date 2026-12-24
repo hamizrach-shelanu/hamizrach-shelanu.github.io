@@ -1,0 +1,449 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "Grab",
+    "d": "מוניות ומשלוחי אוכל בכל הארץ; ב־Grab Taxi יש תוספת של כ־20 THB על המונה.",
+    "u": "https://www.grab.com/th/en/"
+   },
+   {
+    "n": "Bolt",
+    "d": "הסעות, לרוב זול מ־Grab בערים הגדולות.",
+    "u": "https://bolt.eu/en/cities/bangkok/"
+   },
+   {
+    "n": "LINE MAN",
+    "d": "משלוחי אוכל; יחד עם Grab הם השוק כולו מאז ש־foodpanda יצאה מתאילנד ב־2025.",
+    "u": "https://lineman.line.me/"
+   },
+   {
+    "n": "12Go",
+    "d": "כרטיסים למעבורות, מיניוואנים ורכבות בין יעדים.",
+    "u": "https://12go.asia/"
+   }
+  ],
+  "money": "המטבע הוא באט (THB). רוב הכספומטים גובים היום כ־250 THB למשיכה בכרטיס זר (במאסטרקארד לפעמים 350), ו־AEON הזול יותר (כ־150 THB) אבל קשה למצוא אותו, אז כדאי למשוך סכומים גדולים ולסרב להמרה של הכספומט (DCC). מזומן הוא העיקר בדוכנים, במוניות ובאיים; טיפ אינו חובה, ומעגלים למעלה או משאירים כ־20–50 THB.",
+  "bike": "לפי החוק צריך רישיון אופנוע מהארץ (דרגה A) ורישיון בינלאומי עם קטגוריית אופנוע; רישיון רכב בלבד לא מספיק. במחסומי משטרה הקנס על נסיעה בלי רישיון או בלי קסדה הוא בערך 500–2,000 THB, ותמיד חובה קסדה. רוב ביטוחי הנסיעות לא משלמים על תאונת קטנוע בלי רישיון אופנוע תקף, והביטוח של חנות ההשכרה בדרך כלל לא מכסה נזק לאופנוע או לכם. אל תשאירו דרכון מקורי, אלא פקדון במזומן וצילום דרכון.",
+  "src": [
+   "https://wise.com/gb/blog/atms-in-thailand",
+   "https://mileasia.com/thailand/avoiding-atm-fees-thailand-wise-card/",
+   "https://www.khaosodenglish.com/news/business/2025/04/23/foodpanda-exits-thailands-food-delivery-market-after-years-of-losses/",
+   "https://worldnomads.com/travel-safety/southeast-asia/thailand/riding-motorbikes-in-thailand-what-are-the-rules",
+   "https://www.byklo.rent/en/city/chiang-mai/old-city",
+   "https://www.airtraveler.club/intel/thailand-motorbike-accidents-insurance-void-without-license/",
+   "https://thethaiger.com/guides/automotive/international-driving-permit-in-thailand"
+  ],
+  "sim": {
+   "best": "סים של dtac: 199 באט ל־30 יום עם 30GB במהירות טובה (אחרי זה איטי), ומטעינים 199 באט כל חודש. מאז מאי 2026 רושמים סים במקום, עם דרכון מקורי וצילום פנים, ולא בכל סניף של ⁦7-Eleven⁩ מסכימים להפעיל לדרכון זר. אם לא, הולכים לחנות של True‑dtac או לדוכן בשדה. לפי האתר של True‑dtac המבצע בתוקף עד 31.12.2026, אז כדאי לוודא את המחיר.",
+   "plans": [
+    {
+     "i": "סים dtac, 30 יום, 30GB",
+     "p": "199 THB",
+     "n": "מתחדש כל חודש ב־199 באט כשמטעינים. לא בכל ⁦7-Eleven⁩ מפעילים לדרכון זר"
+    },
+    {
+     "i": "סים תיירים ל־8 ימים (AIS, True, dtac)",
+     "p": "מ־299 THB, בלי הגבלה כ־499",
+     "n": "קונים בשדה או בחנות של החברה, עם דרכון מקורי"
+    },
+    {
+     "i": "סים תיירים, 15 ימים",
+     "p": "699 THB",
+     "n": ""
+    },
+    {
+     "i": "סים תיירים, 30 יום בלי הגבלה",
+     "p": "1,199 THB",
+     "n": "זה מה שמציעים בדוכנים בשדה. יקר בהרבה מהסים של dtac"
+    }
+   ],
+   "need": "דרכון מקורי. הסים נרשם על השם שלכם במקום, עם צילום פנים. לא בכל סניף של ⁦7-Eleven⁩ יש סימים או מפעילים לדרכון זר; אם לא, לנסות סניף אחר או חנות של החברה.",
+   "esim": "אם הטלפון תומך ב־eSIM, אפשר לקנות חבילה לפני הטיסה (למשל Airalo או Saily) ולהיות מחוברים מהרגע שנוחתים, בלי דרכון ובלי תור. זה בדרך כלל יקר יותר מסים מקומי ובלי מספר מקומי. בכל מקרה: לכבות נדידה בסים הישראלי, כדי לא לקבל חשבון.",
+   "src": [
+    "https://www.true.th/en/promotion/prepaid/sim-dtac-seven-eleven",
+    "https://www.true.th/prepaid/sim/tourist",
+    "https://travelsimasia.com/blogs/thailand-guides/best-esim-thailand-1-month",
+    "https://bananarchy.in/compare/7-eleven-thailand-sim-card-prices-in-tourist-sims-vs-truemove-vs-ais-walk-in-rates/"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "בנגקוק",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מונית משדה התעופה למרכז (Bang Rak)",
+     "p": "כ־400–575 THB",
+     "n": "כולל 50 THB תוספת שדה וכ־70–75 THB אגרות"
+    },
+    {
+     "i": "מונית משדה התעופה למלון ב־Lat Krabang",
+     "p": "מונה + 50 THB תוספת שדה",
+     "n": "נסיעה קצרה; לא מצאנו מחיר מאומת"
+    },
+    {
+     "i": "Airport Rail Link לפאיה תאי",
+     "p": "כ־45 THB",
+     "n": "פועל כ־05:30–24:00"
+    },
+    {
+     "i": "BTS נסיעה אחת",
+     "p": "בערך 17–65 THB"
+    },
+    {
+     "i": "סירת Chao Phraya (דגל כתום)",
+     "p": "בערך 18–20 THB",
+     "n": "מהמזח Sathorn, קרוב ל־Bang Rak"
+    },
+    {
+     "i": "הארמון הגדול",
+     "p": "500 THB"
+    },
+    {
+     "i": "וואט פו",
+     "p": "300 THB"
+    },
+    {
+     "i": "עיסוי תאילנדי, שעה",
+     "p": "בערך 250–400 THB"
+    },
+    {
+     "i": "פאד תאי בדוכן",
+     "p": "כ־40–100 THB"
+    },
+    {
+     "i": "סים תיירים ל־15 יום",
+     "p": "כ־699 THB",
+     "n": "AIS או True, גלישה ללא הגבלה"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "מי שאומר לכם שהארמון הגדול או מקדש ״סגור היום״ ומציע טוקטוק למקום אחר משקר, לפי משטרת התיירות.",
+    "זרים ״חברותיים״ ליד הארמון הגדול ווואט פו הם הפתיחה הנפוצה לעוקץ בבנגקוק.",
+    "מונית מהרחוב שמסרבת להפעיל מונה ונותנת מחיר קבוע מנופח; עדיף להזמין ב־Grab או Bolt."
+   ],
+   "tips": [
+    "לא כדאי לשכור קטנוע בבנגקוק: התנועה כבדה ומסוכנת, ו־Grab, Bolt, BTS והסירות זולים ונוחים.",
+    "מ־Bang Rak קל להגיע לארמון ולווואט פו בסירה על הנהר מהמזח Sathorn.",
+    "בשעות העומס יש בתור המוניות בשדה המתנה של כ־30–60 דקות, ו־Grab מתייקר אז בכ־20–40%."
+   ],
+   "src": [
+    "https://blog.wego.com/bangkok-airport-transfer/",
+    "https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/Transportation_BKK",
+    "https://thaiest.com/blog/chao-phraya-express-boat-fare",
+    "https://www.nationthailand.com/news/general/40073637",
+    "https://timeout.com/bangkok/travel/the-complete-time-out-guide-for-getting-around-bangkok",
+    "https://yourthaiguide.com/bangkok-big-list-of-entry-fees",
+    "https://thethaiger.com/guides/best-of/best-sim-card-thailand",
+    "https://www.chiangraitimes.com/news/tourist-police-warn-over-scams/",
+    "https://www.nomadasaurus.com/thailand-trip-cost/"
+   ],
+   "sim": "נוחתים בבנגקוק? בדוכנים של החברות בשדה מציעים בעיקר את חבילת ה־30 יום היקרה. בשדה יש גם סניפי ⁦7-Eleven⁩, ושם אפשר לבקש את הסים של dtac."
+  },
+  {
+   "dest": "קו פנגן",
+   "apps": [
+    {
+     "n": "Delivery KPG",
+     "d": "משלוחי אוכל מ־100+ מסעדות באי; תנו טיפ לשליח במזומן.",
+     "u": "https://apps.apple.com/us/app/delivery-kpg/id1632709343"
+    },
+    {
+     "n": "Lomprayah",
+     "d": "המעבורת המהירה מסאמוי ומקו טאו לטונג סאלה.",
+     "u": "https://www.lomprayah.com/"
+    },
+    {
+     "n": "Seatran Discovery",
+     "d": "מעבורת מהירה, לרוב זולה מ־Lomprayah.",
+     "u": "https://www.seatranferry.com/"
+    },
+    {
+     "n": "Raja Ferry",
+     "d": "מעבורת רכב איטית מסאמוי (Lipa Noi) ומהיבשה.",
+     "u": "https://www.rajaferryport.com/"
+    }
+   ],
+   "prices": [
+    {
+     "i": "מעבורת מקו טאו (Lomprayah)",
+     "p": "כ־450–660 THB",
+     "n": "כשעה עד שעה וחצי"
+    },
+    {
+     "i": "מעבורת מקו טאו (Seatran)",
+     "p": "כ־430 THB",
+     "n": "כשעה וחצי"
+    },
+    {
+     "i": "מעבורת מסאמוי",
+     "p": "בערך 200–700 THB",
+     "n": "תלוי בחברה ובמזח; לא מצאנו מחירון רשמי"
+    },
+    {
+     "i": "סונגתאו מטונג סאלה לצ׳אלוקלום או מאה האד",
+     "p": "כ־200 THB לאדם",
+     "n": "סכמו מחיר לפני שעולים"
+    },
+    {
+     "i": "מונית פרטית מטונג סאלה לצפון",
+     "p": "בערך 900–1,000 THB לרכב",
+     "n": "לא מאומת"
+    },
+    {
+     "i": "קטנוע 125cc ליום",
+     "p": "כ־160–300 THB",
+     "n": "פקדון מזומן של כ־5,000–7,000 THB"
+    },
+    {
+     "i": "עיסוי תאילנדי, שעה",
+     "p": "בערך 250–400 THB"
+    },
+    {
+     "i": "בירה בבר",
+     "p": "בערך 60–180 THB"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Budget Two",
+     "d": "ליד מזח טונג סאלה. בביקורות ב־Wanderlog ובמדריך Thailand Nomads משבחים קטנועים חדשים ושירות הוגן, ושוכרים השאירו פקדון במקום דרכון. לא אימתנו דירוג מספרי בגוגל, אז בדקו לפני. הקטנועים נגמרים סביב ה־Full Moon, אז כדאי להזמין מראש.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Budget+Two+Thong+Sala+Koh+Phangan",
+     "src": "wanderlog.com/place/details/4993416/budget-two ; thailandnomads.com/bike-rentals-in-koh-phangan"
+    }
+   ],
+   "scams": [
+    "חנויות קטנועים, בעיקר באזור האד רין סביב ה־Full Moon, דורשות מחיר מופקע על שריטות; צלמו את הקטנוע לפני היציאה.",
+    "בהאד רין יש מבצעי משטרה סמויים נגד סמים שנגמרים ב״קנס״ במזומן גבוה.",
+    "חשבונות מזויפים באינסטגרם ובטיקטוק מוכרים כרטיסים ל״מסיבות סודיות״ של Full Moon.",
+    "אם חנות מחזיקה לכם דרכון בגלל ״נזק״, התקשרו למשטרת התיירות ב־1155."
+   ],
+   "tips": [
+    "רוב חנויות ההשכרה מרוכזות בטונג סאלה, אז הכי נוח לשכור כשיורדים מהמעבורת.",
+    "הדרכים בצפון האי תלולות, אז קחו 125cc לפחות.",
+    "ב־Delivery KPG טיפ שניתן באפליקציה לא תמיד מגיע לשליח, אז תנו אותו במזומן."
+   ],
+   "src": [
+    "https://www.backpackerswanderlust.com/koh-phangan-to-koh-tao/",
+    "https://shathailand.com/koh-tao-to-koh-phangan-ferry/",
+    "https://directferries.com/koh_samui_bangrak_pier_koh_phangan_thong_sala_pier_ferry.htm",
+    "https://12go.asia/en/ferry/koh-samui/koh-phangan?z=521215",
+    "https://thebackpackingfamily.com/how-to-get-around-in-koh-phangan/",
+    "https://12go.asia/en/travel/thong-sala-pier/mae-haad-koh-phangan?z=14813844",
+    "https://www.byklo.rent/en/blog/scooter-rental-koh-phangan-price/",
+    "https://shathailand.com/motorbike-rental-koh-phangan/",
+    "https://wanderlog.com/place/details/4993416/budget-two",
+    "https://www.thailandnomads.com/bike-rentals-in-koh-phangan/",
+    "https://tabiji.ai/scams/koh-phangan/",
+    "https://apps.apple.com/us/app/delivery-kpg/id1632709343"
+   ]
+  },
+  {
+   "dest": "קו טאו",
+   "apps": [
+    {
+     "n": "KOHME",
+     "d": "אפליקציה מקומית למשלוחי אוכל, מצרכים והזמנת פעילויות בקו טאו; חדשה ועם מעט דירוגים.",
+     "u": "https://apps.apple.com/us/app/id6754664854"
+    }
+   ],
+   "prices": [
+    {
+     "i": "סונגתאו ממזח מאה האד לסאיירי",
+     "p": "כ־100–200 THB לאדם",
+     "n": "זוג משלם בערך 100 THB כל אחד; בלילה המחיר מוכפל"
+    },
+    {
+     "i": "נסיעה קצרה בתוך סאיירי",
+     "p": "כ־50–100 THB לאדם",
+     "n": "ביום"
+    },
+    {
+     "i": "מונית סירה לקו נאנג יואן",
+     "p": "כ־100 THB לאדם לכל כיוון",
+     "n": "יש לוח מחירים במזח מאה האד"
+    },
+    {
+     "i": "כניסה לקו נאנג יואן",
+     "p": "כ־250 THB",
+     "n": "במזומן, במזח"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־200–300 THB",
+     "n": "בחנות אחת: 300 עם ביטוח שריטות, 400 עם ביטוח מלא"
+    },
+    {
+     "i": "בירה מהחבית (חצי ליטר)",
+     "p": "כ־50–110 THB"
+    },
+    {
+     "i": "מעבורת לקו פנגן",
+     "p": "כ־430–660 THB"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Island Travel Scooters",
+     "d": "בסאיירי. ב־TripAdvisor 4.9 מ־208 ביקורות, אבל רובן מ־2016–2018. מציעים ביטוח שמכסה שריטות, ושוכרים שלקחו אותו לא חויבו. לגבי פקדון יש דיווחים סותרים: חלק אומרים שלא צריך דרכון, וביקורת ממרץ 2025 אומרת שדרשו דרכון. בדקו ביקורות עדכניות לפני.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Island+Travel+Scooters+Sairee+Koh+Tao",
+     "src": "tripadvisor.com/Attraction_Review-g303910-d10693717-Reviews-Island_Travel_Scooters-Koh_Tao_Surat_Thani_Province.html"
+    }
+   ],
+   "scams": [
+    "קו טאו ידוע בעוקץ הנזק בקטנועים: בהחזרה דורשים אלפי באט על שריטות שהיו קודם, ומחזיקים את הדרכון או הרישיון עד שמשלמים.",
+    "הצעה ״ביטוח כלול״ על שלט החנות לא אומרת שהביטוח מכסה נזק לקטנוע; בקשו את התנאים בכתב.",
+    "מחירי הטקסי באי לא קבועים ומוכפלים אחרי החשכה; סכמו מחיר לפני."
+   ],
+   "tips": [
+    "צלמו וידאו של כל הקטנוע, כולל מלמטה, וכתבו בחוזה כל שריטה קיימת.",
+    "תנו פקדון במזומן ולא דרכון, ואם החנות מסרבת, לכו לחנות אחרת.",
+    "הדרכים בקו טאו תלולות ומשובשות, אז אם אתם לא רוכבים מנוסים עדיף מונית ובלמים טובים."
+   ],
+   "src": [
+    "https://www.tripadvisor.com/Attraction_Review-g303910-d10693717-Reviews-Island_Travel_Scooters-Koh_Tao_Surat_Thani_Province.html",
+    "https://www.tripadvisor.com/Attraction_Review-g303910-d10077788-Reviews-KP_Motorbike_Rental-Koh_Tao_Surat_Thani_Province.html",
+    "https://thefunkyturtle.com/lifestyle/activities/koh-tao-scooter-rental",
+    "https://tabiji.ai/scams/koh-tao/",
+    "https://gobackpacking.com/koh-tao-budget-cost/",
+    "https://www.frommers.com/destinations/ko-tao/planning-a-trip/",
+    "https://www.insidesamui.com/getting-here/koh-tao-taxi-boat-prices/",
+    "https://www.insidesamui.com/visit/koh-nang-yuan/",
+    "https://citycost.org/koh-tao/",
+    "https://apps.apple.com/us/app/id6754664854"
+   ]
+  },
+  {
+   "dest": "צ׳יאנג מאי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מונית משדה התעופה לעיר העתיקה",
+     "p": "כ־150–200 THB",
+     "n": "כולל 50 THB תוספת שדה"
+    },
+    {
+     "i": "סונגתאו אדום בתוך העיר",
+     "p": "כ־30 THB לאדם",
+     "n": "סכמו מחיר לפני שעולים"
+    },
+    {
+     "i": "סונגתאו מהעיר העתיקה לדוי סוטפ",
+     "p": "בערך 40–60 THB לכיוון",
+     "n": "מקור ישן"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "החל מכ־120 THB"
+    },
+    {
+     "i": "עיסוי תאילנדי, שעה",
+     "p": "בערך 250–400 THB"
+    },
+    {
+     "i": "ארוחה בדוכן",
+     "p": "כ־50–100 THB"
+    },
+    {
+     "i": "מיניוואן לפאי",
+     "p": "כ־190–260 THB",
+     "n": "Prem Pracha מתחנת Arcade, כל שעה"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "MB Motorbike for Rent",
+     "d": "בתוך חומות העיר העתיקה, Soi Ratchamanka 6. לפי Byklo יש לחנות 4.9 מ־708 ביקורות בגוגל (Byklo הוא אתר השכרה, אז כדאי לבדוק בגוגל). לא מצאנו מחיר ופקדון מאומתים.",
+     "u": "https://www.google.com/maps/search/?api=1&query=MB+Motorbike+for+Rent+Chiang+Mai",
+     "src": "byklo.rent/en/blog/mb-motorbike-chiang-mai"
+    }
+   ],
+   "scams": [
+    "זר ״חברותי״ ליד דוי סוטפ או מקדש שאומר שהמקום סגור ומפנה אתכם למקום אחר.",
+    "״לינה אותנטית אצל שבטי ההרים״ שמפורסמת ברשת ומתבררת כמזויפת, לפי משטרת התיירות.",
+    "בשווקי הלילה יש עוקץ של חייטים; אל תשלמו מקדמה גדולה."
+   ],
+   "tips": [
+    "מונית עם מונה כמעט לא קיימת כאן, אז השתמשו ב־Grab או בסונגתאו האדום, וסכמו מחיר ואל תשלמו מראש.",
+    "אם שוכרים לנסיעה לפאי, AYA מאפשרת להחזיר את האופנוע במשרד השני, אבל הדירוג שלה בגוגל בינוני (3.7)."
+   ],
+   "src": [
+    "https://www.byklo.rent/en/blog/mb-motorbike-chiang-mai/",
+    "https://www.byklo.rent/en/city/chiang-mai/old-city",
+    "https://sg.trip.com/guide/transport/chiang-mai-transport.html",
+    "https://www.tagthai.com/explore/p/transportation-to-getting-around-chiang-mai",
+    "https://www.thaizer.com/chiang-mai-transport/",
+    "https://12go.asia/en/thailand/scam",
+    "https://www.chiangraitimes.com/news/tourist-police-warn-over-scams/",
+    "https://oyster.com/articles/most-common-travel-scams-in-thailand",
+    "https://www.rome2rio.com/s/Chaing-Mai-Arcade-Bus-Terminal/Pai"
+   ]
+  },
+  {
+   "dest": "פאי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "מיניוואן מצ׳יאנג מאי",
+     "p": "כ־190–260 THB",
+     "n": "כ־3 עד 4 שעות"
+    },
+    {
+     "i": "קטנוע 125cc ליום",
+     "p": "כ־120–200 THB",
+     "n": "פקדון כ־1,000–2,500 THB במזומן וצילום דרכון"
+    },
+    {
+     "i": "מעיינות חמים Tha Pai",
+     "p": "כ־300 THB",
+     "n": "מחיר לזרים, פארק לאומי"
+    },
+    {
+     "i": "קניון פאי",
+     "p": "חינם"
+    },
+    {
+     "i": "מפל Mo Paeng",
+     "p": "בערך 100 THB",
+     "n": "מקורות סותרים, יש שאומרים שהכניסה חינם"
+    },
+    {
+     "i": "גשר הבמבוק",
+     "p": "כ־30 THB"
+    },
+    {
+     "i": "עיסוי תאילנדי, שעה",
+     "p": "בערך 250–400 THB"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "Pai River Scooter",
+     "d": "ביקורות ב־Wanderlog מתארות בעלים ישר ועוזר, וצוות שבדק מה שלום השוכרים אחרי תאונה קלה. לא צריך להשאיר דרכון, מספיק פקדון. לא מצאנו דירוג מספרי, אז בדקו בגוגל לפני.",
+     "u": "https://www.google.com/maps/search/?api=1&query=Pai+River+Scooter+Pai",
+     "src": "wanderlog.com/place/details/2158901/pai-river-scooter"
+    }
+   ],
+   "scams": [
+    "חנויות שדורשות להשאיר את הדרכון המקורי; חנות טובה מסתפקת בפקדון מזומן ובצילום דרכון.",
+    "חיוב בהחזרה על שריטות שהיו לפני; צלמו את האופנוע לפני היציאה."
+   ],
+   "tips": [
+    "הדרך מצ׳יאנג מאי מפותלת מאוד, אז עדיף לבוא במיניוואן ולשכור קטנוע בפאי עצמה.",
+    "AYA מציעה שלוש אפשרויות ביטוח, אבל הדירוג שלה בגוגל הוא רק 3.7 מכ־1,000 ביקורות."
+   ],
+   "src": [
+    "https://www.byklo.rent/en/blog/motorbike-rental-pai-guide/",
+    "https://www.byklo.rent/en/city/pai",
+    "https://wanderlog.com/place/details/2158901/pai-river-scooter",
+    "https://www.rome2rio.com/s/Chaing-Mai-Arcade-Bus-Terminal/Pai",
+    "https://bookaway.com/routes/thailand/Chiang-Mai-to-Pai",
+    "https://inbetweentravels.com/pai-travel-guide-thailand/",
+    "https://www.thaiholidayguide.com/attraction/mo-paeng-waterfall/",
+    "https://www.khaosanroad.com/places/aya-service-pai"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "country": {
+  "apps": [
+   {
+    "n": "Grab",
+    "d": "מוניות ומשלוחי אוכל, אבל רק בערים הגדולות (מנילה, סבו ועוד), לא באיים הקטנים.",
+    "u": "https://www.grab.com/ph/"
+   },
+   {
+    "n": "Angkas",
+    "d": "מונית־אופנוע זולה, בעיקר במטרו מנילה ובסבו; לא פועלת באל נידו, קורון ובורקאי.",
+    "u": "https://www.angkas.com/"
+   },
+   {
+    "n": "GCash (GTourist)",
+    "d": "ארנק דיגיטלי לתשלום ב־QR; חשבון תייר ל־30 יום הושק בדצמבר 2026, אבל כרגע רק למספרים מארה״ב. כנראה עוד לא עובד עם מספר ישראלי.",
+    "u": "https://www.gcash.com/"
+   },
+   {
+    "n": "12Go",
+    "d": "הזמנת מעבורות ווואנים בין האיים, כולל אל נידו–קורון (Montenegro, Atienza).",
+    "u": "https://12go.asia/"
+   },
+   {
+    "n": "Klook",
+    "d": "הזמנת סיורי איים והסעות משדה התעופה במחיר קבוע מראש.",
+    "u": "https://www.klook.com/"
+   }
+  ],
+  "money": "המטבע הוא פסו (PHP). כמעט כל כספומט גובה כ־250 PHP למשיכה בכרטיס זר (BDO, BPI ועוד); רק HSBC לא גובה עמלה, אבל יש מעט סניפים (מנילה וסבו), אז כדאי למשוך סכום גדול בכל פעם. באיים הרבה מקומות (סיורי סירה, טריסיקלים, מסעדות קטנות) מקבלים רק מזומן, וכספומטים באיים נגמרים לפעמים, אז להגיע עם מזומן. טיפ אינו חובה; לבדוק בחשבון אם כבר נוסף service charge.",
+  "bike": "רישיון זר תקף 90 יום מיום הכניסה, בתנאי שהוא באנגלית; רישיון בינלאומי (IDP) מוכר, ורצוי שיכלול דרגת אופנוע (A). קסדה חובה בחוק, והקנס בפעם הראשונה הוא 1,500 PHP; נהיגה בלי רישיון מתאים עולה בערך 3,000 PHP ועלולה להוביל לעיקול האופנוע. ביטוח נסיעות בדרך כלל לא משלם על תאונת אופנוע בלי רישיון אופנוע תקף. חנויות רבות מבקשות דרכון כפיקדון; אפשר לרוב להציע במקומו פיקדון מזומן של כ־3,000–5,000 PHP.",
+  "src": [
+   "https://mb.com.ph/2025/1/30/mayor-frasco-misinformed-no-increase-in-boracay-fees",
+   "https://wise.com/gb/blog/atms-in-the-philippines",
+   "https://atmfeesaver.com/?p=9316",
+   "https://help.gcash.com/hc/en-us/articles/53417668053273-What-is-GTourist",
+   "https://kyodonewsprwire.jp/release/202612021489",
+   "https://malaya.com.ph/business/corporate/grab-ph-to-expand-to-10-cities",
+   "https://nomada.tools/directory/ride-hailing/philippines",
+   "https://bernepe.dfa.gov.ph/other-information/frequently-asked-questions/driving-in-the-philippines",
+   "https://ltoportal.ph/can-foreign-tourists-drive-in-the-philippines",
+   "https://lawphil.net/statutes/repacts/ra2010/ra_10054_2010.html",
+   "https://www.lawyer-philippines.com/articles/traffic-violation-fines-and-penalties",
+   "https://philippinestravelguides.com/?p=28984"
+  ],
+  "sim": {
+   "best": "קונים בשדה. ל־Globe ול־Smart יש דוכנים בשדות של מנילה, קלארק וססבו. ב־Globe זה כ־500 פסו ל־15 יום עם 20GB, וב־Smart יש eSIM ב־599 פסו ל־30 יום עם 24GB.",
+   "plans": [
+    {
+     "i": "Globe, 15 יום, 20GB",
+     "p": "500 PHP",
+     "n": ""
+    },
+    {
+     "i": "Smart eSIM, 30 יום, 24GB",
+     "p": "599 PHP",
+     "n": "קונים בדוכן וסורקים QR"
+    },
+    {
+     "i": "Smart eSIM, 30 יום בלי הגבלה",
+     "p": "1,599 PHP",
+     "n": ""
+    }
+   ],
+   "need": "לפי החוק חובה לרשום כל סים, והרישום בחינם. צריך דרכון וכתובת בפיליפינים, למשל אישור הזמנה של המלון. סים של תייר מתנתק אחרי 30 יום. בשייט בין האיים כמעט אין קליטה.",
+   "esim": "אם הטלפון תומך ב־eSIM, אפשר לקנות חבילה לפני הטיסה (למשל Airalo או Saily) ולהיות מחוברים מהרגע שנוחתים, בלי דרכון ובלי תור. זה בדרך כלל יקר יותר מסים מקומי ובלי מספר מקומי. בכל מקרה: לכבות נדידה בסים הישראלי, כדי לא לקבל חשבון.",
+   "src": [
+    "https://www.globe.com.ph/international/traveling-in-the-philippines/traveler-sim.html",
+    "https://saily.com/blog/philippines-airport-sim-card/",
+    "https://www.expatden.com/philippines/sim-registration-philippines-foreigners/"
+   ]
+  }
+ },
+ "dests": [
+  {
+   "dest": "אל נידו",
+   "apps": [
+    {
+     "n": "Montenegro Lines",
+     "d": "מעבורת מהירה אל נידו–קורון; אפשר להזמין גם דרך 12Go.",
+     "u": "https://www.montenegrolines.com.ph/"
+    }
+   ],
+   "prices": [
+    {
+     "i": "סיור איים A/B/C/D (קבוצתי, עם ארוחת צהריים)",
+     "p": "כ־1,400–2,000 PHP לאדם",
+     "n": "לבדוק אם כולל את אגרת ה־ETDF ודמי הכניסה ללגונות"
+    },
+    {
+     "i": "אגרת אקו־תיירות (ETDF)",
+     "p": "400 PHP לאדם",
+     "n": "משלמים פעם אחת ושומרים את הקבלה לכל הסיורים"
+    },
+    {
+     "i": "כניסה ללגונות (סיור A)",
+     "p": "כ־200 PHP לאדם",
+     "n": "במזומן בתחילת הסיור"
+    },
+    {
+     "i": "ואן משותף מפוארטו פרינססה",
+     "p": "כ־500–700 PHP לאדם",
+     "n": "5–6 שעות; מגיע לטרמינל בקורונג קורונג"
+    },
+    {
+     "i": "טריסיקל מהעיירה לקורונג קורונג",
+     "p": "בערך 50–150 PHP לנסיעה",
+     "n": "לא מצאנו מחיר רשמי, לסכם לפני שעולים"
+    },
+    {
+     "i": "קטנוע ליום",
+     "p": "כ־400–500 PHP",
+     "n": "בעונה הגבוהה עד כ־800 PHP"
+    },
+    {
+     "i": "ארוחה מקומית (סילוג, אורז ותוספות)",
+     "p": "כ־100–300 PHP"
+    },
+    {
+     "i": "בירה San Miguel",
+     "p": "כ־55–75 PHP בחנות, כ־120–150 PHP במסעדה"
+    },
+    {
+     "i": "שייק פירות",
+     "p": "בערך 120–200 PHP",
+     "n": "בבתי קפה על החוף יקר יותר"
+    }
+   ],
+   "bikes": [
+    {
+     "n": "El Nido Rally's Motorbike Rental",
+     "d": "דירוג 4.9 מ־189 ביקורות (נתוני גוגל דרך Wanderlog); מהללים קטנועים מתוחזקים ומחיר הוגן. מחיר ופיקדון לא אומתו, לשאול מראש.",
+     "u": "https://www.google.com/maps/search/?api=1&query=El+Nido+Rally's+Motorbike+Rental+El+Nido",
+     "src": "https://wanderlog.com/place/details/7664087/el-nido-rallys-motorbike-rental"
+    }
+   ],
+   "scams": [
+    "סיורים זולים במיוחד לרוב לא כוללים את ה־ETDF ודמי הלגונות, וזה מתגלה רק על הסירה.",
+    "נהגי טריסיקל בקורונג קורונג גובים יותר בלילה מתיירים, אז סוגרים מחיר לפני הנסיעה.",
+    "יש חנויות שגובות על פנצ'ר או שריטה ישנה; מצלמים את הקטנוע מכל הצדדים לפני שיוצאים."
+   ],
+   "tips": [
+    "טרמינל הוואנים והאוטובוסים נמצא בקורונג קורונג, קרוב ל־Bakoko Garden, אז אין צורך לחזור לעיירה.",
+    "למשוך מזומן מראש בפוארטו פרינססה, כי הכספומטים באל נידו מעטים ולפעמים ריקים.",
+    "לפי חלק מהמפעילים, סיורים משולבים (כמה סיורים ביום) כבר לא מותרים. לשאול את המפעיל לפני שמשלמים."
+   ],
+   "src": [
+    "https://saltinourhair.com/travel/island-hopping-el-nido/",
+    "https://www.expedia.com/things-to-do/el-nido-island-tour-a-w-fees-included-no-hidden-charges.a47997797.activity-details",
+    "https://www.booking.com/attractions/ph/prfa2xekhalr-el-nido-group-tour-a-with-beach-lunch.html",
+    "https://www.lakwatsero.com/?p=49524",
+    "https://12go.asia/en/van/puerto-princesa/el-nido/",
+    "https://www.gotripzi.com/destinations/el-nido-ph/cost",
+    "https://bikesbooking.com/th/scooter-and-motorcycle-rental-on-palawan-island-philippines/",
+    "https://wanderlog.com/place/details/12250926/jaybors-motorbike-rent",
+    "https://wanderlog.com/place/details/7664087/el-nido-rallys-motorbike-rental",
+    "https://www.tripadvisor.com/Attraction_Review-g294256-d10400881-Reviews-Lakwatsero_Motorcycles-El_Nido_Palawan_Island_Palawan_Province_Mimaropa.html",
+    "https://www.openshores.co/blog/philippines/el-nido/cout-de-la-vie",
+    "https://bemytravelmuse.com/el-nido-budget-guide"
+   ]
+  },
+  {
+   "dest": "קורון",
+   "apps": [
+    {
+     "n": "Montenegro Lines",
+     "d": "מעבורת מהירה קורון–אל נידו; אפשר להזמין גם דרך 12Go.",
+     "u": "https://www.montenegrolines.com.ph/"
+    }
+   ],
+   "prices": [
+    {
+     "i": "סיור איי קורון (קבוצתי)",
+     "p": "כ־1,500–1,800 PHP לאדם",
+     "n": "לבדוק אם כולל דמי כניסה, מדריך וארוחה"
+    },
+    {
+     "i": "סיור Ultimate / Super Ultimate",
+     "p": "כ־2,500–2,950 PHP לאדם",
+     "n": "עם ארוחת צהריים"
+    },
+    {
+     "i": "כניסה לאגם קיאנגן (Kayangan)",
+     "p": "כ־300 PHP לאדם",
+     "n": "Barracuda כ־250, Twin Lagoon כ־200"
+    },
+    {
+     "i": "אגרה סביבתית קורון",
+     "p": "כ־200 PHP לאדם",
+     "n": "תקפה 10 ימים"
+    },
+    {
+     "i": "מעבורת אל נידו–קורון (Montenegro)",
+     "p": "כ־1,760–2,600 PHP לאדם",
+     "n": "4–5 שעות בפועל; ועוד אגרות נמל של כ־200 PHP"
+    },
+    {
+     "i": "ואן משותף משדה התעופה (Busuanga) לעיר",
+     "p": "כ־200–250 PHP לאדם",
+     "n": "כ־45 דקות; ואן פרטי כ־1,500–2,500 PHP"
+    },
+    {
+     "i": "טריסיקל משדה התעופה",
+     "p": "בערך 300 PHP",
+     "n": "לסכם לפני"
+    },
+    {
+     "i": "בירה San Miguel",
+     "p": "כ־55–75 PHP בחנות, כ־120–150 PHP במסעדה",
+     "n": "בערך, לפי מחירי פלאוואן"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "מחיר סיור 'זול' עלול לא לכלול דמי כניסה, ומטיילים מדווחים על עוד כ־1,100 PHP במקום.",
+    "בחנויות קטנועים בקורון יש דיווחים על דרישות פיצוי גבוהות על שריטות (עד כ־12,000 PHP), אז מצלמים הכול מראש.",
+    "בנמל עלולים לבקש 'אגרות' נוספות; משלמים רק בדלפק רשמי ומקבלים קבלה."
+   ],
+   "tips": [
+    "לא מצאנו חנות קטנועים עם הרבה ביקורות ודירוג גבוה, אז עדיף לשכור דרך המלון או להסתפק בטריסיקל.",
+    "לשאול במלון איפה השוק המרכזי היום ואיך מגיעים אליו מהנמל.",
+    "לקנות כרטיס מעבורת לאל נידו יום־יומיים מראש בעונה, ולהביא מזומן לאגרות הנמל."
+   ],
+   "src": [
+    "https://thepoortraveler.net/?p=44338",
+    "https://www.wotif.com/things-to-do/private-boat-tour-guide-for-coron-island-ultimate-tour.a48225268.activity-details",
+    "https://www.expedia.com.ph/things-to-do/coron-ultimate-tour-7-destinations-with-lunch-and-transfer.a50719397.activity-details",
+    "https://www.booking.com/attractions/ph/prraiyobyiyz-coron-ultimate-tour-full-day-group-tour-w-lunch.html",
+    "https://www.expedia.com/things-to-do/coron-off-bay-islands.a44509574.activity-details",
+    "https://pamasahe.com/routes/coron-el-nido-montenegro-shipping-schedule-fares",
+    "https://12go.asia/en/ferry/el-nido/coron/",
+    "https://www.gamintraveler.com/2024/01/14/busuanga-airport-to-coron/",
+    "https://uk.hotels.com/go/philippines/coron-airport",
+    "https://www.tripadvisor.com/Attraction_Review-g729733-d11997164-Reviews-Boyet_Motorcycle_Rentals-Coron_Busuanga_Island_Palawan_Province_Mimaropa.html",
+    "https://www.tripadvisor.com/Attraction_Review-g729733-d27517952-Reviews-Maricar_Motorcycle_Rental-Coron_Busuanga_Island_Palawan_Province_Mimaropa.html"
+   ]
+  },
+  {
+   "dest": "בורקאי",
+   "apps": [],
+   "prices": [
+    {
+     "i": "סירה מרציף Caticlan לבורקאי",
+     "p": "כ־50 PHP לאדם"
+    },
+    {
+     "i": "אגרה סביבתית (תייר זר)",
+     "p": "300 PHP לאדם"
+    },
+    {
+     "i": "אגרת טרמינל",
+     "p": "150 PHP לאדם",
+     "n": "מאז 2025 ייתכן שנדרש תשלום לא במזומן"
+    },
+    {
+     "i": "טריק חשמלי משדה התעופה Caticlan לרציף",
+     "p": "כ־100 PHP למושב, 300 PHP לכל הרכב"
+    },
+    {
+     "i": "טריק חשמלי משותף באי",
+     "p": "כ־20–30 PHP לאדם"
+    },
+    {
+     "i": "טריק חשמלי פרטי (Special trip)",
+     "p": "כ־100–150 PHP לרכב",
+     "n": "מרחקים ארוכים יותר עד כ־300 PHP; לסכם לפני"
+    },
+    {
+     "i": "שייט איים קבוצתי (5 שעות)",
+     "p": "כ־1,700–1,900 PHP לאדם",
+     "n": "כניסה ל־Crystal Cove כ־200–300 PHP בנוסף"
+    },
+    {
+     "i": "שייט איים בסירה פרטית לשניים",
+     "p": "כ־7,200 PHP לסירה",
+     "n": "כולל ארוחת פירות ים וציוד שנורקל"
+    },
+    {
+     "i": "ארוחה זולה (אוכל רחוב, בית קפה מקומי)",
+     "p": "כ־50–150 PHP"
+    },
+    {
+     "i": "בירה מהחבית (0.5 ליטר)",
+     "p": "כ־70–80 PHP",
+     "n": "בבר על החוף יקר יותר"
+    }
+   ],
+   "bikes": [],
+   "scams": [
+    "יש משכירים פרטיים שמבקשים להגיד שהאופנוע 'שאול'. עדיף לשכור רק ממשכיר מסודר עם חוזה וביטוח.",
+    "נהגי טריק חשמלי מציעים 'special trip' במחיר מנופח; בנסיעה משותפת משלמים כ־20–30 PHP.",
+    "מוכרים על החוף ב־Station 1 ו־2 מציעים שייט איים במחיר שלא כולל את דמי הכניסה לאיים."
+   ],
+   "tips": [
+    "הקואופרטיב MASCO משכיר קטנועים בבורקאי, בערך 1,800 PHP ל־24 שעות, רק עם רישיון וחתימה על ויתור. כדאי לשכור ממנו ולא מאנשים פרטיים.",
+    "האי קטן והטריק החשמלי זול, אז בדרך כלל לא שווה לשכור קטנוע כאן.",
+    "משלמים את האגרות רק בדלפקים הרשמיים בנמל Caticlan ושומרים את הקבלות."
+   ],
+   "src": [
+    "https://mb.com.ph/2025/1/30/mayor-frasco-misinformed-no-increase-in-boracay-fees",
+    "https://dailyguardian.com.ph/boracay-fee-reduction-not-feasible-mayor-says",
+    "https://www.shangri-la.com/en/boracay/boracayresort/about/map-directions",
+    "https://myboracayguide.com/info/boracay-airport-transfer-guide",
+    "https://www.thepoortraveler.net/?p=54646",
+    "https://www.milehacker.com/travel/philippines/getting-around-boracay-public-transport-taxis-car-/",
+    "https://myboracayguide.com/boracay/activities/boracay-island-hopping",
+    "https://myboracayguide.com/boracay/activities/boracay-private-island-hopping",
+    "https://www.kkday.com/en/product/609697",
+    "https://boracayrentabike.com/",
+    "https://beachynest.com/getting-around-boracay/",
+    "https://www.pelago.com/en/activity/psvanpw41-boracay-motorbike-rental-self-drive-service-philippines-boracay/",
+    "https://bermudarover.wordpress.com/2016/10/26/boracay-motorcycle-rental/",
+    "https://www.budgetyourtrip.com/philippines/boracay",
+    "https://myboracayguide.com/info/boracay-on-a-budget-1573"
+   ]
+  }
+ ]
+}

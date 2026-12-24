@@ -1,0 +1,4 @@
+work/tips/out/
+work/tips/bundle.*.js
+!work/tips/bundle.js
+__pycache__/

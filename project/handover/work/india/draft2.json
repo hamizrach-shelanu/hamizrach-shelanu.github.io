@@ -1,0 +1,1093 @@
+{
+ "card": {
+  "tag": "רוחניות, חופים והרים",
+  "for": "זוגות שרוצים הרפתקה גדולה, אוכל מטורף ונופים משתנים בתקציב נמוך",
+  "has": [
+   "רישיקש ופושקר: יוגה, גנגס, אגם קדוש וגגות עם שקיעה",
+   "אודייפור וורנאסי: ארמון על אגם וטקסי ערב על הגנגס",
+   "גואה, גוקרנה, המפי וורקלה: חופים, קטנועים וסלעים ענקיים בין מקדשים",
+   "בקיץ: מנאלי, קסול, דרמקוט וביר בהימלאיה"
+  ],
+  "cost": "כ־60–110 ₪ ליום לאדם · לינה כ־25–120 ₪ לחדר זוגי",
+  "time": "4–6 שבועות למסלול החורף",
+  "season": "בחורף (אוקטובר–מרץ): דלהי, רישיקש, ראג׳סטאן, ורנאסי, גואה, גוקרנה, המפי וורקלה · בקיץ (אפריל–אוקטובר): מנאלי, קסול, דרמקוט וביר"
+ },
+ "dests": [
+  {
+   "he": "דלהי",
+   "en": "DELHI",
+   "lat": 28.644,
+   "lng": 77.2125,
+   "type": "city",
+   "months": "233111111322",
+   "monthNote": "אוקטובר ופברואר–מרץ הכי נעימים. נובמבר–ינואר: ערפיח כבד (לפעמים AQI מעל 400) ולילות קרים. אפריל–ספטמבר: חום, ומיוני גם מונסון",
+   "what": "עיר הכניסה עם הטיסה הישירה מת״א. יום–יומיים לדלהי העתיקה, צ׳אנדני צ׳וק ואוכל רחוב, וממשיכים הלאה.",
+   "israeli": "בפהרגאנג׳ (מיין בזאר) יש בית חב״ד שפתוח כל השנה, עם ארוחות שבת ולינה, ויש עוד בית חב״ד בדרום העיר ליד שדה התעופה. באזור מסתובבים הודים דוברי עברית שמציעים ״עזרה״ – לא להיענות.",
+   "centerArea": "פהרגאנג׳ (מיין בזאר) – ליד תחנת ניו דלהי והמטרו, זול ומרכזי אבל רועש. ברמה גבוהה יותר: קונוט פלייס. ללילה לפני טיסה: אירוסיטי ליד השדה"
+  },
+  {
+   "he": "רישיקש",
+   "en": "RISHIKESH",
+   "lat": 30.126,
+   "lng": 78.329,
+   "type": "mountain",
+   "months": "233211112332",
+   "monthNote": "אוקטובר–נובמבר ופברואר–מרץ הכי נעימים, בדצמבר–ינואר קריר. מאי–יוני לוהט, ויולי–אוגוסט מונסון ופסטיבל קנוואר העמוס",
+   "what": "בירת היוגה על הגנגס: אשרמים, גשרים תלויים, טקס ארטי בערב, רפטינג וטרקים קצרים למפלים.",
+   "israeli": "עיר צמחונית ובלי אלכוהול, עם הרבה בתי קפה על הנהר שישראלים אוהבים. בית חב״ד בטפובן התחתית סגור כרגע עד הודעה חדשה (לפי מזרחניק, 8.12.2026).",
+   "centerArea": "טפובן (התחתית והעליונה), ליד לקשמן ג׳ולה – רוב המטיילים ישנים שם, ובתי הקפה, היוגה וההוסטלים במרחק הליכה"
+  },
+  {
+   "he": "פושקר",
+   "en": "PUSHKAR",
+   "lat": 26.4897,
+   "lng": 74.5511,
+   "type": "city",
+   "months": "333211122333",
+   "monthNote": "אוקטובר–נובמבר ופברואר–מרץ הכי נעימים, בדצמבר–ינואר קר בלילה. אפריל–אוגוסט חם מאוד, ומיוני גשמים",
+   "what": "עיירה קדושה סביב אגם עם 52 גהאטים, שווקים צבעוניים, גגות לשקיעה והמקדש היחיד בעולם לאל ברהמה. כאן האווירה היא האטרקציה.",
+   "israeli": "מהיעדים הישראליים הוותיקים בהודו: שלטים ומוכרים דוברי עברית, מסעדות ישראליות, והמון ישראלים מגיעים במיוחד להולי. בית חב״ד פתוח מראש השנה עד אחרי פסח, באזור ״העין השלישית״.",
+   "centerArea": "אזור בית חב״ד והעין השלישית – גסטהאוסים עם בריכות ואווירה ישראלית, כ־10 דק׳ הליכה מהאגם. לפושקר ההודית יותר: סביב האגם והבזאר הראשי"
+  },
+  {
+   "he": "אודייפור",
+   "en": "UDAIPUR",
+   "lat": 24.579,
+   "lng": 73.6835,
+   "type": "city",
+   "months": "333211112333",
+   "monthNote": "אוקטובר–מרץ נעים, ובדצמבר–ינואר קר בלילה. אפריל–אוגוסט חם ולח, ובמונסון או כשהאגם נמוך השייט לפעמים לא פועל",
+   "what": "״עיר האגמים״: ארמון העיר על אגם פיצ׳ולה, מסעדות על גגות עם שקיעה, שייט בסירה וסמטאות של ציירים. היעד הכי רומנטי במסלול.",
+   "israeli": "פחות סצנה ישראלית מפושקר, אבל עצירה קבועה במסלול ראג׳סטאן של ישראלים. אין בית חב״ד או בית ישראלי.",
+   "centerArea": "סביב אגם פיצ׳ולה: אזור ארמון העיר ורחוב הציירים (גנגאור גהאט, לאל גהאט) – מרכזי והומה; או האנומאן גהאט מעבר לגשר – שקט יותר ועדיין בהליכה"
+  },
+  {
+   "he": "ורנאסי",
+   "en": "VARANASI",
+   "lat": 25.307,
+   "lng": 83.01,
+   "type": "city",
+   "months": "233211112332",
+   "monthNote": "אוקטובר–מרץ, ונובמבר ופברואר הכי נוחים. דצמבר–ינואר: לילות קרים וערפל בוקר כבד שמעכב רכבות. אפריל–ספטמבר: חום ומונסון",
+   "what": "העיר הקדושה של ההינדים: סירה בזריחה על הגנגס, גהאטים של שריפת מתים וטקס ארטי בערב בדשאשוומדה. חוויה עוצמתית ולא קלילה.",
+   "israeli": "עצירה קבועה בטיול ישראלי, בדרך כלל ל־2–3 ימים. אין בית חב״ד או בית ישראלי.",
+   "centerArea": "על הגהאטים, לא בעיר החדשה: בנגלי טולה – במרכז העניינים; אסי גהאט – שקט ורגוע יותר"
+  },
+  {
+   "he": "צפון גואה – ארמבול",
+   "en": "NORTH GOA (ARAMBOL)",
+   "lat": 15.6869,
+   "lng": 73.7046,
+   "type": "beach",
+   "months": "333210000233",
+   "monthNote": "נובמבר–פברואר העונה, וסוף דצמבר הכי עמוס ויקר. יוני–ספטמבר מונסון, ורוב הבקתות על החוף מפורקות",
+   "what": "חופים, שקיעות, מעגלי מתופפים ויוגה, וקטנוע לכל מקום. ארמבול הוא הבסיס, ומשם נוסעים לאנג׳ונה וּוואגטור – אזור המסיבות הגדולות.",
+   "israeli": "ארמבול הוא החוף שבו ישנים רוב הישראלים בגואה, ומשם נוסעים למסיבות בוואגטור ובאנג׳ונה. ״בית יהודי ארמבול״ פתוח מאוקטובר עד מרץ, עם ארוחות שבת וסדנאות. בית חב״ד של גואה נמצא בפלולם שבדרום.",
+   "centerArea": "מרכז החוף של ארמבול והרחוב שיורד אליו – הכי קרוב לכל דבר. זול יותר: הצוק הצפוני. שקט: מנדרם, החוף הבא דרומה. קרוב למסיבות: ואגטור ואנג׳ונה (צריך קטנוע)"
+  },
+  {
+   "he": "דרום גואה – פלולם",
+   "en": "SOUTH GOA (PALOLEM)",
+   "lat": 15.01,
+   "lng": 74.0232,
+   "type": "beach",
+   "months": "333210000233",
+   "monthNote": "נובמבר–פברואר הכי נעים. מאמצע דצמבר עד אמצע ינואר שיא מחירים ועומס. יוני–ספטמבר מונסון",
+   "what": "מפרץ בצורת סהר עם דקלים, ים רגוע לשחייה וקיאקים, ושקט יותר מצפון גואה. ליד: פטנם, קטן ורגוע עוד יותר.",
+   "israeli": "אזור שישראלים, ובעיקר משפחות, משתקעים בו לתקופות ארוכות. בית חב״ד גואה בפלולם פתוח כל השנה, עם מסעדה בשרית וארוחות שבת, ו״בית בינ״ה״ פתוח מראש השנה עד פסח.",
+   "centerArea": "חוף פלולם והרחוב שמאחוריו – הכול בהליכה, ובית חב״ד במרכז. זול ושקט יותר: טמבוואדה, בין פלולם לפטנם (לא על החוף)"
+  },
+  {
+   "he": "גוקרנה",
+   "en": "GOKARNA",
+   "lat": 14.531,
+   "lng": 74.315,
+   "type": "beach",
+   "months": "332100000133",
+   "monthNote": "נובמבר–פברואר הכי נעים. מרץ–מאי חם ולח, יוני–ספטמבר גשום. מחוץ לעונה כמעט הכול סגור על החוף",
+   "what": "עיירה הודית קדושה ושני חופים שקטים מתחת לצוקים, אום ביץ׳ וקודלי ביץ׳: בקתות פשוטות, ערסל, והליכה בין החופים על הצוקים. כשעתיים דרומית לגואה.",
+   "israeli": "באום ביץ׳ האווירה ישראלית ותרמילאית, וקודלי בינלאומי והיפי יותר. ״הבית היהודי אום ביץ׳״ פתוח מאוקטובר עד מרץ, עם ארוחות שבת.",
+   "centerArea": "אום ביץ׳ – קטן ותרמילאי, הכי ישראלי; קודלי ביץ׳ – גדול ובינלאומי יותר. הלינה ממש על קו החוף, ובין החופים הולכים ברגל"
+  },
+  {
+   "he": "המפי",
+   "en": "HAMPI",
+   "lat": 15.335,
+   "lng": 76.46,
+   "type": "mountain",
+   "months": "332100001233",
+   "monthNote": "נובמבר–פברואר העונה. מרץ–מאי חם מאוד, ומיוני מונסון. מחוץ לעונה הרבה גסטהאוסים סגורים",
+   "what": "נוף סוריאליסטי של סלעים ענקיים, שדות אורז ושרידי ממלכה עתיקה. שקיעות מעל הגבעות, בולדרינג וקטנוע בין המקדשים.",
+   "israeli": "יעד חורף קלאסי של ישראלים, בדרך כלל אחרי גואה. בסנאפור, מעבר לנהר, יש ריכוז ישראלים, בית חב״ד שפתוח כל השנה ובית ״לב יהודי״.",
+   "centerArea": "המפי בזאר – ליד המקדשים והעתיקות; או סנאפור מעבר לנהר – כפרי, שקט וישראלי יותר. מלונות ברמה גבוהה – בהוספט"
+  },
+  {
+   "he": "ורקלה",
+   "en": "VARKALA",
+   "lat": 8.7376,
+   "lng": 76.7046,
+   "type": "beach",
+   "months": "333100001233",
+   "monthNote": "נובמבר–פברואר הכי טוב, ובמרץ עדיין טוב אבל חם יותר. אפריל–מאי לוהט, ויוני–אוגוסט גשמים וזרמים מסוכנים בים",
+   "what": "צוק אדום מעל החוף עם מסעדות דגים, שקיעות, מסאז׳ים ויוגה – החוף התיירותי של קראלה, מפנק ועדיין תרמילאי. יעד אופציונלי לסוף החורף.",
+   "israeli": "רוב הישראלים מגיעים בנובמבר–פברואר. ״בית הלב בורקלה״ פתוח מסוכות עד פורים, עם ארוחות שבת וארוחות קהילתיות.",
+   "centerArea": "על הצוק וברחובות שמאחוריו, בחלק הצפוני או הדרומי. שקט וממש על הים: חוף אודיאם (Odeyam) מצפון לורקלה"
+  },
+  {
+   "he": "מנאלי העתיקה",
+   "en": "OLD MANALI",
+   "lat": 32.256,
+   "lng": 77.18,
+   "type": "mountain",
+   "months": "111233113311",
+   "monthNote": "מאי–יוני וספטמבר–אוקטובר הכי טוב. יולי–אוגוסט מונסון ומפולות בכבישים. נובמבר–מרץ שלג וקור, והרבה גסטהאוסים סגורים",
+   "what": "עיירת המטיילים בעמק קולו: גסטהאוסים, בתי קפה והופעות קטנות, מעיינות חמים בוואשישט, טיולי יום וטרקים.",
+   "israeli": "רוב הישראלים ישנים באולד מנאלי, ליד בית חב״ד (פתוח מפסח עד אחרי שמחת תורה, עם מסעדה בשרית) והבית הישראלי.",
+   "centerArea": "אולד מנאלי – מרכז העניינים. שקט יותר ופחות ישראלים: החלקים העליונים של אולד מנאלי, או ואשישט מעבר לנהר. לא ניו מנאלי העמוסה"
+  },
+  {
+   "he": "קסול ועמק פרווטי",
+   "en": "KASOL, PARVATI VALLEY",
+   "lat": 32.0099,
+   "lng": 77.3149,
+   "type": "mountain",
+   "months": "111233113321",
+   "monthNote": "מאי–יוני וספטמבר–אוקטובר הכי טוב. יולי–אוגוסט מונסון. בחורף קר ושקט, ובית חב״ד סגור",
+   "what": "קסול הוא הכפר המרכזי בעמק, ומשם ממשיכים לכפרים השקטים טוש, קלגה ופולגה ולמעיינות החמים של קירגנגה. עמק של צ׳יל, טרקים ונוף, וגם מסיבות טבע.",
+   "israeli": "המקום עם הכי הרבה ישראלים בהימלאיה. בית חב״ד קסול פתוח מפסח עד החגים, עם מסעדה כשרה, ו״בית יהודי פולגה״ (בכפר קלגה) פתוח בערך באפריל–ספטמבר. בשנים האחרונות דווח על עונות שקטות יותר.",
+   "centerArea": "קסול – על הכביש ועם אוטובוסים, בסיס לכל העמק. לשקט ולנוף: טוש, קלגה ופולגה, כשעה נסיעה מזרחה ועוד הליכה קצרה"
+  },
+  {
+   "he": "דרמקוט ומקלאוד גאנג׳",
+   "en": "DHARAMKOT",
+   "lat": 32.25,
+   "lng": 76.325,
+   "type": "mountain",
+   "months": "112333112321",
+   "monthNote": "מאי–יוני וספטמבר–אוקטובר הכי טוב. יולי–אוגוסט מונסון כבד, והשבילים לטריונד מסוכנים כשרטוב. דצמבר–פברואר קר מאוד ושקט",
+   "what": "כפר הרים מעל מקלאוד גאנג׳, מקום מושבו של הדלאי לאמה: יוגה, מדיטציה וסדנאות, טרק לטריונד ובתי קפה עם נוף להימלאיה.",
+   "israeli": "דרמקוט היא ה״מושב הישראלי בהימלאיה״, והסמטה הראשית מכונה ״שדרות רוטשילד״. בית חב״ד דרמקוט ובאגסו פתוח מרץ–אוקטובר, ו״בית בינ״ה״ בבאגסו פתוח מרץ–יוני וספטמבר–אוקטובר. במקלאוד גאנג׳ כמעט אין ישראלים.",
+   "centerArea": "דרמקוט – נוף, שקט וסדנאות, בלי כבישים, והכי ישראלי. באגסו – דומה, עם כביש באמצע ופחות ישראלים. מקלאוד גאנג׳ – טיבטית, סואנת ועמוסה במכוניות"
+  },
+  {
+   "he": "ביר",
+   "en": "BIR",
+   "lat": 32.0447,
+   "lng": 76.7176,
+   "type": "mountain",
+   "months": "112333112321",
+   "monthNote": "מאי–יוני וספטמבר–אוקטובר הכי טוב. טיסות המצנחים סגורות כל שנה מ־15 ביולי עד 15 בספטמבר. דצמבר–פברואר קר",
+   "what": "עיירה קטנה ושקטה מתחת לרכס דהולאדהר, ממרכזי המצנחי רחיפה בעולם: ממריאים מבילינג (כ־2,400 מ׳) ונוחתים בביר. מושבה טיבטית עם מנזרים ושקיעות מעל שטח הנחיתה.",
+   "israeli": "אין בית חב״ד או בית ישראלי. מגיעים בעיקר בשביל טיסת מצנח וכמה ימים של שקט, בדרך כלל מדרמקוט.",
+   "centerArea": "ליד מרכז ביר – חנויות, בתי קפה ושטח הנחיתה. לינה בתוך המושבה הטיבטית דורשת לזרים היתר (PAP) מראש ממשרד המחוז בדרמסלה; בחלק ההודי של ביר (למשל צ׳וגאן וביר העליונה) לא צריך"
+  }
+ ],
+ "route": {
+  "entry": [
+   "דלהי"
+  ],
+  "legs": [
+   [
+    "דלהי",
+    "רישיקש",
+    5,
+    "רכבת ונדה בהרט (כ־3.5–4.5 ש׳) או אוטובוס וולוו (כ־6–7 ש׳) · IRCTC / ConfirmTkt / redBus"
+   ],
+   [
+    "רישיקש",
+    "פושקר",
+    15,
+    "אוטובוס סליפר לילה (כ־13–16 ש׳) או רכבת לאג׳מר ומונית · redBus / IRCTC"
+   ],
+   [
+    "פושקר",
+    "אודייפור",
+    7,
+    "אוטובוס סליפר (כ־6.5–8 ש׳) · redBus / 12Go"
+   ],
+   [
+    "אודייפור",
+    "ורנאסי",
+    7,
+    "טיסה עם עצירה בדלהי (כ־5–7 ש׳), או רכבת דרך דלהי · MakeMyTrip / IRCTC"
+   ],
+   [
+    "ורנאסי",
+    "צפון גואה – ארמבול",
+    7,
+    "טיסה עם עצירה (כ־5–7 ש׳) ומונית לארמבול · MakeMyTrip / IndiGo / GoaMiles"
+   ],
+   [
+    "צפון גואה – ארמבול",
+    "דרום גואה – פלולם",
+    3,
+    "מונית (כ־2.5–3 ש׳) · GoaMiles"
+   ],
+   [
+    "דרום גואה – פלולם",
+    "גוקרנה",
+    2,
+    "רכבת מקנקונה לגוקרנה רואד (כ־1 ש׳) וריקשה לחוף · IRCTC"
+   ],
+   [
+    "גוקרנה",
+    "המפי",
+    7,
+    "אוטובוס סליפר לילה (כ־6–8 ש׳) · redBus / 12Go"
+   ],
+   [
+    "המפי",
+    "ורקלה",
+    20,
+    "רכבת לילה מהוספט לבנגלור, טיסה לטריבנדרום ומונית (כ־שעה) · IRCTC / MakeMyTrip"
+   ],
+   [
+    "דלהי",
+    "מנאלי העתיקה",
+    13,
+    "אוטובוס וולוו לילה (כ־12–14 ש׳) · redBus / HRTC"
+   ],
+   [
+    "מנאלי העתיקה",
+    "קסול ועמק פרווטי",
+    3,
+    "אוטובוס עם החלפה בבהונטאר, או מונית (כ־2 ש׳)"
+   ],
+   [
+    "קסול ועמק פרווטי",
+    "דרמקוט ומקלאוד גאנג׳",
+    9,
+    "אוטובוסים עם החלפה במנדי (כ־8–10 ש׳) · HRTC"
+   ],
+   [
+    "דרמקוט ומקלאוד גאנג׳",
+    "ביר",
+    3,
+    "מונית (כ־2–3 ש׳) או אוטובוס דרך בייג׳נאת׳"
+   ]
+  ]
+ },
+ "transport": [
+  {
+   "pair": "דלהי|רישיקש",
+   "options": [
+    {
+     "m": "רכבת ונדה בהרט 22457",
+     "t": "כ־3.5–4.5 ש׳",
+     "p": "כ־800–1,000 ₹ (כ־29–36 ₪), לא אומת",
+     "f": "פעם ביום, יוצאת מאננד ויהאר ב־17:50",
+     "buy": "IRCTC (מכסת תיירים זרים) / ConfirmTkt",
+     "note": "מקורות סותרים אם היא מגיעה עד רישיקש או מסיימת בהרידוואר (משם כ־45 דק׳ במונית) – לבדוק ב־IRCTC",
+     "best": true
+    },
+    {
+     "m": "אוטובוס וולוו",
+     "t": "כ־6–7 ש׳",
+     "p": "לא אומת",
+     "f": "כמה ביום",
+     "buy": "redBus / 12Go",
+     "note": "",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "רישיקש|פושקר",
+   "options": [
+    {
+     "m": "אוטובוס סליפר לילה",
+     "t": "כ־13–16 ש׳",
+     "p": "מכ־800 ₹ (כ־29 ₪)",
+     "f": "בעיקר בערב",
+     "buy": "redBus / 12Go",
+     "note": "נסיעה ארוכה; המזגן קר, לקחת ביגוד חם",
+     "best": true
+    },
+    {
+     "m": "רכבת מיוג נגרי רישיקש לאג׳מר ומונית לפושקר",
+     "t": "כ־15 ש׳ + 30 דק׳",
+     "p": "כ־370–2,800 ₹ לפי מחלקה (כ־13–100 ₪)",
+     "f": "פעם ביום",
+     "buy": "IRCTC / ConfirmTkt",
+     "note": "אג׳מר כ־11 ק״מ מפושקר",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "דלהי|פושקר",
+   "options": [
+    {
+     "m": "רכבת שטבדי לאג׳מר ומונית לפושקר",
+     "t": "כ־6.5 ש׳ + 30 דק׳",
+     "p": "כ־1,100–1,250 ₹ ברכבת (כ־40–45 ₪, מחירי 2023)",
+     "f": "יומית, יוצאת ב־06:10",
+     "buy": "IRCTC / ConfirmTkt",
+     "note": "מחיר המונית מאג׳מר לא אומת",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "פושקר|אודייפור",
+   "options": [
+    {
+     "m": "אוטובוס סליפר",
+     "t": "כ־6.5–8 ש׳",
+     "p": "כ־450–750 ₹ (כ־16–27 ₪)",
+     "f": "הרבה ביום",
+     "buy": "redBus / 12Go",
+     "note": "",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "דלהי|ורנאסי",
+   "options": [
+    {
+     "m": "רכבת ונדה בהרט 22436",
+     "t": "כ־8 ש׳",
+     "p": "כ־1,600–1,800 ₹ בכיסא (כ־58–65 ₪)",
+     "f": "יומית, 06:00 מניו דלהי",
+     "buy": "IRCTC / ConfirmTkt",
+     "note": "בדצמבר–ינואר ערפל מעכב רכבות",
+     "best": true
+    },
+    {
+     "m": "טיסה",
+     "t": "כ־1.5 ש׳",
+     "p": "לא אומת",
+     "f": "כמה ביום",
+     "buy": "MakeMyTrip / IndiGo",
+     "note": "",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "ורנאסי|צפון גואה – ארמבול",
+   "options": [
+    {
+     "m": "טיסה עם עצירה",
+     "t": "כ־5–7 ש׳",
+     "p": "לא אומת",
+     "f": "יומית",
+     "buy": "MakeMyTrip / IndiGo",
+     "note": "לא מצאנו טיסה ישירה מאומתת. לגואה שני שדות: מופה (GOX) בצפון, הכי קרוב לארמבול, ודבולים (GOI)",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "צפון גואה – ארמבול|דרום גואה – פלולם",
+   "options": [
+    {
+     "m": "מונית",
+     "t": "כ־2.5–3 ש׳ (כ־110 ק״מ)",
+     "p": "בערך 2,500–3,500 ₹ לרכב (לא אומת)",
+     "f": "בכל שעה",
+     "buy": "GoaMiles / מונית מקומית",
+     "note": "Uber ו־Ola לא פועלים בגואה; לסגור מחיר לפני הנסיעה",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "דרום גואה – פלולם|גוקרנה",
+   "options": [
+    {
+     "m": "רכבת מקנקונה לגוקרנה רואד, וריקשה לחוף",
+     "t": "כ־1 ש׳ ברכבת",
+     "p": "כ־130–160 ₹ בסליפר (כ־5–6 ₪)",
+     "f": "פעמיים ביום",
+     "buy": "IRCTC / ConfirmTkt",
+     "note": "מקורות סותרים בזמנים – לבדוק ב־IRCTC",
+     "best": true
+    },
+    {
+     "m": "מונית",
+     "t": "כ־1.5–2 ש׳ (כ־90 ק״מ)",
+     "p": "לא אומת",
+     "f": "בכל שעה",
+     "buy": "GoaMiles / מונית מקומית",
+     "note": "",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "גוקרנה|המפי",
+   "options": [
+    {
+     "m": "אוטובוס סליפר לילה",
+     "t": "כ־6–8 ש׳",
+     "p": "כ־800–1,500 ₹ (כ־29–54 ₪)",
+     "f": "כל ערב, בערך מ־22:00",
+     "buy": "redBus / 12Go",
+     "note": "מגיע להוספט או להמפי – לבדוק את נקודת ההורדה",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "צפון גואה – ארמבול|המפי",
+   "options": [
+    {
+     "m": "אוטובוס סליפר לילה (Paulo / Sea Bird)",
+     "t": "כ־10–11 ש׳",
+     "p": "כ־1,000–2,000 ₹ (כ־36–72 ₪)",
+     "f": "כל ערב 18:00–20:00",
+     "buy": "redBus / 12Go",
+     "note": "מגיע להוספט, משם ריקשה כ־30 דק׳",
+     "best": true
+    },
+    {
+     "m": "אוטובוס ממשלתי דרך הובלי",
+     "t": "כ־7–9 ש׳",
+     "p": "כ־300–450 ₹",
+     "f": "כמה ביום",
+     "buy": "בתחנה / KSRTC",
+     "note": "זול, פחות נוח",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "המפי|ורקלה",
+   "options": [
+    {
+     "m": "רכבת לילה מהוספט לבנגלור, טיסה לטריבנדרום ומונית לורקלה",
+     "t": "כ־18–20 ש׳ בסך הכול",
+     "p": "לא אומת",
+     "f": "רכבת Hampi Express יומית ב־20:40, מגיעה ב־06:00",
+     "buy": "IRCTC + MakeMyTrip / IndiGo",
+     "note": "מספר הרכבת (16591 או 16592) – לבדוק. היא מתמלאת, לסגור מוקדם",
+     "best": true
+    },
+    {
+     "m": "רכבת לילה לבנגלור ורכבת ישירה לורקלה",
+     "t": "כ־9 ש׳ + כ־14.5 ש׳",
+     "p": "לא אומת",
+     "f": "יומית",
+     "buy": "IRCTC / ConfirmTkt",
+     "note": "זול ואיטי",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "דלהי|דרמקוט ומקלאוד גאנג׳",
+   "options": [
+    {
+     "m": "אוטובוס וולוו לילה למקלאוד גאנג׳",
+     "t": "כ־10–12 ש׳",
+     "p": "כ־720–1,050 ₹ (כ־26–38 ₪)",
+     "f": "כל ערב, גם ממג׳נו קא טילה",
+     "buy": "redBus / HRTC",
+     "note": "לקיץ ולעונות המעבר",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "דלהי|מנאלי העתיקה",
+   "options": [
+    {
+     "m": "אוטובוס וולוו לילה",
+     "t": "כ־12–14 ש׳",
+     "p": "כ־950–1,700 ₹ (כ־34–62 ₪)",
+     "f": "כל ערב",
+     "buy": "redBus / HRTC",
+     "note": "מגיע לניו מנאלי, משם ריקשה קצרה לאולד מנאלי",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "מנאלי העתיקה|קסול ועמק פרווטי",
+   "options": [
+    {
+     "m": "אוטובוס מקומי עם החלפה בבהונטאר",
+     "t": "כ־2.5–3 ש׳",
+     "p": "זול (לא אומת)",
+     "f": "הרבה ביום",
+     "buy": "בתחנה",
+     "note": "",
+     "best": true
+    },
+    {
+     "m": "מונית",
+     "t": "כ־2 ש׳ (כ־75 ק״מ)",
+     "p": "כ־1,900–2,300 ₹ לרכב (כ־69–83 ₪)",
+     "f": "בכל שעה",
+     "buy": "מונית מקומית",
+     "note": "",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "קסול ועמק פרווטי|דרמקוט ומקלאוד גאנג׳",
+   "options": [
+    {
+     "m": "אוטובוסים עם החלפה במנדי",
+     "t": "כ־8–10 ש׳ כולל המתנה",
+     "p": "לא אומת",
+     "f": "כמה ביום",
+     "buy": "HRTC (בתחנה) / redBus",
+     "note": "קסול–מנדי כ־1.5–3 ש׳, מנדי–דרמסלה כ־6–6.5 ש׳",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "דרמקוט ומקלאוד גאנג׳|ביר",
+   "options": [
+    {
+     "m": "מונית",
+     "t": "כ־2–3 ש׳ (כ־80 ק״מ)",
+     "p": "כ־1,500–1,800 ₹ לרכב (מקור ישן)",
+     "f": "בכל שעה",
+     "buy": "מונית מתחנת המוניות",
+     "note": "",
+     "best": true
+    },
+    {
+     "m": "אוטובוס לבייג׳נאת׳ ומשם אוטובוס לביר",
+     "t": "כ־3–4 ש׳",
+     "p": "זול; מבייג׳נאת׳ לביר כ־25 ₹",
+     "f": "הרבה ביום",
+     "buy": "בתחנה",
+     "note": "מבייג׳נאת׳ לביר כל 20–30 דק׳ מ־06:00",
+     "best": false
+    }
+   ]
+  },
+  {
+   "pair": "ביר|מנאלי העתיקה",
+   "options": [
+    {
+     "m": "אוטובוס פרטי",
+     "t": "כ־4–5.5 ש׳",
+     "p": "כ־700–800 ₹ (כ־25–29 ₪)",
+     "f": "בעיקר בלילה",
+     "buy": "redBus / EaseMyTrip",
+     "note": "לפי צילומי מצב של אתרי הזמנות מ־2025",
+     "best": true
+    }
+   ]
+  },
+  {
+   "pair": "אודייפור|ורנאסי",
+   "options": [
+    {
+     "m": "טיסה עם עצירה בדלהי",
+     "t": "כ־5–7 ש׳",
+     "p": "לא אומת",
+     "f": "יומית",
+     "buy": "MakeMyTrip / IndiGo",
+     "note": "",
+     "best": true
+    },
+    {
+     "m": "רכבת דרך דלהי",
+     "t": "כ־24 ש׳ ומעלה",
+     "p": "לא אומת",
+     "f": "יומית",
+     "buy": "IRCTC / ConfirmTkt",
+     "note": "אפשר לפצל: רכבת לילה לדלהי, ולמחרת ונדה בהרט לורנאסי",
+     "best": false
+    }
+   ]
+  }
+ ],
+ "visa": {
+  "days": 90,
+  "rule": "חובה ויזה אלקטרונית (e‑Tourist) מראש, רק באתר הרשמי indianvisaonline.gov.in/evisa – בלי סוכנויות. יש שלוש אפשרויות: 30 יום – 25$ ביולי–מרץ או 10$ באפריל–יוני, שתי כניסות, 30 יום מהכניסה הראשונה (מזרחניק ממליצים עליה רק לטיול של עד כ־25 יום); שנה – 40$, כניסות מרובות; 5 שנים – 200$, בלי שום יתרון על השנתית. על התשלום נוספת עמלת בנק של כ־2.5–3%. בוויזה לשנה: עד 90 יום ברצף בכל ביקור ועד 180 יום בשנה קלנדרית. להגיש כשבועיים מראש: ההנפקה לוקחת עד 72 שעות, אבל בקשה עם תמונה לא תקינה או טעות בשם חוזרת לתיקון. לפי האתר הרשמי מגישים לפחות 4 ימים לפני ההגעה, ובוויזה ל־30 יום לא יותר מ־30 יום לפני. דרכון בתוקף לפחות 6 חודשים מיום הכניסה, ותמונת פנים על רקע לבן. לפני הטיסה ממלאים בחינם כרטיס הגעה (e‑Arrival Card), עד 72 שעות לפני הנחיתה, באתר indianvisaonline.gov.in/earrival או באפליקציית Su‑Swagatam. מ־25.6.2026 צריך גם הצהרת בריאות Air Suvidha באתר airsuvidha.civilaviation.gov.in, בגלל התפרצות האבולה באפריקה; נכון לסוף נובמבר 2026 היא עדיין חובה, אבל זה צעד זמני – לבדוק סמוך לטיסה. להדפיס את הוויזה, את כרטיס ההגעה ואת הצהרת הבריאות.",
+  "ext": "אי אפשר להאריך ויזה אלקטרונית או את משך השהייה בתוך הודו, וגם אי אפשר להוציא ויזה חדשה כשנמצאים בהודו. ״exit permit״ באתר e‑FRRO מיועד רק למקרי חירום (מחלה, כביש חסום, טיסה שבוטלה) ואינו הארכה. בוויזה לשנה אפשר לצאת (למשל לנפאל) ולחזור למחרת כדי להתחיל 90 יום חדשים, כל עוד לא עוברים 180 יום בשנה הקלנדרית. מאז אפריל 2025 שהיית יתר היא עבירה פלילית, עם קנס גבוה ואפילו מאסר. לטיול של יותר מ־25 יום – לקחת את הוויזה לשנה."
+ },
+ "faq": [
+  [
+   "האם בטוח?",
+   "באופן כללי כן, עם ראש פתוח: הסכנות העיקריות הן נוכלים בדלהי, תנועה מסוכנת ובטן רגישה. לבדוק לפני הטיסה את אזהרת המסע של המל״ל, לשמור את מספרי השגרירות, ולא להסתובב בלילה במקומות מבודדים (במרץ 2025 תיירת ישראלית הותקפה בלילה ליד אגם סנאפור בהמפי)."
+  ],
+  [
+   "איך טסים?",
+   "אייר אינדיה חידשה ב־1.12.2026 את הטיסה הישירה ת״א–דלהי, חמש פעמים בשבוע. הקו הושעה כמה פעמים בגלל המלחמה, האחרונה בסוף פברואר 2026, אז כדאי לבדוק את הסטטוס קרוב לטיסה ולקנות ביטוח שמכסה ביטול. החלופה: טיסה עם עצירה בדרך."
+  ],
+  [
+   "איזו ויזה לקחת?",
+   "לטיול של יותר מ־25 יום, או למי שאולי יחזור השנה – ויזה לשנה (40$). ויזה ל־30 יום רק לטיול קצר, כי אי אפשר להאריך אותה בהודו. ויזה ל־5 שנים לא שווה."
+  ],
+  [
+   "איפה הכי רומנטי?",
+   "אודייפור – ארוחת ערב על גג מול הארמון והאגם. אחריה: שקיעה על הסלעים בהמפי, וחוף פלולם."
+  ],
+  [
+   "צריך לסגור מראש?",
+   "ויזה, כרטיס הגעה (e‑Arrival) והצהרת Air Suvidha – חובה לפני הטיסה. רכבות מתמלאות, אז סוגרים כמה ימים עד שבועות מראש (יש מכסת תיירים זרים ב־IRCTC). לינה בגואה מאמצע דצמבר עד אמצע ינואר – לסגור מוקדם; בשאר המקומות מספיק יום–יומיים לפני."
+  ]
+ ],
+ "prices": {
+  "items": [
+   [
+    "תאלי (ארוחה מקומית)",
+    "כ־60–150 ₹ (כ־2–5 ₪)"
+   ],
+   [
+    "צ׳אי ברחוב",
+    "כ־10–20 ₹ (פחות מ־1 ₪)"
+   ],
+   [
+    "חדר זוגי בגסטהאוס",
+    "כ־650–1,300 ₹ (כ־24–47 ₪)"
+   ],
+   [
+    "קטנוע ליום בגואה",
+    "כ־300–600 ₹ (כ־11–22 ₪)"
+   ],
+   [
+    "ליטר דלק",
+    "כ־95–105 ₹ (כ־3.5–4 ₪), בערך"
+   ],
+   [
+    "מטרו אקספרס מהשדה לניו דלהי",
+    "כ־64 ₹ (כ־2.3 ₪)"
+   ],
+   [
+    "סים Airtel ל־28 יום",
+    "כ־300–350 ₹ (כ־11–13 ₪)"
+   ],
+   [
+    "סליפר לילה גואה–המפי",
+    "כ־1,000–2,000 ₹ (כ־36–72 ₪)"
+   ],
+   [
+    "טיסת מצנח טנדם בביר",
+    "כ־2,300–3,000 ₹ (כ־83–109 ₪)"
+   ]
+  ],
+  "note": "בערים מזמינים Uber, Ola או Rapido (גם ריקשות) – המחיר קבוע מראש וחוסך מיקוח; בגואה הם לא פועלים, ומשתמשים ב־GoaMiles. ריקשה ברחוב: לסגור מחיר לפני שעולים. 1 ₪ ≈ 27.6 ₹ (דצמבר 2026). בעונה (נובמבר–מרץ) המחירים קופצים ב־30–50%."
+ },
+ "useful": {
+  "apps": [
+   {
+    "n": "Uber",
+    "d": "מוניות וריקשות במחיר קבוע",
+    "u": "https://www.uber.com"
+   },
+   {
+    "n": "Ola",
+    "d": "מוניות וריקשות, מתחרה של אובר",
+    "u": "https://www.olacabs.com"
+   },
+   {
+    "n": "Rapido",
+    "d": "טרמפ על קטנוע וריקשות, הכי זול",
+    "u": "https://www.rapido.bike"
+   },
+   {
+    "n": "Zomato",
+    "d": "משלוחי אוכל וביקורות על מסעדות",
+    "u": "https://www.zomato.com"
+   },
+   {
+    "n": "Swiggy",
+    "d": "משלוחי אוכל ומכולת",
+    "u": "https://www.swiggy.com"
+   },
+   {
+    "n": "IRCTC Rail Connect",
+    "d": "הזמנת רכבות רשמית, כולל מכסת תיירים זרים",
+    "u": "https://www.irctc.co.in"
+   },
+   {
+    "n": "ixigo / ConfirmTkt",
+    "d": "חיפוש רכבות, מצב רשימת המתנה ואיחורים",
+    "u": "https://www.ixigo.com"
+   },
+   {
+    "n": "redBus",
+    "d": "אוטובוסי לילה וסליפרים",
+    "u": "https://www.redbus.in"
+   },
+   {
+    "n": "12Go",
+    "d": "הזמנת אוטובוסים ורכבות בכרטיס זר, באנגלית",
+    "u": "https://12go.asia"
+   },
+   {
+    "n": "MakeMyTrip",
+    "d": "טיסות פנים, מלונות ואוטובוסים",
+    "u": "https://www.makemytrip.com"
+   },
+   {
+    "n": "GoaMiles",
+    "d": "אפליקציית המוניות של גואה, במחיר קבוע (Uber ו־Ola לא פועלים שם)",
+    "u": "https://www.goamiles.com"
+   }
+  ],
+  "money": "רופי הודי (₹), 1 ₪ ≈ 27.6 ₹. רוב התשלומים במזומן (ריקשות, דוכנים, גסטהאוסים קטנים). כספומטים בלי עמלת משיכה לפי מזרחניק: Bank of India, Canara ו־Bank of Baroda – בברודה עם כרטיס ויזה בלבד; ב־SBI ובבנקים הפרטיים כ־200 ₹ למשיכה. תמיד לבחור ״Without Conversion״ ולמשוך ברופי. ארנק UPI לתיירים (UPI One World, למשל Cheq) דורש פגישת אימות עם דרכון ועמלת טעינה של כ־3%, אז לרוב לא שווה. טיפ: כ־10% במסעדות ישיבה, לא חובה בדוכנים.",
+  "bike": "חובה רישיון נהיגה בינלאומי (IDP) יחד עם רישיון ישראלי בתוקף שכולל אופנוע. בלי רישיון הקנס כ־5,000 ₹, ובלי קסדה כ־500–1,000 ₹ (קסדה חובה גם לנוסע מאחור). בגואה בעונה עומדים שוטרים ביציאות מארמבול ובדרך לאנג׳ונה. בלי רישיון אופנוע תקף ביטוח הנסיעות בדרך כלל לא יכסה תאונה. ההשכרה לוקחת צילום דרכון ופיקדון; לא להשאיר דרכון מקורי. נוסעים בצד שמאל של הכביש.",
+  "sim": {
+   "best": "Airtel – הפופולרית בין תיירים. מזרחניק ממליצים לקנות אצל סוכן או בחנות ביעד הראשון שבו נשארים, ולא בשדה (שם יותר תקלות). כ־300–350 ₹ ל־28 יום עם כ־1.5GB ליום ושיחות. צריך דרכון, ויזה, תמונה וכתובת בהודו, וההפעלה יכולה לקחת כמה שעות.",
+   "esim": "eSIM לתיירים (Airalo, Saily ודומיהן) עובד מהנחיתה בלי ניירת, אבל רק גלישה ובלי מספר הודי – ויש אפליקציות ששולחות קוד אימות רק למספר הודי. כדאי: eSIM לימים הראשונים, ואז סים Airtel."
+  },
+  "scams": [
+   "״משרד התיירות הממשלתי״ ליד תחנת ניו דלהי — מישהו ״מלווה״ אתכם לחנות בפהרגאנג׳ שמוכרת חבילה יקרה. משרד התיירות האמיתי נמצא ב־88 ג׳נפת",
+   "״הקופה סגורה / הרכבת מלאה״ מחוץ לתחנה — לא נכון. מזמינים באפליקציה או בקומה הראשונה של התחנה (משרד התיירים הזרים)",
+   "״המלון שלכם נשרף / סגור / מלא״ — נהג שלוקח אתכם למלון שמשלם לו עמלה",
+   "גסטהאוס עם שם זהה לזה שהזמנתם בפהרגאנג׳ — לבדוק כתובת מדויקת",
+   "ריקשה או מונית בלי מונה שגובה פי 3–5 — להשתמש ב־Uber / Ola / Rapido",
+   "״ברכה״ או טקס בגהאטים בפושקר ובורנאסי ואחר כך דרישה ל״תרומה״ גבוהה — לסרב בנימוס מראש"
+  ],
+  "health": [
+   "שלשול המטיילים (״דלהי בלי״) כמעט בטוח: לשתות רק מים בבקבוק סגור או מסוננים, להיזהר מקרח, סלט ופירות חתוכים, ולהביא תכשיר להחזר נוזלים",
+   "חיסונים: הפטיטיס A וטיפואיד מומלצים לכל מטייל, הפטיטיס B למי שלא חוסן. כלבת — כדאי לשקול (יש הרבה כלבים). דלקת מוח יפנית רק לשהות ארוכה באזורים כפריים. לגשת למרפאת מטיילים 4–6 שבועות לפני",
+   "מלריה ודנגי: בחלק מהאזורים מומלצת מניעה — לשאול במרפאת המטיילים ולהשתמש בדוחה יתושים",
+   "זיהום אוויר בדלהי בחורף: בדצמבר 2025 ה־AQI עבר 400 (״חמור״) כמה ימים ברציפות — לקצר את השהות, לבדוק AQI באפליקציה ולהביא מסכות N95",
+   "ביטוח נסיעות עם כיסוי פינוי רפואי ורכיבה על קטנוע",
+   "במנאלי, בקסול ובדרמקוט קר בערבים"
+  ]
+ },
+ "emergency": [
+  [
+   "חירום כללי",
+   "112"
+  ],
+  [
+   "משטרה",
+   "100"
+  ],
+  [
+   "אמבולנס",
+   "102 (ארצי) / 108 (במדינות רבות)"
+  ],
+  [
+   "כיבוי אש",
+   "101"
+  ],
+  [
+   "קו חם לתיירים",
+   "1363 או ‎1800‑11‑1363"
+  ],
+  [
+   "שגרירות ישראל בדלהי – קונסוליה",
+   "‎+91‑11‑30414538 · נייד ‎+91‑98103‑68926 (לוודא באתר השגרירות)"
+  ],
+  [
+   "שגרירות ישראל – מרכזייה",
+   "‎+91‑11‑30414500"
+  ],
+  [
+   "חדר המצב של משרד החוץ (24 שעות)",
+   "‎+972‑2‑5303155"
+  ]
+ ],
+ "hospitals": [
+  [
+   "דלהי",
+   "Indraprastha Apollo Hospital (סריטה ויהאר)",
+   "בית חולים פרטי גדול עם מחלקה לחולים מחו״ל, JCI"
+  ],
+  [
+   "רישיקש",
+   "AIIMS Rishikesh",
+   "בית חולים ממשלתי גדול ומוביל באזור"
+  ],
+  [
+   "פושקר",
+   "Mittal Hospital, אג׳מר",
+   "פרטי, בכביש פושקר באג׳מר, כ־15 דק׳ נסיעה"
+  ],
+  [
+   "אודייפור",
+   "GBH American Hospital",
+   "פרטי, מוסמך NABH, פתוח 24/7"
+  ],
+  [
+   "ורנאסי",
+   "Heritage Hospital (לנקה)",
+   "פרטי, מוסמך NABH, ליד אסי גהאט"
+  ],
+  [
+   "צפון גואה – ארמבול",
+   "Manipal Hospital, דונה פאולה",
+   "פרטי, כ־1.5 ש׳ מארמבול; לחלופין Goa Medical College בבמבולים"
+  ],
+  [
+   "דרום גואה – פלולם",
+   "South Goa District Hospital (Hospicio), מרגאו",
+   "ממשלתי, כשעה נסיעה; פרטי: Victor Hospital במרגאו. הכי קרוב: מרכז הבריאות בקנקונה"
+  ],
+  [
+   "גוקרנה",
+   "מרכז הבריאות בגוקרנה ובית החולים בקומטה",
+   "רק לעזרה ראשונה; למקרה קשה – Kasturba Hospital במניפל או בתי החולים במנגלור, כ־3–4 ש׳"
+  ],
+  [
+   "המפי",
+   "Koppal District Hospital / VIMS Ballari",
+   "בתי חולים ממשלתיים, כשעה נסיעה; למקרה קשה גם KMC בהובלי"
+  ],
+  [
+   "ורקלה",
+   "KIMSHEALTH Trivandrum",
+   "חדר מיון מוסמך 24/7, כשעה נסיעה; בורקלה יש מרפאה של KIMS (לא חדר מיון)"
+  ],
+  [
+   "מנאלי העתיקה",
+   "Lady Willingdon Hospital (בית החולים של המיסיון)",
+   "בית חולים ותיק עם 55 מיטות במנאלי; למקרה קשה – Regional Hospital Kullu"
+  ],
+  [
+   "קסול ועמק פרווטי",
+   "Regional Hospital Kullu",
+   "בית החולים האזורי, כ־1.5 ש׳ נסיעה"
+  ],
+  [
+   "דרמקוט ומקלאוד גאנג׳",
+   "Tibetan Delek Hospital",
+   "כ־1.5 ק״מ ממקלאוד גאנג׳, מקבל גם תיירים; למקרה קשה – בית החולים של המכללה לרפואה בטנדה"
+  ],
+  [
+   "ביר",
+   "Dr. RPGMC Tanda (בית החולים של המכללה לרפואה)",
+   "פצועים מביר מגיעים קודם לבייג׳נאת׳ ומשם לטנדה, כשעתיים"
+  ]
+ ],
+ "phrases": {
+  "lang": "hi-IN",
+  "list": [
+   [
+    "שלום",
+    "नमस्ते",
+    "נַמַסְטֶה"
+   ],
+   [
+    "תודה",
+    "धन्यवाद",
+    "דְּהַנְיַוָואד"
+   ],
+   [
+    "כמה זה עולה?",
+    "कितने का है?",
+    "קִיתְנֶה קָא הֶה?"
+   ],
+   [
+    "יקר מדי",
+    "बहुत महंगा है",
+    "בָּהוּת מַהַנְגָּה הֶה"
+   ],
+   [
+    "בלי חריף",
+    "तीखा नहीं चाहिए",
+    "טִיקָה נַהִין צָ׳אהִיֶה"
+   ],
+   [
+    "איפה ה...?",
+    "... कहाँ है?",
+    "... קַהָאן הֶה?"
+   ],
+   [
+    "מים",
+    "पानी",
+    "פָּאנִי"
+   ],
+   [
+    "עזרה!",
+    "मदद!",
+    "מַדַד!"
+   ]
+  ]
+ },
+ "tz": "+05:30",
+ "src": [
+  "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+  "https://before-you-fly.com/india-e-visa-fee/",
+  "https://apply.joinsherpa.com/visa/india/israeli-citizens?language=en-US",
+  "https://www.cgisf.gov.in/page/e-visa/",
+  "https://chequpi.com/blog/travel-in-india/india-e-visa-guide/",
+  "https://business.lufthansagroup.com/us/en/program/experts/news/effective-1-october-2025--earrival-card-now-mandatory-for-entry-",
+  "https://globaltaxnews.ey.com/news/2025-2029-india-introduces-new-e-arrival-card-requirement",
+  "https://www.lametayel.co.il/destinations/india-297",
+  "https://www.lametayel.co.il/articles/2wnwel",
+  "https://www.lametayel.co.il/articles/rrg2gk",
+  "https://www.lametayel.co.il/destinations/arambol-4167/articles",
+  "https://www.lametayel.co.il/tips/vglnml",
+  "https://www.lametayel.co.il/articles/v7n08",
+  "https://www.lametayel.co.il/articles/k0xmp",
+  "https://www.kosherdelight.com/India_Chabad.shtml",
+  "https://chabaddelhi.com/en",
+  "https://www.indiakoshertravel.com/Chabad_india",
+  "https://hummustrail.com/guides/india",
+  "https://www.millenniumpost.in/delhi/delhi-251616",
+  "https://www.lubavitch.com/centers/7011809",
+  "https://www.jpost.com/Jerusalem-Report/Mother-India-573686",
+  "https://forward.com/culture/112831/moshav-in-the-himalayas",
+  "https://www.tourism-of-india.com/blog/?p=865",
+  "https://thelandofwanderlust.com/israeli-in-goa-travel-tips-tricks-for-the/",
+  "https://www.outlooktraveller.com/News/kasols-mini-israel-identity-faces-a-quiet-season-as-israeli-backpackers-stay-away",
+  "https://www.tribuneindia.com/news/himachal/west-asia-conflict-casts-shadow-over-dharamsalas-tourism-economy/",
+  "https://www.pressreader.com/india/hindustan-times-jammu/20240410/281616720399284",
+  "https://thebrokebackpacker.com/?p=805445",
+  "https://www.hostelworld.com/hostels/p/327705/zoukstayz/",
+  "https://erail.in/trains-between-stations/delhi-DLI/rishikesh-RKSH",
+  "https://www.easemytrip.com/railways/delhi-to-rishikesh-train-tickets/",
+  "https://www.goibibo.com/trains/rishikesh-to-delhi-trains",
+  "https://www.confirmtkt.com/trains/rishikesh-to-delhi-train-tickets",
+  "https://www.dnaindia.com/india/report-vande-bharat-vs-shatabadi-express-compare-ticket-prices-timings-other-info-for-delhi-jaipur-ajmer-trip-3036376",
+  "https://Www.Wikipedia.org/wiki/Ajmer%E2%80%93Chandigarh_Vande_Bharat_Express",
+  "https://www.redbus.in/bus-tickets/pushkar-to-udaipur",
+  "https://www.easemytrip.com/bus/pushkar-to-udaipur-bus-distance/",
+  "https://www.ixigo.com/buses/pushkar-udaipur-sts",
+  "https://www.bookaway.com/routes/india/pushkar-to-udaipur",
+  "https://12go.asia/en/bus/goa/hampi",
+  "https://www.rome2rio.com/s/Goa-India/Hampi",
+  "https://www.railyatri.in/bus-operators/paulo-travels-x-king-size-a-c-sleeper-seater",
+  "https://tickets.paytm.com/flights/indigo-flight-tickets-from-udaipur-to-goa",
+  "https://www.ixigo.com/flights/udaipur-udr-to-goa-goi-distance",
+  "https://www.goibibo.com/trains/ndls-vskp-ac-ap-exp-22416-detail/",
+  "https://www.easemytrip.com/travel/vande-bharat-express.html",
+  "https://www.fabhotels.com/blog/indian-railways/vande-bharat-new-delhi-to-varanasi",
+  "https://easemytrip.com/bus/delhi-to-mcleod-ganj-dharamshala-bus-tickets",
+  "https://www.zingbus.com/bus-tickets/delhi-to-dharamshala-bus-route",
+  "https://www.bookmyforex.com/currency-converter/ils-to-inr/chart/",
+  "https://www.exchange-rates.org/converter/ils-inr",
+  "https://www.npci.org.in/what-we-do/upi-one-world",
+  "https://www.npci.org.in/PDF/npci/press-releases/2024/NPCI-Press-Release-“UPI-One-World”-wallet-service-extends-to-all-inbound-international-travellers.pdf",
+  "https://wise.com/in/blog/upi-for-foreigners",
+  "https://paytm.com/blog/payments/upi/upi-one-world",
+  "https://www.airtel.in/blog/postpaid/best-sim-card-for-tourist-international-travelers/",
+  "https://awaywiththesteiners.com/sim-card-for-india/",
+  "https://www.theindiaunscripted.com/blog/indian-sim-card-for-tourists.html",
+  "https://saily.com/blog/india-sim-card/",
+  "https://www.you.co/sg/blog/india-atm-withdrawal-guide/",
+  "https://www.business-standard.com/amp/finance/personal-finance/sbi-raises-atm-transaction-fees-after-a-year-what-changes-for-customers-126011300510_1.html",
+  "https://www.transrentals.in/blog/goa-bike-rental-complete-guide",
+  "https://ecozaar.in/blog/goa-traffic-fines",
+  "https://zeenews.india.com/auto/renting-a-vehicle-in-goa-has-new-rule-read-here-2730446.html",
+  "https://trekgo.in/blog/how-to-travel-goa-on-a-budget",
+  "https://gomantaktimes.com/ampstories/web-stories/how-much-does-it-cost-to-rent-a-bike-in-goa",
+  "https://www.onnbikes.com/blog/bike-rentals-for-tourists-complete-guide",
+  "https://discoverwithdheeraj.com/how-to-hire-or-rent-a-bike-or-motorcycle-in-manali/",
+  "https://www.royalenfield.com/us/en/rides/marquee-rides/desert-diary-rajasthan-2025/documents-to-carry",
+  "https://viatravelers.com/budget/india/",
+  "https://www.wheregoesrose.com/budget-travel-india-backpacking/",
+  "https://www.global-gallivanting.com/the-average-daily-budget-for-backpacking-in-india/",
+  "https://www.machupicchu.org/india-budget-guide-2026-costs-money-saving-tips.htm",
+  "https://ground.news/article/delhi-metro-fare-increases-longest-travel-in-airport-express-line-to-cost-75-check-new-rates-here_2e06d0",
+  "https://www.businesstoday.in/amp/india/story/delhi-metro-fare-hike-dmrc-increases-prices-by-up-to-rs-4-from-aug-25-check-details-490867-2025-08-25",
+  "https://www.business-standard.com/india-news/hazardous-air-blankets-delhi-aqi-near-severe-levels-pollution-125121900179_1.html",
+  "https://www.businesstoday.in/india/story/delhi-ncr-air-turns-severe-grap-stage-iii-curbs-kick-in-with-school-construction-curbs-506523-2025-12-13",
+  "https://www.outlookindia.com/national/delhi-air-pollution-hits-winter-peak-aqi-reaches-461-health-risks-rise",
+  "https://www.laurewanders.com/scams-in-delhi/",
+  "https://tabiji.ai/scams/delhi/",
+  "https://www.global-gallivanting.com/avoid-scams-survive-first-time-visiting-delhi/",
+  "https://theculturetrip.com/asia/india/articles/11-common-tourist-scams-you-need-to-avoid-in-india",
+  "https://www.topindianholidays.com/blog/common-tourist-scams-in-india",
+  "https://www.cdc.gov/yellow-book/hcp/asia/india.html",
+  "https://wwwnc.cdc.gov/travel/destinations/clinician/extended_student/india",
+  "https://travelhealthpro.org.uk/country/105/India",
+  "https://incredibleindia.gov.in/en/emergency",
+  "https://tourism.gov.in/sites/default/files/2024-04/MOT%20India%20Map_Digital.pdf",
+  "https://www.gov.uk/foreign-travel-advice/india/getting-help",
+  "https://india.gov.in/directory/helpline",
+  "https://new.embassies.gov.il/india/en/contacts",
+  "https://new.embassies.gov.il/india/en/announcements?page=1",
+  "https://embassies.gov.il/delhi/AboutTheEmbassy/embassy/Pages/About-the-embassy.aspx",
+  "https://www.apollohospitals.com/international-patient-services/hospital/delhi",
+  "https://curemeabroad.com/blogs/best-hospitals-delhi-medical-tourism",
+  "https://www.manipalhospitalsglobal.com/hospitals/goa",
+  "https://www.practo.com/north-goa/hospital/manipal-hospital-dona-paula",
+  "https://threebestrated.in/gbh-american-hospital-multispeciality-hospitals-udaipur-rj-ZeV2e",
+  "https://portal.nabh.co/Documents/AccreditedList/Hospitals/H-2012-0140_5th Edition_RA, SA, Focus & Scope Correction.pdf",
+  "https://cghshospitals.com/facility/heritage-hospitals-limited-2668",
+  "https://dhsr.hp.gov.in/Files/List of SWEP dated 16.03.2026.pdf",
+  "https://www.zurichkotak.com/network-locator/cashless-hospitals/ajmer/mittal-hospital-and-research-centre",
+  "https://www.milehacker.com/travel/india/rajasthan/ajmer/ajmer-travel-resources-apps-maps-emergency-contact/",
+  "https://www.bajajfinservhealth.in/hospitals/hosapete?page=1",
+  "https://newsonair.gov.in/air-india-restores-direct-air-link-between-india-and-israel/",
+  "https://aviationa2z.com/index.php/2026/12/02/air-india-restores-direct-israel-flights/",
+  "https://www.maariv.co.il/lifestyle/travel/article-1300884",
+  "https://telanganatoday.com/can-foreign-tourists-book-train-tickets-online-in-india",
+  "https://erail.in/info/ticket-booking-foreign-tourist/207",
+  "https://www.holidify.com/pages/manali-in-winters-6262.html",
+  "https://www.thehosteller.com/blogs/old-manali-winter-activities",
+  "https://mizrahnik.co.il/guide/india-visa/",
+  "https://mizrahnik.co.il/israeli-houses/india/",
+  "https://mizrahnik.co.il/guide/india-money/",
+  "https://mizrahnik.co.il/guide/india-sim/",
+  "https://mizrahnik.co.il/guide/india-transportation/",
+  "https://mizrahnik.co.il/destination/delhi/",
+  "https://mizrahnik.co.il/destination/rishikesh/",
+  "https://mizrahnik.co.il/destination/pushkar/",
+  "https://mizrahnik.co.il/destination/udaipur/",
+  "https://mizrahnik.co.il/destination/jaisalmer/",
+  "https://mizrahnik.co.il/destination/varanasi/",
+  "https://mizrahnik.co.il/destination/north-goa/",
+  "https://mizrahnik.co.il/destination/palolem/",
+  "https://mizrahnik.co.il/destination/gokarna/",
+  "https://mizrahnik.co.il/destination/hampi/",
+  "https://mizrahnik.co.il/destination/varkala/",
+  "https://mizrahnik.co.il/destination/manali/",
+  "https://mizrahnik.co.il/destination/parvati-valley-kasol/",
+  "https://mizrahnik.co.il/destination/dharamsala/",
+  "https://mizrahnik.co.il/destination/bir/",
+  "https://mizrahnik.co.il/destination/ladakh/",
+  "https://mizrahnik.co.il/destination/spiti-valley/",
+  "https://mizrahnik.co.il/israeli-houses/chabad-delhi/",
+  "https://mizrahnik.co.il/israeli-houses/chabad-goa/",
+  "https://mizrahnik.co.il/israeli-houses/chabad-hampi/",
+  "https://mizrahnik.co.il/israeli-houses/chabad-kasol/",
+  "https://mizrahnik.co.il/israeli-houses/chabad-leh/",
+  "https://mizrahnik.co.il/israeli-houses/beit-halev-varkala/",
+  "https://mizrahnik.co.il/israeli-houses/beit-yehudi-om-beach/",
+  "https://mizrahnik.co.il/israeli-houses/beit-yehudi-arambol/",
+  "https://blog.wego.com/india-e-arrival-card/",
+  "https://www.khaleejtimes.com/india-launches-e-arrival-card-cut-airport-queues-foreigners",
+  "https://globaltaxnews.ey.com/news/2026-1596-india-introduces-a-mandatory-health-self-declaration-requirement-for-all-international-air-travelers",
+  "https://www.cathaypacific.com/cx/en_IN/latest-news/security-and-operational-changes/self-declaration-form-india.html",
+  "https://gulfnews.com/world/asia/india/flying-to-india-immigration-issues-air-suvidha-advisory-for-international-travellers-1.500732280",
+  "https://blog.wego.com/air-suvidha-2-india-health-declaration-form/",
+  "https://yeahthatskosher.com/2026/12/air-india-resumes-delhi-tel-aviv-flights-december-2026/",
+  "https://www.travelerstoday.com/articles/61590/20261203/air-india-restores-only-nonstop-link-between-india-israel-delhi-tel-aviv-flights-resume.htm",
+  "https://travelbizmonitor.com/top-stories/air-india-to-resume-delhi-tel-aviv-flights-from-dec-1/",
+  "https://www.easemytrip.com/bus/rishikesh-to-pushkar-bus-tickets/",
+  "https://www.makemytrip.com/routeplanner/rishikesh-pushkar.html",
+  "https://www.ixigo.com/buses/udaipur-jaisalmer-sts",
+  "https://www.makemytrip.com/routeplanner/jaisalmer-mughal-sarai.html",
+  "https://www.ixigo.com/flight-schedule/varanasi-goa-vns-goi",
+  "https://daytrip.com/en/transfers/arambol-in/palolem-in",
+  "https://www.rome2rio.com/s/Palolem-Beach/Om-Beach",
+  "https://www.abhibus.com/buses/27278/Gokarna-Hospet",
+  "https://www.rome2rio.com/s/Varkala/Hampi",
+  "https://www.makemytrip.com/routeplanner/hampi-varkala.html",
+  "https://www.redbus.in/bus-tickets/Delhi-to-Manali",
+  "https://www.rome2rio.com/s/Manali/Kasol",
+  "https://www.rome2rio.com/s/Kasol/Mandi",
+  "https://www.rome2rio.com/s/Kasol/Dharamkot",
+  "https://www.easemytrip.com/bus/bir-to-manali-bus-tickets",
+  "https://discoverwithdheeraj.com/manali-leh-bus-service/",
+  "https://www.tribuneindia.com/news/himachal/hrtc-to-resume-delhi-leh-bus-service-via-keylong-on-may-26/",
+  "https://trekgo.in/blog/how-to-reach-kaza-spiti-from-manali-kunzum-la-route",
+  "https://trekgo.in/blog/how-to-travel-spiti-valley-by-public-hrtc-bus",
+  "https://thewire.in/government/amid-rising-tourist-deaths-ladakh-authorities-make-48-hour-acclimatisation-must",
+  "https://www.outlooktraveller.com/destinations/india/explained-why-goa-has-banned-ola-and-uberand-what-it-means-for-tourists-and-locals",
+  "https://housing.com/news/delhi-airport-metro-line/",
+  "https://www.patrika.com/jaisalmer-news/neither-burn-ward-nor-icu-the-lives-of-serious-patients-depend-on-jodhpur-20030281",
+  "https://www.policybazaar.com/hospitals/pmjay/south-goa/",
+  "https://www.thenewsminute.com/delve/tourists-ordeal-gokarna-reveals-tourist-town-ill-equipped-medical-emergencies-119577",
+  "https://kimshealth.org/trivandrum/kimshealth-medical-centre-varkala",
+  "https://www.kimshealth.org/trivandrum/specialities/emergency-medical-service",
+  "https://manalihospital.com/about-us/",
+  "https://www.tribuneindia.com/news/himachal/maharashtra-tourist-killed-in-paraglider-crash-in-kullu-626481",
+  "https://delekhospital.org/?p=889",
+  "https://www.tribuneindia.com/news/himachal/pilot-dies-after-paraglider-malfunctions-at-bir-billing-ambulance-delayed-in-traffic-jam/",
+  "https://tourism.ladakh.gov.in/advisory",
+  "https://hplahaulspiti.nic.in/facilities/",
+  "https://www.tribuneindia.com/news/himachal/boost-to-healthcare-two-doctors-posted-at-kaza-health-centre",
+  "https://businesstoday.in/india/story/hampi-horror-27-year-old-israeli-tourist-gang-raped-while-stargazing-in-karnataka-manhunt-underway-467216-2025-03-08"
+ ]
+}
