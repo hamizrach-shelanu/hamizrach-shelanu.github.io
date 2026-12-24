@@ -48,8 +48,8 @@ N=[
 # המלצות שטליה קיבלה, 24.12.2026
 ("pai-thapai","אטרקציה","Tha Pai Hot Spring","מעיינות חמים בתוך פארק לאומי, עם בריכות טבילה בין העצים. המים חמים כמו ג׳קוזי, אז הכי כיף ביום קריר או מוקדם בבוקר.","המעיין הראשי רותח, כ־80 מעלות, והוא לצפייה בלבד. טובלים רק בבריכות הקרירות יותר. פתוח בערך 08:00–17:00.","כ־300 באט למבוגר זר (כ־30 ₪)","כ־8 ק״מ מרחוב ההליכה, כ־20 דק׳ בקטנוע","Tha Pai Hot Spring",NOR),
 ("pai-bombowls","בית קפה","Bom Bowls","בית קפה טבעוני קטן לקערות אסאי וסמוזי ולפנקייקים. קערת האסאי היא המנה שהכי משבחים.","סוגרים מוקדם, בערך ב־16:00–16:30. יום הסגירה שונה ממקור למקור, אז כדאי לבדוק בגוגל מפות לפני שהולכים.","","באזור Mae Hi בפאי","Bom Bowls Pai","Tripadvisor 4.5 · 47"),
-("pai-nabi","קניות","NABI Vintage & Secondhand","חנות קטנה לבגדי וינטג׳ ויד שנייה, עם פריטים שנבחרו בקפידה.","לפי אתר שמרכז שעות פתיחה סגור בימי ראשון, ובשאר הימים פתוח עד תחילת הערב.","","על הרחוב הראשי של פאי","NABI Vintage Pai","ציון 5 · 32 ביקורות (Google, לפי אתר שמרכז ביקורות)"),
-("pai-thisnthat","קניות","This ’n That","גלריה קטנה של אמן מקומי: ציורים, הדפסים, בגדי וינטג׳ ופריטים קטנים בעבודת יד.","נפתחת רק בערב, בערך 18:30–22:30, וסגורה בימי שני. כדאי לבדוק בגוגל מפות לפני שהולכים.","","במרכז העיירה, ליד Pai Village","This n That Art Gallery Pai",NOR),
+("pai-hungrybird","בית קפה","Hungry Bird","מקום לבראנץ׳ עם אוכל מערבי ותאילנדי, שייקים וקפה.","לא מצאנו שעות פתיחה מאומתות, אז כדאי לבדוק בגוגל מפות לפני שהולכים.","","ברחוב Rat Damrong, במרכז העיירה","Hungry Bird Pai","Google 4.9 · 270 (לפי אתר שמרכז ביקורות)"),
+("pai-lili","בית קפה","Lili Breakfast Cafe","בית קפה קטן לארוחות בוקר, עם מנות אירופאיות ותאילנדיות.","הציון מבוסס על מעט ביקורות. לפי Tripadvisor נפתח ב־08:00 וסגור בימי ראשון, וכדאי לבדוק בגוגל מפות לפני שהולכים.","","בעיירה פאי","Lili Breakfast Cafe Pai","ציון 4.8 · 94 (לפי Restaurant Guru)"),
 ]
 lst=R[K];have={x['id'] for x in lst}
 for x in lst:
@@ -64,10 +64,10 @@ for (id,cat,n,d,c,p,loc,mq,m) in N:
   print(n,'|',ds)
 # קישורים מדויקים למקום בגוגל מפות, ותוספת לגשר הבמבוק (המלצות שטליה קיבלה, 24.12.2026)
 PID={"pai-mua":("MU%40Pai","ChIJs8KtXgCB2jARHKVZeqY2Jhg"),"pai-joy":("JOY+YOGA+STUDIO","ChIJZQ99dKKB2jARWgrvBoDjXKk"),"pai-thapai":("Tha+Pai+Hot+Spring","ChIJTYvcnZCA2jARJ0cTRELloL0"),"pai-bombowls":("Bom+Bowls","ChIJ75E8uS-A2jAR_Gi3AS91TXs"),
- "pai-nabi":("NABI+-+Vintage+%26+Secondhand","ChIJLSZRVwCB2jARVWA5prY7MFQ"),"pai-thisnthat":("This+%27n+That+%3A+Art+Gallery+%26+Vintage+Store","ChIJEbJTgcmB2jAR522qlV38Z9M"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
+ "pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
 for x in lst:
   if x['id'] in PID:x['u']=G+PID[x['id']][0]+'&query_place_id='+PID[x['id']][1]
-  if x['id'] in ('pai-nabi','pai-thisnthat'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
+  if x['id']=='pai-omgarden':x['c']+='. לפי רוב המקורות סגור בימי שני, ובשאר הימים פתוח בערך 08:30–17:00, אז מתאים לבוקר ולצהריים'
   if x['id']=='pai-bamboo':x['d']+=' כדאי לבוא בלי לחץ, לשבת לקפה ולהישאר שם כמה שעות.'
 json.dump(M,open('out/maps.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 s=s[:i]+'window.__RECS='+json.dumps(R,ensure_ascii=False,separators=(',',':'))+(';' if semi else '')+s[j:]
