@@ -128,7 +128,8 @@ def srcs():
     p = T + '/isr.json'; d = json.load(open(p, encoding='utf-8')); d[DL] = D.ISR
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False)
     p = T + '/nearxy.json'; d = json.load(open(p, encoding='utf-8'))
-    for r in D.RECS[DL]: d[r[0]] = list(r[6])
+    for r in D.RECS[DL]:
+        if r[6]: d[r[0]] = list(r[6])
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False)
     # rv/merged.json: Google numbers for "⭐ הכי מומלץ" (backup once)
     p = S + '/rv/merged.json'

@@ -30,7 +30,7 @@ N=[
 ("pai-nigiri","מסעדה","Nigiri House","מסעדת סושי.","","",(19.3576,98.4394),"Nigiri house restaurant Pai",NOR),
 ("pai-limoncello","מסעדה","Limoncello Italian Restaurant & Wine Bar","מסעדה איטלקית ובר יין.","","",(19.35833,98.44462),"Limoncello Italian Restaurant & Wine Bar Pai",NOR),
 ("pai-siam","מסעדה","Pai Siam Bar & Bistro","אוכל תאילנדי.","","",(19.35894,98.44483),"Pai Siam Bar & Bistro",NOR),
-("pai-time","בית קפה","Time Cafe and Bistro","בית קפה וביסטרו.","","",(19.35884,98.44422),"Time Cafe and Bistro Pai",NOR),
+("pai-time","בית קפה","Time Cafe and Bistro","בית קפה וביסטרו עם תפריט ארוחות בוקר, למשל ביצים בנדיקט, סלמון מעושן, בייגלים וקערות סמותי, ובצהריים גם סלטים וכריכים.","לפי מדריך אחד הוא סגור בימי ראשון, אז כדאי לבדוק לפני שמגיעים.","",(19.35884,98.44422),"Time Cafe and Bistro Pai","ציון 4.5–4.6 · כ־300 ביקורות (Wanderlog)"),
 ("pai-nordic","בית קפה","Nordic","בית קפה.","לא מצאנו אותו במפות או באתרים, אז הקישור הוא חיפוש בגוגל מפות. כדאי לבדוק שהוא פתוח לפני שהולכים.","","בפאי","Nordic cafe Pai",NOR),
 ("pai-crispy","שוק","עוף קריספי וייטנאמי בשוק","דוכן עוף קריספי בסגנון וייטנאמי בשוק הלילה של רחוב ההליכה.","זה דוכן ואין לו עמוד משלו. מחפשים אותו בשוק בערב.","",(19.35889,98.44375),"Pai Walking Street",""),
 ("pai-nongbeer","מסעדה","Nong Beer Restaurant","מסעדה תאילנדית.","","",(19.36086,98.43985),"Nong Beer Restaurant Pai",NOR),
