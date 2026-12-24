@@ -4,7 +4,8 @@
 # Floating local time (no TZ) = 21:30 by the phone's clock in whatever country they are.
 import sys
 d=sys.argv[1]; p=d+'/main.js'; s=open(p,encoding='utf8').read()
-ICS="https://hamizrach-shelanu.github.io/yoman.ics"
+# 24.12.2026: קישור ישיר לקובץ ics נפתח באייפון כדף לבן (דיווח של טליה), ולכן פותחים דף ביניים yoman.html
+ICS="https://hamizrach-shelanu.github.io/yoman.html"
 GC=("https://calendar.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%93%9D+%D7%9C%D7%9B%D7%AA%D7%95%D7%91+%D7%91%D7%99%D7%95%D7%9E%D7%9F+%D7%94%D7%98%D7%99%D7%95%D7%9C"
     "&dates=20261223T213000/20261223T214000&recur=RRULE:FREQ%3DDAILY&details=https://hamizrach-shelanu.github.io/")
 J='''function JRem() {
