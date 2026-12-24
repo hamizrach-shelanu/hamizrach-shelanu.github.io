@@ -1,0 +1,18 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>הוספה ליומן · המזרח שלנו</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;background:#fff7ee;color:#3b2716;margin:0;padding:28px 20px;text-align:center}h1{font-size:22px;color:#a5431a}
+a.b{display:block;margin:14px auto;max-width:340px;padding:15px;border-radius:14px;background:#a5431a;color:#fff;text-decoration:none;font-size:18px;font-weight:600}
+a.g{background:#fff;color:#a5431a;border:2px solid #a5431a}ul{list-style:none;padding:0;max-width:360px;margin:18px auto;text-align:right}li{background:#fff;border-radius:12px;padding:10px 12px;margin:8px 0}p{font-size:15px;line-height:1.5}</style></head>
+<body><h1>הוספה ליומן</h1><p id="t">לוחצים על הכפתור, ובחלון שנפתח בוחרים „הוסף הכל”.</p>
+<a class="b" id="add" href="#">הוספה ליומן של האייפון</a><ul id="ev"></ul><p style="font-size:13px;opacity:.75">אפשר לסגור את הדף הזה אחרי ההוספה.</p>
+<script>
+const h=decodeURIComponent(location.hash.slice(1));const k=h.indexOf('|');const name=h.slice(0,k);let b=h.slice(k+1).replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';
+let txt='';try{txt=decodeURIComponent(escape(atob(b)))}catch(e){document.getElementById('t').textContent='לא הצלחנו לקרוא את התזכורת. נסו שוב מהאתר.'}
+const data='data:text/calendar;charset=utf-8,'+encodeURIComponent(txt);const add=document.getElementById('add');add.href=data;add.setAttribute('download',name||'תזכורת.ics');
+// גיבוי: קישור לגוגל קלנדר לכל אירוע
+const un=s=>s.replace(/\\n/g,'\n').replace(/\\([,;\\])/g,'$1');
+txt.split('BEGIN:VEVENT').slice(1).forEach(e=>{const g=f=>{const m=e.match(new RegExp('^'+f+'[^:\\n]*:(.*)$','m'));return m?m[1].trim():''};
+ let s=g('DTSTART'),en=g('DTEND')||s;const sum=un(g('SUMMARY'));if(!s)return;
+ const u='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(sum)+'&dates='+s+'/'+en+'&details='+encodeURIComponent(un(g('DESCRIPTION')));
+ const li=document.createElement('li');li.innerHTML='<b></b><a class="b g" target="_blank" rel="noopener">לגוגל קלנדר</a>';li.querySelector('b').textContent=sum;li.querySelector('a').href=u;document.getElementById('ev').appendChild(li)});
+if(txt)setTimeout(()=>{location.href=data},300);
+</script></body></html>

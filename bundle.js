@@ -3595,6 +3595,10 @@ const go = el => el && el.scrollIntoView({ behavior: "smooth", block: "start" })
 const destEl = name => [...document.querySelectorAll(".gd-dest")].find(d => d.querySelector(".gd-dest-head h3")?.textContent.trim() === name);
 // "what to take care of" as one closed card: the most urgent item shows, a tap opens the whole list
 // reminders: a website can't wake the phone when it's closed, so the deadlines go into the phone's calendar with an alert a day before (and 3 hours before)
+window.__saveIcs=(txt,name)=>{const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ if(ios){const b=btoa(unescape(encodeURIComponent(txt))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');const u='cal.html#'+encodeURIComponent(name)+'|'+b;
+  const w=window.open(u,'_blank');if(!w)location.href=u;return;}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/calendar;charset=utf-8"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);};
 const ICS_ITEMS = () => {
   const out = B.filter(b => b.cancel && new Date(b.cancel.until) > Date.now()).map(b => ({ id: b.k + "-cancel", at: new Date(b.cancel.until), title: `ביטול חינם נגמר: ${b.title}`, desc: b.cancel.text + (LINK[b.k] ? "\\nניהול ההזמנה: " + MANAGE[LINK[b.k][1]] : "") }));
   return out;
@@ -3605,7 +3609,7 @@ const makeIcs = () => {
     "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", `DESCRIPTION:מחר: ${x.title}`, "END:VALARM", "BEGIN:VALARM", "TRIGGER:-PT3H", "ACTION:DISPLAY", `DESCRIPTION:עוד 3 שעות: ${x.title}`, "END:VALARM", "END:VEVENT"].join("\r\n"));
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//our-trip//he", "CALSCALE:GREGORIAN", ...ev, "END:VCALENDAR"].join("\r\n");
 };
-const downloadIcs = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([makeIcs()], { type: "text/calendar;charset=utf-8" })); a.download = "תזכורות-ביטול-חינם.ics"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); };
+const downloadIcs = () => { window.__saveIcs(makeIcs(), "תזכורות-ביטול-חינם.ics"); };
 // one booking into the phone's calendar (she asked 2026-12-05): the stay or the flight, and the free-cancel deadline with reminders before it
 const icsEsc = s => String(s || "").replace(/\\/g, "\\\\").replace(/[,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
 const dPlus = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10).replace(/-/g, ""); };
@@ -3623,7 +3627,7 @@ const bkEvents = b => {
   return out.map(e => e.join("\r\n"));
 };
 const dlIcs = (name, events) => { const txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//our-trip//he", "CALSCALE:GREGORIAN", ...events, "END:VCALENDAR"].join("\r\n");
-  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" })); a.download = name.replace(/[\\/:*?"<>|]/g, "") + ".ics"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); };
+  window.__saveIcs(txt, name.replace(/[\\/:*?"<>|]/g, "") + ".ics"); };
 document.addEventListener("click", ev => {
   // a task with a deadline: the alert rings 15 minutes after it is added (so it can't fall in the past), and again 3 hours and 1 hour before the deadline
   const r = ev.target.closest && ev.target.closest(".my-remb"); if (r) { ev.preventDefault(); ev.stopPropagation(); const b = B.find(x => x.k === r.dataset.k); if (!b || !b.remind) return;
@@ -3646,7 +3650,7 @@ const makeEveIcs = () => ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//our-trip/
   "DESCRIPTION:יומן והוצאות של היום. לא חובה",
   "BEGIN:VALARM", "TRIGGER:PT0M", "ACTION:DISPLAY", "DESCRIPTION:מה נשאר למלא היום? (לא חובה)", "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
 document.addEventListener("click", ev => { if (!ev.target.closest(".my-eve-ics")) return;
-  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([makeEveIcs()], { type: "text/calendar;charset=utf-8" })); a.download = "תזכורת-ערב.ics"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); });
+  window.__saveIcs(makeEveIcs(), "תזכורת-ערב.ics"); });
 const ymdLocal = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const readJ = () => ["s0", "s1", "s2"].flatMap(k => { try { return JSON.parse(localStorage.getItem(`gd:journal.${k}.v1`)) || []; } catch { return []; } });
 const leftToday = () => {
@@ -5256,7 +5260,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf144";
+const TAG = "uf145";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5727,7 +5731,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf144", KEY = "gdMyLodges";
+const TAG = "uf145", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6669,7 +6673,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf144";
+const TAG = "uf145";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
