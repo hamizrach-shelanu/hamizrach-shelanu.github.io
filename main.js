@@ -12603,7 +12603,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       X.jsx("button", { type: "button", className: "jr-t", onClick: () => setOpen(!open), "aria-expanded": open, children: (open ? "▴ " : "▾ ") + "\u{1F514} הוספת תזכורת" }),
       open ? X.jsxs("div", { children: [
         X.jsx("p", { children: "כל ערב ב־21:30, לפי השעה בטלפון. מוסיפים פעם אחת ליומן של הטלפון." }),
-        X.jsxs("div", { className: "jr-bs", children: [a("https://hamizrach-shelanu.github.io/yoman.ics", "\u{1F4F1} אייפון: להוסיף ליומן", 0), a("https://calendar.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%93%9D+%D7%9C%D7%9B%D7%AA%D7%95%D7%91+%D7%91%D7%99%D7%95%D7%9E%D7%9F+%D7%94%D7%98%D7%99%D7%95%D7%9C&dates=20261223T213000/20261223T214000&recur=RRULE:FREQ%3DDAILY&details=https://hamizrach-shelanu.github.io/", "\u{1F4C5} יומן גוגל / אנדרואיד", 0)] }),
+        X.jsxs("div", { className: "jr-bs", children: [a("https://hamizrach-shelanu.github.io/yoman.html", "\u{1F4F1} אייפון: להוסיף ליומן", 0), a("https://calendar.google.com/calendar/render?action=TEMPLATE&text=%F0%9F%93%9D+%D7%9C%D7%9B%D7%AA%D7%95%D7%91+%D7%91%D7%99%D7%95%D7%9E%D7%9F+%D7%94%D7%98%D7%99%D7%95%D7%9C&dates=20261223T213000/20261223T214000&recur=RRULE:FREQ%3DDAILY&details=https://hamizrach-shelanu.github.io/", "\u{1F4C5} יומן גוגל / אנדרואיד", 0)] }),
         X.jsx("p", { className: "jr-n", children: "לביטול: מוחקים את האירוע מהיומן." })
       ] }) : null
     ] });
