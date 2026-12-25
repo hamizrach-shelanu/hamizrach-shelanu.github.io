@@ -41,7 +41,7 @@ def recs():
         L = []
         for (id, cat, n, d, c, p, ll, ds, mq, m) in D.RECS[k]:
             dd = ds or dist(k, ll)
-            far = bool(re.search(r'(\d+) ק״מ', dd) and int(re.search(r'(\d+) ק״מ', dd).group(1)) >= 10) or hv(D.CENTER[k], ll) >= 8
+            far = bool(re.search(r'(\d+) ק״מ', dd) and int(re.search(r'(\d+) ק״מ', dd).group(1)) >= 10) or bool(ll and hv(D.CENTER[k], ll) >= 8)
             L.append({"id": id, "n": n, "cat": cat, "d": d, "c": c, "p": p, "m": m, "u": D.G + re.sub(r'\s+', '+', mq.strip()).replace('&', '%26').replace("'", '%27'),
                       "w": "", "ig": "", "ph": "", "dist": dd, "far": far, "cp": ""})
         out[k] = L
@@ -111,7 +111,8 @@ def srcs():
     p = T + '/isr.json'; d = json.load(open(p, encoding='utf-8')); d[SG] = D.ISR
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False)
     p = T + '/nearxy.json'; d = json.load(open(p, encoding='utf-8'))
-    for r in D.RECS[SG]: d[r[0]] = list(r[6])
+    for r in D.RECS[SG]:
+        if r[6]: d[r[0]] = list(r[6])
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False)
     # rv/merged.json (backup once)
     p = S + '/rv/merged.json'
