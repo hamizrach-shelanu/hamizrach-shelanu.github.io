@@ -55,6 +55,8 @@ N=[
 ("pai-secondhand","קניות","Second-hand clothes shop Pai","חנות יד שנייה קטנה וחמודה. לא משהו מיוחד, נחמד להיכנס אם עוברים ליד.","לא מצאנו עליה מידע מעבר להמלצה. כדאי לבדוק בגוגל מפות שהיא פתוחה לפני שהולכים.","","בפאי, לפי הסימון בגוגל מפות","Second-hand clothes shop Pai",NOR),
 ("pai-pangpai","קניות","Pang Pai","חנות בגדי יד שנייה, עם וינטג׳ ופריטים חדשים יותר.","לא מצאנו שעות פתיחה ומחירים. כדאי לבדוק בגוגל מפות לפני שהולכים.","",(19.35981,98.441435),"Pang Pai",NOR),
 ("pai-escape","מסעדה","Escape sunset bar","בר על גבעה עם נוף פתוח להרים, משקאות פירות ואווירה רגועה. באים לשקיעה.","כדאי להגיע בערך שעה לפני השקיעה, כי המקום מתמלא. פתוח בערך 11:00–20:00, ולא מצאנו מחירים.","","על גבעה מחוץ לעיירה פאי. את הדרך בודקים בגוגל מפות","Escape sunset bar Pai","Google 4.7 · 45 (לפי אתר שמרכז ביקורות)"),
+("pai-greenview","מסעדה","The Green View – Sunset bar and restaurant","בר ומסעדה על גבעה מחוץ למרכז פאי, עם דשא, נוף להרים ואווירה רגועה. באים לשקיעה.","לפי ביקורות, גם האוכל והשייקים טובים. כדאי לבדוק שעות בגוגל מפות לפני שיוצאים.","עד 200 באט לאדם (כ־20 ₪), לפי גוגל",(19.332699,98.454208),"The Green View Sunset bar and restaurant Pai","Google 5.0 · 69"),
+("pai-boombar","מסעדה","Boom Bar","בר מסיבות במרכז, עם די־ג׳יי, ביר פונג והרבה מטיילים. מתמלא בערך בין 22:00 ל־23:30.","יותר מקום למסיבה מאשר לקוקטיילים. פתוח 18:00–00:00, ולא מצאנו מחירים.","",(19.3578877,98.4444223),"Boom Bar Pai","Google 4.3 · 249"),
 # מהחיפוש ברשתות, טליה אישרה בדף האישורים, 24.12.2026
 ("pai-banhpun","מסעדה","Banh Banh Pun","כריכי באן מי וייטנאמיים גדולים, גם עם עוף מטוגן. מומלץ גם ברשתות.","בשעות העומס יש תור, לפעמים עד שעה, אז כדאי לבוא מוקדם. פתוח בערך 11:30–22:00, ומקור אחד כותב שסגור בימי שישי.","כריך כ־70 באט (כ־7 ₪)","בעיירה פאי","Banh Banh Pun Pai Sandwich Vietnam","ציון 4.4 · 614 ביקורות (לפי אתר שמרכז ביקורות)"),
 ("pai-artinchai","בית קפה","Art in Chai","בית קפה קטן עם ציורים על הקירות וצ׳אי שמשבחים אותו הרבה. בחמישי בערב יש במה פתוחה.","בערב הבמה הפתוחה מתמלא מוקדם. פתוח בערך 09:00–22:00, אבל המקורות לא מסכימים על השעות ועל יום הסגירה. כדאי לבדוק בגוגל מפות לפני שהולכים.","","במרכז העיירה פאי","Art in Chai Pai","Google 4.5 · 477 (לפי אתר שמרכז ביקורות)"),
@@ -71,11 +73,11 @@ for (id,cat,n,d,c,p,loc,mq,m) in N:
   lst.append({"id":id,"n":n,"cat":cat,"d":d,"c":c,"p":p,"m":m,"u":q(mq),"w":"","ig":"","ph":"","dist":ds,"far":far,"cp":CP})
   print(n,'|',ds)
 # קישורים מדויקים למקום בגוגל מפות, ותוספת לגשר הבמבוק (המלצות שטליה קיבלה, 24.12.2026)
-PID={"pai-mua":("MU%40Pai","ChIJs8KtXgCB2jARHKVZeqY2Jhg"),"pai-joy":("JOY+YOGA+STUDIO","ChIJZQ99dKKB2jARWgrvBoDjXKk"),"pai-thapai":("Tha+Pai+Hot+Spring","ChIJTYvcnZCA2jARJ0cTRELloL0"),"pai-bombowls":("Bom+Bowls","ChIJ75E8uS-A2jAR_Gi3AS91TXs"),
+PID={"pai-boombar":("Boom+Bar+Pai","ChIJsWywsDOA2jARaW0dDrUCCD4"),"pai-mua":("MU%40Pai","ChIJs8KtXgCB2jARHKVZeqY2Jhg"),"pai-joy":("JOY+YOGA+STUDIO","ChIJZQ99dKKB2jARWgrvBoDjXKk"),"pai-thapai":("Tha+Pai+Hot+Spring","ChIJTYvcnZCA2jARJ0cTRELloL0"),"pai-bombowls":("Bom+Bowls","ChIJ75E8uS-A2jAR_Gi3AS91TXs"),
  "pai-tassanee":("Tassanee+Second-hand+clothing","ChIJR1JxS26B2jARXXfFHWJs1lU"),"pai-secondhand":("Second-hand+clothes+shop+Pai","ChIJoWm1wHWB2jARhnLUElG3aLc"),"pai-pangpai":("Pang+Pai","ChIJRaLTZgCB2jAReo5yBD8ApoA"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
 for x in lst:
   if x['id'] in PID:x['u']=G+PID[x['id']][0]+'&query_place_id='+PID[x['id']][1]
-  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-banhpun','pai-artinchai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
+  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-boombar','pai-greenview','pai-banhpun','pai-artinchai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
   if x['id']=='pai-omgarden':x['c']+='. לפי רוב המקורות סגור בימי שני, ובשאר הימים פתוח בערך 08:30–17:00, אז מתאים לבוקר ולצהריים'
   if x['id']=='pai-bamboo':x['d']+=' כדאי לבוא בלי לחץ, לשבת לקפה ולהישאר שם כמה שעות.'
 json.dump(M,open('out/maps.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
