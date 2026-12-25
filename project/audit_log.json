@@ -56,6 +56,195 @@
      "High the Moon"
     ]
    }
+  },
+  "קו פנגן": {
+   "date": "2026-12-25",
+   "kind": "המלצות",
+   "n": 53,
+   "uf_checked": "uf158",
+   "searches": 80,
+   "page_reads": 0,
+   "method": "תוצאות חיפוש בלבד: קריאת דפים נחסמה ברשת הסביבה, ולכן ציונים ומחירים לא נבדקו בדף המקור",
+   "awaiting_talia": [
+    "kpg-baanhorm",
+    "kpg-thansadet",
+    "kpg-bottle",
+    "kpg-angthong",
+    "r3-amsterdam-bar",
+    "r3-full-moon-party-haad-rin",
+    "kpg-ratatouille",
+    "kpg-flamingo",
+    "kpg-umami",
+    "kpg-cookies",
+    "kpg-evolve",
+    "kpg-khao-ra",
+    "kpg-khaora-fall",
+    "kpg-sand-tan",
+    "kpg-pum-pui"
+   ],
+   "to_fix": {
+    "kpg-baanhorm": {
+     "issue": "המיקום שגוי: הסניף הוותיק בתונג נאי פאן נוי בצפון־מזרח, לא באזור באן טאי. לפי דף הפייסבוק נפתח גם סניף בטונג סאלה. ציון 4.8 בטריפאדוויזור.",
+     "sources": [
+      "https://www.tripadvisor.com/Attraction_Review-g11893551-d16662090-Reviews-Baan_Horm_Thai_Massage-Baan_Tai_Ko_Pha_Ngan_Surat_Thani_Province.html",
+      "https://www.facebook.com/baanhormthaimassage/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-thansadet": {
+     "issue": "כתוב חינם. מדריכים ומבקרים מדווחים על 100 באט למבוגר זר, כולל בכניסה לחוף, ועוד כ־20 באט חניה לקטנוע.",
+     "sources": [
+      "https://kohphangan.com/than-sadet-ko-pha-ngan-national-park/",
+      "https://www.tripadvisor.com.au/Attraction_Review-g303907-d7358873-Reviews-Than_Sadet_Waterfall_National_Park-Ko_Pha_Ngan_Surat_Thani_Province.html"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-bottle": {
+     "issue": "כתוב כ־400 באט לכיוון. מדריכים עדכניים: כ־150–200 באט לאדם לכיוון.",
+     "sources": [
+      "https://thebackpackingfamily.com/how-to-get-to-bottle-beach-koh-phangan/",
+      "https://roamingvegans.com/how-to-get-to-bottle-beach/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-angthong": {
+     "issue": "חסר שהפארק נסגר בדרך כלל 1.11–15.12, ושדמי הכניסה (300 באט) לרוב נגבים בנפרד.",
+     "sources": [
+      "https://angthongmarinepark.com/ang-thong-marine-park-closure/",
+      "https://thaitripplanner.com/news/2026-10-27-thailand-tourism-update-ang-thong-marine-park-closure"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-amsterdam-bar": {
+     "issue": "כתוב כ־100 באט, ובחדשים 200–300. ביקורות מינואר 2026: 300 באט ועוד דמי שירות. הדיווחים נעים בין 100 ל־400.",
+     "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g303907-d2000635-Reviews-Amsterdam_Bar-Ko_Pha_Ngan_Surat_Thani_Province.html",
+      "https://www.tiktok.com/discover/Amsterdam-bar-koh-phangan"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-full-moon-party-haad-rin": {
+     "issue": "הסכום לא אומת באתר. רוב המקורות: כ־200 באט במזומן בכניסה.",
+     "sources": [
+      "https://fullmoonparty.net/full-moon-party-tickets.html",
+      "https://phanganlife.com/full-moon-party-faq/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-ratatouille": {
+     "issue": "האזהרה 'סגור כל יום' מטעה: יש ביקורות מינואר 2026. הציון 9.6 שייך לגסטהאוס; למסעדה 4.9 (59) בטריפאדוויזור. רשומה ישנה בבאן טאי סגורה, הפעילה בטונג סאלה.",
+     "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g12950123-d26262994-Reviews-Ratatouille_Restaurant_Koh_Phangan-Ban_Thong_Sala_Ko_Pha_Ngan_Surat_Thani_Prov.html",
+      "https://phanganlife.com/catalog/restaurants-and-cafes/thai-cuisine/ratatouille/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-flamingo": {
+     "issue": "האזהרה שאולי נסגר נראית מיושנת: רשומות פעילות עם שעות וציון 4.5 (151). לא נמצאה ביקורת מתוארכת.",
+     "sources": [
+      "https://mindtrip.ai/restaurant/ban-hin-kong-surat-thani/flamingo-beach-bar-restaurant/re-Mvn9ffeB",
+      "https://maps.app.goo.gl/1akmh29ctW9t5yUT8"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-umami": {
+     "issue": "חסרים מיקום וציון: סרי תאנו, 4.8 עם כ־1,800 ביקורות, סגור בשני.",
+     "sources": [
+      "https://www.zencocovillas.com/en/guide/umami-ramen-sushi",
+      "https://www.andabout.com/place/umami-ramen-sushi-japanese-14134"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-cookies": {
+     "issue": "חסרים מיקום וציון: סרי תאנו, 4.4 (434).",
+     "sources": [
+      "https://www.happycow.net/reviews/cookies-cafe-koh-phangan-183531",
+      "https://spinach.guide/venues/cookies-cafe-38248/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-evolve": {
+     "issue": "הסאונה ואמבט הקרח לא כלולים בכניסה של 170 באט; איתם 220–270. מקור עדכני אחד למחיר.",
+     "sources": [
+      "https://roamingvegans.com/koh-phangan-gyms/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-khao-ra": {
+     "issue": "לפי מדריך מקומי אחד השביל נסגר כל שנה 15.5–15.11. לנסח בזהירות, לא נמצאה הודעה רשמית.",
+     "sources": [
+      "https://kohphangan.com/koh-phangan-hiking/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "kpg-khaora-fall": {
+     "issue": "אותה סגירה עונתית אפשרית כמו השביל ל־Khao Ra.",
+     "sources": [
+      "https://kohphangan.com/koh-phangan-hiking/"
+     ],
+     "recommendation": "לתקן"
+    }
+   },
+   "flagged": {
+    "kpg-sand-tan": {
+     "issue": "ביקורות סותרות: 4.5 (1,060) בגוגל לפי אתר מרכז, מול 3.1 (24) בטריפאדוויזור.",
+     "sources": [
+      "https://www.visitthailandtoday.com/restaurants/koh-phangan/sand-and-tan",
+      "https://www.tripadvisor.com/Restaurant_Review-g11893551-d13222536-Reviews-Sand_Tan_Beach_Front_Dining-Baan_Tai_Ko_Pha_Ngan_Surat_Thani_Province.html"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "kpg-pum-pui": {
+     "issue": "כתוב רק בערב. כמה מקורות מציינים גם 13:00–17:00; השעות סותרות.",
+     "sources": [
+      "https://thailandmagazine.com/koh-phangan/eat-drink/pum-pui-restaurant/",
+      "https://www.andabout.com/place/pum-pui-restaurant-10453"
+     ],
+     "recommendation": "להשאיר"
+    }
+   },
+   "not_verified": {
+    "kpg-zaks": "לא נמצא אזכור למקום בשלושה חיפושים",
+    "kpg-yoga-house": "לא ברור אם נפתח מחדש; לאתר המקום יש דף מערכת שעות, בלי תאריך ודאי",
+    "kpg-sun-chasers": "נמצאו שני אזכורים, בלי ציון",
+    "kpg-kaia": "הסטודיו מופיע בכמה מדריכים, אבל יש ציון ממקור אחד בלבד",
+    "kpg-you-me": "ציון ממקור אחד בלבד",
+    "kpg-homes-plate": "ציון 4.8 (486) ממקור אחד בלבד"
+   },
+   "no_problem_found": [
+    "kpg-secretbeach",
+    "kpg-diamond",
+    "kpg-bubbas",
+    "kpg-puravida",
+    "kpg-fisherman",
+    "kpg-kohma",
+    "kpg-malibu",
+    "kpg-zen-beach",
+    "kpg-mama-market",
+    "kpg-mama-kop",
+    "kpg-whats-cup",
+    "kpg-common-grounds",
+    "kpg-one-yoga",
+    "kpg-farida",
+    "kpg-foodfactory",
+    "kpg-haadrin",
+    "kpg-leela",
+    "kpg-tomorrowx",
+    "kpg-walking-street",
+    "kpg-chaloklum-market",
+    "kpg-yumyum",
+    "kpg-wasabi",
+    "kpg-tipsy",
+    "kpg-arcana",
+    "kpg-seatara",
+    "kpg-workshop-silver",
+    "kpg-pantip",
+    "kpg-pure-relax",
+    "kpg-lavella",
+    "kpg-haadyao",
+    "r3-wat-pho-herbal-sauna",
+    "fr-outlaws"
+   ]
   }
  }
 }
