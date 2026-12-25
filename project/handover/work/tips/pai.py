@@ -52,7 +52,7 @@ N=[
 ("pai-lili","בית קפה","Lili Breakfast Cafe","בית קפה קטן לארוחות בוקר, עם מנות אירופאיות ותאילנדיות.","הציון מבוסס על מעט ביקורות. לפי Tripadvisor נפתח ב־08:00 וסגור בימי ראשון, וכדאי לבדוק בגוגל מפות לפני שהולכים.","","בעיירה פאי","Lili Breakfast Cafe Pai","ציון 4.8 · 94 (לפי Restaurant Guru)"),
 # שלוש חנויות יד שנייה שטליה אישרה בדף האישורים, 24.12.2026
 ("pai-tassanee","קניות","Tassanee Second-hand","חנות קטנה לבגדי יד שנייה וינטג׳, שמתוארת כמקום עם מבחר מוקפד ויחס חם.","לא מצאנו שעות פתיחה ומחירים. כדאי לבדוק בגוגל מפות לפני שהולכים.","","בעיירה פאי, ברחוב בלי שם. הכי קל לנווט עם גוגל מפות","Tassanee Second-hand clothing Pai","ציון 5 · 36 ביקורות (לפי אתר שמרכז ביקורות)"),
-("pai-secondhand","קניות","Second-hand clothes shop Pai","חנות בגדי יד שנייה פשוטה, בלי שם של ממש. מומלצת בשביל המבחר והמחירים.","לא מצאנו עליה מידע מעבר להמלצה. כדאי לבדוק בגוגל מפות שהיא פתוחה לפני שהולכים.","","בפאי, לפי הסימון בגוגל מפות","Second-hand clothes shop Pai",NOR),
+("pai-secondhand","קניות","Second-hand clothes shop Pai","חנות יד שנייה קטנה וחמודה. לא משהו מיוחד, נחמד להיכנס אם עוברים ליד.","לא מצאנו עליה מידע מעבר להמלצה. כדאי לבדוק בגוגל מפות שהיא פתוחה לפני שהולכים.","","בפאי, לפי הסימון בגוגל מפות","Second-hand clothes shop Pai",NOR),
 ("pai-pangpai","קניות","Pang Pai","חנות בגדי יד שנייה, עם וינטג׳ ופריטים חדשים יותר.","לא מצאנו שעות פתיחה ומחירים. כדאי לבדוק בגוגל מפות לפני שהולכים.","",(19.35981,98.441435),"Pang Pai",NOR),
 ("pai-escape","מסעדה","Escape sunset bar","בר על גבעה עם נוף פתוח להרים, משקאות פירות ואווירה רגועה. באים לשקיעה.","כדאי להגיע בערך שעה לפני השקיעה, כי המקום מתמלא. פתוח בערך 11:00–20:00, ולא מצאנו מחירים.","","על גבעה מחוץ לעיירה פאי. את הדרך בודקים בגוגל מפות","Escape sunset bar Pai","Google 4.7 · 45 (לפי אתר שמרכז ביקורות)"),
 # מהחיפוש ברשתות, טליה אישרה בדף האישורים, 24.12.2026
@@ -72,7 +72,7 @@ for (id,cat,n,d,c,p,loc,mq,m) in N:
   print(n,'|',ds)
 # קישורים מדויקים למקום בגוגל מפות, ותוספת לגשר הבמבוק (המלצות שטליה קיבלה, 24.12.2026)
 PID={"pai-mua":("MU%40Pai","ChIJs8KtXgCB2jARHKVZeqY2Jhg"),"pai-joy":("JOY+YOGA+STUDIO","ChIJZQ99dKKB2jARWgrvBoDjXKk"),"pai-thapai":("Tha+Pai+Hot+Spring","ChIJTYvcnZCA2jARJ0cTRELloL0"),"pai-bombowls":("Bom+Bowls","ChIJ75E8uS-A2jAR_Gi3AS91TXs"),
- "pai-secondhand":("Second-hand+clothes+shop+Pai","ChIJoWm1wHWB2jARhnLUElG3aLc"),"pai-pangpai":("Pang+Pai","ChIJRaLTZgCB2jAReo5yBD8ApoA"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
+ "pai-tassanee":("Tassanee+Second-hand+clothing","ChIJR1JxS26B2jARXXfFHWJs1lU"),"pai-secondhand":("Second-hand+clothes+shop+Pai","ChIJoWm1wHWB2jARhnLUElG3aLc"),"pai-pangpai":("Pang+Pai","ChIJRaLTZgCB2jAReo5yBD8ApoA"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
 for x in lst:
   if x['id'] in PID:x['u']=G+PID[x['id']][0]+'&query_place_id='+PID[x['id']][1]
   if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-banhpun','pai-artinchai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
