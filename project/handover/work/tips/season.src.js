@@ -2,6 +2,7 @@
 // with a warning when the dates set for the destination fall in a bad or mixed month. Data: typical-year judgement from travel guides
 // and weather services (scratchpad/extra/climate.json, translated). Uses the hm2 hook window.__hm2.addDestNote.
 const SEA = __SEASON__;
+window.__SEAS = SEA;
 const MN = ["ינו׳", "פבר׳", "מרץ", "אפר׳", "מאי", "יוני", "יולי", "אוג׳", "ספט׳", "אוק׳", "נוב׳", "דצמ׳"];
 const MF = ["ינואר", "פברואר", "מרץ", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"];
 if (!document.getElementById("sn-css")) {
