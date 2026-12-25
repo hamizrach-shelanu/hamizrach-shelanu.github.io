@@ -78,7 +78,7 @@ if (!document.getElementById("pk-css")) {
 .pk-t small{display:block;font-size:13px;color:#6b5a4c}
 .pk .pk-k{font-size:13px;color:#6b5a4c;margin-top:12px}
 .pk button:focus-visible,.pk select:focus-visible{outline:3px solid #2f7a5b;outline-offset:2px}
-@media (min-width:900px){.pk{padding:20px 24px}.pk-g{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.pk-g>div:first-child{grid-row:span 2}}
+@media (min-width:900px){.pk{padding:20px 24px}.pk-g{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:0 32px}.pk-g>div:first-child{grid-row:span 2}}
 `;
   document.head.appendChild(s);
 }
