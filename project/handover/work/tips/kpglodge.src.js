@@ -74,4 +74,28 @@ if (window.__INS && !window.__INS6) {
   document.querySelectorAll('.ins-lodge').forEach(e => e.remove());
   window.__insApply && window.__insApply();
 }
+// ציונים ומחירים מתוצאות חיפוש, לא לתאריכים מסוימים.
+const APR25 = {
+  "אלה": [
+  { n: "<bdi>Small Miracle</bdi> · ליד תחנת הרכבת", p: "כ־80–120 ₪ ללילה", s: "ציון 9.3 · 9 ביקורות (Booking) · באגודה 8.9 (18) · בגוגל 4.8 מ־5 (15)", pl: "Booking", lt: "לעמוד המקום ב־Booking",
+    c: "מעט ביקורות בכל אתר, ובגוגל יש גם מעט הערות על ניקיון. לא מצאנו אם יש מזגן ומה גודל החדר הזוגי.",
+    f: ["כ־3 דק׳ הליכה מתחנת הרכבת של אלה", "חדר רחצה פרטי בכל חדר", "אורחים כותבים על מקום שקט ונעים, מיטה נוחה, מרפסת בחוץ ובעלים שעוזרים", "המחיר לפי אתרי השוואה ולא לתאריכים שלכם"],
+    u: "https://www.booking.com/hotel/lk/small-miracle.html", g: "https://www.google.com/maps/search/?api=1&query=Small+Miracle+Ella+Sri+Lanka" }],
+  "ביר": [
+  { n: "<bdi>Aditya Homestay</bdi> · צ׳וגאן", p: "מכ־55 ₪ ללילה", s: "ציון 9.3 · כ־25 ביקורות", pl: "Booking", lt: "לעמוד המקום ב־Booking",
+    c: "מעט ביקורות. לא מצאנו אם יש מזגן ומה גודל החדר, ולפני שמזמינים כדאי לוודא שיש מיטה זוגית.",
+    f: ["בית משפחתי באזור צ׳וגאן, ליד Hipostel", "חדר רחצה פרטי", "כ־1.1 ק״מ מאזור מצנחי הרחיפה, לפי אתר הזמנות", "המחיר ההתחלתי לפי Booking, ולא לתאריכים שלכם"],
+    u: "https://www.booking.com/hotel/in/aditya-homestay-bir.html", g: "https://www.google.com/maps/search/?api=1&query=Aditya+Homestay+Bir+Billing" }],
+  "המפי": [
+  { n: "<bdi>Kalyan Guesthouse</bdi> · ליד הבזאר", p: "כ־60–95 ₪ ללילה", s: "ציון 8.8 · 93 ביקורות (Booking) · בגוגל 4.4 מ־5 (40)", pl: "Booking", lt: "לעמוד המקום ב־Booking",
+    c: "יש חדרים עם מזגן ויש בלי, והדעות על המזגן חלוקות. לבחור חדר שכתוב בו מזגן. גודל החדר לא ידוע.",
+    f: ["ב־Janatha Plot, קרוב למקדש וירופקשה ולבזאר · ציון מיקום 9.5", "חדר זוגי עם מקלחת", "המחיר לפי אתרי השוואה ולא לתאריכים שלכם"],
+    u: "https://www.booking.com/hotel/in/kalyan-hampi.html", g: "https://www.google.com/maps/search/?api=1&query=Kalyan+Guest+House+Hampi" }],
+};
+if (window.__INS && !window.__INS7) {
+  window.__INS7 = 1;
+  for (const k in APR25) window.__INS[k] = (window.__INS[k] || "") + APR25[k].map(card).join("");
+  document.querySelectorAll('.ins-lodge').forEach(e => e.remove());
+  window.__insApply && window.__insApply();
+}
 return "kpglodge " + (window.__INS ? "ok" : "no INS");
