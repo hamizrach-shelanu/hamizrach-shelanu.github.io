@@ -16,3 +16,5 @@ python3 ../v2src/perfpatch.py out
 # V2 refinement layer (Talia approved 15.12.2026): colours, v2.css, head tags. MUST stay last.
 python3 ../v2src/v2patch.py out
 python3 post107.py out
+# תיקוני עובדות לקו פנגן (אושרו 26.12.2026)
+python3 fix162.py out/bundle.js && node --check out/bundle.js
