@@ -63,6 +63,7 @@ N=[
 ("pai-housecafe","בית קפה","The House Cafe' Pai","בית קפה בגינה עם בריכת דגים וצבים, ספות, כיסאות נדנדה ונדנדות. מתאים לבוקר או לצהריים ארוכים.","פתוח 9:00–17:00. לפעמים השירות קצת איטי.","",(19.353545,98.4525),"The House Cafe Pai","Google 4.6 · 431"),
 ("pai-thammadaa","בית קפה","Tham Ma Daa Cafe","בית קפה ומסעדה עם מרפסת מעל בריכת לוטוס ודגים, וערסל לשכב בו. מבקרים משבחים את הפאד תאי.","פתוח בערך מ־9:30 עד 19:00 או 20:00, המקורות לא מסכימים. כדאי לבדוק במפה.","","את הדרך בודקים בגוגל מפות","Tham Ma Daa Cafe Pai","ציון 4.8 · 250 ביקורות (לפי Wanderlog)"),
 ("pai-lalamal","בית קפה","Lalamal Cafe","בית קפה על גבעה, קרוב למרכז ורחוק מהרעש. מתאים לשתייה ולשקיעה, ומבקרים משבחים את המשקאות.","פתוח 9:00–20:00, לפי אתר אחד. יש מעט אוכל, והמחירים קצת גבוהים. יש מי שכתבו שהפריע להם עשן קנאביס.","",(19.3643313,98.4494978),"Lalamal Cafe Pai","Google 4.6 · 252"),
+("pai-kaijeaw","מסעדה","Kai Jeaw Bar","מסעדה תאילנדית פשוטה. בבלוג טיולים שיבחו את הפאד תאי, הפאד קראפאו והפאד סי איו.","לא מצאנו מחירים ושעות. כדאי לבדוק במפה לפני שהולכים.","","ברחוב ההליכה בפאי","Kai Jeaw Bar Pai","לא מצאנו ציון ביקורות. כדאי להציץ בגוגל לפני שהולכים"),
 ("pai-boombar","מסעדה","Boom Bar","בר מסיבות במרכז, עם די־ג׳יי, ביר פונג והרבה מטיילים. מתמלא בערך בין 22:00 ל־23:30.","יותר מקום למסיבה מאשר לקוקטיילים. פתוח 18:00–00:00, ולא מצאנו מחירים.","",(19.3578877,98.4444223),"Boom Bar Pai","Google 4.3 · 249"),
 # מהחיפוש ברשתות, טליה אישרה בדף האישורים, 24.12.2026
 ("pai-banhpun","מסעדה","Banh Banh Pun","כריכי באן מי וייטנאמיים גדולים, גם עם עוף מטוגן. מומלץ גם ברשתות.","בשעות העומס יש תור, לפעמים עד שעה, אז כדאי לבוא מוקדם. פתוח בערך 11:30–22:00, ומקור אחד כותב שסגור בימי שישי.","כריך כ־70 באט (כ־7 ₪)","בעיירה פאי","Banh Banh Pun Pai Sandwich Vietnam","ציון 4.4 · 614 ביקורות (לפי אתר שמרכז ביקורות)"),
@@ -84,7 +85,7 @@ PID={"pai-lalamal":("Lalamal+Cafe+Pai","ChIJQUn5zb2B2jARXLgXQLg-qw0"),"pai-barn"
  "pai-tassanee":("Tassanee+Second-hand+clothing","ChIJR1JxS26B2jARXXfFHWJs1lU"),"pai-secondhand":("Second-hand+clothes+shop+Pai","ChIJoWm1wHWB2jARhnLUElG3aLc"),"pai-pangpai":("Pang+Pai","ChIJRaLTZgCB2jAReo5yBD8ApoA"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
 for x in lst:
   if x['id'] in PID:x['u']=G+PID[x['id']][0]+'&query_place_id='+PID[x['id']][1]
-  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-boombar','pai-greenview','pai-10rai','pai-panorama','pai-barn','pai-greenbar','pai-housecafe','pai-thammadaa','pai-lalamal','pai-banhpun','pai-artinchai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
+  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-boombar','pai-greenview','pai-10rai','pai-panorama','pai-barn','pai-greenbar','pai-housecafe','pai-thammadaa','pai-lalamal','pai-kaijeaw','pai-banhpun','pai-artinchai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
   if x['id']=='pai-omgarden':x['c']+='. לפי רוב המקורות סגור בימי שני, ובשאר הימים פתוח בערך 08:30–17:00, אז מתאים לבוקר ולצהריים'
   if x['id']=='pai-bamboo':x['d']+=' כדאי לבוא בלי לחץ, לשבת לקפה ולהישאר שם כמה שעות.'
 json.dump(M,open('out/maps.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
