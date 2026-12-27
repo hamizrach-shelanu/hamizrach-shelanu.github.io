@@ -20,3 +20,5 @@ python3 post107.py out
 python3 fix162.py out/bundle.js && node --check out/bundle.js
 # השלמת פרטים חסרים (27.12.2026)
 python3 fix171.py out && node --check out/bundle.js
+# נוחות בדרך: קפיצה ביעד, סרגל תחתון, כרטיסים קצרים, פתוח עכשיו (27.12.2026)
+python3 way.py out/bundle.js && node --check out/bundle.js
