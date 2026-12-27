@@ -18,3 +18,5 @@ python3 ../v2src/v2patch.py out
 python3 post107.py out
 # תיקוני עובדות לקו פנגן (אושרו 26.12.2026)
 python3 fix162.py out/bundle.js && node --check out/bundle.js
+# תיקוני עובדות מהבדיקה השבועית (27.12.2026)
+python3 fix171.py out/bundle.js && node --check out/bundle.js
