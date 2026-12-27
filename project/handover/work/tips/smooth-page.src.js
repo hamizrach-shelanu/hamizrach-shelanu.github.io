@@ -1,0 +1,7 @@
+(function(){var V="__V__",D=document.documentElement,done;window.__verP=new Promise(function(r){done=r});
+function look(){return fetch(location.href.split("#")[0],{cache:"no-store",credentials:"same-origin"}).then(function(r){return r.ok?r.text():""}).then(function(t){var m=t.match(/bundle\.js\?v=([\w-]+)/);return m&&m[1]!==V?m[1]:""}).catch(function(){return""})}
+function tried(n){try{if(sessionStorage.getItem("gdUpd:"+n))return true;sessionStorage.setItem("gdUpd:"+n,"1")}catch(e){return true}return false}
+function note(){if(document.getElementById("sm-new")||!document.body)return;var b=document.createElement("button");b.id="sm-new";b.type="button";b.textContent="יש גרסה חדשה · לחיצה לרענון";b.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(80px + env(safe-area-inset-bottom));z-index:280;border:0;border-radius:99px;padding:0 18px;min-height:44px;background:#3b2716;color:#fff8ef;font:inherit;font-size:15px;font-weight:700;box-shadow:0 6px 24px #0004;white-space:nowrap";b.onclick=function(){location.reload()};document.body.appendChild(b)}
+if(!/^http/.test(location.protocol)){done();return}
+look().then(function(n){if(n){if(!D.classList.contains("gd-ready")){if(!tried(n)){location.reload();return}}else note()}done()});
+var last=Date.now();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&D.classList.contains("gd-ready")&&Date.now()-last>6e4){last=Date.now();look().then(function(n){if(n)note()})}})})();

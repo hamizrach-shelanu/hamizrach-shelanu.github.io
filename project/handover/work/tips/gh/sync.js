@@ -219,7 +219,9 @@
     // this phone just received data: reload once so every part of the page shows it (never twice within 20 seconds)
     if (applied > 0) {
       const lastRl = Number(sessionStorage.getItem("gdSyncRl") || 0);
-      if (Date.now() - lastRl > 20000) { sessionStorage.setItem("gdSyncRl", String(Date.now())); location.reload(); return true; }
+      // after the page is shown it never reloads by itself (Talia 27.12.2026): a small note instead
+      if (document.documentElement.classList.contains("gd-ready")) toast();
+      else if (Date.now() - lastRl > 20000) { sessionStorage.setItem("gdSyncRl", String(Date.now())); location.reload(); return true; }
     }
     S.listeners.add(st => { if (st.remote && !st.busy) { S.remote = false; toast(); } });
     const both = async () => { await cycle(false); await filesCycle(); };

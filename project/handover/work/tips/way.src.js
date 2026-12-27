@@ -83,7 +83,7 @@ const jump = async (d, k) => {
   if (k === "recs") { to(r); return; }
   const m = await wait(() => $(".rcm", r), 6000); to(m || r);
 };
-const jumps = () => $$(".gd-dest").forEach(d => {
+const jumps = () => { const nav = $(".ft-nav"); $$(".gd-dest").forEach(d => {
   const r = $(":scope > details.rc", d); if (!r) return;
   let j = $(":scope > .wy-j", d);
   if (!j) {
@@ -92,10 +92,10 @@ const jumps = () => $$(".gd-dest").forEach(d => {
     j.addEventListener("click", e => { const b = e.target.closest("button[data-j]"); if (b) { e.stopPropagation(); jump(d, b.dataset.j); } });
     h.after(j);
   }
-  const L = [["stay", "לינות", bed(d)], ["recs", "המלצות", r], ["map", "מפה", MP.includes(r.dataset.k)], ["tips", "טיפים", $(":scope > details.ufl", d)]].filter(x => x[2]);
+  const L = [["stay", "לינות", $(":scope > .gd-lodges, :scope > .ins-lodge", d)], ["recs", "המלצות", r], ["map", "מפה", MP.includes(r.dataset.k)], ["tips", "טיפים", $(":scope > details.ufl", d)]].filter(x => x[2]);
   const key = L.map(x => x[0]).join(); if (j.dataset.k !== key) { j.dataset.k = key; j.innerHTML = L.map(([k, t]) => `<button type="button" data-j="${k}">${t}</button>`).join(""); }
-  const f = $(".ft-nav"), t = f ? getComputedStyle(f).top : "0px", tp = /px$/.test(t) ? t : "0px"; if (j.style.top !== tp) { j.style.top = tp; d.style.setProperty("--wy-t", parseInt(tp) + 66 + "px"); }
-});
+  const f = nav, t = f ? getComputedStyle(f).top : "0px", tp = /px$/.test(t) ? t : "0px"; if (j.style.top !== tp) { j.style.top = tp; d.style.setProperty("--wy-t", parseInt(tp) + 66 + "px"); }
+}) };
 st.textContent += `.gd-dest>.gd-lodges,.gd-dest>.ins-lodge>*,.gd-dest>details.rc,.gd-dest>details.ufl,.gd-dest .rcm{scroll-margin-top:var(--wy-t,66px)}`;
 
 // ---------- פתוח עכשיו ----------
