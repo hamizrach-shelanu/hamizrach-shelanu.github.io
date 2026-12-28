@@ -395,6 +395,7 @@ function goRecFav(c, d, id) {
     if (!dd) { if (++tries < 30) setTimeout(step, 120); return; }
     if (!dd.classList.contains("open")) { dd.querySelector("h3")?.click(); if (++tries < 30) { setTimeout(step, 150); return; } }
     const box = dd.querySelector("details.rc"); if (box && !box.open) box.open = true;
+    if (box && window.__rqClr) window.__rqClr(box);
     let card = dd.querySelector(`.rc-card[data-id="${CSS.escape(id)}"]`);
     if (!card || !card.offsetParent) { const all = box && box.querySelector('.rc-cats button[data-c=""]'); if (all) all.click(); card = dd.querySelector(`.rc-card[data-id="${CSS.escape(id)}"]`); }
     if (!card) { if (++tries < 30) { setTimeout(step, 150); return; } (box || dd).scrollIntoView({ block: "start" }); return; }

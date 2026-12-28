@@ -33,7 +33,7 @@ html[data-view=trip] #mytrip{margin-top:4px}
 #mytrip .mt-adds>details[open]{border-color:#d9b48a!important}
 #mytrip .mt-adds>p.my-lead{font-size:13.5px;line-height:1.5;margin:8px 2px 0!important;color:#6b625a}
 #mytrip .mt-adds>p.my-lead .my-ics{display:inline;background:none!important;color:#a5431a!important;border:0!important;padding:0!important;margin:0!important;min-height:0!important;font:inherit;font-weight:700;text-decoration:underline;box-shadow:none!important;cursor:pointer}
-#mytrip .mt-sub{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid #ecd9c2}
+#mytrip .mt-sub [data-s=mine]{white-space:normal;line-height:1.1}#mytrip .mt-sub{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid #ecd9c2}
 #mytrip .mt-sub::-webkit-scrollbar{display:none}
 #mytrip .mt-sub button{position:relative;min-height:54px;padding:4px 2px;border-radius:12px;border:1px solid #e3cdb2;background:#fff;color:#6b4a33;font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
 #mytrip .mt-sub button i{font-style:normal;font-size:19px;line-height:1.1}
@@ -142,6 +142,7 @@ const IC = {
   coin: '<circle cx="9" cy="10" r="6"/><path d="M14.5 8.2A6 6 0 1 1 10.8 17.8"/><path d="M9 7.5v5M7.5 8.5h2.2a1 1 0 0 1 0 2H8.3a1 1 0 0 0 0 2h2.2"/>',
   talk: '<path d="M3 4h11v8H8l-3 3v-3H3zM17 9h4v8h-2v3l-3-3h-5v-2"/>',
   plus: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+  recs: '<path d="M4 5.500h16v11H12l-4.500 3.500v-3.500H4z"/><path d="M12 13.600c-2-1.300-3-2.300-3-3.500a1.500 1.500 0 0 1 3-.6 1.500 1.500 0 0 1 3 .6c0 1.200-1 2.200-3 3.500z"/>',
   star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
   todo: '<path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6h9M11 12h9M11 18h6"/>',
   jrnl: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v18M12 8h4M12 12h4"/>',
@@ -223,7 +224,7 @@ function mark() {
   return true;
 }
 // ---------- inside "הטיול שלכם" ----------
-const SUBS = [["route", "map", "המסלול"], ["favs", "star", "שמורים"], ["todo", "todo", "לשים לב"], ["tools", "tools", "כלים"]];
+const SUBS = [["route", "map", "המסלול"], ["favs", "star", "שמורים"], ["mine", "recs", "המלצות"], ["todo", "todo", "לשים לב"], ["tools", "tools", "כלים"]];
 function build() {
   const my = document.getElementById("mytrip"); if (!my || !document.getElementById("my-ups")) return;
   if (!my.querySelector(".mt-sub")) {

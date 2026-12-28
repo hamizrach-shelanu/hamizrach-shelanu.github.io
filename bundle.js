@@ -5353,7 +5353,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf181";
+const TAG = "uf182";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5831,7 +5831,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf181", KEY = "gdMyLodges";
+const TAG = "uf182", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6773,7 +6773,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf181";
+const TAG = "uf182";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -7630,6 +7630,7 @@ function goRecFav(c, d, id) {
     if (!dd) { if (++tries < 30) setTimeout(step, 120); return; }
     if (!dd.classList.contains("open")) { dd.querySelector("h3")?.click(); if (++tries < 30) { setTimeout(step, 150); return; } }
     const box = dd.querySelector("details.rc"); if (box && !box.open) box.open = true;
+    if (box && window.__rqClr) window.__rqClr(box);
     let card = dd.querySelector(`.rc-card[data-id="${CSS.escape(id)}"]`);
     if (!card || !card.offsetParent) { const all = box && box.querySelector('.rc-cats button[data-c=""]'); if (all) all.click(); card = dd.querySelector(`.rc-card[data-id="${CSS.escape(id)}"]`); }
     if (!card) { if (++tries < 30) { setTimeout(step, 150); return; } (box || dd).scrollIntoView({ block: "start" }); return; }
@@ -7839,7 +7840,7 @@ html[data-view=trip] #mytrip{margin-top:4px}
 #mytrip .mt-adds>details[open]{border-color:#d9b48a!important}
 #mytrip .mt-adds>p.my-lead{font-size:13.5px;line-height:1.5;margin:8px 2px 0!important;color:#6b625a}
 #mytrip .mt-adds>p.my-lead .my-ics{display:inline;background:none!important;color:#a5431a!important;border:0!important;padding:0!important;margin:0!important;min-height:0!important;font:inherit;font-weight:700;text-decoration:underline;box-shadow:none!important;cursor:pointer}
-#mytrip .mt-sub{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid #ecd9c2}
+#mytrip .mt-sub [data-s=mine]{white-space:normal;line-height:1.1}#mytrip .mt-sub{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:0 0 12px;padding:0 0 8px;border-bottom:1px solid #ecd9c2}
 #mytrip .mt-sub::-webkit-scrollbar{display:none}
 #mytrip .mt-sub button{position:relative;min-height:54px;padding:4px 2px;border-radius:12px;border:1px solid #e3cdb2;background:#fff;color:#6b4a33;font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
 #mytrip .mt-sub button i{font-style:normal;font-size:19px;line-height:1.1}
@@ -7948,6 +7949,7 @@ const IC = {
   coin: '<circle cx="9" cy="10" r="6"/><path d="M14.5 8.2A6 6 0 1 1 10.8 17.8"/><path d="M9 7.5v5M7.5 8.5h2.2a1 1 0 0 1 0 2H8.3a1 1 0 0 0 0 2h2.2"/>',
   talk: '<path d="M3 4h11v8H8l-3 3v-3H3zM17 9h4v8h-2v3l-3-3h-5v-2"/>',
   plus: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+  recs: '<path d="M4 5.500h16v11H12l-4.500 3.500v-3.500H4z"/><path d="M12 13.600c-2-1.300-3-2.300-3-3.500a1.500 1.500 0 0 1 3-.6 1.500 1.500 0 0 1 3 .6c0 1.200-1 2.200-3 3.500z"/>',
   star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
   todo: '<path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6h9M11 12h9M11 18h6"/>',
   jrnl: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v18M12 8h4M12 12h4"/>',
@@ -8029,7 +8031,7 @@ function mark() {
   return true;
 }
 // ---------- inside "הטיול שלכם" ----------
-const SUBS = [["route", "map", "המסלול"], ["favs", "star", "שמורים"], ["todo", "todo", "לשים לב"], ["tools", "tools", "כלים"]];
+const SUBS = [["route", "map", "המסלול"], ["favs", "star", "שמורים"], ["mine", "recs", "המלצות"], ["todo", "todo", "לשים לב"], ["tools", "tools", "כלים"]];
 function build() {
   const my = document.getElementById("mytrip"); if (!my || !document.getElementById("my-ups")) return;
   if (!my.querySelector(".mt-sub")) {
@@ -8830,6 +8832,7 @@ async function home() {
   await waitFor("#gd-countries, #mytrip");
 }
 const A = window.__navA = {
+  recs: () => window.__shr && window.__shr.hub(),
   top: () => { const r = $("#root"); if (r) r.scrollTo({ top: 0, behavior: "smooth" }); scrollTo({ top: 0, behavior: "smooth" }); },
   choose: () => { toGuide(); go($("#choose")); },
   plan: () => { toGuide(); go($("#plan")); },
@@ -8866,7 +8869,7 @@ function panelHTML() {
 <div class="nv-g"><h3>מדינות ולינות</h3><div class="nv-c">${cs.map(n => chip("country", n, n, n === cur ? "on" : "")).join("")}</div>
 ${cur && parts.length ? `<div class="nv-sub"><p>ב${cur}:</p><div class="nv-c">${parts.map(([k, t]) => chip("part", k, t, "sub")).join("")}</div></div>` : ""}</div>
 <div class="nv-g"><h3>לפני הנסיעה</h3><div class="nv-c">${chip("bt", "visa", "ויזה וטיסה")}${chip("bt", "health", "בריאות וביטוח")}${chip("bt", "cost", "כמה זה עולה")}${chip("bt", "pack", "מה לארוז")}</div></div>
-<div class="nv-g"><h3>הטיול שלכם</h3><div class="nv-c">${chip("trip", "route", "המסלול וההזמנות")}${window.__docs ? chip("docs", "", "מסמכים וקבלות") : ""}${chip("trip", "favs", "שמורים ⭐")}${chip("trip", "todo", "לשים לב")}${chip("trip", "tools", "כלים")}${chip("quick", "add", "➕ להוסיף הזמנה")}${chip("quick", "sos", "חירום")}${chip("quick", "conv", "מטבע")}${chip("quick", "lang", "משפטים")}</div></div>
+<div class="nv-g"><h3>הטיול שלכם</h3><div class="nv-c">${chip("trip", "route", "המסלול וההזמנות")}${window.__docs ? chip("docs", "", "מסמכים וקבלות") : ""}${chip("trip", "favs", "שמורים ⭐")}${window.__shr ? chip("recs", "", "ההמלצות שלי ושל חברים") : ""}${chip("trip", "todo", "לשים לב")}${chip("trip", "tools", "כלים")}${chip("quick", "add", "➕ להוסיף הזמנה")}${chip("quick", "sos", "חירום")}${chip("quick", "conv", "מטבע")}${chip("quick", "lang", "משפטים")}</div></div>
 <div class="nv-g"><h3>בדרך</h3><div class="nv-c">${window.__svc ? chip("svc", "", "📍 לידי: המלצות, כספומט, מכבסה ועוד") : window.__near ? chip("near", "", "📍 מה לידי עכשיו") : ""}${chip("journal", "", "יומן")}${chip("book", "", "📖 ספר הטיול")}${chip("expenses", "", "מי שילם מה")}${chip("people", "", "מי שהכרנו")}${$(".ai-fab") ? chip("ai", "", "שאלו את העוזר") : ""}</div></div>`;
 }
 let ov = null, btn = null;
@@ -10193,11 +10196,11 @@ return "way ok";
 
 })()).slice(0,80));}catch(e){__log.push("way.js"+' ERR '+e);}
 try{__log.push("view.js"+': '+String(await (async()=>{
-// תצוגה קצרה ונוחה (28.12.2026): כרטיסי לינה קצרים, מסננים בשורה אחת, "הכי שווה כאן", והמדינות גבוה בדף הבית.
+// תצוגה קצרה ונוחה (28.12.2026): כרטיסי לינה קצרים, והמדינות גבוה בדף הבית.
 if (window.__vwx) return "view again";
 window.__vwx = 1;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const PK = {"בנגקוק": ["r3-chatuchak-weekend-market", "bkk-bangkrachao", "r3-silom-thai-cooking-school", "fr-peppina-sukhumvit-flagsh", "fr-velodome"], "קו פנגן": ["kpg-angthong", "kpg-umami", "kpg-you-me", "kpg-lavella", "kpg-one-yoga"], "קו טאו": ["kt-johnsuwit", "kt-tanote", "kt-crystaldive", "r3-karaweik", "r3-blue-shark-brunch"], "צ׳יאנג מאי": ["cm-inthanon", "cm-thaifarm", "cm-mr-kai", "fr-into-the-woods", "cm-one-nimman"], "פאי": ["pai-canyon", "pai-twohuts", "pai-khaosoipai", "pai-ganita", "spa-pai-phakamong"], "אל נידו": ["en-toura", "en-nacpan", "en-duli", "en-bellavita", "en-hama"], "קורון": ["cor-kayangan", "r3-twin-lagoon", "cor-siete", "cor-castizo", "cor-leticia"], "בורקאי": ["bor-puka", "bor-paraw", "bor-subo", "r3-the-sunny-side-cafe"], "ויינטיאן": ["vte-tipsy", "vte-3-merchants", "r3-kung-s-cafe-lao", "vte-common-grounds"], "ואנג ויינג": ["vv-balloon", "vv-adams-climbing", "vv-golden-bamboo", "vv-hom-coffee", "spa-vv-utopia"], "לואנג פרבאנג": ["lp-kuang-si", "lp-sasa-cruise", "lp-khaiphaen", "lp-saffron", "lp-grasshopper-yoga"], "נונג קיאו": ["nk-pha-daeng", "nk-toon-poh", "fr-noi-ni", "nk-couleur"], "סיאם ריפ": ["sr-phare-circus", "r3-khmer-gourmet-cooking-class", "sr-embassy", "fr-the-source-cafe", "sr-aum-yoga"], "פנום פן": ["pp-kanika", "pp-eleven-one", "pp-backyard", "pp-kingdom-fight"], "קמפוט / קו רונג": ["kp-kayak-co", "kr-long-set", "kp-23-bistro", "kp-espresso-roastery"], "קנדי": ["kd-peradeniya", "kd-soul-food", "kd-secret-alley", "kd-buono"], "אלה": ["el-little-adams", "el-liptons-seat", "el-ak-ristoro", "el-barn"], "מיריסה / גאל": ["mg-ama-surf", "r3-parrot-rock", "mg-dhanas", "mg-shady-lane"], "קולומבו": ["cm-galle-face", "cm-nuga-gama", "cm-gini", "cm-grind"], "האנוי": ["han-ninh-binh-day", "han-rose-kitchen", "han-met", "han-bancong", "han-om-factory"], "הא ג׳יאנג": ["hg-nho-que-boat", "hg-tham-ma", "hg-hmong-du-gia", "hg-phien"], "סאפה": ["sp-fansipan", "sp-green-valley", "sp-smile", "sp-the-mist"], "מאי צ׳או": ["mc-sunset-view", "mc-la-mai-chau", "mc-no9-bistro", "mc-ban-bakery"], "נין בין": ["nb-trang-an", "nb-tam-coc-kitchen", "nb-at-where", "fr-sisterfields"], "הואה": ["hu-chocohouse", "hu-cui-coffee", "hu-madam-thu", "hu-carambole"], "הוי אן": ["ha-basket-boat", "r3-tra-que-vegetable-village", "ha-red-bean", "ha-me-rooftop", "fr-sunday"], "הו צ׳י מין": ["hcm-rooftop-sunset", "hcm-pandan-leaf", "hcm-hong-phat", "hcm-little-hanoi-egg"], "קאן תו": ["ct-ngon-vegan", "ct-spices", "ct-moonvy"], "פו קווק": ["r3-kiss-bridge-sunset-town", "pq-hon-thom", "pq-mi-te", "pq-lotus-home", "spa-pq-dayspa"], "גוקרנה": ["r3-om-beach", "r3-half-moon-beach", "r3-kudle-beach"], "דרום גואה – פלולם": ["r3-cola-beach", "r3-agonda-beach", "r3-elite-palolem", "r3-zest-agonda"], "אוסקה": ["r3-universal-studios-japan", "r3-umeda-sky-building", "r3-minoh-falls", "r3-dotonbori", "r3-mel-coffee-roasters"], "קיוטו": ["r3-chao-chao-gyoza-sanjo-kiyamach", "r3-arabica-kyoto-higashiyama", "r3-sauna-no-umeyu"], "אודייפור": ["r3-shashi-cooking-classes", "r3-mansapurna-karni-mata-ropeway", "r3-cafe-edelweiss"], "פושקר": ["r3-honey-spice", "r3-laura-s-cafe", "r3-ganga-laffa-falafel-restaurant"], "נארה": ["r3-mizuya-chaya", "r3-kamaiki", "jp-housekibako"], "דון דט / 4000 האיים": ["dd-khonphapheng", "dd-liphi", "dd-mamaleuah", "dd-emily"], "הלופ של פקסה / רמת בולאבן": ["pks-tadyuang", "pks-vida", "pks-124", "pks-dokmai"], "דאלאת": ["dl-canyoning", "dl-tamtrinh", "dl-trangs", "dl-laviet", "dl-market"], "שירגאו": ["sg-islands", "sg-cloud9", "ph-siargao-wakepark", "sg-lasbarricas", "fr-halika-siargao"]};   // יעד: המלצות מובילות. בסיס: ציון וכמות ביקורות, מתחומים שונים
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const st = document.createElement("style"); st.id = "vx-css";
 st.textContent = `.rc-card>.hm2-rf~.rc-in>:is(.rc-tag,.rc-n){padding-inline-end:46px}
 @media screen{
@@ -10218,30 +10221,15 @@ st.textContent = `.rc-card>.hm2-rf~.rc-in>:is(.rc-tag,.rc-n){padding-inline-end:
 .gl-r .gd-soc,.gl-o>.gl-r .gl-s,.gl-o>.gd-more>summary,.gl-o>.file-link.gl-dup{display:none}
 .gd-lodge.gl.hm2-flash,.gd-lodge.gl.sr-flash{animation:gl-open 1ms}
 @keyframes gl-open{from{outline-offset:2px}to{outline-offset:2px}}
-.rc-body>.rc-cats,.vf{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 -14px 12px;padding:2px 14px}
-.vf::-webkit-scrollbar,.rc-cats::-webkit-scrollbar{display:none}
-.vf .rc-cats,.vf .nr-bar,.vf .nr-sorts{display:contents}
-.vf :is(button,select){flex:none;min-height:42px;padding:0 14px;white-space:nowrap;border:1px solid #d9b48a;border-radius:999px;font:inherit;font-size:14.5px;cursor:pointer}
-.vf button:not(.on):not([aria-pressed=true]){background:#fff;color:#7a2a10}
-.vf .wy-now[aria-pressed=true]{background:#2f6b3a;border-color:#2f6b3a;color:#fff}
-.vf select{max-width:210px;background:#fff;color:#3b2716}
-.vf b,.vf .nr-msg{flex:none;font-size:14px;color:#7a2a10;white-space:nowrap}.vf .nr-msg:empty{display:none}
-.rc-body>.nr-bar,.rc-body>.wy-f>button{display:none}.wy-f:not(:has(>p:not([hidden]))){display:none}
-.tp{margin:0 0 14px}.gd-dest:not(.open).acc>.tp{display:none}
-.tp h4{margin:0 0 8px;font-size:17px;color:#7a2a10}
-.tp div{display:flex;gap:9px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;scroll-snap-type:x proximity;padding:2px 0 4px}
-.tp div::-webkit-scrollbar{display:none}
-.tp button{flex:0 0 172px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:start;padding:11px 12px;border:1px solid #ecd9c2;border-radius:14px;background:#fffdf8;color:#3b2716;font:inherit;cursor:pointer}
-.tp button:active{background:#ffe9d1}
-.tp small{font-size:12.5px;color:#8a5a3a}.tp b{font-size:15.5px;line-height:1.3;overflow-wrap:anywhere}
-.tp i{font-style:normal;font-size:13px;font-weight:700;color:#7a4f00!important}
-.tp span{font-size:13px;line-height:1.4;color:#5a4632;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 html[data-view=guide] .gd-wrap>.gf-bar{grid-template-columns:repeat(3,1fr);padding:0;border:0;background:none;margin:0 0 4px}
 html[data-view=guide] .gf-bar button{min-height:56px;padding:7px 4px;align-items:center;justify-content:center;text-align:center;gap:3px}
 html[data-view=guide] .gf-bar :is(small,.bt-i){display:none}
 html[data-view=guide] .gf-bar button b{font-size:14px;line-height:1.25}
 html[data-view=guide] .gf-bar button.vx-dup,html[data-view=guide] .gd-stats.gd-strip{display:none!important}
-@media print{.gl-r,.tp,.vf{display:none!important}}`;
+.rq{margin:0 14px 12px}.rq input{width:100%;box-sizing:border-box;min-height:46px;border:1px solid #d9b48a;border-radius:999px;background:#fff;color:#3b2716;font:inherit;font-size:16px;padding:6px 18px}
+.rq input::placeholder{color:#7b6852;opacity:1}.rq p{margin:8px 4px 0;font-size:14.5px;color:#5a4632}
+.rq-on>.rc-body>:is(.rc-cats,.nr-bar,.rcm,.wy-f),.rc-card.rq-x{display:none!important}
+@media print{.rq,.gl-r{display:none!important}}`;
 document.head.appendChild(st);
 
 // ---------- כרטיסי לינה ----------
@@ -10274,59 +10262,45 @@ document.addEventListener("click", e => {
   if (!l.classList.contains("gl-o") && !t.closest("a,button,input,select,textarea,label,summary")) setL(l, true);
 });
 
-// ---------- מסננים בשורה אחת ----------
-const pos = {};
-const row = r => {
-  const b = $(":scope>.rc-body", r), g = b && $(":scope>.rc-grid", b); if (!g) return; const k = r.dataset.k;
-  let v = $(":scope>.vf", b);
-  const cats = $(":scope>.rc-cats", b), nr = $(":scope>.nr-bar", b), nw = $(":scope>.wy-f>.wy-now", b), al = $(":scope>.wy-f>.wy-all", b);
-  if (!v) {
-    if (!cats && !nr && !nw) return;
-    v = document.createElement("div"); v.className = "vf"; v.setAttribute("role", "group"); v.setAttribute("aria-label", "סינון וסדר");
-    b.prepend(v); v.addEventListener("scroll", () => { pos[k] = v.scrollLeft; }, { passive: true });
+// ---------- חיפוש בהמלצות של היעד ----------
+const Q = {}, SY = { "חוף": "חוף וטבע חופים", "אטרקציה": "מה עושים בר ברים הופעות", "מקום ליד": "יום טיול בסביבה", "מסעדה": "אוכל איפה אוכלים מסעדות", "בית קפה": "בתי קפה קפה", "ספא": "עיסוי וספא מסאז׳ סאונה", "כושר": "כושר יוגה חדר כושר", "שוק": "שווקים", "סדנה": "סדנאות" };
+const nrm = s => String(s || "").toLowerCase().replace(/[׳״'"’`]/g, "");
+const find = r => {
+  const k = r.dataset.k, w = nrm(Q[k]).split(/\s+/).filter(Boolean), on = !!w.length, p = $(":scope>.rq p", r); r.classList.toggle("rq-on", on);
+  const T = {}; if (on) ((window.__RECS || {})[k] || []).forEach(x => { T[x.id] = nrm([x.n, x.cat, SY[x.cat], x.d, x.c, x.dist].join(" ")); });
+  let n = 0; $$(".rc-grid .rc-card[data-id]", r).forEach(c => { const ok = !on || w.every(y => (T[c.dataset.id] || nrm(c.textContent)).includes(y)); c.classList.toggle("rq-x", !ok); if (on && ok && !c.classList.contains("wy-x")) n++; });
+  const t = !on ? "" : n === 1 ? "תוצאה אחת" : n ? n + " תוצאות" : "לא מצאנו כאן. אפשר לנסות מילה אחרת."; if (p.textContent !== t) p.textContent = t; if (p.hidden === on) p.hidden = !on;
+};
+const srch = r => {
+  const b = $(":scope>.rc-body", r), k = r.dataset.k; if (!b || !k) return; let q = $(":scope>.rq", r);
+  if (!q) {
+    q = document.createElement("div"); q.className = "rq"; q.innerHTML = `<input type="search" enterkeyhint="search" autocomplete="off" placeholder="חיפוש: קפה, שקיעה, עיסוי" aria-label="חיפוש בהמלצות של ${esc(k)}"><p role="status" hidden></p>`; b.before(q);
+    const i = $("input", q); i.value = Q[k] || "";
+    i.addEventListener("input", () => { Q[k] = i.value; const a = $('.rc-cats button[data-c=""]', r); if (i.value.trim() && a && !a.classList.contains("on")) a.click(); find(r); });
+    i.addEventListener("keydown", e => { if (e.key === "Enter") i.blur(); });
   }
-  if (cats) v.append(cats); if (nr) v.append(nr); if (nw) v.prepend(nw); if (al) v.append(al);
-  // הסדר הקבוע: פתוח עכשיו, סוגים, סדר ומרחק, פתיחת כל הכרטיסים
-  const want = [".wy-now", ".rc-cats", ".nr-bar", ".wy-all"].map(s => $(":scope>" + s, v)).filter(Boolean); if (want.some((x, i) => v.children[i] !== x)) want.forEach(x => v.appendChild(x));
-  if (cats && pos[k]) v.scrollLeft = pos[k];
+  if (Q[k]) find(r);
 };
-
-// ---------- הכי שווה כאן ----------
-const CN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "מקום ליד": "יום טיול", "מסעדה": "אוכל", "ספא": "עיסוי וספא", "כושר": "כושר ויוגה" };
-const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
-const rate = r => { const v = (window.__RVD || {})[r.id]; if (v) return `⭐ ${v[0]} · ${v[1].toLocaleString("en-US")} ביקורות`; const m = /(\d\.\d)\D{1,4}([\d,]+)/.exec(r.m || ""); return m ? `⭐ ${m[1]} · ${m[2]} ביקורות` : ""; };
-const top = d => {
-  const r = $(":scope>details.rc", d), j = $(":scope>.wy-j", d); if (!r || !j) return;
-  const k = r.dataset.k; let t = $(":scope>.tp", d); if (t && t.dataset.k === k) { if (j.nextElementSibling !== t) j.after(t); return; } if (t) t.remove();
-  const L = (PK[k] || []).map(id => ((window.__RECS || {})[k] || []).find(x => x.id === id)).filter(Boolean); if (L.length < 3) return;
-  t = document.createElement("section"); t.className = "tp"; t.dataset.k = k;
-  t.innerHTML = `<h4>הכי שווה כאן</h4><div>${L.map(x => `<button type="button" data-id="${esc(x.id)}"><small>${esc(CN[x.cat] || x.cat)}</small><b><bdi>${esc(x.n)}</bdi></b><i>${rate(x)}</i><span>${esc(x.d)}</span></button>`).join("")}</div>`;
-  j.after(t);
-};
-document.addEventListener("click", async e => {
-  const b = e.target.closest && e.target.closest(".tp button"); if (!b) return; e.stopPropagation();
-  const r = $(":scope>details.rc", b.closest(".gd-dest")); if (!r) return;
-  if (window.__rcFill) window.__rcFill(r); r.open = true;
-  const t0 = Date.now(); let c; while (Date.now() - t0 < 5000 && !((c = $(`.rc-card[data-id="${CSS.escape(b.dataset.id)}"]`, r)) && c.classList.contains("wy") && !$(".sm-h", r) && !r.closest(".sm-h"))) await new Promise(s => window.setTimeout(s, 60));
-  if (!c) return; window.__wayOpen(c); let stop = false; const off = () => { stop = true; }; ["touchstart", "wheel"].forEach(n => addEventListener(n, off, { once: true, passive: true }));
-  [0, 350, 900].forEach(ms => window.setTimeout(() => { if (!stop && c.isConnected) c.scrollIntoView({ block: "center", behavior: "auto" }); }, ms));
-  c.classList.add("hm2-flash"); window.setTimeout(() => c.classList.remove("hm2-flash"), 1800);
-});
+const clr = r => { const k = r.dataset.k; if (!Q[k]) return; Q[k] = ""; const i = $(":scope>.rq input", r); if (i) i.value = ""; find(r); };
+window.__rqClr = clr;
+// מעבר למקום אחר באתר מנקה את החיפוש, כדי שהכרטיס שמגיעים אליו לא יהיה מוסתר
+document.addEventListener("click", e => { if (!e.target.closest || !e.target.closest("button,a")) return; $$("details.rc.rq-on").forEach(r => { if (!r.contains(e.target)) clr(r); }); }, true);
 
 // ---------- דף הבית: הכלים בשורה אחת, והמדינות מיד אחריהם ----------
 const homeRow = () => {
   const g = $(".gf-bar");
   if (g) $$("button", g).forEach(b => { if (/^בוחרים לינות/.test(($("b", b) || b).textContent.trim()) && !b.classList.contains("vx-dup")) b.classList.add("vx-dup"); });
 };
-const all = () => { homeRow(); $$(".gd-lodge:not(.ml-card)").forEach(lodge); $$(".gd-dest").forEach(top); $$("details.rc[open]").forEach(row); };
+const all = () => { homeRow(); $$(".gd-lodge:not(.ml-card)").forEach(lodge); $$("details.rc").forEach(srch); };
 let t = 0; new MutationObserver(() => { if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-pressed", "href"] });
 all();
 return "view ok";
 
 })()).slice(0,80));}catch(e){__log.push("view.js"+' ERR '+e);}
 try{__log.push("share.js"+': '+String(await (async()=>{
-// "ההמלצות שלי" (28.12.2026): דף המלצות אישי לכל יעד, שנשלח לחברים בקישור. הכול בתוך הקישור, בלי שרת ובלי הרשמה.
-// מי שפותח קישור שומר מקומות ב⭐ למועדפים שלו, והדף נשאר אצלו בעמוד היעד. קישור חדש מאותו אדם מעדכן אותו ומסמן מה חדש.
+// "ההמלצות שלי" (28.12.2026): דף המלצות אישי לכל יעד, שנשלח לחברים בקישור. בלי הרשמה.
+// הקישור מתעדכן לבד: אחרי השליחה הדף נשמר מוצפן ב־Firestore, ומפתח הפענוח נמצא רק בקישור. עותק של הרשימה נמצא גם בקישור עצמו, למקרה שאין חיבור.
+// מי שפותח קישור שומר מקומות ב⭐ למועדפים שלו, והדף נשאר אצלו בעמוד היעד. מה שנוסף מאז הביקור הקודם מסומן "חדש".
 if (window.__shr) return "share again";
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -10336,11 +10310,23 @@ const KM = "t.me.recs", KF = "t.me.friends";
 const me = () => { const m = rd(KM, null) || { i: Math.random().toString(36).slice(2, 12), n: "", d: {} }; if (!m.d) m.d = {}; return m; };
 const RX = d => (window.__RECS || {})[d] || [], H = () => window.__hm2;
 const CN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "מקום ליד": "יום טיול", "מסעדה": "אוכל", "ספא": "עיסוי וספא", "כושר": "כושר ויוגה" };
+const COL = { "אטרקציה": "#b45309", "חוף": "#0e7490", "מקום ליד": "#4d7c0f", "בית קפה": "#7a5230", "מסעדה": "#c2410c", "שוק": "#be185d", "ספא": "#0f766e", "סדנה": "#7c3aed", "כושר": "#2563eb" };
+const GT = { "אטרקציה": "מה עושים", "בית קפה": "בתי קפה", "מסעדה": "איפה אוכלים", "שוק": "שווקים", "סדנה": "סדנאות", "מקום ליד": "ימי טיול" };
 const cut = (s, n) => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, n);
-const info = (d, id) => { if (id.startsWith("l:")) return { n: id.slice(2), cat: "לינה", l: 1 }; const r = RX(d).find(x => x.id === id); return r ? { n: r.n, cat: CN[r.cat] || r.cat, raw: r.cat, t: r.d } : null; };
+const info = (d, id) => { if (id.startsWith("l:")) return { n: id.slice(2), cat: "לינה", l: 1 }; const r = RX(d).find(x => x.id === id); return r ? { n: r.n, cat: CN[r.cat] || r.cat, raw: r.cat, t: r.d, u: r.u, id: r.id, m: r.m } : null; };
+const rate = f => { const v = (window.__RVD || {})[f.id], m = v && v[0] ? v : (/(\d\.\d)\D{1,4}([\d,]+)/.exec(f.m || "") || []).slice(1); return m[0] ? `⭐ ${m[0]} · ${(+String(m[1]).replace(/,/g, "")).toLocaleString("en-US")} ביקורות` : ""; };
+const groups = p => {   // לפי סוג, בסדר קבוע. לינות בסוף
+  const G = new Map(), O = Object.keys(COL); p.r.forEach(x => { const f = info(p.d, x[0]), k = f.l ? "לינה" : f.raw; if (!G.has(k)) G.set(k, []); G.get(k).push([x, f]); });
+  const at = k => k === "לינה" ? 99 : O.includes(k) ? O.indexOf(k) : 50; return [...G].sort((a, b) => at(a[0]) - at(b[0])).map(([k, L]) => ({ t: k === "לינה" ? "איפה לישון" : GT[k] || CN[k] || k, c: COL[k] || "#7a2a10", L }));
+};
+const msg = (p, u) => {   // ההודעה בוואטסאפ: לפי סוג, שורה לכל מקום, והקישור בסוף
+  const R0 = "\u200f"; let n = 0; const G = groups(p).map(g => { const L = g.L.slice(0, Math.max(0, 14 - n)); n += L.length; return L.length ? `${R0}*${g.t}*\n` + L.map(([x, f]) => `${R0}• ${f.n}${x[1] ? ": " + x[1] : ""}`).join("\n") : ""; }).filter(Boolean);
+  return `${R0}*${p.n ? `ההמלצות של ${p.n} ל${p.d}` : `ההמלצות שלי ל${p.d}`}* 💌\n\n${G.join("\n\n")}${p.r.length > n ? `\n\n${R0}ועוד ${p.r.length - n} בקישור` : ""}\n\n${R0}מפה, פרטים ושמירה של מה שאהבתם:\n${u}`;
+};
 const day = () => { const x = new Date(); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
 const ago = s => { const n = Math.round((Date.parse(day()) - Date.parse(s)) / 864e5); return !(n > 0) ? "היום" : n === 1 ? "אתמול" : n < 7 ? `לפני ${n} ימים` : n < 14 ? "לפני שבוע" : n < 31 ? `לפני ${Math.floor(n / 7)} שבועות` : (([y, m, x]) => `${+x}.${+m}.${y}`)(s.split("-")); };
 const cnt = n => n === 1 ? "המלצה אחת" : n + " המלצות";
+const nameOf = s => cut(cut(s, 40).replace(/^(?:ה?המלצות\s+)?של\s+|^ה?המלצות(?:\s+שלי)?(?:\s+|$)/, ""), 24);   // גם מי שכותב "ההמלצות של נועה" מקבל כותרת תקינה
 const ttl = p => p.n ? `${esc(p.d)}, ההמלצות של ${esc(p.n)}` : `${esc(p.d)}, המלצות ממטיילים`;
 const base = () => /^(localhost|127\.)/.test(location.hostname) ? location.origin + "/" : "https://hamizrach-shelanu.github.io/";
 const mkey = (d, id) => id.startsWith("l:") ? d + "|" + id.slice(2) : "r|" + d + "|" + id;
@@ -10352,15 +10338,80 @@ const keep = (p, x, on) => {
   H().setDates({});   // שומר ומרענן
 };
 const clean = o => {   // מה שמגיע מקישור: רק יעדים ומקומות שקיימים באתר, ובאורך סביר
-  if (!o || o.v !== 1 || !Array.isArray(o.r) || !RX(o.d).length) return null; const seen = new Set();
+  if (!o || o.v !== 1 || !Array.isArray(o.r) || !RX(o.d).length) return null; const live = /^[A-Za-z0-9_-]{22}$/.test(o.s || ""); const seen = new Set();
   const r = o.r.slice(0, 60).filter(x => Array.isArray(x) && typeof x[0] === "string" && x[0].length < 90 && !seen.has(x[0]) && seen.add(x[0]) && info(o.d, x[0])).map(x => [x[0], cut(x[1], 160), /^\d{4}-\d\d-\d\d$/.test(x[2]) ? x[2] : day()]);
-  return r.length ? { i: cut(o.i, 14), n: cut(o.n, 24), d: o.d, t: +o.t || 0, r } : null;
+  return r.length || live ? { i: cut(o.i, 14), n: nameOf(o.n), d: o.d, t: +o.t || 0, r, ...(live ? { s: o.s } : {}) } : null;
+};
+
+// ---------- הדף המעודכן: מוצפן, וחתום כך שרק הטלפון שיצר אותו יכול לשנות ----------
+const API = "https://firestore.googleapis.com/v1/projects/hamizrach-trips/databases/(default)/documents/trips/", AK = "AIzaSyBgybWnqI3FslCJ4ZjbL8m3GXotS8kfijQ";
+const LIVE = /^(localhost|127\.)/.test(location.hostname) || location.hostname === "hamizrach-shelanu.github.io";
+const te = new TextEncoder(), C = window.crypto && crypto.subtle, EC = { name: "ECDSA", namedCurve: "P-256" }, SG = { name: "ECDSA", hash: "SHA-256" };
+const b64 = u => btoa(String.fromCharCode(...new Uint8Array(u))), unb = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
+const b64u = u => b64(u).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const sha = async x => new Uint8Array(await C.digest("SHA-256", typeof x === "string" ? te.encode(x) : x)), hex = u => [...u].map(x => x.toString(16).padStart(2, "0")).join("");
+const place = async s => ({ u: API + hex(await sha("rec-id|" + s)) + "/k/k" + hex(await sha("rec-doc|" + s)).slice(0, 31), k: await C.importKey("raw", await sha("rec-key|" + s), "AES-GCM", false, ["encrypt", "decrypt"]) });
+const pull = async s => {   // הגרסה האחרונה של הדף, או null
+  if (!LIVE || !C || !s) return null;
+  const { u, k } = await place(s), q = await fetch(u + "?key=" + AK, { cache: "no-store" }); if (!q.ok) return null;
+  const c = unb((await q.json()).fields.c.stringValue), o = JSON.parse(new TextDecoder().decode(await C.decrypt({ name: "AES-GCM", iv: c.slice(0, 12) }, k, c.slice(12))));
+  const pub = unb(o.k); if (b64u((await sha(pub)).slice(0, 16)) !== s) return null;
+  if (!await C.verify(SG, await C.importKey("raw", pub, EC, false, ["verify"]), unb(o.g), te.encode(o.p))) return null;
+  const p = clean(JSON.parse(o.p)); return p && p.s === s ? p : null;
+};
+const ensure = async d => {   // מפתח קבוע לכל דף, נוצר פעם אחת בטלפון הזה
+  let m = me(); if ((m.d[d] || {}).s || !C) return;
+  const kp = await C.generateKey(EC, true, ["sign", "verify"]), j = await C.exportKey("jwk", kp.privateKey), pub = await C.exportKey("raw", kp.publicKey), id = b64u((await sha(pub)).slice(0, 16));
+  m = me(); if (!m.d[d] || m.d[d].s) return; m.d[d].t = m.d[d].t || Date.now(); Object.assign(m.d[d], { s: id, j, k: b64(pub) }); wr(KM, m);
+};
+let upT = {}, upB = {};
+const say = d => { const o = $("#rs-u"); if (!o || D !== d) return; const e = me().d[d] || {}; if (e.up >= e.t && url.length > 80) link(); o.textContent = !e.sh ? "" : e.up >= e.t ? "הקישור ששלחתם מעודכן ✓" : upB[d] ? "מעדכנים את הקישור…" : "הקישור יתעדכן כשיהיה חיבור לאינטרנט."; };
+const push = async d => {
+  window.clearTimeout(upT[d]); upT[d] = 0; const e = me().d[d]; if (!LIVE || !C || !e || !e.s || e.up >= e.t) return say(d);
+  if (upB[d]) { upT[d] = window.setTimeout(() => push(d), 1500); return; }
+  upB[d] = 1; say(d);
+  try {
+    const t = e.t, p = JSON.stringify(mine(d)), key = await C.importKey("jwk", e.j, EC, false, ["sign"]), g = b64(await C.sign(SG, key, te.encode(p))), { u, k } = await place(e.s);
+    const iv = crypto.getRandomValues(new Uint8Array(12)), ct = new Uint8Array(await C.encrypt({ name: "AES-GCM", iv }, k, te.encode(JSON.stringify({ p, k: e.k, g })))), c = new Uint8Array(12 + ct.length); c.set(iv); c.set(ct, 12);
+    const q = await fetch(u + "?key=" + AK, { method: "PATCH", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ fields: { c: { stringValue: b64(c) }, t: { integerValue: String(t) } } }) });
+    if (!q.ok) throw 0; const m = me(); if (m.d[d]) { m.d[d].up = t; wr(KM, m); }
+  } catch (er) {}
+  upB[d] = 0; say(d);
+};
+const soon = d => { if (!(me().d[d] || {}).s) return; window.clearTimeout(upT[d]); upT[d] = window.setTimeout(() => push(d), 1200); };
+const shared = async d => { await ensure(d); const m = me(); if (!m.d[d]) return; if (!m.d[d].sh) { m.d[d].sh = 1; wr(KM, m); } push(d); };
+const flush = () => Object.keys(me().d).forEach(d => { if (me().d[d].s) push(d); });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") Object.keys(upT).forEach(d => { if (upT[d]) push(d); }); });
+addEventListener("online", flush);
+
+// דפים של חברים: ממזגים גרסה חדשה וזוכרים מה עוד לא ראיתם
+const take = p => {
+  const F = rd(KF, {}), i = p.i + "|" + p.d, o = F[i]; let x = p;
+  if (o && o.t >= p.t) { x = o; if (p.s && !o.s) x.s = p.s; } else if (o) { const was = new Set(o.r.map(y => y[0])), now = new Set(p.r.map(y => y[0])); x.nw = [...(o.nw || []).filter(k => now.has(k)), ...p.r.map(y => y[0]).filter(k => !was.has(k))]; if (!p.s && o.s) x.s = o.s; }
+  F[i] = x; wr(KF, F); return x;
+};
+const seen = p => { const F = rd(KF, {}), i = p.i + "|" + p.d; if (F[i] && (F[i].nw || []).length) { F[i].nw = []; wr(KF, F); } };
+const wait = (p, ms) => Promise.race([p.catch(() => null), new Promise(z => window.setTimeout(() => z(undefined), ms))]);
+const fresh = async () => {   // בדיקה שקטה, לכל היותר פעם בשעה לכל דף
+  for (const [i, p] of Object.entries(rd(KF, {})).slice(0, 12)) {
+    if (!p || !p.s || Date.now() - (p.c || 0) < 36e5) continue; const n = await wait(pull(p.s), 8000); if (n === undefined) return;
+    if (n && n.i === p.i && n.d === p.d) take(n); const F = rd(KF, {}); if (F[i]) { F[i].c = Date.now(); wr(KF, F); }
+  }
+  if (!$("#rs")) all();
 };
 
 const st = document.createElement("style"); st.id = "rs-css";
 st.textContent = `.rs-d{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.gd-dest:not(.open).acc>.rs-d{display:none}
 .rs-d button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #d9b48a;background:#fff;color:#7a2a10;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
-.rs-d .fr{background:#e8f1e5;border-color:#a9c7a3;color:#22532d}
+.rs-h{display:grid;gap:10px;font-size:16px;color:#3b2716}.rs-h .hb{background:#fff;border:1px solid #ecd9c2;border-radius:16px;padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
+.rs-h .hb b{display:block;font:700 18px/1.3 fh,sans-serif}.rs-h .hb small{font-size:14px;color:#6d5341}.rs-h .hb p{grid-column:1/-1;order:3;margin:0;font-size:15px;color:#5a4632;overflow-wrap:anywhere}
+.rs-h .hb button{min-height:44px;padding:0 16px;border:0;border-radius:99px;background:#a5431a;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.rs-h .hc{display:grid;gap:10px}.rs-h .hc[hidden]{display:none}.rs-h .hx{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#f6dcc0;border-radius:99px;padding:4px}
+.rs-h .hx button{min-height:44px;border:0;border-radius:99px;background:none;color:#5a3a22;font:inherit;font-weight:700;cursor:pointer}.rs-h .hx [aria-pressed=true]{background:#a5431a;color:#fff}
+.rs-h .hf{display:grid;grid-template-columns:1fr auto 14px;gap:2px 10px;align-items:center;width:100%;min-height:68px;padding:11px 16px;text-align:start;background:#fff;border:1px solid #ecd9c2;border-radius:16px;color:#3b2716;font:inherit;cursor:pointer}
+.rs-h .hf b{font:700 18px/1.3 fh,sans-serif;grid-column:1}.rs-h .hf span{grid-column:1;font-size:15px;color:#5a4632;overflow-wrap:anywhere}.rs-h .hf em{grid-column:2;grid-row:1/3;font-style:normal;font-size:13.5px;font-weight:700;background:#2c6b40;color:#fff;border-radius:99px;padding:3px 10px}.rs-h .hf i{grid-column:3;grid-row:1/3;font-style:normal;font-size:22px;color:#a5431a}
+.rs-h h4{margin:10px 2px 0;font:700 18px fh,sans-serif;color:#a5431a}.rs-h .hp{margin:0;line-height:1.5}.rs-h .hs{display:grid;gap:6px;font-weight:700}.rs-h select{width:100%;min-height:48px;border:1px solid #d9b48a;border-radius:12px;background:#fff;color:#3b2716;font:inherit;font-size:16px;padding:0 12px}
+.rs-d [aria-busy=true],.rs-h [aria-busy=true]{opacity:.55}.rs-d .fr{background:#e8f1e5;border-color:#a9c7a3;color:#22532d}
 #rs{position:fixed;inset:0;z-index:2147483000;background:#fdfcfb;color:#3b2716;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;font:16px/1.5 fb,sans-serif;outline:0}
 #rs *{box-sizing:border-box;min-width:0}#rs button,#rs input{font:inherit}#rs button,#rs a{cursor:pointer;touch-action:manipulation}
 #rs :focus-visible{outline:3px solid #2f6b3a;outline-offset:2px}
@@ -10376,6 +10427,10 @@ st.textContent = `.rs-d{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.gd-
 #rs .it{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:start}#rs .it>p{grid-column:1/-1;font-size:16.5px;color:#2e1c12;margin-top:4px;overflow-wrap:anywhere}#rs .it>p.x{font-size:15px;color:#5a4632}
 #rs .nm{display:block;width:100%;min-height:44px;margin:-6px 0;padding:6px 0;border:0;background:none;text-align:start;font:600 19px/1.25 fh,sans-serif;color:#3b2716;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:#d9b48a;text-underline-offset:4px}#rs b.nm{text-decoration:none;min-height:0;margin:0;padding:0}
 #rs small{display:block;font-size:14px;color:#6d5341}#rs .nw{display:inline-block;margin-inline-start:8px;background:#2f6b3a;color:#fff;border-radius:99px;padding:1px 10px;font:700 13px/1.5 fb,sans-serif;vertical-align:middle}
+#rs .ct{display:flex;align-items:center;gap:9px;margin:10px 4px -2px;font-size:20px}#rs .ct::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}#rs .ct span{font:400 15px fb,sans-serif;color:#6d5341}
+#rs .it.v{padding:14px 16px 6px;border-inline-start:4px solid var(--c)}#rs .it.v .nm{text-decoration:none}#rs .it.v>p{margin-top:6px}
+#rs .it.v>p.q{background:#fff3e3;border-radius:4px 14px 14px 14px;padding:9px 13px;margin-top:9px}#rs .q b{color:#8f3812}
+#rs .ls{grid-column:1/-1;display:flex;gap:18px;margin-top:4px}#rs .ls>*{display:inline-flex;align-items:center;min-height:44px;border:0;background:none;padding:0;color:#a5431a;font-weight:700;font-size:15px;text-decoration:none}
 #rs .sr{width:46px;height:46px;border-radius:50%;border:1px solid #ecd9c2;background:#fff;font-size:19px;filter:grayscale(1);opacity:.85;padding:0}#rs .sr[aria-pressed=true]{filter:none;opacity:1;background:#fff3c4;border-color:#d9a21b}
 #rs input{width:100%;min-height:48px;border:1px solid #d9b48a;border-radius:12px;padding:6px 12px;background:#fff;color:#3b2716;font-size:16px}#rs input::placeholder{color:#7b6852;opacity:1}#rs label{font-weight:700;display:grid;gap:6px}
 #rs .it input{grid-column:1/-1;margin-top:6px}
@@ -10399,15 +10454,15 @@ const show = (html, lbl) => {
 const close = () => { const o = $("#rs"); if (o) o.remove(); document.documentElement.style.overflow = ""; mode = ""; back = false; if (/^#rec=/.test(location.hash)) try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} if (last && last.isConnected) last.focus({ preventScroll: true }); all(); };
 const view = () => {
   mode = "view"; const nw = new Set(P.nw || []), done = P.r.every(x => saved(P.d, x[0]));
-  show(`${TB(back ? "חזרה לעריכה" : "")}<div class="bd"><div class="hd"><h1>${ttl(P)}</h1><p>${cnt(P.r.length)} · עודכן ${ago(P.r.map(x => x[2]).sort().pop())}</p><div class="bt"><button type="button" class="go ${done ? "on" : ""}" data-r="all">${done ? "הכול שמור אצלכם ✓" : "לשמור הכול אצלי"}</button></div></div>
-${P.r.map(x => { const f = info(P.d, x[0]), s = saved(P.d, x[0]); return `<article class="it"><div><button type="button" class="nm" data-r="open" data-k="${esc(x[0])}"><bdi>${esc(f.n)}</bdi>${nw.has(x[0]) ? '<span class="nw">חדש</span>' : ""}</button><small>${esc(f.cat)} · ${ago(x[2])}</small></div><button type="button" class="sr" data-r="star" data-k="${esc(x[0])}" aria-pressed="${s}" aria-label="${s ? "להסיר מהמועדפים" : "לשמור במועדפים"}: ${esc(f.n)}">⭐</button>${x[1] ? `<p>${esc(x[1])}</p>` : f.t ? `<p class="x">${esc(f.t)}</p>` : ""}</article>`; }).join("")}
-<div class="hd"><p>מה ששומרים נמצא ב״שמורים״.${back ? "" : ` הדף עצמו נשאר בעמוד של ${esc(P.d)}.`}</p><div class="bt"><button type="button" class="go s" data-r="dest">לעמוד של ${esc(P.d)}</button><button type="button" class="go s" data-r="mine">לפתוח דף המלצות משלי</button></div>${back || !P.i ? "" : '<button type="button" class="lk" data-r="drop">להסיר את הדף הזה</button>'}</div></div>`, "המלצות מחברים");
+  show(`${TB(back ? "חזרה לעריכה" : "")}<div class="bd"><div class="hd"><h1>${ttl(P)}</h1>${P.r.length ? `<p>${cnt(P.r.length)} · עודכן ${ago(P.r.map(x => x[2]).sort().pop())}</p><div class="bt"><button type="button" class="go ${done ? "on" : ""}" data-r="all">${done ? "הכול שמור אצלכם ✓" : "לשמור הכול אצלי"}</button></div>` : "<p>אין כאן המלצות כרגע.</p>"}</div>
+${groups(P).map(g => `<h2 class="ct" style="--c:${g.c}">${esc(g.t)} <span>${g.L.length}</span></h2>` + g.L.map(([x, f]) => { const s = saved(P.d, x[0]), k = esc(x[0]), m = f.l ? "" : rate(f); return `<article class="it v" style="--c:${g.c}"><div><button type="button" class="nm" data-r="open" data-k="${k}"><bdi>${esc(f.n)}</bdi>${nw.has(x[0]) ? '<span class="nw">חדש</span>' : ""}</button>${m ? `<small>${m}</small>` : ""}</div><button type="button" class="sr" data-r="star" data-k="${k}" aria-pressed="${s}" aria-label="${s ? "להסיר מהמועדפים" : "לשמור במועדפים"}: ${esc(f.n)}">⭐</button>${f.t ? `<p class="x">${esc(f.t)}</p>` : ""}${x[1] ? `<p class="q">${P.n ? `<b>${esc(P.n)}:</b> ` : ""}${esc(x[1])}</p>` : ""}<div class="ls">${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">במפה</a>` : ""}<button type="button" data-r="open" data-k="${k}">עוד פרטים</button></div></article>`; }).join("")).join("")}
+<div class="hd"><p>${back ? "מה ששומרים נמצא ב״שמורים״." : `הרשימה כולה נשמרה אצלכם${P.s ? " ומתעדכנת לבד" : ""}. מקומות שמסמנים ⭐ נמצאים ב״שמורים״.`}</p><div class="bt">${back ? "" : '<button type="button" class="go s" data-r="frs">רשימות של חברים</button>'}<button type="button" class="go s" data-r="dest">לעמוד של ${esc(P.d)}</button><button type="button" class="go s" data-r="mine">לפתוח דף המלצות משלי</button></div>${back || !P.i ? "" : '<button type="button" class="lk" data-r="drop">להסיר את הדף הזה</button>'}</div></div>`, "המלצות מחברים");
 };
 
 // ---------- הדף שלי ----------
 let D = "", q = "", ask = false, url = "";
-const mine = d => { const m = me(); return { v: 1, i: m.i, n: m.n, d, t: (m.d[d] || {}).t || 0, r: ((m.d[d] || {}).r || []).filter(x => info(d, x[0])) }; };
-const put = (d, r) => { const m = me(); if (r.length) m.d[d] = { t: Date.now(), r }; else delete m.d[d]; wr(KM, m); };
+const mine = d => { const m = me(), e = m.d[d] || {}; return { v: 1, i: m.i, n: nameOf(m.n), d, t: e.t || 0, ...(e.s ? { s: e.s } : {}), r: ((m.d[d] || {}).r || []).filter(x => info(d, x[0])) }; };
+const put = (d, r) => { const m = me(), e = m.d[d] || {}; if (r.length || e.s) m.d[d] = Object.assign(e, { t: Math.max(Date.now(), (e.t || 0) + 1), r }); else delete m.d[d]; wr(KM, m); soon(d); };
 const pool = () => {
   const have = new Set(mine(D).r.map(x => x[0])), M = H().data.marks, L = [];
   const dd = $$(".gd-dest").find(x => (($(".gd-dest-head h3", x) || {}).textContent || "").trim() === D);
@@ -10419,45 +10474,56 @@ const pool = () => {
 const chips = () => { const L = pool(); return L.length ? L.map(x => `<button type="button" data-r="add" data-k="${esc(x[0])}">＋ <bdi>${esc(x[1])}</bdi></button>`).join("") : `<p>${q.trim() ? "לא מצאנו מקום כזה באתר." : "הוספתם את כל המקומות."}</p>`; };
 let un = 0;
 const link = async () => {   // הקישור מוכן מראש, כדי שהלחיצה תפתח את וואטסאפ מיד
-  const p = mine(D), n = ++un; url = ""; const a = $("#rs .wa"); if (!p.r.length || !a) return;
-  const u = base() + "#rec=" + await window.__jy.pack(p); if (n !== un) return; url = u;
-  const b = $("#rs .wa"); if (b) b.href = "https://wa.me/?text=" + encodeURIComponent(`ההמלצות שלי ל${D}, כולל טיפים. אפשר לשמור מה שאהבתם:\n${u}`);
+  const n = ++un; url = ""; if (!mine(D).r.length || !$("#rs .wa")) return; try { await ensure(D); } catch (e) {} const p = mine(D);
+  const e = me().d[D] || {}, u = base() + "#rec=" + (LIVE && e.s && e.up >= e.t ? e.s : await window.__jy.pack(p)); if (n !== un) return; url = u;   // אחרי שהדף נשמר הקישור קצר
+  const b = $("#rs .wa"); if (b) b.href = "https://wa.me/?text=" + encodeURIComponent(msg(p, u)); if (!(e.up >= e.t)) soon(D);
 };
 const edit = () => {
   mode = "edit"; const p = mine(D), ok = p.r.length;
   show(`${TB("")}<div class="bd"><div class="hd"><h1>ההמלצות שלי ל${esc(D)}</h1><p>${ok ? cnt(ok) : "בוחרים מה היה שווה, ושולחים לחברים בקישור אחד."}</p>
-${ok ? `<div class="bt"><a class="go wa" target="_blank" rel="noopener">לשלוח בוואטסאפ</a><button type="button" class="go s" data-r="copy">להעתיק קישור</button></div><button type="button" class="lk" data-r="see">לראות מה החברים יראו</button><p id="rs-m" role="status"></p>` : ""}</div>
+${ok ? `<div class="bt"><a class="go wa" data-r="wa" target="_blank" rel="noopener">לשלוח בוואטסאפ</a><button type="button" class="go s" data-r="copy">להעתיק קישור</button></div><button type="button" class="lk" data-r="see">לראות מה החברים יראו</button><p id="rs-u" role="status"></p><p id="rs-m" role="status"></p>` : ""}</div>
 <div class="bx"><h2>מה היה שווה?</h2><input id="rs-q" type="search" value="${esc(q)}" placeholder="חיפוש: שם או סוג, למשל בית קפה" aria-label="חיפוש מקום ב${esc(D)}" autocomplete="off"><div class="rs-ch">${chips()}</div></div>
 ${p.r.map(x => { const f = info(D, x[0]); return `<article class="it"><div><b class="nm"><bdi>${esc(f.n)}</bdi></b><small>${esc(f.cat)}</small></div><button type="button" class="lk" data-r="del" data-k="${esc(x[0])}" aria-label="להסיר את ${esc(f.n)}">להסיר</button><input data-tip="${esc(x[0])}" maxlength="160" value="${esc(x[1])}" placeholder="למה שווה? משפט אחד, לא חובה" aria-label="טיפ על ${esc(f.n)}" autocomplete="off"></article>`; }).join("")}
-${ok ? `<div class="bx"><label>השם שיופיע בראש הדף<input id="rs-n" maxlength="24" value="${esc(me().n)}" placeholder="שם פרטי, לא חובה" autocomplete="given-name"></label><p>הוספתם מקומות אחרי ששלחתם? שולחים את הקישור שוב, והחדשים יסומנו אצל החברים.</p></div>` : ""}</div>`, "ההמלצות שלי");
-  link();
+${ok ? `<div class="bx"><label>השם שיופיע בראש הדף<input id="rs-n" maxlength="40" value="${esc(me().n)}" placeholder="רק השם, לא חובה" autocomplete="given-name"></label><p>שולחים את הקישור פעם אחת. כל מה שתוסיפו או תשנו כאן יתעדכן אצל החברים לבד.</p></div>` : ""}</div>`, "ההמלצות שלי");
+  link(); say(D);
 };
 const openMine = d => { D = d; q = ""; back = false; const o = $("#rs"); if (o) o.scrollTop = 0; edit(); };
 
 // ---------- פתיחת קישור ----------
 const fkey = p => p.i + "|" + p.d;
 const fromHash = async () => {
-  const h = location.hash; if (!/^#rec=[01][A-Za-z0-9_-]+$/.test(h)) return false;
-  let p = null; try { p = clean(await window.__jy.unpack(h.slice(5))); } catch (e) {}
+  const h = location.hash; if (!/^#rec=[A-Za-z0-9_-]+$/.test(h)) return false; const z = h.slice(5);
+  let p = null, off = false;
+  if (z.length === 22) { p = await wait(pull(z), 5000); if (!p) { off = true; p = Object.values(rd(KF, {})).find(x => x && x.s === z) || null; } }
+  else try { p = clean(await window.__jy.unpack(z)); } catch (e) {}
   back = false;
-  if (!p) { mode = "bad"; show(`${TB("")}<div class="bd"><div class="hd"><h1>הקישור לא נפתח</h1><p>נראה שהוא נקטע בדרך. אפשר לבקש ששולחים אותו שוב.</p><div class="bt"><button type="button" class="go" data-r="close">לאתר</button></div></div></div>`, "הקישור לא נפתח"); return true; }
+  if (!p) { mode = "bad"; show(`${TB("")}<div class="bd"><div class="hd"><h1>הקישור לא נפתח</h1><p>${off ? "יכול להיות שאין חיבור לאינטרנט כרגע." : "נראה שהוא נקטע בדרך. אפשר לבקש ששולחים אותו שוב."}</p><div class="bt">${off ? '<button type="button" class="go" data-r="again">לנסות שוב</button>' : ""}<button type="button" class="go" data-r="close">לאתר</button></div></div></div>`, "הקישור לא נפתח"); return true; }
   if (p.i && p.i !== me().i) {
-    const F = rd(KF, {}), o = F[fkey(p)];
-    if (o && o.t >= p.t) p = o; else { if (o) { const was = new Set(o.r.map(x => x[0])); p.nw = p.r.map(x => x[0]).filter(k => !was.has(k)); } F[fkey(p)] = p; wr(KF, F); }
+    const n = p.s && z.length !== 22 ? pull(p.s) : null, x = n && await wait(n, 2500); if (x && x.i === p.i && x.d === p.d) p = x; p = take(p);
+    if (n && x === undefined) n.then(y => { if (y && y.i === p.i && y.d === p.d) { const z = take(y), o = $("#rs"); if (mode === "view" && o && o.scrollTop < 40 && P === p) { P = z; view(); seen(z); } } }).catch(() => {});
+    P = p; view(); seen(p); $("#rs").scrollTop = 0; return true;
   }
   P = p; view(); $("#rs").scrollTop = 0; return true;
 };
 
 document.addEventListener("click", async e => {
-  const t = e.target.closest && e.target.closest("[data-r]"); if (!t || !t.closest("#rs,.rs-d,#rs-t") && !t.matches(".rs-b")) return; e.stopPropagation();
+  const t = e.target.closest && e.target.closest("[data-r]"); if (!t || !t.closest("#rs,.rs-d,.rs-h,#rs-t") && !t.matches(".rs-b")) return; e.stopPropagation();
   const a = t.dataset.r, k = t.dataset.k;
   if (a === "tog") {
     const d = t.dataset.d, L = mine(d).r, on = !L.some(x => x[0] === k); put(d, on ? [[k, "", day()], ...L] : L.filter(x => x[0] !== k)); all();
     return toast(on ? "נוסף להמלצות שלי" : "ירד מההמלצות שלי", on ? d : "");
   }
+  if (a === "wa") { shared(D); return; }   // הקישור עצמו נפתח כרגיל
   if (a === "me") { toast(""); return openMine(t.dataset.d); }
-  if (a === "fr") { P = rd(KF, {})[k]; if (P) { back = false; view(); } return; }
+  if (a === "fr") {
+    P = rd(KF, {})[k]; if (!P) return; back = false; const p = P; if (p.s) { t.setAttribute("aria-busy", "true"); const n = await wait(pull(p.s), 1500); t.removeAttribute("aria-busy"); if (n && n.i === p.i && n.d === p.d) P = take(n); }
+    view(); seen(P); return;
+  }
   if (a === "close") return close();
+  if (a === "again") return fromHash();
+  if (a === "hub") return hub();
+  if (a === "hc") { hc = +t.dataset.k; const h = t.closest(".rs-h"); h.innerHTML = h.__h = hubH(); const n = $(`[data-r=hc][data-k="${hc}"]`, h); if (n) n.focus({ preventScroll: true }); return; }
+  if (a === "frs") { hc = 1; return hub(); }
   if (a === "edit") return edit();
   if (a === "mine") return openMine(P.d);
   if (a === "star") { const x = P.r.find(y => y[0] === k); keep(P, x, !saved(P.d, k)); view(); const b = $(`#rs .sr[data-k="${CSS.escape(k)}"]`); if (b) b.focus({ preventScroll: true }); return; }
@@ -10467,26 +10533,38 @@ document.addEventListener("click", async e => {
   if (a === "add") { const r = mine(D).r; r.unshift([k, "", day()]); put(D, r); q = ""; edit(); const i = $(`#rs [data-tip="${CSS.escape(k)}"]`); if (i) i.focus(); return; }
   if (a === "del") { put(D, mine(D).r.filter(x => x[0] !== k)); return edit(); }
   if (a === "see") { P = mine(D); back = true; view(); $("#rs").scrollTop = 0; return; }
-  if (a === "copy") { const m = $("#rs-m"); let ok = false; if (!url) await link(); try { await navigator.clipboard.writeText(url); ok = true; } catch (er) {} if (m) { m.textContent = ok ? "הקישור הועתק ✓" : "לא הצלחנו להעתיק. אפשר לשלוח בוואטסאפ."; } }
+  if (a === "copy") { const m = $("#rs-m"); let ok = false; if (!url) await link(); shared(D); try { await navigator.clipboard.writeText(url); ok = true; } catch (er) {} if (m) { m.textContent = ok ? "הקישור הועתק ✓" : "לא הצלחנו להעתיק. אפשר לשלוח בוואטסאפ."; } }
 }, true);
 document.addEventListener("input", e => {
   const t = e.target; if (!t.closest || !t.closest("#rs")) return;
   if (t.id === "rs-q") { q = t.value; { const c = $("#rs .rs-ch"); c.innerHTML = chips(); c.scrollLeft = 0; }; }
-  else if (t.id === "rs-n") { const m = me(); m.n = cut(t.value, 24); wr(KM, m); link(); }
+  else if (t.id === "rs-n") { const m = me(); m.n = cut(t.value, 40); const was = Object.keys(m.d).filter(d => m.d[d].sh); was.forEach(d => { m.d[d].t = Math.max(Date.now(), (m.d[d].t || 0) + 1); }); wr(KM, m); was.forEach(soon); link(); }
   else if (t.dataset.tip) { const r = mine(D).r, x = r.find(y => y[0] === t.dataset.tip); if (x) { x[1] = cut(t.value, 160); put(D, r); link(); } }
 });
 document.addEventListener("keydown", e => {
   const o = $("#rs"); if (!o) return;
   if (e.key === "Escape") { e.stopPropagation(); return back ? edit() : close(); }
-  if (e.key === "Tab") { const L = $$("button,a[href],input", o); if (!L.length) return; const f = L[0], z = L[L.length - 1], c = document.activeElement; if (e.shiftKey && (c === f || c === o)) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && c === z) { e.preventDefault(); f.focus(); } }
+  if (e.key === "Tab") { const L = $$("button,a[href],input,select", o); if (!L.length) return; const f = L[0], z = L[L.length - 1], c = document.activeElement; if (e.shiftKey && (c === f || c === o)) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && c === z) { e.preventDefault(); f.focus(); } }
 }, true);
 addEventListener("hashchange", () => { fromHash(); });
+
+// ---------- כל הדפים שלי, ומה שקיבלתי מחברים ----------
+let hc = 0;   // 0 שלי, 1 של חברים
+const hubH = () => {
+  const m = me(), L = Object.keys(m.d).map(d => mine(d)).filter(p => p.r.length).sort((a, b) => b.t - a.t), F = Object.entries(rd(KF, {})).filter(([, p]) => p && p.r && RX(p.d).length), left = Object.keys(window.__RECS || {}).filter(d => !L.some(p => p.d === d));
+  return `<div class="hx" role="group" aria-label="רשימות המלצות"><button type="button" data-r="hc" data-k="0" aria-pressed="${!hc}">הרשימות שלי</button><button type="button" data-r="hc" data-k="1" aria-pressed="${!!hc}">של חברים${F.length ? ` (${F.length})` : ""}</button></div><div class="hc"${hc ? " hidden" : ""}>${L.length ? L.map(p => `<article class="hb"><div><b>${esc(p.d)}</b><small>${cnt(p.r.length)}</small></div><p><bdi>${p.r.slice(0, 3).map(x => esc(info(p.d, x[0]).n)).join("</bdi>, <bdi>")}</bdi>${p.r.length > 3 ? ` ועוד ${p.r.length - 3}` : ""}</p><button type="button" data-r="me" data-d="${esc(p.d)}">לפתוח ולשלוח</button></article>`).join("") : `<p class="hp">עוד אין לכם המלצות. בכל כרטיס במדריך יש כפתור ״💌 להמלצות שלי״, ואפשר גם להתחיל כאן.</p>`}
+<label class="hs">${L.length ? "רשימה ליעד נוסף" : "בחירת יעד"}<select data-hs><option value="">בוחרים יעד</option>${left.map(d => `<option>${esc(d)}</option>`).join("")}</select></label>
+</div><div class="hc"${hc ? "" : " hidden"}>${F.length ? F.sort((a, b) => (b[1].t || 0) - (a[1].t || 0)).map(([i, p]) => { const w = (p.nw || []).length; return `<button type="button" class="hf" data-r="fr" data-k="${esc(i)}"><b>${esc(p.d)}</b><span>${p.n ? "ההמלצות של " + esc(p.n) : "המלצות מחברים"} · ${cnt(p.r.length)}</span>${w ? `<em>${w === 1 ? "אחת חדשה" : w + " חדשות"}</em>` : ""}<i aria-hidden="true">‹</i></button>`; }).join("") : `<p class="hp">כשחברים שולחים לכם קישור להמלצות, הרשימה כולה נשמרת כאן ומתעדכנת לבד.</p>`}</div>`;
+};
+const hubP = () => { const e = $("#mytrip .mt-pane[data-p=mine]"); if (!e) return; let b = $(":scope>.rs-h", e); if (!b) { b = document.createElement("div"); b.className = "rs-h"; e.append(b); } const h = hubH(); if (b.__h !== h && !b.contains(document.activeElement)) { b.__h = h; b.innerHTML = h; } };
+const hub = () => { mode = "hub"; back = false; show(`${TB("")}<div class="bd"><div class="hd"><h1>רשימות המלצות</h1></div><div class="rs-h">${hubH()}</div></div>`, "ההמלצות שלי").scrollTop = 0; };
+document.addEventListener("change", e => { const t = e.target; if (t.matches && t.matches("[data-hs]") && t.value) { const d = t.value; t.value = ""; t.blur(); openMine(d); } });
 
 // ---------- השורה בעמוד היעד ----------
 const row = d => {
   const j = $(":scope>.wy-j", d), rc = $(":scope>details.rc", d); if (!j || !rc) return; const k = rc.dataset.k; if (!RX(k).length) return;
-  const at = $(":scope>.tp", d) || j; let r = $(":scope>.rs-d", d); if (!r) { r = document.createElement("div"); r.className = "rs-d"; }
-  const n = mine(k).r.length, h = Object.entries(rd(KF, {})).filter(([, p]) => p && p.d === k).map(([i, p]) => `<button type="button" class="fr" data-r="fr" data-k="${esc(i)}">${p.n ? "ההמלצות של " + esc(p.n) : "המלצות שקיבלתם"}</button>`).join("") + `<button type="button" data-r="me" data-d="${esc(k)}">${n ? `ההמלצות שלי (${n})` : "הייתם כאן? להמליץ לחברים"}</button>`;
+  const at = j; let r = $(":scope>.rs-d", d); if (!r) { r = document.createElement("div"); r.className = "rs-d"; }
+  const n = mine(k).r.length, h = Object.entries(rd(KF, {})).filter(([, p]) => p && p.d === k).map(([i, p]) => `<button type="button" class="fr" data-r="fr" data-k="${esc(i)}">${p.n ? "ההמלצות של " + esc(p.n) : "המלצות שקיבלתם"}${(p.nw || []).length ? ` · ${p.nw.length === 1 ? "אחת חדשה" : p.nw.length + " חדשות"}` : ""}</button>`).join("") + `<button type="button" data-r="me" data-d="${esc(k)}">${n ? `ההמלצות שלי (${n})` : "הייתם כאן? להמליץ לחברים"}</button>`;
   if (r.dataset.h !== h) { r.dataset.h = h; r.innerHTML = h; } if (at.nextElementSibling !== r) at.after(r);
 };
 // כפתור בכל כרטיס: בלינות ליד ⭐ ו־✅, ובמקומות בתוך הכרטיס הפתוח
@@ -10508,10 +10586,10 @@ const toast = (m, d) => {
   o.hidden = !m; if (!m) return;
   o.innerHTML = `<span>${m}</span>${d ? `<button type="button" data-r="me" data-d="${esc(d)}">לפתוח ולשלוח</button>` : ""}`; tt = window.setTimeout(() => toast(""), 4500);
 };
-const all = () => $$(".gd-dest").forEach(e => { row(e); cards(e); });
-window.__shr = { openMine, fromHash };
-let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d,.rs-b,#rs-t"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
-all(); await fromHash();
+const all = () => { $$(".gd-dest").forEach(e => { row(e); cards(e); }); hubP(); };
+window.__shr = { openMine, fromHash, hub };
+let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d,.rs-h,.rs-b,#rs-t"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
+all(); await fromHash(); window.setTimeout(() => { flush(); fresh(); }, 2500);
 return "share ok";
 
 })()).slice(0,80));}catch(e){__log.push("share.js"+' ERR '+e);}

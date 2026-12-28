@@ -25,7 +25,7 @@ python3 recs174.py out
 node --check out/bundle.js
 # נוחות בדרך: קפיצה ביעד, סרגל תחתון, כרטיסים קצרים, פתוח עכשיו (27.12.2026)
 python3 way.py out/bundle.js && node --check out/bundle.js
-# תצוגה קצרה: לינות, מסננים, הכי שווה כאן (28.12.2026)
+# תצוגה קצרה: כרטיסי לינה ודף הבית (28.12.2026)
 python3 view.py out/bundle.js && node --check out/bundle.js
 # ההמלצות שלי: דף אישי שנשלח בקישור (28.12.2026)
 python3 share.py out/bundle.js && node --check out/bundle.js

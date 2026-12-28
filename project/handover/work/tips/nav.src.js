@@ -57,6 +57,7 @@ async function home() {
   await waitFor("#gd-countries, #mytrip");
 }
 const A = window.__navA = {
+  recs: () => window.__shr && window.__shr.hub(),
   top: () => { const r = $("#root"); if (r) r.scrollTo({ top: 0, behavior: "smooth" }); scrollTo({ top: 0, behavior: "smooth" }); },
   choose: () => { toGuide(); go($("#choose")); },
   plan: () => { toGuide(); go($("#plan")); },
@@ -93,7 +94,7 @@ function panelHTML() {
 <div class="nv-g"><h3>מדינות ולינות</h3><div class="nv-c">${cs.map(n => chip("country", n, n, n === cur ? "on" : "")).join("")}</div>
 ${cur && parts.length ? `<div class="nv-sub"><p>ב${cur}:</p><div class="nv-c">${parts.map(([k, t]) => chip("part", k, t, "sub")).join("")}</div></div>` : ""}</div>
 <div class="nv-g"><h3>לפני הנסיעה</h3><div class="nv-c">${chip("bt", "visa", "ויזה וטיסה")}${chip("bt", "health", "בריאות וביטוח")}${chip("bt", "cost", "כמה זה עולה")}${chip("bt", "pack", "מה לארוז")}</div></div>
-<div class="nv-g"><h3>הטיול שלכם</h3><div class="nv-c">${chip("trip", "route", "המסלול וההזמנות")}${window.__docs ? chip("docs", "", "מסמכים וקבלות") : ""}${chip("trip", "favs", "שמורים ⭐")}${chip("trip", "todo", "לשים לב")}${chip("trip", "tools", "כלים")}${chip("quick", "add", "➕ להוסיף הזמנה")}${chip("quick", "sos", "חירום")}${chip("quick", "conv", "מטבע")}${chip("quick", "lang", "משפטים")}</div></div>
+<div class="nv-g"><h3>הטיול שלכם</h3><div class="nv-c">${chip("trip", "route", "המסלול וההזמנות")}${window.__docs ? chip("docs", "", "מסמכים וקבלות") : ""}${chip("trip", "favs", "שמורים ⭐")}${window.__shr ? chip("recs", "", "ההמלצות שלי ושל חברים") : ""}${chip("trip", "todo", "לשים לב")}${chip("trip", "tools", "כלים")}${chip("quick", "add", "➕ להוסיף הזמנה")}${chip("quick", "sos", "חירום")}${chip("quick", "conv", "מטבע")}${chip("quick", "lang", "משפטים")}</div></div>
 <div class="nv-g"><h3>בדרך</h3><div class="nv-c">${window.__svc ? chip("svc", "", "📍 לידי: המלצות, כספומט, מכבסה ועוד") : window.__near ? chip("near", "", "📍 מה לידי עכשיו") : ""}${chip("journal", "", "יומן")}${chip("book", "", "📖 ספר הטיול")}${chip("expenses", "", "מי שילם מה")}${chip("people", "", "מי שהכרנו")}${$(".ai-fab") ? chip("ai", "", "שאלו את העוזר") : ""}</div></div>`;
 }
 let ov = null, btn = null;
