@@ -191,7 +191,10 @@ button.rs-b{font:inherit;font-size:13px;border:1px solid #d9c3ad;background:#fff
 #rs-t{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:2147482000;max-width:420px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#3a2a22;color:#fff;border-radius:16px;padding:8px;padding-inline-start:16px;font:600 15px/1.4 fb,sans-serif;box-shadow:0 6px 22px #0004}
 #rs-t[hidden]{display:none}
 #rs-t button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:#fff;color:#8f3812;font:inherit;font-weight:700;cursor:pointer}
-@media print{.rs-d,.rs-b,#rs-t{display:none}}`;
+.rs-j{margin-top:8px}.rs-j .rs-b{min-height:44px;padding:4px 14px;font-size:14.5px}
+.rs-j .jf{display:grid;gap:10px;background:#fff3e3;border:1px solid #f0cfa8;border-radius:14px;padding:12px}.rs-j label{display:grid;gap:4px;font-weight:700;font-size:15px}.rs-j select{width:100%;min-width:0;min-height:48px;border:1px solid #d9b48a;border-radius:12px;background:#fff;color:#3b2716;font:inherit;font-weight:400;font-size:16px;padding:0 12px}
+.rs-j .je{margin:0;color:#a02318;font-weight:700}.rs-j .je:empty{display:none}.rs-j .jb{display:flex;flex-wrap:wrap;gap:8px}.rs-j .jb button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid #d9b48a;background:#fff;color:#7a2a10;font:inherit;font-size:15px;font-weight:700;cursor:pointer}.rs-j .jb .p{background:#a5431a;border-color:#a5431a;color:#fff}
+@media print{.rs-d,.rs-b,.rs-j,#rs-t{display:none}}`;
 document.head.appendChild(st);
 
 // ---------- המסך ----------
@@ -291,11 +294,22 @@ const fromHash = async () => {
 };
 
 document.addEventListener("click", async e => {
-  const t = e.target.closest && e.target.closest("[data-r]"); if (!t || !t.closest("#rs,.rs-d,.rs-h,#rs-t") && !t.matches(".rs-b")) return; e.stopPropagation();
+  const t = e.target.closest && e.target.closest("[data-r]"); if (!t || !t.closest("#rs,.rs-d,.rs-h,.rs-j,#rs-t") && !t.matches(".rs-b")) return; e.stopPropagation();
   const a = t.dataset.r, k = t.dataset.k;
   if (a === "tog") {
     const d = t.dataset.d, L = mine(d).r, on = !L.some(x => x[0] === k); put(d, on ? [[k, "", day()], ...L] : L.filter(x => x[0] !== k)); all();
     return toast(on ? "נוסף להמלצות שלי" : "ירד מההמלצות שלי", on ? d : "");
+  }
+  if (a === "jr") {
+    const o = jrOf(t), bx = t.closest(".rs-j"); if (!o) return; const on = jrIn(o.r.id);
+    if (on) { put(on[0], mine(on[0]).r.filter(x => x[0] !== on[1])); all(); toast("ירד מההמלצות שלי"); }
+    else { const d = dOf(o.e.place), id = idOf(d, o.r.n); if (id) jrAdd(o, d, id); else { JO = o.r.id; jrRows(); const n = $(".jd", bx); if (n) (n.value ? $(".jc", bx) : n).focus({ preventScroll: true }); return; } }
+    const n = $("[data-r=jr]", bx); if (n) n.focus({ preventScroll: true }); return;
+  }
+  if (a === "jno") { const bx = t.closest(".rs-j"); JO = ""; jrRows(); const n = $("[data-r=jr]", bx); if (n) n.focus({ preventScroll: true }); return; }
+  if (a === "jadd") {
+    const bx = t.closest(".rs-j"), o = jrOf(t), d = $(".jd", bx).value; if (!o) return; if (!d) { $(".je", bx).textContent = "צריך לבחור יעד."; return $(".jd", bx).focus(); }
+    jrAdd(o, d, idOf(d, o.r.n) || `x:${$(".jc", bx).value}:${cut(o.r.n, 60)}`); const n = $("[data-r=jr]", bx); if (n) n.focus({ preventScroll: true }); return;
   }
   if (a === "wa") { shared(D); return; }   // הקישור עצמו נפתח כרגיל
   if (a === "me") { toast(""); return openMine(t.dataset.d); }
@@ -386,14 +400,36 @@ const cards = e => {
   $$(".gd-lodge:not(.ml-card)>.hm2-mk", e).forEach(m => { const h = $("h4", m.parentElement); if (!h) return; const n = cut(h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.nodeValue : h.textContent, 85); if (n) btn(m, null, d, "l:" + n, n); });
   $$(".rc-card[data-id]", rc).forEach(c => { const i = $(":scope>.rc-in", c), l = i && $(":scope>.rc-links", i), f = info(d, c.dataset.id); if (l && f) btn(i, l, d, c.dataset.id, f.n); });
 };
+// ---------- מהיומן לרשימה: ליד כל 👍 ביומן יש כפתור. שום דבר לא נוסף בלי לחיצה ----------
+const KJ = "t.me.jr"; let JO = "";   // KJ: איזה 👍 כבר נוסף ולאן. JO: הטופס הפתוח
+const nrm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u0591-\u05c7]/g, "").replace(/['"׳״`’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const dOf = s => { const p = " " + nrm(s) + " "; if (p === "  ") return ""; const L = Object.keys(window.__RECS || {}), n = d => d.split(/ \/ | – /).map(nrm).filter(x => x.length > 1); return L.find(d => nrm(d) === p.trim()) || L.filter(d => n(d).some(x => p.includes(" " + x + " ") || p.includes(" ב" + x + " "))).sort((a, b) => b.length - a.length)[0] || ""; };
+const idOf = (d, s) => {   // רק התאמה ברורה אחת. אם יש ספק, זה נכנס כמקום אישי
+  const c = nrm(s); if (!d || c.length < 3) return "";
+  const L = [...RX(d).map(r => [r.id, nrm(r.n)]), ...((window.__LODGE || {})[d] || []).map(l => ["l:" + cut(l.n, 85), nrm(l.n)])], x = L.filter(y => y[1] === c); if (x.length) return x[0][0];
+  const w = L.filter(y => c.length > 4 && nrm(d) !== c && (" " + y[1] + " ").includes(" " + c + " ") || y[1].length > 4 && (" " + c + " ").includes(" " + y[1] + " ")); return w.length === 1 && info(d, w[0][0]) ? w[0][0] : "";
+};
+const kind = s => ([[/קפה|coffee|cafe/i, "בית קפה"], [/מסעד|אוכל|פאד|פיצ|המבורגר|restaurant|food/i, "מסעדה"], [/חוף|beach/i, "חוף"], [/מלון|הוסטל|לינה|hostel|hotel|resort/i, "לינה"], [/חנות|שוק|קניות|market|shop/i, "קניות"], [/עיסוי|מסאז|ספא|massage|spa/i, "ספא"]].find(x => x[0].test(s)) || [0, "אטרקציה"])[1];
+const jrOf = b => { const li = b.closest("li"), x = li && $(".jr-x", li), h = window.__jpH, e = h && h.entryOf(li.closest(".gd-entry")), r = e && x && h.jrFor(e.id).find(y => y.id === x.dataset.x); return r ? { e, r } : null; };
+const jrIn = i => { const x = rd(KJ, {})[i]; return x && mine(x[0]).r.some(y => y[0] === x[1]) ? x : null; };
+const jrForm = (e, r) => { const d = dOf(e.place), L = Object.keys(window.__RECS || {}), k = kind(r.n + " " + (r.w || "")); return `<div class="jf"><label>יעד<select class="jd"><option value="">בוחרים יעד</option>${L.map(y => `<option${y === d ? " selected" : ""}>${esc(y)}</option>`).join("")}</select></label><label>סוג<select class="jc">${XC.map(([v, n]) => `<option value="${v}"${v === k ? " selected" : ""}>${n}</option>`).join("")}</select></label><p class="je" role="status"></p><div class="jb"><button type="button" class="p" data-r="jadd">להוסיף</button><button type="button" data-r="jno">ביטול</button></div></div>`; };
+const jrRows = () => $$(".gd-entry .jr-box .jr-list li.up").forEach(li => {
+  const x = $(".jr-x", li), sp = $(":scope>span:not(.jr-th)", li); if (!x || !sp) return; let b = $(".rs-j", sp); const i = x.dataset.x, on = jrIn(i), op = !on && JO === i, g = on ? "1" + on.join() : op ? "2" : "0"; if (b && b.dataset.g === g) return;
+  if (!b) { b = document.createElement("div"); b.className = "rs-j"; sp.append(b); } b.dataset.g = g;
+  const o = op && jrOf(b); b.innerHTML = o ? jrForm(o.e, o.r) : `<button type="button" class="rs-b" data-r="jr" aria-pressed="${!!on}">${on ? "💌 בהמלצות שלי ✓" : "💌 להוסיף להמלצות שלי"}</button>`;
+});
+const jrAdd = (o, d, id) => {
+  const r = mine(d).r; if (!r.some(y => y[0] === id)) put(d, [[id, cut(o.r.w, 160), day()], ...r]);
+  const J = rd(KJ, {}); J[o.r.id] = [d, id]; wr(KJ, J); JO = ""; all(); toast(`<bdi>${esc(info(d, id).n)}</bdi> נוסף להמלצות שלי ל${esc(d)}`, d);
+};
 let tt = 0;
 const toast = (m, d, k, h) => {
   clearTimeout(tt); let o = $("#rs-t"); if (!o) { if (!m) return; o = document.createElement("div"); o.id = "rs-t"; o.setAttribute("role", "status"); document.body.appendChild(o); }
   o.hidden = !m; if (!m) return;
   o.innerHTML = `<span>${m}</span>${d ? `<button type="button" data-r="me" data-d="${esc(d)}">לפתוח ולשלוח</button>` : k ? `<button type="button" data-r="fr" data-k="${esc(k)}">לפתוח</button>` : h ? '<button type="button" data-r="frs">לפתוח</button>' : ""}`; tt = window.setTimeout(() => toast(""), k || h ? 12000 : 4500);
 };
-const all = () => { $$(".gd-dest").forEach(e => { row(e); cards(e); }); hubP(); const b = $("#mytrip .mt-sub [data-s=mine] .n"), n = news(); if (b) { b.hidden = !n; if (b.textContent !== String(n)) b.textContent = String(n); } };
+const all = () => { $$(".gd-dest").forEach(e => { row(e); cards(e); }); jrRows(); hubP(); const b = $("#mytrip .mt-sub [data-s=mine] .n"), n = news(); if (b) { b.hidden = !n; if (b.textContent !== String(n)) b.textContent = String(n); } };
 window.__shr = { openMine, fromHash, hub, news, send };
-let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d,.rs-h,.rs-b,#rs-t"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
+let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d,.rs-h,.rs-b,.rs-j,#rs-t"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
 all(); await fromHash(); window.setTimeout(() => { flush(); fresh(); }, 2500);
 return "share ok";
