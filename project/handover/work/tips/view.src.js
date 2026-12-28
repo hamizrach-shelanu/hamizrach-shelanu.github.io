@@ -103,7 +103,7 @@ const rate = r => { const v = (window.__RVD || {})[r.id]; if (v) return `⭐ ${v
 const top = d => {
   const r = $(":scope>details.rc", d), j = $(":scope>.wy-j", d); if (!r || !j) return;
   const k = r.dataset.k; let t = $(":scope>.tp", d); if (t && t.dataset.k === k) { if (j.nextElementSibling !== t) j.after(t); return; } if (t) t.remove();
-  const L = (PK[k] || []).map(id => ((window.__RECS || {})[k] || []).find(x => x.id === id)).filter(Boolean); if (L.length < 2) return;
+  const L = (PK[k] || []).map(id => ((window.__RECS || {})[k] || []).find(x => x.id === id)).filter(Boolean); if (L.length < 3) return;
   t = document.createElement("section"); t.className = "tp"; t.dataset.k = k;
   t.innerHTML = `<h4>הכי שווה כאן</h4><div>${L.map(x => `<button type="button" data-id="${esc(x.id)}"><small>${esc(CN[x.cat] || x.cat)}</small><b><bdi>${esc(x.n)}</bdi></b><i>${rate(x)}</i><span>${esc(x.d)}</span></button>`).join("")}</div>`;
   j.after(t);
