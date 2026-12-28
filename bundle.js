@@ -5353,7 +5353,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf180";
+const TAG = "uf181";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -5831,7 +5831,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf180", KEY = "gdMyLodges";
+const TAG = "uf181", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -6773,7 +6773,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf180";
+const TAG = "uf181";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };
@@ -10380,7 +10380,12 @@ st.textContent = `.rs-d{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.gd-
 #rs input{width:100%;min-height:48px;border:1px solid #d9b48a;border-radius:12px;padding:6px 12px;background:#fff;color:#3b2716;font-size:16px}#rs input::placeholder{color:#7b6852;opacity:1}#rs label{font-weight:700;display:grid;gap:6px}
 #rs .it input{grid-column:1/-1;margin-top:6px}
 #rs .rs-ch{display:flex;gap:7px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:0 -14px;padding:3px 14px}#rs .rs-ch::-webkit-scrollbar{display:none}#rs .rs-ch button{flex:none;white-space:nowrap;min-height:44px;border:1px solid #f0cfa8;border-radius:99px;padding:4px 14px;background:#fff1de;color:#8f3812;font-weight:700;font-size:15px;text-align:start}
-@media print{.rs-d{display:none}}`;
+button.rs-b{font:inherit;font-size:13px;border:1px solid #d9c3ad;background:#fff;color:#5f544b;border-radius:999px;padding:4px 11px;min-height:34px;cursor:pointer}.rs-b[aria-pressed=true]{background:#e8f1e5;border-color:#8fb589;color:#22532d;font-weight:600}
+.rc-card .rs-b{align-self:flex-start;width:max-content;min-height:40px;padding:4px 14px;margin:4px 0 2px;font-size:14px}
+#rs-t{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:2147482000;max-width:420px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#3a2a22;color:#fff;border-radius:16px;padding:8px;padding-inline-start:16px;font:600 15px/1.4 fb,sans-serif;box-shadow:0 6px 22px #0004}
+#rs-t[hidden]{display:none}
+#rs-t button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:#fff;color:#8f3812;font:inherit;font-weight:700;cursor:pointer}
+@media print{.rs-d,.rs-b,#rs-t{display:none}}`;
 document.head.appendChild(st);
 
 // ---------- המסך ----------
@@ -10444,9 +10449,13 @@ const fromHash = async () => {
 };
 
 document.addEventListener("click", async e => {
-  const t = e.target.closest && e.target.closest("[data-r]"); if (!t || !t.closest("#rs,.rs-d")) return; e.stopPropagation();
+  const t = e.target.closest && e.target.closest("[data-r]"); if (!t || !t.closest("#rs,.rs-d,#rs-t") && !t.matches(".rs-b")) return; e.stopPropagation();
   const a = t.dataset.r, k = t.dataset.k;
-  if (a === "me") return openMine(t.dataset.d);
+  if (a === "tog") {
+    const d = t.dataset.d, L = mine(d).r, on = !L.some(x => x[0] === k); put(d, on ? [[k, "", day()], ...L] : L.filter(x => x[0] !== k)); all();
+    return toast(on ? "נוסף להמלצות שלי" : "ירד מההמלצות שלי", on ? d : "");
+  }
+  if (a === "me") { toast(""); return openMine(t.dataset.d); }
   if (a === "fr") { P = rd(KF, {})[k]; if (P) { back = false; view(); } return; }
   if (a === "close") return close();
   if (a === "edit") return edit();
@@ -10480,9 +10489,28 @@ const row = d => {
   const n = mine(k).r.length, h = Object.entries(rd(KF, {})).filter(([, p]) => p && p.d === k).map(([i, p]) => `<button type="button" class="fr" data-r="fr" data-k="${esc(i)}">${p.n ? "ההמלצות של " + esc(p.n) : "המלצות שקיבלתם"}</button>`).join("") + `<button type="button" data-r="me" data-d="${esc(k)}">${n ? `ההמלצות שלי (${n})` : "הייתם כאן? להמליץ לחברים"}</button>`;
   if (r.dataset.h !== h) { r.dataset.h = h; r.innerHTML = h; } if (at.nextElementSibling !== r) at.after(r);
 };
-const all = () => $$(".gd-dest").forEach(row);
+// כפתור בכל כרטיס: בלינות ליד ⭐ ו־✅, ובמקומות בתוך הכרטיס הפתוח
+let MY = new Set();
+const btn = (box, before, d, k, n) => {
+  let b = $(":scope>.rs-b", box); if (!b) { b = document.createElement("button"); b.type = "button"; b.className = "rs-b"; b.dataset.r = "tog"; if (before) before.before(b); else box.append(b); }
+  const on = String(MY.has(k)); if (b.dataset.k === k && b.getAttribute("aria-pressed") === on) return;
+  b.dataset.k = k; b.dataset.d = d; b.setAttribute("aria-pressed", on); b.textContent = on === "true" ? "💌 בהמלצות שלי ✓" : "💌 להמלצות שלי";
+  b.setAttribute("aria-label", (on === "true" ? "להסיר מההמלצות שלי: " : "להוסיף להמלצות שלי: ") + n);
+};
+const cards = e => {
+  const rc = $(":scope>details.rc", e), d = rc && rc.dataset.k; if (!d || !RX(d).length) return; MY = new Set(mine(d).r.map(x => x[0]));
+  $$(".gd-lodge:not(.ml-card)>.hm2-mk", e).forEach(m => { const h = $("h4", m.parentElement); if (!h) return; const n = cut(h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.nodeValue : h.textContent, 85); if (n) btn(m, null, d, "l:" + n, n); });
+  $$(".rc-card[data-id]", rc).forEach(c => { const i = $(":scope>.rc-in", c), l = i && $(":scope>.rc-links", i), f = info(d, c.dataset.id); if (l && f) btn(i, l, d, c.dataset.id, f.n); });
+};
+let tt = 0;
+const toast = (m, d) => {
+  clearTimeout(tt); let o = $("#rs-t"); if (!o) { if (!m) return; o = document.createElement("div"); o.id = "rs-t"; o.setAttribute("role", "status"); document.body.appendChild(o); }
+  o.hidden = !m; if (!m) return;
+  o.innerHTML = `<span>${m}</span>${d ? `<button type="button" data-r="me" data-d="${esc(d)}">לפתוח ולשלוח</button>` : ""}`; tt = window.setTimeout(() => toast(""), 4500);
+};
+const all = () => $$(".gd-dest").forEach(e => { row(e); cards(e); });
 window.__shr = { openMine, fromHash };
-let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
+let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d,.rs-b,#rs-t"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
 all(); await fromHash();
 return "share ok";
 
