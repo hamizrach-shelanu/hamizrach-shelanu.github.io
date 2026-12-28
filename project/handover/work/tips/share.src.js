@@ -88,17 +88,29 @@ addEventListener("online", flush);
 const take = p => {
   const F = rd(KF, {}), i = p.i + "|" + p.d, o = F[i]; let x = p;
   if (o && o.t >= p.t) { x = o; if (p.s && !o.s) x.s = p.s; } else if (o) { const was = new Set(o.r.map(y => y[0])), now = new Set(p.r.map(y => y[0])); x.nw = [...(o.nw || []).filter(k => now.has(k)), ...p.r.map(y => y[0]).filter(k => !was.has(k))]; if (!p.s && o.s) x.s = o.s; }
+  if (o && o !== x) { if (o.f) x.f = 1; if (o.c) x.c = o.c; }
   F[i] = x; wr(KF, F); return x;
 };
 const seen = p => { const F = rd(KF, {}), i = p.i + "|" + p.d; if (F[i] && (F[i].nw || []).length) { F[i].nw = []; wr(KF, F); } };
 const wait = (p, ms) => Promise.race([p.catch(() => null), new Promise(z => window.setTimeout(() => z(undefined), ms))]);
-const fresh = async () => {   // בדיקה שקטה, לכל היותר פעם בשעה לכל דף
-  for (const [i, p] of Object.entries(rd(KF, {})).slice(0, 12)) {
-    if (!p || !p.s || Date.now() - (p.c || 0) < 36e5) continue; const n = await wait(pull(p.s), 8000); if (n === undefined) return;
-    if (n && n.i === p.i && n.d === p.d) take(n); const F = rd(KF, {}); if (F[i]) { F[i].c = Date.now(); wr(KF, F); }
-  }
-  if (!$("#rs")) all();
+// רשימות שעוקבים אחריהן: בודקים בכל כניסה לאתר, בחזרה אליו וכל כמה דקות. הודעה רק על מה שנוסף עכשיו
+const news = () => Object.values(rd(KF, {})).reduce((n, p) => n + (p && p.f ? (p.nw || []).length : 0), 0);
+let busy = false;
+const fresh = async () => {
+  if (busy || document.visibilityState === "hidden") return; busy = true; const got = [];
+  try {
+    for (const [i, p] of Object.entries(rd(KF, {})).filter(([, p]) => p && p.f && p.s).slice(0, 20)) {
+      if (Date.now() - (p.c || 0) < 9e4) continue; const n = await wait(pull(p.s), 8000); if (n === undefined) break;
+      if (n && n.i === p.i && n.d === p.d && rd(KF, {})[i]) { const was = new Set(p.r.map(x => x[0])); take(n); const k = n.r.filter(x => !was.has(x[0])).length; if (k) got.push([i, n, k]); }
+      const F = rd(KF, {}); if (F[i]) { F[i].c = Date.now(); wr(KF, F); }
+    }
+  } catch (e) {}
+  busy = false; if (!got.length) return; if (!$("#rs")) all(); else if (mode === "hub") { const h = $("#rs .rs-h"); if (h) h.innerHTML = hubH(); }
+  const [i, p, k] = got[0];
+  if (got.length > 1) toast(`יש המלצות חדשות ב־${got.length} רשימות שאתם עוקבים אחריהן`, "", "", 1); else toast(`${k === 1 ? "נוספה המלצה" : `נוספו ${k} המלצות`} ל${esc(p.d)}${p.n ? ` ברשימה של ${esc(p.n)}` : ""}`, "", i);
 };
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") window.setTimeout(fresh, 800); });
+window.setInterval(fresh, 3e5);
 
 const st = document.createElement("style"); st.id = "rs-css";
 st.textContent = `.rs-d{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.gd-dest:not(.open).acc>.rs-d{display:none}
@@ -110,6 +122,7 @@ st.textContent = `.rs-d{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.gd-
 .rs-h .hx button{min-height:44px;border:0;border-radius:99px;background:none;color:#5a3a22;font:inherit;font-weight:700;cursor:pointer}.rs-h .hx [aria-pressed=true]{background:#a5431a;color:#fff}
 .rs-h .hf{display:grid;grid-template-columns:1fr auto 14px;gap:2px 10px;align-items:center;width:100%;min-height:68px;padding:11px 16px;text-align:start;background:#fff;border:1px solid #ecd9c2;border-radius:16px;color:#3b2716;font:inherit;cursor:pointer}
 .rs-h .hf b{font:700 18px/1.3 fh,sans-serif;grid-column:1}.rs-h .hf span{grid-column:1;font-size:15px;color:#5a4632;overflow-wrap:anywhere}.rs-h .hf em{grid-column:2;grid-row:1/3;font-style:normal;font-size:13.5px;font-weight:700;background:#2c6b40;color:#fff;border-radius:99px;padding:3px 10px}.rs-h .hf i{grid-column:3;grid-row:1/3;font-style:normal;font-size:22px;color:#a5431a}
+.rs-h .hf strong{color:#22532d}#rs .fw{font-size:15px;margin-top:10px}#rs .bt [aria-pressed=true]{background:#e8f1e5;box-shadow:inset 0 0 0 1px #8fb589;color:#22532d}
 .rs-h h4{margin:10px 2px 0;font:700 18px fh,sans-serif;color:#a5431a}.rs-h .hp{margin:0;line-height:1.5}.rs-h .hs{display:grid;gap:6px;font-weight:700}.rs-h select{width:100%;min-height:48px;border:1px solid #d9b48a;border-radius:12px;background:#fff;color:#3b2716;font:inherit;font-size:16px;padding:0 12px}
 .rs-d [aria-busy=true],.rs-h [aria-busy=true]{opacity:.55}.rs-d .fr{background:#e8f1e5;border-color:#a9c7a3;color:#22532d}
 #rs{position:fixed;inset:0;z-index:2147483000;background:#fdfcfb;color:#3b2716;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;font:16px/1.5 fb,sans-serif;outline:0}
@@ -152,11 +165,12 @@ const show = (html, lbl) => {
   o.setAttribute("aria-label", lbl); const y = o.scrollTop; o.innerHTML = `<div class="w">${html}</div>`; o.scrollTop = y; if (nw) o.focus({ preventScroll: true }); return o;
 };
 const close = () => { const o = $("#rs"); if (o) o.remove(); document.documentElement.style.overflow = ""; mode = ""; back = false; if (/^#rec=/.test(location.hash)) try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} if (last && last.isConnected) last.focus({ preventScroll: true }); all(); };
+const fol = () => back || !P.s || !P.i || P.i === me().i ? "" : `<button type="button" class="go s" data-r="fol" aria-pressed="${!!P.f}">${P.f ? "עוקבים ✓" : "לעקוב אחרי הרשימה"}</button>`;
 const view = () => {
   mode = "view"; const nw = new Set(P.nw || []), done = P.r.every(x => saved(P.d, x[0]));
-  show(`${TB(back ? "חזרה לעריכה" : "")}<div class="bd"><div class="hd"><h1>${ttl(P)}</h1>${P.r.length ? `<p>${cnt(P.r.length)} · עודכן ${ago(P.r.map(x => x[2]).sort().pop())}</p><div class="bt"><button type="button" class="go ${done ? "on" : ""}" data-r="all">${done ? "הכול שמור אצלכם ✓" : "לשמור הכול אצלי"}</button></div>` : "<p>אין כאן המלצות כרגע.</p>"}</div>
+  show(`${TB(back ? "חזרה לעריכה" : "")}<div class="bd"><div class="hd"><h1>${ttl(P)}</h1>${P.r.length ? `<p>${cnt(P.r.length)} · עודכן ${ago(P.r.map(x => x[2]).sort().pop())}</p><div class="bt"><button type="button" class="go ${done ? "on" : ""}" data-r="all">${done ? "הכול שמור אצלכם ✓" : "לשמור הכול אצלי"}</button>${fol()}</div>${P.f && !back ? `<p class="fw">כשתתווסף המלצה, תופיע הודעה בכניסה לאתר.</p>` : ""}` : `<p>אין כאן המלצות כרגע.</p><div class="bt">${fol()}</div>`}</div>
 ${groups(P).map(g => `<h2 class="ct" style="--c:${g.c}">${esc(g.t)} <span>${g.L.length}</span></h2>` + g.L.map(([x, f]) => { const s = saved(P.d, x[0]), k = esc(x[0]), m = f.l ? "" : rate(f); return `<article class="it v" style="--c:${g.c}"><div><button type="button" class="nm" data-r="open" data-k="${k}"><bdi>${esc(f.n)}</bdi>${nw.has(x[0]) ? '<span class="nw">חדש</span>' : ""}</button>${m ? `<small>${m}</small>` : ""}</div><button type="button" class="sr" data-r="star" data-k="${k}" aria-pressed="${s}" aria-label="${s ? "להסיר מהמועדפים" : "לשמור במועדפים"}: ${esc(f.n)}">⭐</button>${f.t ? `<p class="x">${esc(f.t)}</p>` : ""}${x[1] ? `<p class="q">${P.n ? `<b>${esc(P.n)}:</b> ` : ""}${esc(x[1])}</p>` : ""}<div class="ls">${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">במפה</a>` : ""}<button type="button" data-r="open" data-k="${k}">עוד פרטים</button></div></article>`; }).join("")).join("")}
-<div class="hd"><p>${back ? "מה ששומרים נמצא ב״שמורים״." : `הרשימה כולה נשמרה אצלכם${P.s ? " ומתעדכנת לבד" : ""}. מקומות שמסמנים ⭐ נמצאים ב״שמורים״.`}</p><div class="bt">${back ? "" : '<button type="button" class="go s" data-r="frs">רשימות של חברים</button>'}<button type="button" class="go s" data-r="dest">לעמוד של ${esc(P.d)}</button><button type="button" class="go s" data-r="mine">לפתוח דף המלצות משלי</button></div>${back || !P.i ? "" : '<button type="button" class="lk" data-r="drop">להסיר את הדף הזה</button>'}</div></div>`, "המלצות מחברים");
+<div class="hd"><p>${back ? "מה ששומרים נמצא ב״שמורים״." : `הרשימה כולה נשמרה אצלכם. מקומות שמסמנים ⭐ נמצאים ב״שמורים״.`}</p><div class="bt">${back ? "" : '<button type="button" class="go s" data-r="frs">רשימות של חברים</button>'}<button type="button" class="go s" data-r="dest">לעמוד של ${esc(P.d)}</button><button type="button" class="go s" data-r="mine">לפתוח דף המלצות משלי</button></div>${back || !P.i ? "" : '<button type="button" class="lk" data-r="drop">להסיר את הדף הזה</button>'}</div></div>`, "המלצות מחברים");
 };
 
 // ---------- הדף שלי ----------
@@ -216,19 +230,22 @@ document.addEventListener("click", async e => {
   if (a === "wa") { shared(D); return; }   // הקישור עצמו נפתח כרגיל
   if (a === "me") { toast(""); return openMine(t.dataset.d); }
   if (a === "fr") {
-    P = rd(KF, {})[k]; if (!P) return; back = false; const p = P; if (p.s) { t.setAttribute("aria-busy", "true"); const n = await wait(pull(p.s), 1500); t.removeAttribute("aria-busy"); if (n && n.i === p.i && n.d === p.d) P = take(n); }
+    toast(""); P = rd(KF, {})[k]; if (!P) return; back = false; const p = P; if (p.s) { t.setAttribute("aria-busy", "true"); const n = await wait(pull(p.s), 1500); t.removeAttribute("aria-busy"); if (n && n.i === p.i && n.d === p.d) P = take(n); }
     view(); seen(P); return;
   }
   if (a === "close") return close();
   if (a === "again") return fromHash();
   if (a === "hub") return hub();
   if (a === "hc") { hc = +t.dataset.k; const h = t.closest(".rs-h"); h.innerHTML = h.__h = hubH(); const n = $(`[data-r=hc][data-k="${hc}"]`, h); if (n) n.focus({ preventScroll: true }); return; }
-  if (a === "frs") { hc = 1; return hub(); }
+  if (a === "frs") { hc = 1; toast(""); return hub(); }
   if (a === "edit") return edit();
   if (a === "mine") return openMine(P.d);
   if (a === "star") { const x = P.r.find(y => y[0] === k); keep(P, x, !saved(P.d, k)); view(); const b = $(`#rs .sr[data-k="${CSS.escape(k)}"]`); if (b) b.focus({ preventScroll: true }); return; }
   if (a === "all") { P.r.forEach(x => { if (!saved(P.d, x[0])) keep(P, x, true); }); return view(); }
   if (a === "open" || a === "dest") { const c = H().ctryOf(P.d); last = null; close(); if (a === "dest") H().goDest(c, P.d); else if (k.startsWith("l:")) H().goLodge(c, P.d, k.slice(2)); else H().goRec(c, P.d, k); return; }
+  if (a === "fol") {
+    const F = rd(KF, {}), i = fkey(P); if (!F[i]) F[i] = P; F[i].f = P.f = P.f ? 0 : 1; F[i].c = Date.now(); wr(KF, F); view(); const n = $("#rs [data-r=fol]"); if (n) n.focus({ preventScroll: true }); return;
+  }
   if (a === "drop") { const F = rd(KF, {}); delete F[fkey(P)]; wr(KF, F); return close(); }
   if (a === "add") { const r = mine(D).r; r.unshift([k, "", day()]); put(D, r); q = ""; edit(); const i = $(`#rs [data-tip="${CSS.escape(k)}"]`); if (i) i.focus(); return; }
   if (a === "del") { put(D, mine(D).r.filter(x => x[0] !== k)); return edit(); }
@@ -238,7 +255,7 @@ document.addEventListener("click", async e => {
 document.addEventListener("input", e => {
   const t = e.target; if (!t.closest || !t.closest("#rs")) return;
   if (t.id === "rs-q") { q = t.value; { const c = $("#rs .rs-ch"); c.innerHTML = chips(); c.scrollLeft = 0; }; }
-  else if (t.id === "rs-n") { const m = me(); m.n = cut(t.value, 40); const was = Object.keys(m.d).filter(d => m.d[d].sh); was.forEach(d => { m.d[d].t = Math.max(Date.now(), (m.d[d].t || 0) + 1); }); wr(KM, m); was.forEach(soon); link(); }
+  else if (t.id === "rs-n") { const m = me(); m.n = cut(t.value, 40); const was = Object.keys(m.d).filter(d => m.d[d].s); was.forEach(d => { m.d[d].t = Math.max(Date.now(), (m.d[d].t || 0) + 1); }); wr(KM, m); was.forEach(soon); link(); }
   else if (t.dataset.tip) { const r = mine(D).r, x = r.find(y => y[0] === t.dataset.tip); if (x) { x[1] = cut(t.value, 160); put(D, r); link(); } }
 });
 document.addEventListener("keydown", e => {
@@ -254,7 +271,7 @@ const hubH = () => {
   const m = me(), L = Object.keys(m.d).map(d => mine(d)).filter(p => p.r.length).sort((a, b) => b.t - a.t), F = Object.entries(rd(KF, {})).filter(([, p]) => p && p.r && RX(p.d).length), left = Object.keys(window.__RECS || {}).filter(d => !L.some(p => p.d === d));
   return `<div class="hx" role="group" aria-label="רשימות המלצות"><button type="button" data-r="hc" data-k="0" aria-pressed="${!hc}">הרשימות שלי</button><button type="button" data-r="hc" data-k="1" aria-pressed="${!!hc}">של חברים${F.length ? ` (${F.length})` : ""}</button></div><div class="hc"${hc ? " hidden" : ""}>${L.length ? L.map(p => `<article class="hb"><div><b>${esc(p.d)}</b><small>${cnt(p.r.length)}</small></div><p><bdi>${p.r.slice(0, 3).map(x => esc(info(p.d, x[0]).n)).join("</bdi>, <bdi>")}</bdi>${p.r.length > 3 ? ` ועוד ${p.r.length - 3}` : ""}</p><button type="button" data-r="me" data-d="${esc(p.d)}">לפתוח ולשלוח</button></article>`).join("") : `<p class="hp">עוד אין לכם המלצות. בכל כרטיס במדריך יש כפתור ״💌 להמלצות שלי״, ואפשר גם להתחיל כאן.</p>`}
 <label class="hs">${L.length ? "רשימה ליעד נוסף" : "בחירת יעד"}<select data-hs><option value="">בוחרים יעד</option>${left.map(d => `<option>${esc(d)}</option>`).join("")}</select></label>
-</div><div class="hc"${hc ? "" : " hidden"}>${F.length ? F.sort((a, b) => (b[1].t || 0) - (a[1].t || 0)).map(([i, p]) => { const w = (p.nw || []).length; return `<button type="button" class="hf" data-r="fr" data-k="${esc(i)}"><b>${esc(p.d)}</b><span>${p.n ? "ההמלצות של " + esc(p.n) : "המלצות מחברים"} · ${cnt(p.r.length)}</span>${w ? `<em>${w === 1 ? "אחת חדשה" : w + " חדשות"}</em>` : ""}<i aria-hidden="true">‹</i></button>`; }).join("") : `<p class="hp">כשחברים שולחים לכם קישור להמלצות, הרשימה כולה נשמרת כאן ומתעדכנת לבד.</p>`}</div>`;
+</div><div class="hc"${hc ? "" : " hidden"}>${F.length ? F.sort((a, b) => (b[1].f || 0) - (a[1].f || 0) || (b[1].t || 0) - (a[1].t || 0)).map(([i, p]) => { const w = (p.nw || []).length; return `<button type="button" class="hf" data-r="fr" data-k="${esc(i)}"><b>${esc(p.d)}</b><span>${p.n ? "ההמלצות של " + esc(p.n) : "המלצות מחברים"} · ${cnt(p.r.length)}${p.f ? " · <strong>עוקבים</strong>" : ""}</span>${w ? `<em>${w === 1 ? "אחת חדשה" : w + " חדשות"}</em>` : ""}<i aria-hidden="true">‹</i></button>`; }).join("") : `<p class="hp">כשחברים שולחים לכם קישור להמלצות, הרשימה כולה נשמרת כאן. אפשר גם לעקוב אחריה, ולקבל הודעה באתר על כל המלצה שנוספת.</p>`}</div>`;
 };
 const hubP = () => { const e = $("#mytrip .mt-pane[data-p=mine]"); if (!e) return; let b = $(":scope>.rs-h", e); if (!b) { b = document.createElement("div"); b.className = "rs-h"; e.append(b); } const h = hubH(); if (b.__h !== h && !b.contains(document.activeElement)) { b.__h = h; b.innerHTML = h; } };
 const hub = () => { mode = "hub"; back = false; show(`${TB("")}<div class="bd"><div class="hd"><h1>רשימות המלצות</h1></div><div class="rs-h">${hubH()}</div></div>`, "ההמלצות שלי").scrollTop = 0; };
@@ -281,13 +298,13 @@ const cards = e => {
   $$(".rc-card[data-id]", rc).forEach(c => { const i = $(":scope>.rc-in", c), l = i && $(":scope>.rc-links", i), f = info(d, c.dataset.id); if (l && f) btn(i, l, d, c.dataset.id, f.n); });
 };
 let tt = 0;
-const toast = (m, d) => {
+const toast = (m, d, k, h) => {
   clearTimeout(tt); let o = $("#rs-t"); if (!o) { if (!m) return; o = document.createElement("div"); o.id = "rs-t"; o.setAttribute("role", "status"); document.body.appendChild(o); }
   o.hidden = !m; if (!m) return;
-  o.innerHTML = `<span>${m}</span>${d ? `<button type="button" data-r="me" data-d="${esc(d)}">לפתוח ולשלוח</button>` : ""}`; tt = window.setTimeout(() => toast(""), 4500);
+  o.innerHTML = `<span>${m}</span>${d ? `<button type="button" data-r="me" data-d="${esc(d)}">לפתוח ולשלוח</button>` : k ? `<button type="button" data-r="fr" data-k="${esc(k)}">לפתוח</button>` : h ? '<button type="button" data-r="frs">לפתוח</button>' : ""}`; tt = window.setTimeout(() => toast(""), k || h ? 12000 : 4500);
 };
-const all = () => { $$(".gd-dest").forEach(e => { row(e); cards(e); }); hubP(); };
-window.__shr = { openMine, fromHash, hub };
+const all = () => { $$(".gd-dest").forEach(e => { row(e); cards(e); }); hubP(); const b = $("#mytrip .mt-sub [data-s=mine] .n"), n = news(); if (b) { b.hidden = !n; if (b.textContent !== String(n)) b.textContent = String(n); } };
+window.__shr = { openMine, fromHash, hub, news };
 let t = 0; new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest("#rs,.rs-d,.rs-h,.rs-b,#rs-t"))) return; if (!t) t = setTimeout(() => { t = 0; all(); }, 90); }).observe(document.body, { subtree: true, childList: true });
 all(); await fromHash(); window.setTimeout(() => { flush(); fresh(); }, 2500);
 return "share ok";
