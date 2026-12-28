@@ -245,6 +245,186 @@
     "r3-wat-pho-herbal-sauna",
     "fr-outlaws"
    ]
+  },
+  "פאי": {
+   "date": "2026-12-28",
+   "kind": "המלצות",
+   "n": 80,
+   "uf_checked": "uf176",
+   "searches": 90,
+   "page_reads": 0,
+   "method": "תוצאות חיפוש בלבד: קריאת דפים נחסמה ברשת הסביבה, ולכן ציונים, שעות ומחירים לא נבדקו בדף המקור",
+   "awaiting_talia": [
+    "pai-charnchai",
+    "pai-banrakthai",
+    "r3-pai-walking-street",
+    "pai-dacha",
+    "pai-banhpun",
+    "pai-nordic",
+    "pai-truffles",
+    "pai-nilin",
+    "pai-crispy"
+   ],
+   "to_fix": {
+    "pai-charnchai": {
+     "issue": "המחיר נמוך מדי: כתוב כ־200 באט לשיעור. שני מדריכים כותבים כ־350 באט. המדריכים בלי תאריך ברור.",
+     "sources": [
+      "https://fightersvault.com/?p=1368",
+      "https://www.thailandnomads.com/muay-thai-in-pai/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "pai-banrakthai": {
+     "issue": "המרחק והזמן סותרים את עצמם: כתוב 75 ק״מ ושעתיים, ובאותו כרטיס 3 שעות. הדרך לעיר מאה הונג סון לבדה היא כ־110 ק״מ וכ־3–4 שעות, והכפר כ־44 ק״מ מהעיר. לא נמצא מקור אמין למרחק הישיר מפאי.",
+     "sources": [
+      "https://www.byklo.rent/en/blog/mae-hong-son-loop/",
+      "https://www.lovethailand.org/travel/en/5-Mae-Hong-Son/610-Ban-Rak-Thai.html"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-pai-walking-street": {
+     "issue": "בכרטיס מופיע משפט עבודה פנימי: \"באתר כבר מופיע דוכן העוף הקריספי בשוק, אז זה משלים ולא כפילות מלאה\". העובדות עצמן תקינות.",
+     "sources": [
+      "https://www.thaiholidayguide.com/attraction/pai-walking-street/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "pai-dacha": {
+     "issue": "המחיר: כתוב כ־100 באט לסאונה ועוד 100 לאמבט הקרח. ביקורת אחת מדווחת על 150 ועוד 150. לכתוב כטווח.",
+     "sources": [
+      "https://www.visitthailandtoday.com/activities-tours/pai/good-life-dacha-pai"
+     ],
+     "recommendation": "לתקן"
+    },
+    "pai-banhpun": {
+     "issue": "המחיר: כתוב כ־70 באט, ומבקר כותב 79. יש גם דיווח שסגור לפעמים בלי הודעה.",
+     "sources": [
+      "https://wanderlog.com/place/details/2295880/banh-banh-pun-pai-sandwich-vietnam",
+      "https://www.happycow.net/reviews/banh-mi-vietnam-pai-191355"
+     ],
+     "recommendation": "לתקן"
+    }
+   },
+   "flagged": {
+    "pai-paradise": {
+     "issue": "ימי המופע סותרים: חמישי וראשון במקור אחד (נבדק במרץ 2026), ראשון ושלישי באחר. הכרטיס כבר מזהיר שהימים משתנים.",
+     "sources": [
+      "https://www.khaosanroad.com/places/paradise-pai",
+      "https://www.visitthailandtoday.com/nightlife/pai/paradise-pai"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "pai-hungrybird": {
+     "issue": "כתוב סגור בראשון. האתר המרכז כותב פתוח כל יום.",
+     "sources": [
+      "https://www.visitthailandtoday.com/restaurants/pai/hungry-bird-pai"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "fr-thai-food-bar": {
+     "issue": "כתוב 17:30–22:30 וסגור בשני. ב־HappyCow: כל יום 17:00–23:00.",
+     "sources": [
+      "https://happycow.net/reviews/thai-food-bar-pai-157678"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "r3-the-pedlar": {
+     "issue": "יום הסגירה: חמישי ברוב המקורות, רביעי במדריך אחד.",
+     "sources": [
+      "https://laptopfriendlycafe.com/cafes/pai/the-pedlar",
+      "https://www.nomadays.com/destinations/thailand/articles/th_2/the-best-cafes-to-try-in-pai-2c-thailand"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "r3-lemon-thyme-cafe": {
+     "issue": "הרחוב: כתוב צ׳אי סונגקראם, ובטריפ.קום טדסאבאן 1. הדירוג תקין.",
+     "sources": [
+      "https://au.trip.com/restaurant/thailand/pai/detail/lemon-thyme-cafe-23876210"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "pai-saingam": {
+     "issue": "200 באט ברוב המקורות, 400 במקור אחד. הכרטיס כבר מציין שהסכום משתנה.",
+     "sources": [
+      "https://thebackpackingfamily.com/sai-ngam-hot-spring-pai-latest-guide/",
+      "https://thailandmagazine.com/nl/pai/zien-doen/sai-ngam-hot-spring/"
+     ],
+     "recommendation": "להשאיר"
+    }
+   },
+   "not_verified": {
+    "pai-nilin": "לא נמצא אזכור למקום בחיפוש",
+    "pai-nordic": "לא נמצא אזכור למקום בחיפוש",
+    "pai-truffles": "לא נמצא אזכור למקום בחיפוש",
+    "pai-mua": "לא נמצא אזכור למקום בחיפוש",
+    "pai-pangpai": "לא נמצא אזכור למקום בחיפוש",
+    "pai-kaijeaw": "לא נמצא אזכור למקום בחיפוש",
+    "pai-secondhand": "השם כללי מדי, לא נעשה חיפוש ייעודי",
+    "pai-crispy": "לא נמצא דוכן נפרד. ייתכן שזה אותו מקום כמו pai-banhpun, כריכי עוף קריספי וייטנאמי",
+    "pai-dearyourmind": "נמצא רק ב־Wanderlog, בלי ציון",
+    "pai-hommy": "מופיע במדריך אחד עם כתובת, בלי ציון ומחיר",
+    "pai-yogashala": "200 באט מופיע במדריך, אבל הוא ישן והכתובות והשעות סותרות",
+    "pai-fit": "קיים לפי שני מדריכים (8:00–20:00, שני עד שבת), בלי מיקום ומחיר",
+    "pai-lili": "רשום ב־Wongnai בלי ביקורות. הציון שבכרטיס לא אומת",
+    "pai-lalamal": "השעות אומתו במקור אחד, הציון לא",
+    "pai-poolbar": "לא נמצא מקור לכניסה ב־100 באט כולל שתייה",
+    "r3-bebe-wok-n-roll-thai-cooking-c": "הציון 4.7 אומת. המחיר וימי השיעורים לא",
+    "r3-on-the-way-coffee": "הציון נמצא רק ב־Wanderlog",
+    "pai-time": "נמצא רק ב־Wanderlog, ושעות ויום סגירה לא אומתו",
+    "pai-greenview": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-10rai": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-panorama": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-barn": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-greenbar": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-escape": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-setsail": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-baandoi": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-changpai": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-khaosoipai": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-tassanee": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-arts2": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-mystic": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-bodhi": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-joy": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "pai-limoncello": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף",
+    "spa-pai-phakamong": "הדירוג נמצא רק באתר מרכז אחד, בלי מקור עצמאי נוסף"
+   },
+   "no_problem_found": [
+    "pai-canyon",
+    "pai-bamboo",
+    "pai-omgarden",
+    "pai-charlielek",
+    "pai-morpaeng",
+    "pai-huachang",
+    "pai-hotsprings-resort",
+    "pai-twohuts",
+    "pai-ganita",
+    "pai-nigiri",
+    "pai-siam",
+    "pai-nongbeer",
+    "pai-spirit",
+    "pai-naskitchen",
+    "pai-twosisters",
+    "pai-mayaburger",
+    "pai-thapai",
+    "pai-bombowls",
+    "pai-housecafe",
+    "pai-thammadaa",
+    "pai-sweetart",
+    "pai-soulcafe",
+    "pai-jomyoot",
+    "pai-jazzup",
+    "pai-harmonyhub",
+    "pai-zipline",
+    "pai-boombar",
+    "pai-artinchai",
+    "r3-jungle-tubing-pai-tipsy-tubing",
+    "r3-yun-lai-viewpoint",
+    "fr-centrico",
+    "fr-fluid-swimming-pool",
+    "fr-carrot-on-the-moon",
+    "pai-saturday-market"
+   ]
   }
  }
 }
