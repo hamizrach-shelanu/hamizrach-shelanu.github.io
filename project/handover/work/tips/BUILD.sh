@@ -25,6 +25,8 @@ python3 recs174.py out
 node --check out/bundle.js
 # נוחות בדרך: קפיצה ביעד, סרגל תחתון, כרטיסים קצרים, פתוח עכשיו (27.12.2026)
 python3 way.py out/bundle.js && node --check out/bundle.js
+# תצוגה קצרה: לינות, מסננים, הכי שווה כאן (28.12.2026)
+python3 view.py out/bundle.js && node --check out/bundle.js
 # גלילה חלקה בלי קפיצות ובלי רענון עצמי (27.12.2026). נשאר אחרון
 python3 smooth.py out && node --check out/bundle.js
 # ניסוחים פנימיים לא מגיעים לאתר (28.12.2026). הבנייה נכשלת אם נשאר כזה. תמיד אחרון

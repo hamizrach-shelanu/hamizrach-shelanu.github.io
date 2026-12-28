@@ -131,7 +131,7 @@ const paint = r => {
   const cs = $$(".rc-card[data-id]", g), kn = cs.filter(c => OH[c.dataset.id]), op = kn.filter(c => now(OH[c.dataset.id]).on);
   let f = $(":scope > .wy-f", body);
   if (!f) { f = document.createElement("div"); f.className = "wy-f"; f.innerHTML = '<button type="button" class="wy-now"></button><button type="button" class="wy-all"></button><p hidden></p>'; g.before(f); }
-  const on = !!only[key], nb = $(".wy-now", f), ab = $(".wy-all", f), p = $("p", f);
+  const on = !!only[key], nb = $(".wy-now", body), ab = $(".wy-all", body), p = $("p", f);
   const set = (e, t) => { if (e.textContent !== t) e.textContent = t; };
   nb.hidden = kn.length < 3 && !on; nb.style.display = nb.hidden ? "none" : ""; set(nb, `פתוח עכשיו (${op.length})`); if (nb.getAttribute("aria-pressed") !== String(on)) nb.setAttribute("aria-pressed", on);
   set(ab, wide[key] ? "לקצר את כל הכרטיסים" : "לפתוח את כל הכרטיסים");
