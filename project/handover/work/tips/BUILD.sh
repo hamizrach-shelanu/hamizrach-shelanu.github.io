@@ -27,3 +27,5 @@ node --check out/bundle.js
 python3 way.py out/bundle.js && node --check out/bundle.js
 # גלילה חלקה בלי קפיצות ובלי רענון עצמי (27.12.2026). נשאר אחרון
 python3 smooth.py out && node --check out/bundle.js
+# ניסוחים פנימיים לא מגיעים לאתר (28.12.2026). הבנייה נכשלת אם נשאר כזה. תמיד אחרון
+python3 clean.py out/bundle.js && node --check out/bundle.js
