@@ -295,6 +295,338 @@ const APR29 = {
    "u": "https://www.hotels.com/ho977555360/hue-sweethouse-2-homestay-hue-vietnam/",
    "g": "https://www.google.com/maps/search/?api=1&query=Hue+Sweethouse+2+Homestay+Hue"
   }
+ ],
+ "דאלאת": [
+  {
+   "n": "<bdi>The One Da Lat Hotel</bdi> · הליכה לשוק ולאגם",
+   "p": "כ־63–75 ₪ ללילה",
+   "s": "ציון 9.2 · 40 ביקורות (Trip.com)",
+   "pl": "Hotels.com",
+   "lt": "לעמוד המקום ב־Hotels.com",
+   "c": "חדר ליד הקבלה רועש, אז לבקש חדר רחוק ממנה.",
+   "f": [
+    "חדר King של 17 מ״ר, או Superior של 25 מ״ר",
+    "כ־9 דק׳ הליכה מהשוק וכ־8 מהאגם",
+    "לפי הביקורות נקי מאוד, והכול בהליכה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.hotels.com/ho3580340352/",
+   "g": "https://www.google.com/maps/search/?api=1&query=The+One+Da+Lat+Hotel"
+  }
+ ],
+ "הו צ׳י מין": [
+  {
+   "n": "<bdi>60 Inn Saigon</bdi> · רובע 1",
+   "p": "כ־65 ₪ ללילה",
+   "s": "ציון 9.0 · 673 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "לא מצאנו תלונות שחוזרות. הכתובת היא 60P Lê Thị Riêng, אז לוודא שזה המקום.",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 23 מ״ר, מזגן ומקלחת פרטית",
+    "כ־800 מטר ממרכז העיר",
+    "לפי הביקורות נקי, עם צוות טוב ונוח להליכה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/searchresults.html?ss=60+Inn+Saigon",
+   "g": "https://www.google.com/maps/search/?api=1&query=60+Inn+Saigon+60P+Le+Thi+Rieng"
+  }
+ ],
+ "קאן תו": [
+  {
+   "n": "<bdi>Charmant Suites</bdi> · ליד טיילת נין קיאו",
+   "p": "כ־108–117 ₪ ללילה",
+   "s": "ציון 9.2 · 971 ביקורות (Booking) · 9.4 מ־272 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "יקר יחסית לקאן תו.",
+   "f": [
+    "חדר Deluxe זוגי עם מיטת קינג, 28 מ״ר, מזגן ומקלחת פרטית",
+    "כ־4 דק׳ הליכה מפארק נין קיאו",
+    "יש בריכה. לפי הביקורות חדרים יפים וצוות טוב",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/searchresults.html?ss=Charmant+Suites+Can+Tho",
+   "g": "https://www.google.com/maps/search/?api=1&query=Charmant+Suites+Can+Tho"
+  }
+ ],
+ "פו קווק": [
+  {
+   "n": "<bdi>Cosy Bungalow Phu Quoc</bdi> · 150 מטר מלונג ביץ׳",
+   "p": "כ־66–81 ₪ ללילה",
+   "s": "ציון 9.1 · 252 ביקורות (Agoda) · 9.4 מ־44 (Trip.com)",
+   "pl": "Agoda",
+   "lt": "לעמוד המקום ב־Agoda",
+   "c": "לא מצאנו תלונות שחוזרות. המחיר עולה בעונה.",
+   "f": [
+    "בונגלו של 32 מ״ר עם מיטה זוגית, מזגן ומקלחת פרטית",
+    "באזור המסעדות של דונג דונג",
+    "לפי הביקורות מרווח, במיקום טוב ועם מארחים נעימים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.agoda.com/cosy-bungalow/hotel/phu-quoc-island-vn.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Cosy+Bungalow+Phu+Quoc"
+  },
+  {
+   "n": "<bdi>Phu Quoc Valley Sen Bungalow</bdi> · בגינה, למי שעם קטנוע",
+   "p": "כ־63 ₪ ללילה",
+   "s": "ציון 9.5 · 794 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "לא על החוף: כ־1.7 ק״מ מלונג ביץ׳, אז צריך קטנוע. לשאול אם הבריכה פעילה.",
+   "f": [
+    "בונגלו של 20 מ״ר או חדר של 18 מ״ר עם מיטת קווין, מזגן, מקלחת פרטית ומרפסת",
+    "לפי הביקורות שקט, נקי מאוד ועם מארחים מצוינים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/vn/phu-quoc-valley-sen-bungalow.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Phu+Quoc+Valley+Sen+Bungalow"
+  }
+ ],
+ "סאפה": [
+  {
+   "n": "<bdi>Bamboo Sapa Hotel</bdi> · במרכז סאפה",
+   "p": "כ־81–126 ₪ ללילה",
+   "s": "ציון 9.0 · 2,407 ביקורות (Booking) · 9.2 מ־622 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "יש תלונות על הצ׳ק־אין, וחלק כתבו שהתמונות מחמיאות מדי. בעונה המחיר יכול לעבור 120 ₪.",
+   "f": [
+    "חדר של 26–30 מ״ר עם מקלחת פרטית, חלק עם מרפסת. לבקש מיטה זוגית",
+    "הכול בהליכה · ציון מיקום 9.0–9.5",
+    "לפי הביקורות ארוחת בוקר טובה וחדרים גדולים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/vn/bamboo-sapa.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Bamboo+Sapa+Hotel"
+  }
+ ],
+ "נין בין": [
+  {
+   "n": "<bdi>Tam Coc Sunshine Homestay</bdi> · 7 דק׳ ממרכז טאם קוק",
+   "p": "כ־93 ₪ ללילה",
+   "s": "ציון 9.7 · 1,367 ביקורות (Booking) · 9.9 מ־33 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "לא מצאנו תלונות שחוזרות. מתמלא מהר, אז להזמין מראש.",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 22 מ״ר, מזגן ומקלחת פרטית",
+    "כ־7 דק׳ הליכה ממרכז טאם קוק, בין שדות האורז",
+    "יש בריכה. לפי הביקורות נקי, עם מארחים יוצאי דופן",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/vn/tam-coc-sunshine-homestay.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Tam+Coc+Sunshine+Homestay"
+  }
+ ],
+ "פנום פן": [
+  {
+   "n": "<bdi>Phnom Penh Le Vincent Hotel</bdi> · ליד הטיילת",
+   "p": "כ־66–81 ₪ ללילה",
+   "s": "ציון 8.8 · 193 ביקורות (Booking) · 8.0 מ־20 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "באתרים אחרים הציון נמוך יותר, סביב 8.",
+   "f": [
+    "חדר זוגי עם מיטת קינג, 25–30 מ״ר, מזגן ומקלחת פרטית",
+    "1–4 דק׳ הליכה מהטיילת, ליד שוק הלילה",
+    "לפי הביקורות חדר מרווח ושירות טוב",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/kh/phnom-penh-le-vincent.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Phnom+Penh+Le+Vincent+Hotel"
+  },
+  {
+   "n": "<bdi>Onederz Phnom Penh</bdi> · הוסטל עם חדרים פרטיים",
+   "p": "כ־93–111 ₪ ללילה לחדר זוגי",
+   "s": "ציון 8.8 · 4,291 ביקורות (Hotels.com) · 9.2 מ־296 (Trip.com)",
+   "pl": "Hotels.com",
+   "lt": "לעמוד המקום ב־Hotels.com",
+   "c": "החדר הזוגי הרגיל הוא רק 14 מ״ר. לבחור את ה־Superior, 17 מ״ר.",
+   "f": [
+    "חדר Superior זוגי עם מזגן ומקלחת פרטית",
+    "כ־4 דק׳ הליכה מהטיילת וכ־3 משוק הלילה",
+    "הוסטל גדול, עם הרבה אוכל מסביב",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.hotels.com/ho3969950944/",
+   "g": "https://www.google.com/maps/search/?api=1&query=Onederz+Phnom+Penh"
+  }
+ ],
+ "מיריסה / גאל": [
+  {
+   "n": "<bdi>The Wave's Guest House</bdi> · 2 דק׳ מהחוף",
+   "p": "כ־75–120 ₪ ללילה",
+   "s": "ציון 9.2–9.5 · יותר מ־90 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "לא מצאנו מה גודל החדר.",
+   "f": [
+    "חדר עם מזגן, מקלחת פרטית ונוף לגינה",
+    "כ־2 דק׳ הליכה מחוף מיריסה · ציון מיקום 9.5",
+    "לפי הביקורות קרוב לחוף אבל שקט בלילה, עם ארוחת בוקר טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/lk/the-wave-39-s-guest-house.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=The+Wave%27s+Guest+House+Mirissa"
+  }
+ ],
+ "פושקר": [
+  {
+   "n": "<bdi>Pushkar Cooking Art and Home Stay</bdi> · 10 דק׳ מהשוק",
+   "p": "כ־66–75 ₪ ללילה",
+   "s": "ציון 9.4 · 272 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "כ־15 דק׳ הליכה מהאגם. הדעות על המיטות חלוקות.",
+   "f": [
+    "חדר של 16–17 מ״ר עם מזגן, מרפסת ומקלחת פרטית",
+    "כ־10 דק׳ הליכה מהשוק הראשי",
+    "לפי הביקורות נקי במיוחד, עם אוכל ביתי מצוין",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/in/pushkar-cooking-art-and-home-stay.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Pushkar+Cooking+Art+and+Home+Stay"
+  }
+ ],
+ "ביר": [
+  {
+   "n": "<bdi>The Hostel Stories Bir</bdi> · ליד שדה הנחיתה",
+   "p": "כ־75–90 ₪ ללילה לחדר זוגי",
+   "s": "ציון 9.6 · 183 ביקורות (Booking) · בגוגל 4.9 מ־5 (273)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "החדר והמקלחת פשוטים, ולא מצאנו מה גודל החדר. למבוגרים בלבד.",
+   "f": [
+    "הוסטל עם חדרים זוגיים פרטיים ומקלחת צמודה",
+    "הליכה לשדה הנחיתה של המצנחים ולרחוב בתי הקפה",
+    "לפי הביקורות מרפסת עם נוף להרים ותמורה טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/in/the-lost-hostels-bir-billing-landing-site.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=The+Hostel+Stories+Bir+Landing+Site"
+  }
+ ],
+ "קיוטו": [
+  {
+   "n": "<bdi>Hotel Forza Kyoto Shijo Kawaramachi</bdi> · במרכז, בשיג׳ו קוואראמאצ׳י",
+   "p": "כ־190–205 ₪ ללילה",
+   "s": "ציון 9.0 · 1,645 ביקורות (Booking) · 9.3 מ־884 (Trip.com)",
+   "pl": "Hotels.com",
+   "lt": "לעמוד המקום ב־Hotels.com",
+   "c": "בחדרים שפונים לרחוב יש רעש בלילה. לבדוק את גודל המיטה לפני שמזמינים. בעונת הפריחה המחיר עולה.",
+   "f": [
+    "חדר זוגי עם מזגן ומקלחת פרטית, כ־18 מ״ר",
+    "באזור הקניות והאוכל · ציון מיקום 9.6",
+    "לפי הביקורות ארוחת בוקר וצוות טובים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.hotels.com/ho2081863328/",
+   "g": "https://www.google.com/maps/search/?api=1&query=Hotel+Forza+Kyoto+Shijo+Kawaramachi"
+  },
+  {
+   "n": "<bdi>Hotel Rings Kyoto</bdi> · 5 דק׳ משוק נישיקי",
+   "p": "כ־190–255 ₪ ללילה · בעונת השיא הרבה יותר",
+   "s": "ציון 9.0–9.2 · 961 ביקורות (Booking) · 9.4 מ־101 (Trip.com)",
+   "pl": "Expedia",
+   "lt": "לעמוד המקום ב־Expedia",
+   "c": "בעונת הפריחה והשלכת המחיר יכול להגיע ל־570 ₪ ויותר.",
+   "f": [
+    "חדר זוגי עם מיטת קינג, 21 מ״ר, מזגן ומקלחת פרטית",
+    "כ־5 דק׳ הליכה משוק נישיקי",
+    "לפי הביקורות חדר ומיטה גדולים ומיקום מצוין",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.expedia.com/go/hotel/info/76173652",
+   "g": "https://www.google.com/maps/search/?api=1&query=Hotel+Rings+Kyoto"
+  }
+ ],
+ "אוסקה": [
+  {
+   "n": "<bdi>VIA INN PRIME Shinsaibashi Yotsubashi</bdi> · 5 דק׳ משינסאיבאשי",
+   "p": "כ־155–160 ₪ ללילה",
+   "s": "ציון 9.1 · Booking · 9.4 מ־1,385 (Trip.com)",
+   "pl": "Expedia",
+   "lt": "לעמוד המקום ב־Expedia",
+   "c": "יש גם חדר ליחיד של 13 מ״ר, אז לבחור Double. בעונת הפריחה המחיר עולה.",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 15 מ״ר, או Deluxe של 20 מ״ר, עם מזגן ומקלחת פרטית",
+    "דקה מהרכבת התחתית, כ־15 דק׳ הליכה מדוטונבורי",
+    "לפי הביקורות נקי, עם ארוחת בוקר טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.expedia.com/go/hotel/info/33646296",
+   "g": "https://www.google.com/maps/search/?api=1&query=VIA+INN+PRIME+Shinsaibashi+Yotsubashi"
+  }
+ ],
+ "נארה": [
+  {
+   "n": "<bdi>Hotel Nara no Hamori</bdi> · 6 דק׳ מפארק נארה",
+   "p": "כ־140–230 ₪ ללילה",
+   "s": "ציון 8.8 · 392 ביקורות (Booking) · 9.4 מ־63 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "המחיר משתנה הרבה בין תאריכים.",
+   "f": [
+    "חדר זוגי של 25 מ״ר עם מזגן ומקלחת פרטית",
+    "כ־7 דק׳ הליכה מתחנת קינטצו נארה וכ־6 מהפארק",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/jp/hotel-nara-no-hamori.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Hotel+Nara+no+Hamori"
+  }
+ ],
+ "טקאיאמה": [
+  {
+   "n": "<bdi>Chisun Grand Takayama</bdi> · מול התחנה",
+   "p": "כ־200–250 ₪ ללילה",
+   "s": "ציון 8.7 · 2,498 ביקורות (Booking)",
+   "pl": "Expedia",
+   "lt": "לעמוד המקום ב־Expedia",
+   "c": "לבחור Double ולא Semi Double, שהמיטה בו קטנה. המחיר משתנה הרבה לפי עונה.",
+   "f": [
+    "חדר זוגי של 20 מ״ר עם מיטה של 160 ס״מ, מזגן ומקלחת פרטית",
+    "כ־2 דק׳ הליכה מהתחנה, וכ־5–10 מהעיר העתיקה",
+    "לפי הביקורות מיקום מצוין, נוח להגיע ולצאת",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.expedia.com/Takayama-Hotels-Chisun-Grand-Takayama.h71699121.Hotel-Information",
+   "g": "https://www.google.com/maps/search/?api=1&query=Chisun+Grand+Takayama"
+  }
+ ],
+ "סאפורו": [
+  {
+   "n": "<bdi>Vessel Hotel Campana Susukino</bdi> · במרכז סוסוקינו",
+   "p": "כ־190–290 ₪ ללילה",
+   "s": "ציון 9.0–9.3 · כ־1,200 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "החדר קטן, ואורחים כתבו שקשה לפתוח בו שתי מזוודות. בפסטיבל השלג המחיר עולה.",
+   "f": [
+    "חדר זוגי של 18 מ״ר עם חימום ומקלחת פרטית",
+    "כ־5 דק׳ הליכה מתחנת סוסוקינו",
+    "יש סאונה ומרחצאות. לפי הביקורות נקי מאוד, עם ארוחת בוקר טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/jp/vessel-hotel-campana-susukino.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Vessel+Hotel+Campana+Susukino"
+  },
+  {
+   "n": "<bdi>FAV LUX Sapporo Susukino</bdi> · 6 דק׳ מטנוקיקוג׳י",
+   "p": "כ־180–300 ₪ ללילה",
+   "s": "ציון 9.0 · 835 ביקורות (Hotels.com) · 8.9 מ־596 (Trip.com)",
+   "pl": "Hotels.com",
+   "lt": "לעמוד המקום ב־Hotels.com",
+   "c": "בחורף המחיר יכול לעבור 300 ₪. החדרים האחרים גדולים ויקרים יותר.",
+   "f": [
+    "חדר Queen של 19 מ״ר עם חימום ומקלחת פרטית",
+    "מסעדות בדקה הליכה, ורחוב הקניות טנוקיקוג׳י בכ־6 דק׳",
+    "נפתח ב־2025. לפי הביקורות חדש, נקי ונוח",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.hotels.com/ho3622572800/",
+   "g": "https://www.google.com/maps/search/?api=1&query=FAV+LUX+Sapporo+Susukino"
+  }
  ]
 };
 if (window.__INS && !window.__INS8) {
