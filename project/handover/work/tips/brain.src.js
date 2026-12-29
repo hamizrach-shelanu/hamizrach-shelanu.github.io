@@ -178,14 +178,22 @@ function siteQ(q) {
   if (/(הנתונים|המידע) שלי|פרטיות|נשמר איפה|איפה נשמר/.test(q)) return "מה ששומרים באתר (הזמנות, הוצאות, מועדפים) נשמר במכשיר שלכם בלבד. כדי להעביר לטלפון אחר יש ב״הטיול שלכם״ את ״העברה לטלפון השני״.";
   return "";
 }
-const pair = { "קמבודיה|תאילנד": ["thkh"], "לאוס|תאילנד": ["thla", "thla2"], "וייטנאם|קמבודיה": ["vnkh", "vnkh2"], "וייטנאם|לאוס": ["lavn"], "לאוס|קמבודיה": ["lakh"] };
+const pair = { "קמבודיה|תאילנד": ["thkh"], "לאוס|תאילנד": ["thla", "thla4", "thla3", "thla2"], "וייטנאם|קמבודיה": ["vnkh", "vnkh2", "vnkh3"], "וייטנאם|לאוס": ["vnla2", "lavn"], "לאוס|קמבודיה": ["lakh"] };
 const ctries2 = q => { const s = CTRY.map(([c, re]) => { const m = re.exec(q); return m ? [m.index, c] : null; }).filter(Boolean).sort((a, b) => a[0] - b[0]).map(x => x[1]); for (const d of dests(q)) { const c = ctryOfDest(d); if (c && !s.includes(c)) s.push(c); } return s; };
+const bTxt = b => `• ${b.t}: ${strip(b.how)}${b.time ? "\n  זמן: " + strip(b.time) : ""}${b.price ? "\n  מחיר: " + strip(b.price) : ""}${b.visa ? "\n  ויזה: " + strip(b.visa) : ""}${b.warn ? "\n  ⚠️ " + strip(b.warn) : ""}`;
+// מה להכין לביקורת הדרכונים בתאילנד
+function gate(q) {
+  const G = window.__GATE; if (!G || !/ביקורת|סירוב|מסרבים|סירבו|מסורב|(לא )?(נתנו|נותנים|ייתנו|יתנו)[^?]*להיכנס|(מה|איזה|אילו)[^?]*(להכין|צריך|להביא|להראות|מסמכים|שואלים|מבקשים)[^?]*(להיכנס|כניסה|להיכנס|בכניסה|בגבול|בהגירה)|כרטיס (יציאה|המשך|חזור)/.test(q)) return "";
+  const c = ctries2(q); if (c.length ? c[0] !== "תאילנד" || c.length > 1 : !/ביקורת (ה)?(דרכונים|גבולות)/.test(q)) return "";
+  return "מה להכין לביקורת הדרכונים בתאילנד:\n" + G.map((x, i) => `${i + 1}. ${x[0]}: ${x[1]}`).join("\n") + "\n\nכדאי שהכול יהיה בטלפון גם בלי אינטרנט. מקור: משרד החוץ, gov.il.";
+}
 function border(q) {
+  { const K = ((window.__U2DATA || {}).borders || []).filter(b => b.k && new RegExp(b.k, "i").test(q)); if (K.length) return K.map(bTxt).join("\n") + "\n\nלפני שיוצאים כדאי לבדוק שוב, כי מעברים נסגרים ונפתחים."; }
   const c = ctries2(q), g = /גבול|ביבשה|יבשתי|מעבר(י)? (ה)?גבול|אוברלנד/.test(q), go = /איך|לעבור|עוברים|מגיעים|להגיע|אוטובוס|רכבת|סירה|נוסעים|אפשר/.test(q); const B = (window.__U2DATA || {}).borders || [];
   if (c.length >= 2 && (g || go) && !/מול|עדיף|ההבדל|ויז/.test(q)) { const ids = pair[[c[0], c[1]].sort().join("|")] || []; const L = B.filter(b => ids.includes(b.id)); const ds = dests(q);
-    if (!L.length) return `בין ${c[0]} ל${c[1]} עוברים בטיסה. אין באתר מעבר יבשתי ביניהן.`; const nearB = L.filter(b => ds.some(d => b.t.includes(d.split("/")[0].trim())));
-    return `מ${c[0]} ל${c[1]}:\n` + (nearB.length ? nearB : L).map(b => `• ${b.t}: ${strip(b.how)}${b.warn ? "\n  ⚠️ " + strip(b.warn) : ""}`).join("\n") + "\n\nלפני שיוצאים כדאי לבדוק שוב, כי מעברים נסגרים ונפתחים. אפשר גם בטיסה."; }
-  if (g) { const L = c[0] ? B.filter(b => Object.entries(pair).some(([k, v]) => k.split("|").includes(c[0]) && v.includes(b.id))) : B; if (L.length) return `מעברי גבול ביבשה${c[0] ? ` (${c[0]})` : ""}:\n` + L.map(b => `• ${b.t}: ${strip(b.how)}`).join("\n"); }
+    if (!L.length) return `בין ${c[0]} ל${c[1]} עוברים בטיסה. אין באתר מעבר יבשתי ביניהן.`; const nearB = L.filter(b => ds.some(d => b.t.includes(d.split("/")[0].replace(/^הלופ של /, "").trim())));
+    return `מ${c[0]} ל${c[1]}:\n` + (nearB.length ? nearB : L).map(bTxt).join("\n") + "\n\nלפני שיוצאים כדאי לבדוק שוב, כי מעברים נסגרים ונפתחים. אפשר גם בטיסה."; }
+  if (g) { const L = c[0] ? B.filter(b => Object.entries(pair).some(([k, v]) => k.split("|").includes(c[0]) && v.includes(b.id))) : B; if (L.length) return `מעברי גבול ביבשה${c[0] ? ` (${c[0]})` : ""}:\n` + L.map(b => `• ${b.t}: ${strip(b.how)}${b.time ? " " + strip(b.time) : ""}`).join("\n"); }
   return "";
 }
 const AIRQ = /שדה(?! (אורז|תה))|שדה תעופה|נוחתים|נחיתה|לנחות|airport|איירפורט/i;
@@ -212,6 +220,7 @@ const guideTxt = async (q, re) => { if (!window.__srFind) return []; const r = a
 const cut = (t, n) => t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "") + "…";
 
 async function topics(q, q0) {
+  { const g0 = gate(q0) || gate(q); if (g0) return g0; }
   const c = ctryOf(q), dh = dests(q), d = dh[0] || "", P = PLAN(), T = window.__TIPS || {};
   // help first
   if (/(איבד|אבד|נגנב|גנבו|שכח)[^?]*(דרכון|פספורט)|(דרכון|פספורט)[^?]*(אבד|נגנב|גנבו)/.test(q)) return "מה עושים כשהדרכון אבד או נגנב:\n1. מגישים תלונה בתחנת המשטרה הקרובה ומבקשים אישור כתוב (בתאילנד אפשר במשטרת התיירים, 1155).\n2. מתקשרים לשגרירות ישראל הקרובה או לחדר המצב של משרד החוץ: ‎+972‑2‑5303155. הם מנפיקים תעודת מעבר או דרכון חדש.\n3. מביאים את אישור המשטרה, תמונות פספורט וצילום של הדרכון אם יש.\n4. לפני הטיסה מסדרים את הוויזה או חותמת הכניסה במשרד ההגירה." + (c ? "\n\n" + sosTxt(c) : "\n\nאפשר לכתוב באיזו מדינה אתם, ואתן מספרים.");
