@@ -26,5 +26,9 @@ rep('`<p>${esc(x.how)}</p>${x.warn ? `<p class="my-up-warn">${esc(x.warn)}</p>` 
 # התקציר נבנה באותו רגע עם שורת הניווט של המדינה
 rep("  const faq = mk('details', 'gd-det ft-faq', faqHTML(c, band));\n  band.appendChild(faq);","  const faq = mk('details', 'gd-det ft-faq', faqHTML(c, band));\n  band.appendChild(faq);\n  try { window.__bzPut(band, c, nav, mk); } catch (e) { console.warn('brief', e); }")
 rep("  const c = cname(); window.__thApply?.();\n","  const c = cname(); window.__thApply?.(); try { window.__bzFix(band); } catch (e) {}\n")
+# הסגירה הכללית בטעינה משאירה את "בקצרה" פתוח
+rep('document.querySelectorAll("details[open]").forEach(d => { d.open = false; });','document.querySelectorAll("details[open]:not(.bz)").forEach(d => { d.open = false; });')
+# קיצורי הדרך (עונה, ויזה, תקציב…) פותחים קודם את הכרטיסייה המתאימה
+rep("  const fold = { when: 'kn', budget: 'kn', route: 'km' }[k];","  { const z = { when: 'kn', budget: 'kn', route: 'km', visa: 'visa', faq: 'faq' }[k]; if (z && window.__bzShow) window.__bzShow(z); }\n  const fold = { when: 'kn', budget: 'kn', route: 'km' }[k];")
 rep("(async()=>{const __log=[];\n","(async()=>{const __log=[];\n"+open('brief.src.js',encoding='utf8').read()+"\n")
 open(p,'w',encoding='utf8').write(s);print('brief',len(B))
