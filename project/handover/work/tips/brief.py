@@ -26,6 +26,10 @@ rep('`<p>${esc(x.how)}</p>${x.warn ? `<p class="my-up-warn">${esc(x.warn)}</p>` 
 # התקציר נבנה באותו רגע עם שורת הניווט של המדינה
 rep("  const faq = mk('details', 'gd-det ft-faq', faqHTML(c, band));\n  band.appendChild(faq);","  const faq = mk('details', 'gd-det ft-faq', faqHTML(c, band));\n  band.appendChild(faq);\n  try { window.__bzPut(band, c, nav, mk); } catch (e) { console.warn('brief', e); }")
 rep("  const c = cname(); window.__thApply?.();\n","  const c = cname(); window.__thApply?.(); try { window.__bzFix(band); } catch (e) {}\n")
+# מסך הטעינה נעלם רק כשהגופן מוכן, כדי שהתפריט העליון לא יזוז אחר כך (לכל היותר 1.5 שניות)
+rep("(async()=>{const __log=[];","window.__ffP=Promise.all([350,400,600].map(w=>document.fonts.load(w+' 16px \"KMR Melange Grotesk\"','אב1'))).catch(()=>{});\n(async()=>{const __log=[];")
+rep("try{document.documentElement.classList.add('gd-ready');}catch(e){}","try{await Promise.race([window.__ffP,new Promise(r=>setTimeout(r,1500))]);}catch(e){}\ntry{window.__fit&&window.__fit();}catch(e){}\ntry{document.documentElement.classList.add('gd-ready');}catch(e){}")
+rep("if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);","window.__fit = fit;\nif (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);")
 # הסגירה הכללית בטעינה משאירה את "בקצרה" פתוח
 rep('document.querySelectorAll("details[open]").forEach(d => { d.open = false; });','document.querySelectorAll("details[open]:not(.bz)").forEach(d => { d.open = false; });')
 # קיצורי הדרך (עונה, ויזה, תקציב…) פותחים קודם את הכרטיסייה המתאימה
