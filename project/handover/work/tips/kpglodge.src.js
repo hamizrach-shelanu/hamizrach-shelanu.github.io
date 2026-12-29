@@ -103,4 +103,204 @@ if (window.__INS && !window.__INS7) {
   document.querySelectorAll('.ins-lodge').forEach(e => e.remove());
   window.__insApply && window.__insApply();
 }
+// לינות שאושרו ב־29.12.2026, אחרי בדיקה חוזרת
+const APR29 = {
+ "לואנג פרבאנג": [
+  {
+   "n": "<bdi>Villa Merry Lao Ban Aphay</bdi> · במרכז העיר העתיקה",
+   "p": "כ־90–105 ₪ ללילה",
+   "s": "ציון 9.4 · 196 ביקורות (Booking) · 9.4 מ־82 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "ארוחת הבוקר בסיסית. בטריפאדוויזור הציון נמוך יותר, 3.8 מ־5 (32).",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 16–20 מ״ר, מזגן ומקלחת פרטית",
+    "ציון מיקום 9.6",
+    "לפי הביקורות נקי ונוח, עם צוות טוב",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/la/villa-merry-lao-ban-aphay.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Villa+Merry+Lao+Ban+Aphay+Luang+Prabang"
+  },
+  {
+   "n": "<bdi>Luang Prabang Nagara Villa River View</bdi> · ליד הנהר",
+   "p": "כ־66–110 ₪ ללילה",
+   "s": "ציון 9.4 · 155 ביקורות (Booking) · 8.5 מ־40 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "בידוד הרעש חלש, אז לבקש חדר שלא פונה לכביש. חדר בקומת הקרקע ליד הקבלה חשוך, ולא מכל חדר רואים את הנהר.",
+   "f": [
+    "חדר Deluxe של 25 מ״ר עם מזגן, מיני בר ומקלחת פרטית. לבקש מיטה זוגית",
+    "מעבר לפינה מרחוב הקניות הראשי",
+    "לפי הביקורות נקי מאוד, מנקים כל יום והמזגן חזק",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/la/villa-nagara.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Luang+Prabang+Nagara+Villa+River+View"
+  },
+  {
+   "n": "<bdi>Mali House</bdi> · ליד שוק הבוקר",
+   "p": "כ־80–90 ₪ ללילה",
+   "s": "ציון 8.8 · 330 ביקורות (Booking) · 9.1 מ־260 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "יש חדר קטן של 12 מ״ר, אז לבחור חדר עם פטיו או מרפסת. בידוד הרעש בינוני, ולא מנקים כל יום.",
+   "f": [
+    "חדר זוגי עם פטיו (18 מ״ר) או מרפסת (20 מ״ר), מזגן ומקלחת פרטית",
+    "הליכה קצרה מהמקונג ומשוק הלילה · ציון מיקום 9.5",
+    "לפי הביקורות נקי, עם מזגן טוב",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/la/mali-house.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Mali+House+Luang+Prabang"
+  }
+ ],
+ "ויינג": [
+  {
+   "n": "<bdi>Local Guesthouse</bdi> · מאחורי שוק הלילה",
+   "p": "כ־69–81 ₪ ללילה",
+   "s": "ציון 9.6 · 505 ביקורות (Booking) · 8.6 מ־468 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "פשוט ובסיסי. בחדר הזול ביותר אין חלון, אז לבדוק לפני שמזמינים.",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 18–22 מ״ר, מזגן ומקלחת פרטית",
+    "בסמטה שקטה במרכז, רחוק מהברים",
+    "לפי הביקורות נקי מאוד, עם צוות נעים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/la/local-guesthouse.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Local+Guesthouse+Vang+Vieng"
+  }
+ ],
+ "נונג קיאו": [
+  {
+   "n": "<bdi>Thavisok Guest House</bdi> · בצד המזרחי של הגשר",
+   "p": "כ־40–48 ₪ ללילה",
+   "s": "ציון 9.5 · 105 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "לא מצאנו מה גודל החדר. לא להתבלבל עם Thavisouk בלואנג פרבאנג, שזה מקום אחר.",
+   "f": [
+    "חדר זוגי עם נוף להרים, מרפסת, מזגן וחדר רחצה פרטי",
+    "לפי הביקורות נקי, במיקום טוב, עם בעלים מקסימים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/searchresults.html?ss=Thavisok+Guest+House+Nongkhiaw",
+   "g": "https://www.google.com/maps/search/?api=1&query=Thavisok+Guest+House+Nong+Khiaw"
+  },
+  {
+   "n": "<bdi>Sabaidee Nam Ou River View</bdi> · מרפסת לנהר",
+   "p": "כ־75–135 ₪ ללילה",
+   "s": "ציון 8.6–9.0 · כ־350 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "המחיר משתנה הרבה בין תאריכים, ובעונה הוא יכול לעבור 120 ₪.",
+   "f": [
+    "חדר של 28 מ״ר עם מרפסת, נוף לנהר, מזגן ומקלחת פרטית",
+    "ציון מיקום 9.1",
+    "לפי הביקורות נוף יפה, נקי, וארוחת בוקר טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/la/sabaidee-nam-ou-river-view.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Sabaidee+Nam+Ou+River+View+Nong+Khiaw"
+  }
+ ],
+ "הלופ של פקסה / רמת בולאבן": [
+  {
+   "n": "<bdi>Sabai ça Baille Guesthouse</bdi> · במרכז",
+   "p": "כ־42–84 ₪ ללילה",
+   "s": "ציון 9.2 · 563 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "יש שני גדלים של חדר זוגי, ואחד מהם רק 13 מ״ר. לבחור את החדר של 16 מ״ר עם המרפסת.",
+   "f": [
+    "חדר זוגי של 16 מ״ר עם מרפסת, מזגן ומקלחת פרטית",
+    "כ־9 דק׳ הליכה מוואט לואנג · ציון מיקום 9.6",
+    "לפי הביקורות נקי, מארחים שעוזרים ותמורה טובה למחיר",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/la/sabai-ca-baille-guesthouse.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Sabai+ca+Baille+Guesthouse+Pakse"
+  }
+ ],
+ "בנגקוק": [
+  {
+   "n": "<bdi>Villa Mungkala</bdi> · ליד קאוסאן",
+   "p": "כ־75–120 ₪ ללילה · בדצמבר יותר",
+   "s": "ציון 9.3 · 1,772 ביקורות (Booking) · 9.2 מ־1,806 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "המזגן קצת רועש ואין תאורה במדרגות בלילה. בעונה המחיר עולה גם לכ־135 ₪ ויותר.",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 16 מ״ר, מזגן ומקלחת פרטית",
+    "2–5 דק׳ הליכה מקאוסאן, ברחוב מקומי ושקט · ציון מיקום 9.5",
+    "בית ישן ומשופץ. לפי הביקורות בניין יפה, מארחים טובים ותמורה טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/th/villa-mungkala.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Villa+Mungkala+Bangkok"
+  }
+ ],
+ "האנוי": [
+  {
+   "n": "<bdi>Rik Homestay</bdi> · הרובע העתיק",
+   "p": "כ־48–65 ₪ ללילה",
+   "s": "ציון 9.4 · 537 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "המקום בסמטה (14d Ngõ Tạm Thương), אז כדאי לשמור את המיקום מראש.",
+   "f": [
+    "חדר זוגי של 22 מ״ר עם מזגן ומקלחת פרטית",
+    "כ־7–10 דק׳ הליכה מאגם הואן קיאם ומהקתדרלה · ציון מיקום 9.6",
+    "לפי הביקורות נקי, שקט ובמיקום מעולה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/vn/rik-homestay.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Rik+Homestay+14d+Ngo+Tam+Thuong+Hanoi"
+  }
+ ],
+ "הוי אן": [
+  {
+   "n": "<bdi>Kim Phu Villa Hoi An</bdi> · 10 דק׳ מהעיר העתיקה",
+   "p": "כ־78–85 ₪ ללילה",
+   "s": "ציון 9.0–9.1 · 508 ביקורות (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "בחלק מחדרי הרחצה אין חלון, והניקוז במקלחת איטי.",
+   "f": [
+    "חדר של 20–30 מ״ר עם מיטת קינג, מזגן ומקלחת פרטית, וחלק עם מרפסת",
+    "כ־10 דק׳ הליכה מהעיר העתיקה",
+    "לפי הביקורות מארחים מצוינים, נקי ותמורה מעולה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/vn/kim-phu-villa-hoi-an.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Kim+Phu+Villa+Hoi+An"
+  }
+ ],
+ "הואה": [
+  {
+   "n": "<bdi>Hue Sweethouse 2 Homestay</bdi> · ליד רחוב ההליכה",
+   "p": "כ־66–80 ₪ ללילה",
+   "s": "ציון 9.4 · 1,917 ביקורות (Hotels.com) · 9.5 מ־1,973 (Trip.com)",
+   "pl": "Hotels.com",
+   "lt": "לעמוד המקום ב־Hotels.com",
+   "c": "לא מצאנו תלונות שחוזרות. יש כמה מקומות עם שם דומה, אז לוודא שמזמינים את מספר 2.",
+   "f": [
+    "חדר זוגי Deluxe עם מיטת קווין, 21 מ״ר, מזגן ומקלחת פרטית",
+    "כ־5 דק׳ הליכה מרחוב ההליכה",
+    "לפי הביקורות מארחים מצוינים, נקי ומיקום נוח",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.hotels.com/ho977555360/hue-sweethouse-2-homestay-hue-vietnam/",
+   "g": "https://www.google.com/maps/search/?api=1&query=Hue+Sweethouse+2+Homestay+Hue"
+  }
+ ]
+};
+if (window.__INS && !window.__INS8) {
+  window.__INS8 = 1;
+  for (const k in APR29) window.__INS[k] = (window.__INS[k] || "") + APR29[k].map(card).join("");
+  document.querySelectorAll('.ins-lodge').forEach(e => e.remove());
+  window.__insApply && window.__insApply();
+}
 return "kpglodge " + (window.__INS ? "ok" : "no INS");
