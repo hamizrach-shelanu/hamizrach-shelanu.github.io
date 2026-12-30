@@ -254,6 +254,38 @@ const APR29 = {
    ],
    "u": "https://www.booking.com/hotel/la/sabai-ca-baille-guesthouse.html",
    "g": "https://www.google.com/maps/search/?api=1&query=Sabai+ca+Baille+Guesthouse+Pakse"
+  },
+  {
+   "n": "<bdi>Athena Hotel</bdi> · מלון קטן עם בריכה",
+   "p": "החל מכ־93 ₪ ללילה",
+   "s": "ציון 9.2 · 46 ביקורות (Trip.com)",
+   "pl": "Trip.com",
+   "lt": "לעמוד המקום ב־Trip.com",
+   "c": "כ־12 דק׳ הליכה מהמרכז. הבריכה קטנה, ויש מי שכתבו על רעש.",
+   "f": [
+    "חדר זוגי Deluxe עם מיטת קינג, 30 מ״ר, מזגן ומקלחת פרטית",
+    "כ־3 דק׳ בקטנוע מהמרכז",
+    "לפי הביקורות נקי מאוד, עם צוות עוזר ומיטה נוחה",
+    "המחיר נבדק בדצמבר 2026, והוא משתנה לפי התאריך"
+   ],
+   "u": "https://www.trip.com/hotels/pakse-hotel-detail-755177/athena-hotel/",
+   "g": "https://www.google.com/maps/search/?api=1&query=Athena+Hotel+Pakse"
+  },
+  {
+   "n": "<bdi>KK Hotel Pakse</bdi> · פשוט וזול",
+   "p": "החל מכ־69 ₪ ללילה",
+   "s": "ציון 8.6 · 68 ביקורות (Trip.com)",
+   "pl": "Trip.com",
+   "lt": "לעמוד המקום ב־Trip.com",
+   "c": "אין מעלית, ויש חדרים בקומה רביעית. אורח אחד כתב שהזרם במקלחת חלש.",
+   "f": [
+    "חדר עם מיטת קווין, 16 מ״ר, ומקלחת פרטית",
+    "כ־13 דק׳ הליכה מהמרכז או 3 דק׳ בקטנוע",
+    "משכירים קטנועים במקום, ועוזרים עם כרטיסי אוטובוס",
+    "המחיר נבדק בדצמבר 2026, והוא משתנה לפי התאריך"
+   ],
+   "u": "https://www.trip.com/hotels/pakse-hotel-detail-129071349/kk-hotel-pakse/",
+   "g": "https://www.google.com/maps/search/?api=1&query=KK+Hotel+Pakse"
   }
  ],
  "בנגקוק": [
@@ -519,6 +551,42 @@ const APR29 = {
    ],
    "u": "https://www.booking.com/hotel/in/pushkar-cooking-art-and-home-stay.html",
    "g": "https://www.google.com/maps/search/?api=1&query=Pushkar+Cooking+Art+and+Home+Stay"
+  }
+ ],
+ "דרמקוט ומקלאוד גאנג׳": [
+  {
+   "n": "<bdi>La Siesta India</bdi> · בבהגסו, עם מרפסת להרים",
+   "p": "כ־45–87 ₪ ללילה לחדר זוגי",
+   "s": "ציון 9.7 · 42 ביקורות (Hostelworld) · בגוגל 4.7 מ־5 (500)",
+   "pl": "Hostelworld",
+   "lt": "לעמוד המקום ב־Hostelworld",
+   "c": "הוסטל רגוע, בלי הרבה אווירה חברתית. לא מצאנו מה גודל החדר.",
+   "f": [
+    "חדר זוגי פרטי עם מקלחת צמודה ומים חמים",
+    "בכביש הראשי של בהגסו, ליד בתי הקפה. לדרמקוט עולים ברגל",
+    "לפי הביקורות נקי ונוח, עם צוות חם",
+    "המחיר משתנה לפי העונה וסוג החדר"
+   ],
+   "u": "https://www.hostelworld.com/hostels/p/316011/la-siesta-india-mcleodganj/",
+   "g": "https://www.google.com/maps/search/?api=1&query=La+Siesta+India+Bhagsu"
+  }
+ ],
+ "מנאלי העתיקה": [
+  {
+   "n": "<bdi>Drifters Inn</bdi> · במנאלי העתיקה, מעל בית קפה",
+   "p": "כ־63–102 ₪ ללילה לחדר זוגי רגיל",
+   "s": "ציון 9.8 · 14 ביקורות (Hostelworld)",
+   "pl": "Hostelworld",
+   "lt": "לעמוד המקום ב־Hostelworld",
+   "c": "יש רעש מהכביש בשעות העומס, אז לבקש חדר רחוק מבית הקפה. לא מצאנו מה גודל החדר.",
+   "f": [
+    "חדר זוגי פרטי עם קירות עץ ומקלחת צמודה",
+    "במנאלי העתיקה עצמה, על רחוב מקדש מאנו",
+    "לפי הביקורות נקי מאוד, עם אוכל טעים ומוזיקה חיה בערבים",
+    "חדר עם מרפסת ונוף עולה יותר, החל מכ־123 ₪"
+   ],
+   "u": "https://www.hostelworld.com/hostels/p/326810/drifters-inn-the-hidden-tribe/",
+   "g": "https://www.google.com/maps/search/?api=1&query=Drifters+Inn+Old+Manali"
   }
  ],
  "ביר": [
