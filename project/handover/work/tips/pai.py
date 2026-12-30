@@ -74,6 +74,7 @@ N=[
 ("pai-boombar","מסעדה","Boom Bar","בר מסיבות במרכז, עם די־ג׳יי, ביר פונג והרבה מטיילים. מתמלא בערך בין 22:00 ל־23:30.","יותר מקום למסיבה מאשר לקוקטיילים. פתוח 18:00–00:00, ולא מצאנו מחירים.","",(19.3578877,98.4444223),"Boom Bar Pai","Google 4.3 · 249"),
 # מהחיפוש ברשתות, טליה אישרה בדף האישורים, 24.12.2026
 ("pai-banhpun","מסעדה","Banh Banh Pun","כריכי באן מי וייטנאמיים גדולים, גם עם עוף מטוגן. מומלץ גם ברשתות.","בשעות העומס יש תור, לפעמים עד שעה, אז כדאי לבוא מוקדם. פתוח בערך 11:30–22:00, ומקור אחד כותב שסגור בימי שישי.","כריך כ־70 באט (כ־7 ₪)","בעיירה פאי","Banh Banh Pun Pai Sandwich Vietnam","ציון 4.4 · 614 ביקורות (לפי אתר שמרכז ביקורות)"),
+("pai-curve","בית קפה","Curve Cafe","בית קפה מחוץ לעיירה, צפונית לפאי. מתאים לשילוב עם סיבוב בקטנוע.","לא מצאנו שעות פתיחה ומחירים. כדאי לבדוק במפה לפני שיוצאים.","",(19.3858062,98.4404678),"Curve Cafe Pai",NOR),
 ("pai-artinchai","בית קפה","Art in Chai","בית קפה קטן עם ציורים על הקירות וצ׳אי שמשבחים אותו הרבה. בחמישי בערב יש במה פתוחה.","בערב הבמה הפתוחה מתמלא מוקדם. פתוח בערך 09:00–22:00, אבל המקורות לא מסכימים על השעות ועל יום הסגירה. כדאי לבדוק בגוגל מפות לפני שהולכים.","","במרכז העיירה פאי","Art in Chai Pai","Google 4.5 · 477 (לפי אתר שמרכז ביקורות)"),
 ]
 lst=R[K];have={x['id'] for x in lst}
@@ -92,7 +93,7 @@ PID={"pai-poolbar":("Pai+pool+bar","ChIJSZxKg6WB2jARZejSTxH_vgE"),"pai-jomyoot":
  "pai-tassanee":("Tassanee+Second-hand+clothing","ChIJR1JxS26B2jARXXfFHWJs1lU"),"pai-secondhand":("Second-hand+clothes+shop+Pai","ChIJoWm1wHWB2jARhnLUElG3aLc"),"pai-pangpai":("Pang+Pai","ChIJRaLTZgCB2jAReo5yBD8ApoA"),"pai-spirit":("Spirit+Bar+%26+Jewelry","ChIJ7StBjTKA2jARb5KBQdNj2WY")}
 for x in lst:
   if x['id'] in PID:x['u']=G+PID[x['id']][0]+'&query_place_id='+PID[x['id']][1]
-  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-boombar','pai-greenview','pai-10rai','pai-panorama','pai-barn','pai-greenbar','pai-housecafe','pai-thammadaa','pai-lalamal','pai-kaijeaw','pai-sweetart','pai-setsail','pai-baandoi','pai-changpai','pai-soulcafe','pai-jomyoot','pai-banhpun','pai-artinchai'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
+  if x['id'] in ('pai-tassanee','pai-secondhand','pai-pangpai','pai-escape','pai-boombar','pai-greenview','pai-10rai','pai-panorama','pai-barn','pai-greenbar','pai-housecafe','pai-thammadaa','pai-lalamal','pai-kaijeaw','pai-sweetart','pai-setsail','pai-baandoi','pai-changpai','pai-soulcafe','pai-jomyoot','pai-banhpun','pai-artinchai','pai-curve'):x['cp']='' # לא ידוע שמי שהמליץ היה שם
   if x['id']=='pai-omgarden':x['c']+='. לפי רוב המקורות סגור בימי שני, ובשאר הימים פתוח בערך 08:30–17:00, אז מתאים לבוקר ולצהריים'
   if x['id']=='pai-bamboo':x['d']+=' כדאי לבוא בלי לחץ, לשבת לקפה ולהישאר שם כמה שעות.'
 json.dump(M,open('out/maps.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
