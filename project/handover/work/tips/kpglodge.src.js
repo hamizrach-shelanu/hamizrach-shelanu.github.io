@@ -153,6 +153,38 @@ const APR29 = {
    ],
    "u": "https://www.booking.com/hotel/la/mali-house.html",
    "g": "https://www.google.com/maps/search/?api=1&query=Mali+House+Luang+Prabang"
+  },
+  {
+   "n": "<bdi>Luang Phasouk Hotel</bdi> · בעיר העתיקה",
+   "p": "כ־100–120 ₪ ללילה",
+   "s": "ציון 8.9 · 378 ביקורות (Booking) · 8.8 מ־36 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "החדר הסטנדרטי קטן, כ־18 מ״ר. ארוחת הבוקר פשוטה, והדעות עליה חלוקות.",
+   "f": [
+    "חדר זוגי עם מזגן, מקלחת פרטית ומיני בר. יש גם חדר Superior של 25 מ״ר",
+    "כ־3 דק׳ הליכה משוק הלילה, בין המקונג לרחוב הראשי",
+    "ארוחת בוקר כלולה",
+    "המחיר נבדק בדצמבר 2026, והוא משתנה לפי התאריך"
+   ],
+   "u": "https://www.booking.com/hotel/la/luang-phasouk.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Luang+Phasouk+Hotel&query_place_id=ChIJgSPyOyErLzERQDqIcnEYq2Q"
+  },
+  {
+   "n": "<bdi>My Luang Prabang Guesthouse</bdi> · דרומית למרכז",
+   "p": "כ־87–119 ₪ ללילה",
+   "s": "ציון 9.3 · 25 ביקורות (Booking) · 9.2 מ־35 (Trip.com)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "מקום חדש יחסית ועם מעט ביקורות. אורחים התלוננו על תנאי השכרת האופנוע דרך המקום, אז לבדוק אותם לפני שמשלמים. בתעריפים הזולים משלמים מראש.",
+   "f": [
+    "חדר זוגי, כ־23 מ״ר, מזגן ומקלחת פרטית",
+    "כ־900 מ׳ משוק הלילה, כ־12 דק׳ הליכה, וקרוב לבית חב״ד",
+    "לפי הביקורות נקי מאוד, עם מארחים חמים",
+    "המחיר נבדק בדצמבר 2026, והוא משתנה לפי התאריך"
+   ],
+   "u": "https://www.booking.com/hotel/la/my-luang-prabang-guesthouse.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=My+Luangprabang+Guesthouse&query_place_id=ChIJS4x9COcrLzERJK9FZD0wo-s"
   }
  ],
  "ויינג": [
