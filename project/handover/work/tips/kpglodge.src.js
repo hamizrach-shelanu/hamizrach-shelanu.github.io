@@ -627,6 +627,24 @@ const APR29 = {
    "u": "https://www.hotels.com/ho3622572800/",
    "g": "https://www.google.com/maps/search/?api=1&query=FAV+LUX+Sapporo+Susukino"
   }
+ ],
+ "שירגאו": [
+  {
+   "n": "<bdi>Wayans Siargao Homestay</bdi> · מלינאו, הצד השקט",
+   "p": "כ־78–96 ₪ ללילה",
+   "s": "ציון 9.6 · 253 ביקורות (Trip.com) · 9.5 מ־245 (Booking)",
+   "pl": "Expedia",
+   "lt": "לעמוד המקום ב־Expedia",
+   "c": "לא במרכז: כ־5 דק׳ בקטנוע מג׳נרל לונה, אז מתאים רק למי ששוכר קטנוע. למבוגרים בלבד.",
+   "f": [
+    "חדר זוגי עם מיטת קווין, 19 מ״ר, מרפסת, מזגן, מקלחת פרטית ומטבחון",
+    "כ־500 מטר מחוף מלינאו",
+    "לפי הביקורות נקי מאוד, שקט ועם מארחים טובים",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.expedia.com/General-Luna-Hotels-Wayans-Siargao.h95998175.Hotel-Information",
+   "g": "https://www.google.com/maps/search/?api=1&query=Wayans+Siargao+Homestay"
+  }
  ]
 };
 if (window.__INS && !window.__INS8) {
