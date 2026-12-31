@@ -425,6 +425,187 @@
     "fr-carrot-on-the-moon",
     "pai-saturday-market"
    ]
+  },
+  "צ׳יאנג מאי": {
+   "date": "2026-12-31",
+   "kind": "המלצות",
+   "n": 41,
+   "uf_checked": "uf200",
+   "searches": 72,
+   "page_reads": 0,
+   "method": "תוצאות חיפוש בלבד: קריאת דפים נחסמה ברשת הסביבה, ולכן ציונים, שעות ומחירים לא נבדקו בדף המקור",
+   "awaiting_talia": [
+    "r3-wild-rose-yoga-studio",
+    "cm-thaifarm",
+    "cm-inthanon",
+    "fr-into-the-woods",
+    "r3-bua-tong-sticky-waterfall",
+    "r3-grand-canyon-water-park",
+    "r3-chiangmai-muay-thai-gym",
+    "r3-khao-soi-khun-yai",
+    "cm-spchicken",
+    "r3-chom-cafe-and-restaurant",
+    "r3-thapae-boxing-stadium"
+   ],
+   "to_fix": {
+    "r3-wild-rose-yoga-studio": {
+     "issue": "המחיר ישן: כתוב 250–400 באט לשיעור ו־1,000 באט ל־5 שיעורים. בדף הרשמי: 400 באט לשיעור, 1,000 ל־3 שיעורים, 1,500 ל־5, ובהזמנה מראש.",
+     "sources": [
+      "https://www.wildroseyoga.org/yoga-class-pass/",
+      "https://madmonkeyhostels.com/blogs/yoga-in-chiang-mai/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "cm-thaifarm": {
+     "issue": "כתוב כ־1,700 באט לאדם. ברוב המקורות 1,500 ליום מלא, כולל הסעה. בנוסף כתוב 10 דקות ברגל משער תא פה, אבל החווה עצמה בסן סאי, כ־17–30 דקות נסיעה.",
+     "sources": [
+      "https://www.visitthailandtoday.com/activities-tours/chiang-mai/thai-farm-cooking-school",
+      "https://baanlyy.com/learn/thai-cooking-classes-for-residents"
+     ],
+     "recommendation": "לתקן"
+    },
+    "cm-inthanon": {
+     "issue": "חסרים דמי הכניסה: 300 באט למבוגר זר, ותשלום נפרד לפגודות (כ־100 באט, מקור אחד כותב 200). המרחק סותר את עצמו באותו כרטיס: 100 ק״מ וגם 75 ק״מ.",
+     "sources": [
+      "https://destinationthailand.io/doi-inthanon/",
+      "https://maehia.com/en/guides/doi-inthanon-guide/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "fr-into-the-woods": {
+     "issue": "חסרות שעות: 9:00–18:00, סגור בימי שני.",
+     "sources": [
+      "https://www.facebook.com/intothewoodscafe/",
+      "https://laptopfriendlycafe.com/cafes/chiang-mai/into-the-woods"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-bua-tong-sticky-waterfall": {
+     "issue": "האזהרה שאולי סגור נראית מיושנת. התווית בטריפאדוויזור עדיין שם, אבל יש ביקורות של מבקרים מנובמבר ומדצמבר 2026. לרכך את הניסוח. לא נמצאה הודעה רשמית.",
+     "sources": [
+      "https://www.tripadvisor.com/AttractionProductReview-g293917-d16667153-Climb_Sticky_Waterfall_l_Local_lunch_l_Local_Guide_l_Chiang_mai-Chiang_Mai.html",
+      "https://sticky-waterfall-tour.com/bua-tong-sticky-waterfall/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-grand-canyon-water-park": {
+     "issue": "הטווח נמוך: כתוב 550–1,000 באט. במקורות עדכניים 950–1,200 למבוגר. המקורות לא מסכימים על הסכום.",
+     "sources": [
+      "https://nomadeer.com/destinations/asia/thailand/chiang-mai/chiang-mai-grand-canyon/",
+      "https://www.tripadvisor.com/Attraction_Review-g2317044-d8779761-Reviews-Grand_Canyon_Water_Park-Nam_Phrae_Hang_Dong.html"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-chiangmai-muay-thai-gym": {
+     "issue": "כתוב שהמחיר לא ידוע. במדריכים 300–390 באט לשיעור קבוצתי בודד, בלי מחירון רשמי. לכתוב כטווח. גם ההליכה משער תא פה נראית ארוכה מ־10 דקות, אבל לא נמדדה.",
+     "sources": [
+      "https://topmuaythai.com/gyms/chiangmai-muay-thai-gym/",
+      "https://roamfit.net/articles/muay-thai-beginners-chiang-mai-2"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-khao-soi-khun-yai": {
+     "issue": "המחיר: כתוב 40–70 באט. במדריך מ־2026: 60–70, ובביקורות כ־70.",
+     "sources": [
+      "https://www.rentthaifriend.com/blog/khao-soi-chiang-mai",
+      "https://wanderlog.com/place/details/109246/khao-soi-khun-yai"
+     ],
+     "recommendation": "לתקן"
+    },
+    "cm-spchicken": {
+     "issue": "חסרות שעות: 10:00–17:00 ברוב המקורות, ומקור אחד כותב שבראשון נסגר ב־14:00.",
+     "sources": [
+      "https://www.visitthailandtoday.com/restaurants/chiang-mai/sp-chicken",
+      "https://www.chiangmaimaster.com/place/sp-chicken"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-chom-cafe-and-restaurant": {
+     "issue": "הציון המוצג, 4.9 בטריפ.קום, גבוה מהתמונה הכללית: 4.3 בגוגל (לפי אתר מרכז), 3.7 בטריפאדוויזור, 3.9 בוויננאי. להציג את הציון בגוגל.",
+     "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g293917-d13279519-Reviews-Chom_Cafe_Restaurant-Chiang_Mai.html",
+      "https://restaurantguru.com/Chom-Cafe-and-Restaurant-Chiang-Mai"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-thapae-boxing-stadium": {
+     "issue": "לא עומד בקריטריון של ביקורות טובות: 3.8 (428) בגוגל לפי הכרטיס ו־3.5 (כ־205) בטריפאדוויזור. חלק מהמבקרים כותבים שהקרבות מרגישים מבוימים, וביקורת אחת מתארת קרבות של ילדים. אחרים נהנו. אלה טענות של מבקרים שלא אומתו.",
+     "sources": [
+      "https://www.tripadvisor.com/Attraction_Review-g293917-d4059498-Reviews-Thapae_Stadium-Chiang_Mai.html"
+     ],
+     "recommendation": "להסיר"
+    }
+   },
+   "flagged": {
+    "r3-no-39-cafe": {
+     "issue": "ציון נמוך: 3.9 בגוגל ו־3.6 בטריפאדוויזור. הכרטיס כבר כותב שהאוכל והקפה בינוניים, והסיבה לבוא היא המקום עצמו.",
+     "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g293917-d12349507-Reviews-No_39_cafe-Chiang_Mai.html",
+      "https://www.timeout.com/chiang-mai/restaurants/no-39-cafe"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "fr-why-not": {
+     "issue": "אתר אחד מסמן סגור, אבל יש ביקורת מיולי 2026 בטריפאדוויזור.",
+     "sources": [
+      "https://www.khaosanroad.com/places/why-not-italian-restaurant-wine-bar",
+      "https://www.tripadvisor.com/Restaurant_Review-g293917-d3176076-Reviews-Why_Not_Italian_Restaurant_Wine_Bar-Chiang_Mai.html"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "cm-dash": {
+     "issue": "האתר הרשמי: 10:00–22:00, סגור בראשון, כמו בכרטיס. בטריפאדוויזור מופיעה הפסקה 14:00–17:30.",
+     "sources": [
+      "https://www.dashchiangmai.com/",
+      "https://www.tripadvisor.com/Restaurant_Review-g293917-d2437001-Reviews-Dash_Teak_House-Chiang_Mai.html"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "fr-fern-forest-cafe": {
+     "issue": "השעות שונות בין המקורות: סגירה בין 18:30 ל־20:00.",
+     "sources": [
+      "https://laptopfriendlycafe.com/cafes/chiang-mai/fern-forest-cafe",
+      "https://www.ipacktravel.com/post/chiang-mai-cafe-fern-forest-cafe-old-city"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "spa-chm-fahlanna": {
+     "issue": "אין מחיר בכרטיס. אתר אחד כותב 800 באט לעיסוי תאילנדי של שעה, ואין אישור ממקור נוסף.",
+     "sources": [
+      "https://thewellfrog.com/th/chiang-mai/fah-lanna-spa"
+     ],
+     "recommendation": "להשאיר"
+    }
+   },
+   "not_verified": {
+    "r3-jet-shop-second-hand": "נמצאה רק רשומה ישנה במדריך עסקים מקומי, בלי ביקורות ובלי סימן עדכני שפתוח",
+    "cm-love70s": "הכתובת והשעות אומתו, לא נמצאו ביקורות",
+    "cm-nimman-vintage": "נמצא רק ב־Time Out, בלי ביקורות",
+    "cm-changmoi-vintage": "שלוש החנויות נמצאו ב־Time Out, בלי ציונים. Kodang Ratchawong ושעות Vintage Wings לא אומתו",
+    "cm-collectors": "ציון 4.4 ממקור אחד בלבד",
+    "fr-me-bacon-nawarat": "הציון והשעות אומתו. הטענה שאין אשראי לא אומתה"
+   },
+   "no_problem_found": [
+    "cm-khaosoimaesai",
+    "r3-sunday-walking-street",
+    "r3-huay-tung-tao-reservoir",
+    "r3-neng-earthen-jar-roast-pork",
+    "fr-smash-daddy",
+    "fr-7-senses",
+    "fr-it-s-good-kitchen",
+    "fr-graph-cafe",
+    "fr-adirak-pizza",
+    "fr-akha-ama-coffee-the-new-",
+    "cm-tai-toon-baan",
+    "cm-warorot",
+    "cm-mr-kai",
+    "cm-one-nimman",
+    "cm-baan-kang-wat",
+    "cm-central-airport",
+    "cm-night-bazaar",
+    "cm-cmu-night-market",
+    "cm-jing-jai"
+   ]
   }
  }
 }
