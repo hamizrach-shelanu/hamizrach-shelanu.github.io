@@ -40,5 +40,8 @@ python3 brief.py out/bundle.js && node --check out/bundle.js
 python3 punct.py out/bundle.js && node --check out/bundle.js
 # גלילה חלקה בלי קפיצות ובלי רענון עצמי (27.12.2026). נשאר אחרון
 python3 smooth.py out && node --check out/bundle.js
+# מחירי תחבורה, סים וכניסות, ושערי מטבע אחידים (1.1.2027). אחרי כל מה שמוסיף מחירים
+python3 fix204.py out/bundle.js
+node --check out/bundle.js
 # ניסוחים פנימיים לא מגיעים לאתר (28.12.2026). הבנייה נכשלת אם נשאר כזה. תמיד אחרון
 python3 clean.py out/bundle.js && node --check out/bundle.js
