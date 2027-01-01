@@ -20,6 +20,9 @@ python3 post107.py out
 python3 fix162.py out/bundle.js && node --check out/bundle.js
 # השלמת פרטים חסרים (27.12.2026)
 python3 fix171.py out && node --check out/bundle.js
+# תיקוני עובדות: כספומטים, דמי כניסה ורישיון (1.1.2027)
+python3 fix203.py out/bundle.js
+node --check out/bundle.js
 # מקומות שאושרו ב־28.12.2026
 python3 recs174.py out
 node --check out/bundle.js
