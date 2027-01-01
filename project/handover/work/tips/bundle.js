@@ -4807,7 +4807,9 @@ try{__log.push('footer.js: '+String(await (async()=>{
 if (!document.getElementById("amy-css")) {
   const st = document.createElement("style"); st.id = "amy-css";
   st.textContent = `.amy-foot{text-align:center;margin:28px auto 22px;font-size:14px;color:#8a6a55;display:flex;align-items:center;justify-content:center;gap:6px}
-.amy-foot svg{width:13px;height:13px;flex:none}`;
+.amy-foot{flex-wrap:wrap;padding:0 18px}
+.amy-foot svg{width:13px;height:13px;flex:none}
+.amy-foot small{flex:0 0 100%;font-size:12.5px;line-height:1.5}`;
   document.head.appendChild(st);
 }
 const putFoot = () => {
@@ -4816,7 +4818,7 @@ const putFoot = () => {
   const f = document.querySelector(".amy-foot");
   if (f && f.parentElement === host && !f.nextElementSibling) return; // already last
   const el = f || Object.assign(document.createElement("div"), { className: "amy-foot",
-    innerHTML: `<span>ההמלצות של טליה</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a5431a" d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.3 0 3.6 1.3 4.3 2.4.4.6.9.9 1.7.9s1.3-.3 1.7-.9c.7-1.1 2-2.4 4.3-2.4 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>` });
+    innerHTML: `<span>ההמלצות של טליה</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a5431a" d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.3 0 3.6 1.3 4.3 2.4.4.6.9.9 1.7.9s1.3-.3 1.7-.9c.7-1.1 2-2.4 4.3-2.4 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg><small>חלק מקישורי ההזמנה הם קישורי שותפים. אם מזמינים דרכם, האתר מקבל עמלה קטנה, בלי תוספת מחיר.</small>` });
   host.appendChild(el);
 };
 putFoot(); if (!window.__amyObs) { window.__amyObs = new MutationObserver(() => { clearTimeout(window.__amyT); window.__amyT = setTimeout(putFoot, 300); }); window.__amyObs.observe(document.body, { childList: true, subtree: true }); }

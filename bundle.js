@@ -5161,7 +5161,9 @@ try{__log.push('footer.js: '+String(await (async()=>{
 if (!document.getElementById("amy-css")) {
   const st = document.createElement("style"); st.id = "amy-css";
   st.textContent = `.amy-foot{text-align:center;margin:28px auto 22px;font-size:14px;color:#8a6a55;display:flex;align-items:center;justify-content:center;gap:6px}
-.amy-foot svg{width:13px;height:13px;flex:none}`;
+.amy-foot{flex-wrap:wrap;padding:0 18px}
+.amy-foot svg{width:13px;height:13px;flex:none}
+.amy-foot small{flex:0 0 100%;font-size:12.5px;line-height:1.5}`;
   document.head.appendChild(st);
 }
 const putFoot = () => {
@@ -5170,7 +5172,7 @@ const putFoot = () => {
   const f = document.querySelector(".amy-foot");
   if (f && f.parentElement === host && !f.nextElementSibling) return; // already last
   const el = f || Object.assign(document.createElement("div"), { className: "amy-foot",
-    innerHTML: `<span>המזרח שלנו</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a5431a" d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.3 0 3.6 1.3 4.3 2.4.4.6.9.9 1.7.9s1.3-.3 1.7-.9c.7-1.1 2-2.4 4.3-2.4 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>` });
+    innerHTML: `<span>המזרח שלנו</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a5431a" d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.3 0 3.6 1.3 4.3 2.4.4.6.9.9 1.7.9s1.3-.3 1.7-.9c.7-1.1 2-2.4 4.3-2.4 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg><small>חלק מקישורי ההזמנה הם קישורי שותפים. אם מזמינים דרכם, האתר מקבל עמלה קטנה, בלי תוספת מחיר.</small>` });
   host.appendChild(el);
 };
 putFoot(); if (!window.__amyObs) { window.__amyObs = new MutationObserver(() => { clearTimeout(window.__amyT); window.__amyT = setTimeout(putFoot, 300); }); window.__amyObs.observe(document.body, { childList: true, subtree: true }); }
@@ -6212,7 +6214,7 @@ try{__log.push("maps.js"+': '+String(await (async()=>{
 // A map above the cards in "מה עושים כאן": every recommendation whose place we could locate gets a pin.
 // Geometry and pins come from maps.json (built from Overture Maps / OpenStreetMap data). Places we could not
 // locate are listed under the map, not guessed.
-const TAG = "uf201";
+const TAG = "uf202";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const LBL = { "חוף": "חופים, שקיעות וטבע", "אטרקציה": "מה עושים", "שוק": "שווקים", "סדנה": "סדנאות", "ספא": "עיסוי וספא", "מקום ליד": "יום טיול בסביבה", "מסעדה": "איפה אוכלים", "בית קפה": "בתי קפה", "כושר": "כושר ויוגה" };
 const col = c => COL[c] || "#7a2a10";
@@ -6727,7 +6729,7 @@ try{__log.push("mylodge.js"+': '+String(await (async()=>{
 // "הוספת לינה משלכם": a lodging the traveller adds, shown in the same card format as ours,
 // with the site's own recommendations around it (from the pins in maps.json) and a mark on the map.
 // Saved only in this browser (localStorage, so the backup module carries it too).
-const TAG = "uf201", KEY = "gdMyLodges";
+const TAG = "uf202", KEY = "gdMyLodges";
 const COL = { "חוף": "#0e7490", "אטרקציה": "#b45309", "שוק": "#be185d", "סדנה": "#7c3aed", "ספא": "#0f766e", "מקום ליד": "#4d7c0f", "מסעדה": "#c2410c", "בית קפה": "#7a5230", "כושר": "#2563eb" };
 const CATN = { "חוף": "חוף וטבע", "אטרקציה": "מה עושים", "שוק": "שוק", "סדנה": "סדנה", "ספא": "עיסוי וספא", "מקום ליד": "טיול יום", "מסעדה": "אוכל", "בית קפה": "בית קפה", "כושר": "כושר ויוגה" };
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -7669,7 +7671,7 @@ try{__log.push("ai.js"+': '+String(await (async()=>{
 // this browser (their own lodgings, gdMyLodges, and bookings, window.__myB).
 // With the viewer's Claude (capability "sample") Claude writes the answer and calls the tools below; without it, a
 // simple local matcher answers the common questions (nearest café, food, spa… to my lodging; best lodging for me).
-const TAG = "uf201";
+const TAG = "uf202";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const km = (a, b, c, d) => { const R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 const how = k => { const w = k * 1.3 / 4.5 * 60; if (w <= 20) return `כ־${Math.max(2, Math.round(w))} דק׳ הליכה`; const s = Math.max(3, Math.round(k * 1.35 / 28 * 60)); return `כ־${s < 10 ? s : Math.round(s / 5) * 5} דק׳ בקטנוע`; };

@@ -1,5 +1,5 @@
 #!/bin/bash
-# מעתיק את האתר הבנוי לשורש המאגר ומוסיף קוד Travelpayouts, מונה Abacus, Google Analytics ו־sync.js (רק באתר GitHub).
+# מעתיק את האתר הבנוי לשורש המאגר ומוסיף קוד Travelpayouts, מונה Abacus, Google Analytics, קישורי שותפים (Stay22) ו־sync.js (רק באתר GitHub).
 # אחרי זה: git add -A && git commit && git push.  לפני כל פרסום: git pull, והדמיה ואישור של טליה.
 set -e
 W="$(cd "$(dirname "$0")/../work" && pwd)"; R="$(cd "$W/../../.." && pwd)"; O="$W/tips/out"
@@ -18,6 +18,9 @@ if 'hamizrach-shelanu-gh' not in s:
 ga=open(g+'/ga.html').read().strip()
 if 'G-115GC8R1ZD' not in s:
     s=s.replace('</head>',ga+'</head>')
+aff=open(g+'/aff.html').read().strip()
+if 'stay22-links' not in s:
+    s=s.replace('</head>',aff+'</head>')
 s=s.replace('<title>המזרח שלנו · תצוגה</title>','<title>המזרח שלנו</title>')
 m=re.search(r'<script src="gate\.js\?v=([\w-]+)"></script>',s); assert m,'gate tag'
 if 'sync.js' not in s:
