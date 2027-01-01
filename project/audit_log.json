@@ -606,6 +606,116 @@
     "cm-cmu-night-market",
     "cm-jing-jai"
    ]
+  },
+  "בנגקוק": {
+   "date": "2027-01-01",
+   "kind": "המלצות",
+   "n": 26,
+   "uf_checked": "uf200",
+   "searches": 52,
+   "page_reads": 0,
+   "method": "תוצאות חיפוש בלבד: קריאת דפים נחסמה ברשת הסביבה, ולכן ציונים, שעות ומחירים לא נבדקו בדף המקור",
+   "awaiting_talia": [
+    "r3-thipsamai-pad-thai-pratu-phi",
+    "r3-ayutthaya-historical-park",
+    "r3-health-land-asoke",
+    "r3-silom-thai-cooking-school",
+    "bkk-vintage-bang-sue-junction"
+   ],
+   "to_fix": {
+    "r3-thipsamai-pad-thai-pratu-phi": {
+     "issue": "כתוב שנפתח רק ב־17:00. ברוב המקורות, כולל מדריך מ־2026: 9:00 עד חצות, סגור בשלישי. יש רשומות ישנות עם שעות ערב.",
+     "sources": [
+      "https://www.rentthaifriend.com/blog/best-pad-thai-bangkok",
+      "https://thailandmagazine.com/bangkok/eat-drink/thipsamai-padthai-pratu-phi/",
+      "https://www.phuket101.net/bangkok/thipsamai/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-ayutthaya-historical-park": {
+     "issue": "כתוב כ־50 באט לכל מקדש. המקורות העדכניים: 80 באט לזרים במקדשים המרכזיים, או 300 באט לכרטיס לשבעה אתרים. חלק מהמדריכים עדיין כותבים 50.",
+     "sources": [
+      "https://ayutthaya-history.com/ce_admissionfee.html",
+      "https://www.thaiholidayguide.com/attraction/wat-mahathat/",
+      "https://thailand.sbexcursion.com/en/journal/ayutthaya-entrance-fees"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-health-land-asoke": {
+     "issue": "כתוב כ־650 באט לשעתיים עיסוי תאילנדי. ברוב המקורות העדכניים 700.",
+     "sources": [
+      "https://massageasoke.com/shop/health-land-asoke/",
+      "https://vitalithai.com/recovery-health-land-spa-asoke/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "r3-silom-thai-cooking-school": {
+     "issue": "כתוב 1,000–1,250 באט לשיעור בוקר. יש מקורות עם 1,000–1,200, אבל באתרי הזמנה 1,300–1,440. כדאי להרחיב את הטווח לכ־1,000–1,450.",
+     "sources": [
+      "https://thaifoodclass.com/bangkok/silom",
+      "https://www.expedia.co.th/things-to-do/a.a50225538.activity-details",
+      "https://infobangkok.com/bangkok-cooking-classes/"
+     ],
+     "recommendation": "לתקן"
+    },
+    "bkk-vintage-bang-sue-junction": {
+     "issue": "כתוב סגור בימי שני. ברוב המקורות הבניין פתוח בשני 10:00–20:00, אבל חלק מהחנויות סגורות.",
+     "sources": [
+      "https://www.timeout.com/bangkok/shopping/red-building-vintage-chatuchak",
+      "https://www.phuket101.net/the-red-building-chatuchak/",
+      "https://wanderlog.com/place/details/4265157/red-building-vintage-chatuchak"
+     ],
+     "recommendation": "לתקן"
+    }
+   },
+   "flagged": {
+    "bkk-kaizen": {
+     "issue": "השעות סותרות: בכמה מקורות נסגר ב־16:30, ב־Time Out ב־18:00. באתר אין שעות.",
+     "sources": [
+      "https://www.visitthailandtoday.com/restaurants/bangkok/kaizen-coffee-ekkamai",
+      "https://www.timeout.com/bangkok/restaurants/kaizen-coffee"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "fr-cooling-tower-rooftop-ba": {
+     "issue": "ימי הפתיחה סותרים: כל יום לפי The Rooftop Guide, רביעי–ראשון לפי Time Out. גם שעות ההאפי האוור סותרות.",
+     "sources": [
+      "https://www.therooftopguide.com/rooftop-bars-in-bangkok/cooling-tower-rooftop-bar",
+      "https://www.timeout.com/bangkok/bars/cooling-tower-rooftop-bar"
+     ],
+     "recommendation": "להשאיר"
+    },
+    "spa-bkk-asiaherb": {
+     "issue": "נמצא ציון: 4.0 (כ־201) בטריפאדוויזור, עם ביקורות מעורבות. לא נמצא סימן לסגירה, אך גם לא אישור מתוארך מ־2026.",
+     "sources": [
+      "https://www.tripadvisor.com/Attraction_Review-g293916-d2667297-Reviews-Asia_Herb_Association_Phrom_Phong_Shop-Bangkok.html",
+      "https://page.line.me/jrk3421a"
+     ],
+     "recommendation": "להשאיר"
+    }
+   },
+   "not_verified": {
+    "bk-treehouse": "הכתובת אומתה והתיאור תואם. הציון 4.9 לא אומת: במקור אחר מופיע 4.5 עם מספר דירוגים דומה"
+   },
+   "no_problem_found": [
+    "bkk-octave",
+    "bkk-khongsittha",
+    "bkk-roots",
+    "bkk-bangkrachao",
+    "bkk-emsphere",
+    "r3-jodd-fairs-ratchada",
+    "r3-wat-pho",
+    "r3-wat-arun",
+    "r3-chatuchak-weekend-market",
+    "r3-yaowarat-road",
+    "r3-mae-varee",
+    "r3-jeh-o-chula",
+    "fr-velodome",
+    "fr-sampheng-market",
+    "fr-peppina-sukhumvit-flagsh",
+    "fr-el-gaucho-sukhumvit-soi-",
+    "bkk-vintage-srinakarin-train-market"
+   ]
   }
  }
 }
