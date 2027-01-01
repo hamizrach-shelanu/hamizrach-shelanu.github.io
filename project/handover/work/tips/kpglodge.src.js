@@ -692,6 +692,23 @@ const APR29 = {
    ],
    "u": "https://www.expedia.com/Takayama-Hotels-Chisun-Grand-Takayama.h71699121.Hotel-Information",
    "g": "https://www.google.com/maps/search/?api=1&query=Chisun+Grand+Takayama"
+  },
+  {
+   "n": "<bdi>Hotel Around Takayama</bdi> · אונסן, ליד התחנה",
+   "p": "החל מכ־186 ₪ ללילה",
+   "s": "ציון 9.5 · כ־1,200 ביקורות (Trip.com) · 8.9 מ־1,632 (Booking)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "כ־15 דק׳ הליכה מהעיר העתיקה. בסופי שבוע ובעונה המחיר עולה.",
+   "f": [
+    "חדר Standard Queen של 18 מ״ר עם מיטת קווין, מזגן, אמבטיה ומקלחת פרטיות",
+    "כ־4–5 דק׳ הליכה מתחנת הרכבת והאוטובוסים",
+    "יש אונסן משותף, ואונסן פרטי שאפשר להזמין",
+    "לפי הביקורות נקי ונוח, עם צוות מעולה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/jp/around-takayama.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Hotel+Around+Takayama"
   }
  ],
  "סאפורו": [
@@ -744,6 +761,58 @@ const APR29 = {
    ],
    "u": "https://www.expedia.com/General-Luna-Hotels-Wayans-Siargao.h95998175.Hotel-Information",
    "g": "https://www.google.com/maps/search/?api=1&query=Wayans+Siargao+Homestay"
+  }
+ ],
+ "סיאם ריפ": [
+  {
+   "n": "<bdi>Uncle Sam Villa</bdi> · ליד פאב סטריט",
+   "p": "כ־42–60 ₪ ללילה",
+   "s": "ציון 9.3 · 129 ביקורות (Trip.com) · 9.0 מ־1,666 (Kayak)",
+   "pl": "Booking",
+   "lt": "לעמוד המקום ב־Booking",
+   "c": "אורח אחד כתב על רעש מעסק מתחת לחלון, אז כדאי לבקש חדר שקט. אין בריכה ואין מסעדה.",
+   "f": [
+    "חדר זוגי של 32 מ״ר עם מזגן ומקלחת פרטית",
+    "כ־5 דק׳ הליכה מפאב סטריט, ברחוב שקט",
+    "לפי הביקורות נקי מאוד, עם צוות שעוזר. אורזים ארוחת בוקר למי שיוצאים לזריחה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.booking.com/hotel/kh/sopheak-mett-home-villa.html",
+   "g": "https://www.google.com/maps/search/?api=1&query=Uncle+Sam+Villa+Siem+Reap"
+  },
+  {
+   "n": "<bdi>The Moon Residence &amp; Spa</bdi> · בריכה וגינה",
+   "p": "החל מכ־105 ₪ ללילה",
+   "s": "ציון 9.3 · 187 ביקורות (Trip.com)",
+   "pl": "Trip.com",
+   "lt": "לעמוד המקום ב־Trip.com",
+   "c": "לא ממש במרכז: אורחים כתבו על 5 עד 15 דק׳ הליכה מפאב סטריט. אין מעלית, ויש מי שכתבו על ריח כלור מהבריכה.",
+   "f": [
+    "חדר זוגי של 32 מ״ר עם מיטת קינג, מזגן ומקלחת פרטית",
+    "בריכה וגינה באזור שקט",
+    "לפי הביקורות חדרים גדולים ונקיים וצוות אדיב",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.trip.com/hotels/siem-reap-hotel-detail-2540027/the-moon-residence-and-spa-siem-reap/",
+   "g": "https://www.google.com/maps/search/?api=1&query=The+Moon+Residence+%26+Spa+Siem+Reap"
+  }
+ ],
+ "בורקאי": [
+  {
+   "n": "<bdi>Boracay Tropics Resort Hotel</bdi> · סטיישן 2, בריכה",
+   "p": "כ־120–155 ₪ ללילה, ובעונה כנראה יותר",
+   "s": "ציון 9.4 · 103 ביקורות (Trip.com) · 4.2 מ־528 (Tripadvisor)",
+   "pl": "Trip.com",
+   "lt": "לעמוד המקום ב־Trip.com",
+   "c": "יש גם חדרים עם שתי מיטות, אז כדאי לבקש מיטה זוגית. יש מי שכתבו על ווי־פיי חלש ועל רעש בבוקר.",
+   "f": [
+    "חדר Superior של 22 מ״ר עם מיטת קינג, מזגן ומקלחת פרטית",
+    "בסטיישן 2, בהליכה קצרה מהחוף",
+    "לפי הביקורות נקי מאוד, עם צוות חם, בריכה וארוחת בוקר טובה",
+    "המחיר לפי אתרי הזמנות ולא לתאריכים שלכם"
+   ],
+   "u": "https://www.trip.com/hotels/boracay-hotel-detail-713465/boracay-tropics-resort-hotel/",
+   "g": "https://www.google.com/maps/search/?api=1&query=Boracay+Tropics+Resort+Hotel"
   }
  ]
 };

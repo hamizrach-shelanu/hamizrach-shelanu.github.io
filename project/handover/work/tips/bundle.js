@@ -2928,8 +2928,8 @@ if (!window.__pwa) {
   const s = document.createElement("style");
   s.textContent = `
 .pwa-btn{border:1px solid #d9b48a;background:#fffaf2;color:#7a2a10;border-radius:99px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer;margin-inline-start:8px;white-space:nowrap}
-.pwa-sheet{position:fixed;inset:0;z-index:100;background:rgba(40,25,10,.45);display:flex;align-items:flex-end;justify-content:center}
-.pwa-card{background:#fffdf8;border-radius:20px 20px 0 0;padding:20px 20px 28px;max-width:520px;width:100%;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
+.pwa-sheet{position:fixed;inset:0;z-index:9999;background:rgba(40,25,10,.45);display:flex;align-items:flex-end;justify-content:center}
+.pwa-card{background:#fffdf8;border-radius:20px 20px 0 0;padding:20px 20px calc(28px + env(safe-area-inset-bottom));max-width:520px;width:100%;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
 .pwa-card h3{margin:0 0 6px;font-size:20px;color:#7a2a10;display:flex;align-items:center;gap:10px}
 .pwa-card h3 img{width:44px;height:44px;border-radius:10px}
 .pwa-card ol{margin:10px 0 14px;padding-inline-start:22px;line-height:1.7}
