@@ -42,7 +42,7 @@
 <p class="gd-src">מקורות: ${lk("https://www.supermarker.themarker.com/BituachNesiot/TravelInsuranceBackpackers.aspx", "TheMarker, מחירים ונוסחי הפוליסות")} · ${lk("https://travel1.co.il/price", "Travel1, תקרות הכיסוי")} · ${lk("https://safetywing.com/nomad-insurance/", "SafetyWing")}. המחירים מדצמבר 2026 ומשתנים לפי גיל, יעד ותוספות. מה שקובע הוא הפוליסה עצמה.</p>`;
   const SW = `<div class="sw-box" style="border:1px solid #f0cfa8;border-radius:14px;padding:14px 16px;background:#fffaf2;margin:18px 0">
   <b>ביטוח לנסיעה</b>
-  <p>אנחנו נוסעים עם SafetyWing Essential: טיפול רפואי חירום עד 250,000$ לתקופה, בלי השתתפות עצמית, וביטול עם החזר מלא לפני תחילת הכיסוי.</p>
+  <p>ההמלצה שלנו: SafetyWing Essential. טיפול רפואי חירום עד 250,000$ לתקופה, בלי השתתפות עצמית, וביטול עם החזר מלא לפני תחילת הכיסוי.</p>
   <p>שתי מגבלות שחשוב להכיר לפני שקונים: רכיבה על קטנוע מעל 50 סמ״ק דורשת את תוספת הספורט האתגרי, ותרופות קבועות או טיפול נפשי אינם מכוסים.</p>
   <p><a href="https://safetywing.com/nomad-insurance?referenceID=26672564&utm_source=26672564&utm_medium=Ambassador" target="_blank" rel="noopener sponsored">לבדיקת מחיר ותנאים ←</a></p>
   <small>קישור שותפים: אם קונים דרכו, האתר מקבל עמלה קטנה, בלי תוספת מחיר.</small>

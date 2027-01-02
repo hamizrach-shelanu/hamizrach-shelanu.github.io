@@ -65,8 +65,9 @@ NL=sum(len(d['lod']) for d in D);NR=sum(len(d['recs']) for d in D)
 body=f'''<header class="hero"><a class="home" href="/">המזרח שלנו</a><h1>כל היעדים במדריך</h1><p class="sub">{len(bycountry)} מדינות · {len(D)} יעדים · {NL} לינות · {NR} המלצות</p></header><main>
 <p>מדריך טיול חינמי למזרח, שנכתב בשביל מטיילים ישראלים: לינות שנבדקו לפי ביקורות ומחיר, איפה כדאי לישון בכל יעד, והמלצות של מטיילים שהיו שם.</p><a class="cta" href="/">לאתר המלא: מסלול, מפה ועוזר אישי</a>{hub}</main>'''
 open(f'{OUT}/d/index.html','w').write(page('','כל היעדים · המזרח שלנו: מדריך טיול למזרח',f'מדריך טיול חינמי ל־{len(D)} יעדים ב־{len(bycountry)} מדינות במזרח: תאילנד, לאוס, וייטנאם, הפיליפינים, סרי לנקה, קמבודיה, הודו ויפן. לינות שנבדקו והמלצות מטיילים.',f'{B}/d/',body))
+import datetime;LM=datetime.date.today().isoformat()
 urls=[B+'/',B+'/d/']+urls
-open(f'{OUT}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>2026-12-18</lastmod></url>\n' for u in urls)+'</urlset>\n')
+open(f'{OUT}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{u}</loc><lastmod>{LM}</lastmod></url>\n' for u in urls)+'</urlset>\n')
 open(f'{OUT}/robots.txt','w').write(f'User-agent: *\nAllow: /\nDisallow: /m-\nSitemap: {B}/sitemap.xml\n')
 json.dump({'n':len(D),'c':len(bycountry),'nl':NL,'nr':NR},open('seo/stats.json','w'))
 print(len(D),'pages',NL,NR)

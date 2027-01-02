@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:1280,height:900}});
 await ctx.route(/^https:\/\/(?!fonts)/,r=>r.abort());
-const p=await ctx.newPage();await p.goto('http://localhost:8792/');await p.waitForTimeout(5000);
+const p=await ctx.newPage();await p.goto('http://localhost:8898/');await p.waitForTimeout(5000);
 const tabs=await p.evaluate(()=>[...new Set([...document.querySelectorAll('button.gd-tab')].map(e=>e.textContent.trim()))].filter(t=>!t.includes('＋')));
 const out=[];
 for(const t of tabs){
@@ -8,7 +8,7 @@ for(const t of tabs){
   document.querySelectorAll('details').forEach(x=>x.open=true);await new Promise(r=>setTimeout(r,1500));
   const T=e=>e?e.textContent.replace(/\s+/g,' ').trim():'';
   return [...document.querySelectorAll('.gd-dest')].filter(d=>d.getClientRects().length).map(d=>{
-   const own=s=>[...d.querySelectorAll(s)].filter(x=>x.closest('.gd-dest')===d);
+   const own=s=>[...d.querySelectorAll(s)].filter(x=>x.closest(".gd-dest")===d&&(s!==".gd-lodge"||getComputedStyle(x).display!=="none"));
    const lod=own('.gd-lodge').map(l=>({n:T(l.querySelector('h4')),p:T(l.querySelector('.gd-price-pill')),fit:T(l.querySelector('.gd-fit b')),fitd:T(l.querySelector('.gd-fit span')),m:T(l.querySelector('.gd-lodge-meta span:not(.gd-plat)')),bad:T(l.querySelector('.gd-comp span')),map:(l.querySelector('a.file-link')||{}).href||''}));
    const recs=own('.rc-card').map(c=>{const n=c.querySelector('.rc-n');const nn=n?[...n.childNodes].filter(x=>x.nodeType===3).map(x=>x.textContent).join('').trim():'';
      const plain=[...c.querySelectorAll('.rc-in > span:not([class])')].map(T).join(' ');

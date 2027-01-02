@@ -14,6 +14,6 @@ for d in D:
         for k in ('p','c','d'):
             if k in x and norm(x[k])!=norm(r.get(k)): r[k]=norm(x[k]);ch+=1;print(d['name'],r['n'],k,'|',r[k][:90]) if '-v' in sys.argv else None
     d['recs']=keep
-    for l in d['lod']: l['n']=re.sub(r'(מחיר מצוין|שווה במיוחד)$','',l['n']).strip()
+    for l in d['lod']: l['n']=re.sub(r'(מחיר מצוין|שווה במיוחד|הכי שווה כאן)+$','',l['n']).strip()
 json.dump(D,open('seo/data.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 print('synced',ch,'gone',gone,'missing',len(set(I)-have))
