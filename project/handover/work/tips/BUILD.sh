@@ -43,5 +43,8 @@ python3 smooth.py out && node --check out/bundle.js
 # מחירי תחבורה, סים וכניסות, ושערי מטבע אחידים (1.1.2027). אחרי כל מה שמוסיף מחירים
 python3 fix204.py out/bundle.js
 node --check out/bundle.js
+# גבולות, ימים, סים, ביטוח, סידור מעברים וניידות בלינות (2.1.2027). אחרי fix204
+python3 info.py out/bundle.js
+node --check out/bundle.js
 # ניסוחים פנימיים לא מגיעים לאתר (28.12.2026). הבנייה נכשלת אם נשאר כזה. תמיד אחרון
 python3 clean.py out/bundle.js && node --check out/bundle.js
